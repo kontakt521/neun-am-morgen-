@@ -1,24 +1,24 @@
 {
   "datum": "2026-11-29",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Rekordbeteiligung bis 14 Uhr bei Spaniens Parlamentswahl",
-      "text": "Bei der vorgezogenen Parlamentswahl in Spanien lag die Beteiligung um 14 Uhr laut Innenministerium bei 45,7 Prozent, so hoch wie nie zu dieser Uhrzeit. Die meisten Umfragen sehen die konservative PP zusammen mit der rechtsextremen Vox vorn. Die Wahllokale schließen um 20 Uhr.",
+      "headline": "PP liegt bei Spaniens Parlamentswahl vorn",
+      "text": "In Spanien führt die konservative PP nach Auszählung von 12,5 Prozent der Stimmen mit 131 Sitzen. Laut dem Institut Sigma Dos könnte sie mit der rechtsextremen Vox die absolute Mehrheit von 176 Sitzen erreichen. Die Beteiligung um 18 Uhr war die höchste in Spaniens Demokratie.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt"
+          "name": "Vozpópuli",
+          "url": "https://www.vozpopuli.com/espana/elecciones-generales-29n-en-directo-resultado-quien-va-ganando-escrutinio-participacion-recuento-y-ultima-hora-del-ganador-hoy.html"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.channelnewsasia.com/world/spain-election-far-right-pedro-sanchez-6590151"
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/international/spain-election-2026-record-voter-turnout-pp-vox-majority-exit-poll"
         }
       ]
     },
     {
       "headline": "Netanjahu und Eisenkot ohne Einigung über Einheitsregierung",
-      "text": "Nach Gesprächen von Israels Übergangspremier Netanjahu und Oppositionsführer Eisenkot bestehen laut israelischen Medien weiter große Differenzen. Weitere Treffen der Verhandlungsteams sind demnach nicht geplant. Eisenkots Frist zur Regierungsbildung endet am 6. Dezember.",
+      "text": "Nach Gesprächen von Israels Übergangspremier Netanjahu und Oppositionsführer Eisenkot bestehen laut israelischen Medien weiter große Differenzen. Eisenkot will laut Haaretz nun mit den Parteien seines Lagers verhandeln. Seine Frist zur Regierungsbildung endet am 6. Dezember.",
       "quellen": [
         {
           "name": "BBC",
@@ -27,6 +27,34 @@
         {
           "name": "Reuters",
           "url": "https://www.channelnewsasia.com/world/netanyahu-eisenkot-israel-coalition-talks-6590566"
+        }
+      ]
+    },
+    {
+      "headline": "Pakistan schickt Soldaten zur Verteidigung Saudi-Arabiens",
+      "text": "Pakistan entsendet laut Al Jazeera rund 100 Soldaten nach Saudi-Arabien, um die Verteidigung des Königreichs gegen Angriffe der Huthi aus dem Jemen zu stärken. Die saudisch geführte Koalition will den militärischen Druck aufrechterhalten, bis die Huthi verhandeln.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/saudi-arabia/yemen-war-can-end-tomorrow-if-houthis-sit-at-negotiation-table-coalition-spokesperson-3014481"
+        }
+      ]
+    },
+    {
+      "headline": "Mindestens drei Tote bei russischen Angriffen auf die Ukraine",
+      "text": "Bei russischen Luftangriffen starben laut ukrainischen Behörden mindestens drei Menschen, darunter eine Frau in Saporischschja. Russland meldet die zweite Nacht in Folge mehr als 1000 abgefangene Drohnen. Laut Selenskyj setzte Russland binnen einer Woche 1960 Drohnen ein.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-25-over-past-day/"
         }
       ]
     },
@@ -43,58 +71,30 @@
           "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"
         }
       ]
-    },
-    {
-      "headline": "Mindestens drei Tote bei russischen Angriffen auf die Ukraine",
-      "text": "Bei russischen Luftangriffen starben laut ukrainischen Angaben mindestens drei Menschen, darunter eine Frau in Saporischschja. Russland meldet die zweite Nacht in Folge mehr als 1000 abgefangene Drohnen und die Einnahme des Dorfes Kolomijzi im Gebiet Dnipropetrowsk.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-25-over-past-day/"
-        }
-      ]
-    },
-    {
-      "headline": "Koalition drängt Huthi zur Annahme des UN-Friedensplans",
-      "text": "Laut dem Sprecher der saudisch geführten Koalition, al-Maliki, könnte der Jemen-Krieg schon morgen enden, wenn die Huthi einem UN-gestützten Friedensplan zustimmen. Bis dahin bleibe der militärische Druck. Die Huthi drohten mit Angriffen auf saudische Häfen am Roten Meer.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan"
-        },
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/saudi-arabia/yemen-war-can-end-tomorrow-if-houthis-sit-at-negotiation-table-coalition-spokesperson-3014481"
-        }
-      ]
     }
   ],
   "national": [
     {
-      "headline": "Klingbeil wirbt für Schweitzers Rentenentwurf",
-      "text": "SPD-Chef Klingbeil nennt Arbeitsminister Schweitzers Rentenentwurf einen klugen Kompromiss. Die Rente nach 45 Jahren soll grundsätzlich bleiben, Zeiten der Arbeitslosigkeit sollen nicht mehr zählen. Die Union lehnt das ab, Merz will einen Kabinettsbeschluss vor Weihnachten.",
+      "headline": "Frei sieht großen Nachbesserungsbedarf beim Rentenentwurf",
+      "text": "Unionsfraktionschef Frei kritisiert den Rentenentwurf von Arbeitsminister Schweitzer. Die Kapitalrente stehe nicht im Gesetzestext, zudem gebe es eine Finanzierungslücke von rund zehn Milliarden Euro. Eine Einigung mit der SPD hält er dennoch für möglich.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/spd-chef-klingbeil-wirbt-fuer-schweitzers-renten-konzept-100.html"
+          "url": "https://www.deutschlandfunk.de/union-verlangt-vom-arbeitsminister-korrekturen-am-rentenkonzept-100.html"
         }
       ]
     },
     {
-      "headline": "AfD und Linke sagen dem BSW das Ende voraus",
-      "text": "Nach dem BSW-Beschluss, in bestimmten Bereichen mit der AfD zu kooperieren, hält AfD-Politiker Brandner das BSW für tot und bezweifelt seine Verlässlichkeit. Linken-Politiker Bartsch sieht sein Ende nahen. Am 8. Dezember wählt Sachsen-Anhalts Landtag einen Ministerpräsidenten.",
+      "headline": "Bundestagsabgeordnete planen Protest gegen Wahl Siegmunds",
+      "text": "Laut Bild wollen die SPD- und die Linksfraktion im Bundestag samt vielen Grünen-Abgeordneten am 8. Dezember in Magdeburg gegen die mögliche Wahl des AfD-Kandidaten Siegmund zum Ministerpräsidenten Sachsen-Anhalts demonstrieren. Siegmund braucht 42 Stimmen, die AfD hat 39 Sitze.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/bsw-afd-gruene-kritik-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bundestagsfraktionen-von-spd-linken-und-gruenen-wollen-gegen-ministerpraesidentenwahl-in-sachsen-anh-100.html"
         },
         {
           "name": "NZZ",
@@ -103,8 +103,8 @@
       ]
     },
     {
-      "headline": "Heil wirbt bei Jusos, die eine Frau als SPD-Chefin wollen",
-      "text": "Hubertus Heil, bislang einziger offizieller Bewerber um den SPD-Vorsitz, warb beim Juso-Kongress in Bochum um Unterstützung. Der Nachwuchs fordert eine Parteichefin sowie die Trennung von Parteivorsitz und Ministeramt, was auf Klingbeil zielt. Gewählt wird im Januar.",
+      "headline": "Jusos fordern Trennung von SPD-Vorsitz und Ministeramt",
+      "text": "Beim Kongress in Bochum sprachen sich die Jusos gegen eine erneute Kandidatur von Parteichef Klingbeil aus, falls dieser Minister bleibt. Der SPD-Nachwuchs wünscht sich eine Parteichefin. Einziger offizieller Bewerber ist bislang Hubertus Heil. Gewählt wird im Januar.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -118,7 +118,7 @@
     },
     {
       "headline": "Dobrindt warnt vor Schattenfront aus Spionage und Sabotage",
-      "text": "Innenminister Dobrindt sieht Deutschland ständig verdeckt angegriffen, Ziel seien Infrastruktur und Zusammenhalt. Man werde zurückschlagen. Laut Bild am Sonntag zählte sein Ministerium 2026 bislang 285 Spionagedelikte und 216 Sabotagefälle an Verkehrswegen.",
+      "text": "Innenminister Dobrindt sieht Deutschland ständig verdeckt angegriffen, Ziel seien die Infrastruktur und der Zusammenhalt. Man werde zurückschlagen. Laut Bild am Sonntag zählte sein Ministerium 2026 bislang 285 Spionagedelikte und 216 Sabotagefälle an Verkehrswegen.",
       "quellen": [
         {
           "name": "ZDFheute",
