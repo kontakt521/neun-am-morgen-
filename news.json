@@ -1,10 +1,10 @@
 {
   "datum": "2026-11-29",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Spanien wählt neues Parlament, Vox hofft auf Regierungsrolle",
-      "text": "In Spanien wird heute ein neues Parlament gewählt, die Wahllokale sind von 9 bis 20 Uhr geöffnet. Die meisten Umfragen sehen die konservative PP vorn, die zum Regieren die rechtsextreme Vox bräuchte. Regierungschef Sánchez hofft auf eine Mehrheit mit kleineren linken Parteien.",
+      "headline": "Spanier wählen neues Parlament, PP in Umfragen vorn",
+      "text": "In Spanien läuft die vorgezogene Parlamentswahl, die Wahllokale schließen um 20 Uhr. Umfragen sehen die konservative PP vorn, für die Mehrheit von 176 der 350 Sitze bräuchte sie aber wohl die rechtsextreme Vox. Regierungschef Sánchez hofft auf eine hohe Wahlbeteiligung.",
       "quellen": [
         {
           "name": "Reuters",
@@ -12,13 +12,55 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century"
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues"
+        }
+      ]
+    },
+    {
+      "headline": "Netanjahu und Eisenkot verhandeln über Einheitsregierung",
+      "text": "Israels geschäftsführender Regierungschef Netanjahu und Oppositionsführer Eisenkot haben in Tel Aviv Gespräche über eine Einheitsregierung begonnen. Netanjahu bot eine Rotation an, bei der Eisenkot zuerst regieren würde. Dessen Frist zur Regierungsbildung endet am 6. Dezember.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/israel-leadership-rivals-meet-for-coalition-talks-3014462"
+        }
+      ]
+    },
+    {
+      "headline": "Selenskyj zu Waffenruhe entlang der Frontlinie bereit",
+      "text": "Präsident Selenskyj ist laut einem Interview mit Al Jazeera zu einer Waffenruhe entlang der Kontaktlinie bereit, will Russlands Annexionen aber nicht anerkennen. Russland meldet den Abschuss von 1017 ukrainischen Drohnen in der Nacht, in Industriestädten soll es brennen.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/"
+        }
+      ]
+    },
+    {
+      "headline": "Pakistan schickt Soldaten nach Saudi-Arabien",
+      "text": "Pakistan entsendet Truppen zur Stärkung der saudischen Verteidigung, während die Huthi das Land weiter angreifen. Angriffe im Jemen schließt Islamabad aus. Riad fing am Samstag laut eigenen Angaben einen Marschflugkörper ab, die Huthi meldeten einen saudischen Angriff auf Sanaa.",
+      "quellen": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3014460"
+        },
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthis-strikes-riyadh-6589336"
         }
       ]
     },
     {
       "headline": "Iran meldet US-Drohnenangriff auf Fischerboot in Hormus",
-      "text": "Laut iranischen Staatsmedien hat eine US-Drohne vor Sirik ein Fischerboot mit drei Menschen getroffen, nach dem Besitzer wird gesucht. Zuvor hatte das US-Militär nach eigenen Angaben ein Handelsschiff manövrierunfähig gemacht, das die Blockade gegen Iran durchbrechen wollte.",
+      "text": "Laut iranischen Staatsmedien hat eine US-Drohne in der Straße von Hormus ein Fischerboot mit drei Menschen getroffen, nach dem Besitzer wird gesucht. Zuvor legte das US-Militär den Antrieb eines Handelsschiffs lahm, das von Bandar Abbas aus die Blockade durchbrechen wollte.",
       "quellen": [
         {
           "name": "Arab News",
@@ -29,96 +71,58 @@
           "url": "https://www.channelnewsasia.com/world/us-disable-ship-iran-blockade-hormuz-6588546"
         }
       ]
-    },
-    {
-      "headline": "Mindestens neun Zivilisten in der Ukraine getötet",
-      "text": "In der Ukraine sind laut Berichten vom Samstag mindestens neun Zivilisten getötet worden. Sieben starben bei einem russischen Angriff in Nischyn, zwei laut Besatzungsbehörden durch eine ukrainische Drohne in Saporischschja. Russland meldet 1246 abgeschossene ukrainische Drohnen.",
-      "quellen": [
-        {
-          "name": "AP",
-          "url": "https://www.channelnewsasia.com/world/least-9-reported-killed-across-ukraine-while-russia-downs-near-record-number-drones-6589491"
-        }
-      ]
-    },
-    {
-      "headline": "Likud und Eisenkots Partei wollen über Einheitsregierung reden",
-      "text": "Unterhändler von Likud und Eisenkots Partei Yashar sollen am Sonntag über eine Einheitsregierung beraten. Netanjahu bot an, Eisenkot in einer Rotation den Vortritt zu lassen. Laut Ynet lehnt Eisenkot jede Rotation ab und bietet Likud einen Platz unter seiner Führung an.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"
-        },
-        {
-          "name": "Ynet",
-          "url": "https://www.ynetnews.com/article/h17p1i80zg"
-        }
-      ]
-    },
-    {
-      "headline": "Saudi-Arabien fängt erneut Raketen der Huthi ab",
-      "text": "Laut der von Riad geführten Koalition hat die saudische Luftabwehr am frühen Sonntag ballistische Raketen der Huthi abgefangen, eine davon Richtung Riad. Zivile Opfer gab es demnach nicht. Am Donnerstag tötete ein Huthi-Angriff auf die Raffinerie in Dschasan einen Arbeiter.",
-      "quellen": [
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443"
-        }
-      ]
     }
   ],
   "national": [
     {
-      "headline": "Breite Kritik am AfD-Kurs des BSW nach dem Parteitag",
-      "text": "Nach dem Nein des BSW-Parteitags zu klarerer Distanz zur AfD kritisieren Grüne, Linke und das Internationale Auschwitz Komitee die Partei. 537 von 600 Delegierten lehnten den Antrag ab, rund 30 Mitglieder traten aus. AfD-Politiker Brandner zweifelt an der Verlässlichkeit des BSW.",
-      "quellen": [
-        {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/bsw-parteitag-spricht-sich-gegen-staerkere-abgrenzung-von-der-afd-aus-ld.10077209"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/breite-kritik-am-afd-beschluss-des-bsw-102.html"
-        }
-      ]
-    },
-    {
-      "headline": "Streit über Schweitzers Rentenentwurf hält an",
-      "text": "Union und Arbeitgeber kritisieren den Rentenentwurf von Arbeitsminister Schweitzer, der die Frührente ohne Abschläge nach 45 Beitragsjahren im Kern erhalten will. Kanzleramtsministerin Warken rügt das Vorgehen. Merz will wesentliche Teile vor Weihnachten durchs Kabinett bringen.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-vorschlag-reaktionen-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/union-und-spd-diskutieren-weiter-ueber-rentenreform-kritik-der-arbeitgeber-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Schuster kandidiert für vierte Amtszeit an Zentralratsspitze",
-      "text": "Josef Schuster bewirbt sich am Sonntag um eine vierte Amtszeit als Chef des Zentralrats der Juden. Er wies Vorwürfe von AfD-Chefin Weidel zurück, der Zentralrat werde von der CDU gesteuert. Eine AfD-Regierungsbeteiligung im Bund wäre für ihn kaum mit jüdischem Leben vereinbar.",
+      "headline": "Klingbeil verteidigt Schweitzers Rentenentwurf",
+      "text": "SPD-Chef Klingbeil nennt den Rentenentwurf von Arbeitsminister Schweitzer einen klugen Kompromiss. Die Rente nach 45 Jahren soll im Grundsatz bleiben, Zeiten der Arbeitslosigkeit sollen nicht mehr zählen. Die Union lehnt das ab, Merz will einen Kabinettsbeschluss vor Weihnachten.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/zentralrat-der-juden-kritik-afd-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html"
         },
         {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/spd-chef-klingbeil-wirbt-fuer-schweitzers-renten-konzept-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Austritte beim BSW nach Parteitagsvotum zur AfD",
+      "text": "Nachdem 537 von 600 Delegierten des BSW-Parteitags eine klarere Distanz zur AfD abgelehnt hatten, kündigten mehr als 30 Mitglieder ihren Austritt an. Auch Gründungsmitglied Klaus Ernst will gehen. Laut ZDF könnten Weggefährten Wagenknechts wie Christian Leye folgen.",
+      "quellen": [
+        {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/afd-bundesregierung-auswanderung-schuster-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/bsw-sahra-wagenknecht-mitgliederaustritt-100.html"
+        },
+        {
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/deutschland/bsw-parteitag-spricht-sich-gegen-staerkere-abgrenzung-von-der-afd-aus-ld.10077209"
         }
       ]
     },
     {
       "headline": "Jusos fordern Frau an SPD-Spitze und Ämtertrennung",
-      "text": "Die Jusos haben beim Bundeskongress in Bochum beschlossen, dass künftig eine Frau allein die SPD führen soll. Sie verlangen auch, Parteivorsitz und Regierungsamt im Bund zu trennen, was sich gegen Klingbeil richtet. Einziger Bewerber um den Vorsitz ist bislang Hubertus Heil.",
+      "text": "Die Jusos haben beim Bundeskongress in Bochum gefordert, Parteivorsitz und Regierungsamt im Bund zu trennen, was auf Klingbeil zielt. Statt einer Doppelspitze soll eine Frau die SPD führen. Einziger Bewerber um den Vorsitz ist bislang Hubertus Heil, gewählt wird im Januar.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/spd-jusos-tuermer-klingbeil-bundeskongress-100.html"
         },
         {
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/deutschland/lars-klingbeil-das-ist-stand-jetzt-der-parteivorsitzende-der-spd-spottet-man-beim-juso-bundeskongress-in-bochum-ld.10077120"
+        }
+      ]
+    },
+    {
+      "headline": "Dobrindt sieht Deutschland im Visier verdeckter Angriffe",
+      "text": "Innenminister Dobrindt sieht Deutschland Tag und Nacht verdeckt angegriffen. Ziel sei es, der Infrastruktur, der Gesellschaft und dem Vertrauen in staatliche Stellen zu schaden. Laut Bild zählte sein Haus 2026 bislang 285 Spionagedelikte und 216 Sabotagefälle an Verkehrswegen.",
+      "quellen": [
+        {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/heil-wirbt-um-unterstuetzung-fuer-seine-kandidatur-als-spd-chef-jusos-wollen-frau-im-vorsitz-100.html"
+          "url": "https://www.deutschlandfunk.de/dobrindt-sieht-angesichts-von-spionage-und-sabotage-schattenfront-in-deutschland-100.html"
         }
       ]
     }
