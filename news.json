@@ -1,82 +1,82 @@
 {
   "datum": "2026-11-29",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Spanier wählen neues Parlament, PP in Umfragen vorn",
-      "text": "In Spanien läuft die vorgezogene Parlamentswahl, die Wahllokale schließen um 20 Uhr. Umfragen sehen die konservative PP vorn, für die Mehrheit von 176 der 350 Sitze bräuchte sie aber wohl die rechtsextreme Vox. Regierungschef Sánchez hofft auf eine hohe Wahlbeteiligung.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://www.channelnewsasia.com/world/spain-election-far-right-pedro-sanchez-6590151"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues"
-        }
-      ]
-    },
-    {
-      "headline": "Netanjahu und Eisenkot verhandeln über Einheitsregierung",
-      "text": "Israels geschäftsführender Regierungschef Netanjahu und Oppositionsführer Eisenkot haben in Tel Aviv Gespräche über eine Einheitsregierung begonnen. Netanjahu bot eine Rotation an, bei der Eisenkot zuerst regieren würde. Dessen Frist zur Regierungsbildung endet am 6. Dezember.",
+      "headline": "Rekordbeteiligung bis 14 Uhr bei Spaniens Parlamentswahl",
+      "text": "Bei der vorgezogenen Parlamentswahl in Spanien lag die Beteiligung um 14 Uhr laut Innenministerium bei 45,7 Prozent, so hoch wie nie zu dieser Uhrzeit. Die meisten Umfragen sehen die konservative PP zusammen mit der rechtsextremen Vox vorn. Die Wahllokale schließen um 20 Uhr.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
-        },
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/israel-leadership-rivals-meet-for-coalition-talks-3014462"
-        }
-      ]
-    },
-    {
-      "headline": "Selenskyj zu Waffenruhe entlang der Frontlinie bereit",
-      "text": "Präsident Selenskyj ist laut einem Interview mit Al Jazeera zu einer Waffenruhe entlang der Kontaktlinie bereit, will Russlands Annexionen aber nicht anerkennen. Russland meldet den Abschuss von 1017 ukrainischen Drohnen in der Nacht, in Industriestädten soll es brennen.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/"
-        }
-      ]
-    },
-    {
-      "headline": "Pakistan schickt Soldaten nach Saudi-Arabien",
-      "text": "Pakistan entsendet Truppen zur Stärkung der saudischen Verteidigung, während die Huthi das Land weiter angreifen. Angriffe im Jemen schließt Islamabad aus. Riad fing am Samstag laut eigenen Angaben einen Marschflugkörper ab, die Huthi meldeten einen saudischen Angriff auf Sanaa.",
-      "quellen": [
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3014460"
-        },
-        {
-          "name": "CNA",
-          "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthis-strikes-riyadh-6589336"
-        }
-      ]
-    },
-    {
-      "headline": "Iran meldet US-Drohnenangriff auf Fischerboot in Hormus",
-      "text": "Laut iranischen Staatsmedien hat eine US-Drohne in der Straße von Hormus ein Fischerboot mit drei Menschen getroffen, nach dem Besitzer wird gesucht. Zuvor legte das US-Militär den Antrieb eines Handelsschiffs lahm, das von Bandar Abbas aus die Blockade durchbrechen wollte.",
-      "quellen": [
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/iran-says-us-drone-struck-fishing-boat-in-hormuz-state-media-3014452"
+          "url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt"
         },
         {
           "name": "Reuters",
-          "url": "https://www.channelnewsasia.com/world/us-disable-ship-iran-blockade-hormuz-6588546"
+          "url": "https://www.channelnewsasia.com/world/spain-election-far-right-pedro-sanchez-6590151"
+        }
+      ]
+    },
+    {
+      "headline": "Netanjahu und Eisenkot ohne Einigung über Einheitsregierung",
+      "text": "Nach Gesprächen von Israels Übergangspremier Netanjahu und Oppositionsführer Eisenkot bestehen laut israelischen Medien weiter große Differenzen. Weitere Treffen der Verhandlungsteams sind demnach nicht geplant. Eisenkots Frist zur Regierungsbildung endet am 6. Dezember.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c862pnqlx73wo"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.channelnewsasia.com/world/netanyahu-eisenkot-israel-coalition-talks-6590566"
+        }
+      ]
+    },
+    {
+      "headline": "Schweizer stimmen für lockerere Regeln bei Waffenexporten",
+      "text": "Die Schweizer haben per Volksabstimmung mit 54,3 Prozent lockereren Regeln für Rüstungsexporte zugestimmt. Erlaubt sind nun Lieferungen an 36 westliche Staaten auch im Kriegsfall, nicht aber an die Ukraine. Gegner sehen die Neutralität des Landes untergraben.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm93r0zgwnreo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"
+        }
+      ]
+    },
+    {
+      "headline": "Mindestens drei Tote bei russischen Angriffen auf die Ukraine",
+      "text": "Bei russischen Luftangriffen starben laut ukrainischen Angaben mindestens drei Menschen, darunter eine Frau in Saporischschja. Russland meldet die zweite Nacht in Folge mehr als 1000 abgefangene Drohnen und die Einnahme des Dorfes Kolomijzi im Gebiet Dnipropetrowsk.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-25-over-past-day/"
+        }
+      ]
+    },
+    {
+      "headline": "Koalition drängt Huthi zur Annahme des UN-Friedensplans",
+      "text": "Laut dem Sprecher der saudisch geführten Koalition, al-Maliki, könnte der Jemen-Krieg schon morgen enden, wenn die Huthi einem UN-gestützten Friedensplan zustimmen. Bis dahin bleibe der militärische Druck. Die Huthi drohten mit Angriffen auf saudische Häfen am Roten Meer.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/saudi-arabia/yemen-war-can-end-tomorrow-if-houthis-sit-at-negotiation-table-coalition-spokesperson-3014481"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Klingbeil verteidigt Schweitzers Rentenentwurf",
-      "text": "SPD-Chef Klingbeil nennt den Rentenentwurf von Arbeitsminister Schweitzer einen klugen Kompromiss. Die Rente nach 45 Jahren soll im Grundsatz bleiben, Zeiten der Arbeitslosigkeit sollen nicht mehr zählen. Die Union lehnt das ab, Merz will einen Kabinettsbeschluss vor Weihnachten.",
+      "headline": "Klingbeil wirbt für Schweitzers Rentenentwurf",
+      "text": "SPD-Chef Klingbeil nennt Arbeitsminister Schweitzers Rentenentwurf einen klugen Kompromiss. Die Rente nach 45 Jahren soll grundsätzlich bleiben, Zeiten der Arbeitslosigkeit sollen nicht mehr zählen. Die Union lehnt das ab, Merz will einen Kabinettsbeschluss vor Weihnachten.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -89,12 +89,12 @@
       ]
     },
     {
-      "headline": "Austritte beim BSW nach Parteitagsvotum zur AfD",
-      "text": "Nachdem 537 von 600 Delegierten des BSW-Parteitags eine klarere Distanz zur AfD abgelehnt hatten, kündigten mehr als 30 Mitglieder ihren Austritt an. Auch Gründungsmitglied Klaus Ernst will gehen. Laut ZDF könnten Weggefährten Wagenknechts wie Christian Leye folgen.",
+      "headline": "AfD und Linke sagen dem BSW das Ende voraus",
+      "text": "Nach dem BSW-Beschluss, in bestimmten Bereichen mit der AfD zu kooperieren, hält AfD-Politiker Brandner das BSW für tot und bezweifelt seine Verlässlichkeit. Linken-Politiker Bartsch sieht sein Ende nahen. Am 8. Dezember wählt Sachsen-Anhalts Landtag einen Ministerpräsidenten.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/bsw-sahra-wagenknecht-mitgliederaustritt-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/bsw-afd-gruene-kritik-100.html"
         },
         {
           "name": "NZZ",
@@ -103,12 +103,12 @@
       ]
     },
     {
-      "headline": "Jusos fordern Frau an SPD-Spitze und Ämtertrennung",
-      "text": "Die Jusos haben beim Bundeskongress in Bochum gefordert, Parteivorsitz und Regierungsamt im Bund zu trennen, was auf Klingbeil zielt. Statt einer Doppelspitze soll eine Frau die SPD führen. Einziger Bewerber um den Vorsitz ist bislang Hubertus Heil, gewählt wird im Januar.",
+      "headline": "Heil wirbt bei Jusos, die eine Frau als SPD-Chefin wollen",
+      "text": "Hubertus Heil, bislang einziger offizieller Bewerber um den SPD-Vorsitz, warb beim Juso-Kongress in Bochum um Unterstützung. Der Nachwuchs fordert eine Parteichefin sowie die Trennung von Parteivorsitz und Ministeramt, was auf Klingbeil zielt. Gewählt wird im Januar.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-jusos-tuermer-klingbeil-bundeskongress-100.html"
+          "url": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html"
         },
         {
           "name": "NZZ",
@@ -117,9 +117,13 @@
       ]
     },
     {
-      "headline": "Dobrindt sieht Deutschland im Visier verdeckter Angriffe",
-      "text": "Innenminister Dobrindt sieht Deutschland Tag und Nacht verdeckt angegriffen. Ziel sei es, der Infrastruktur, der Gesellschaft und dem Vertrauen in staatliche Stellen zu schaden. Laut Bild zählte sein Haus 2026 bislang 285 Spionagedelikte und 216 Sabotagefälle an Verkehrswegen.",
+      "headline": "Dobrindt warnt vor Schattenfront aus Spionage und Sabotage",
+      "text": "Innenminister Dobrindt sieht Deutschland ständig verdeckt angegriffen, Ziel seien Infrastruktur und Zusammenhalt. Man werde zurückschlagen. Laut Bild am Sonntag zählte sein Ministerium 2026 bislang 285 Spionagedelikte und 216 Sabotagefälle an Verkehrswegen.",
       "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/dobrindt-spionage-sabotage-infrastruktur-warnung-100.html"
+        },
         {
           "name": "Deutschlandfunk",
           "url": "https://www.deutschlandfunk.de/dobrindt-sieht-angesichts-von-spionage-und-sabotage-schattenfront-in-deutschland-100.html"
