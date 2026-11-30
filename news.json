@@ -1,20 +1,20 @@
 {
   "datum": "2026-11-30",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Rechtes Lager gewinnt Parlamentswahl in Spanien",
-      "text": "Nach Auszählung fast aller Stimmen kommen die konservative PP von Alberto Núñez Feijóo und die rechtsextreme Vox laut Prognosen zusammen auf 186 der 350 Sitze im Parlament. Ministerpräsident Sánchez räumte die Niederlage ein. Die Wahlbeteiligung lag bei 79,5 Prozent.",
+      "headline": "Feijóo und Vox erringen Mehrheit in Spanien",
+      "text": "Die konservative PP von Alberto Núñez Feijóo hat die vorgezogene Wahl gewonnen. Mit der rechtsextremen Vox und einem kleinen Partner aus Navarra steuert sie laut BBC auf eine Mehrheit von zehn Sitzen zu. Der abgewählte Sánchez sagte, sein Lager sei nicht stark genug gewesen.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmly52nyq0ldo"
         }
       ]
     },
     {
-      "headline": "Israel erlaubt Testeinsatz internationaler Truppe in Gaza",
-      "text": "Israels Übergangsregierung hat laut Außenministerium einen ersten Pilot-Einsatz der internationalen Stabilisierungstruppe in Gaza gebilligt. Einziger Auftrag sei die Entwaffnung der Hamas. Wann und mit wie vielen Soldaten aus welchen Ländern sie kommt, blieb offen.",
+      "headline": "Israel billigt ersten Einsatz internationaler Truppe in Gaza",
+      "text": "Israels Übergangsregierung hat laut Außenministerium einen Pilot-Einsatz der internationalen Stabilisierungstruppe gebilligt, einziger Auftrag sei die Entwaffnung der Hamas. Laut israelischen Medien stimmte nur Minister Ben-Gvir dagegen. Termin und Truppenstärke sind offen.",
       "quellen": [
         {
           "name": "Reuters",
@@ -27,66 +27,62 @@
       ]
     },
     {
-      "headline": "Prozess gegen Duterte beginnt in Den Haag",
-      "text": "Am Internationalen Strafgerichtshof beginnt heute der Prozess gegen den früheren philippinischen Präsidenten Duterte. Die Anklage wertet Tötungen in seinem Drogenkrieg als Verbrechen gegen die Menschlichkeit. Duterte bestreitet, außergerichtliche Tötungen genehmigt zu haben.",
+      "headline": "Duterte plädiert in Den Haag auf nicht schuldig",
+      "text": "Zum Prozessbeginn am Weltstrafgericht hat der philippinische Ex-Präsident Duterte auf nicht schuldig plädiert. Die Anklage wirft dem 81-Jährigen vor, im Drogenkrieg Todesschwadronen geschaffen, finanziert und bewaffnet zu haben. Ein Urteil wird nicht vor 2028 erwartet.",
       "quellen": [
         {
-          "name": "AP",
-          "url": "https://www.koreatimes.co.kr/world/20261130/ex-philippine-president-dutertes-trial-opens-at-international-criminal-court-over-drug-crackdown"
+          "name": "GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1011150/rodrigo-duterte-pleads-not-guilty-in-icc-trial/story/"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqlym41jnezgo"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
         }
       ]
     },
     {
-      "headline": "Keine weiteren Treffen von Eisenkot und Netanjahu geplant",
-      "text": "Nach einem zweistündigen Treffen mit Übergangspremier Netanjahu sind laut einem Sprecher von Oppositionsführer Eisenkot keine weiteren Treffen geplant. Laut Berichten sieht sich Eisenkot seinen Partnern verpflichtet. Seine Frist für eine Parlamentsmehrheit endet am 6. Dezember.",
+      "headline": "Kim Jong Un reist zu Staatsbesuch nach China",
+      "text": "Nordkoreas Machthaber folgt laut Staatsmedien beider Länder einer Einladung von Xi Jinping. Laut südkoreanischen Medien reist Kim am Montag per Zug ab und kehrt am Donnerstag zurück. Zwei Wochen später trifft Xi beim G20-Gipfel in Florida US-Präsident Trump.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6zjrp3lk84zo"
+        }
+      ]
+    },
+    {
+      "headline": "Iran meldet Minentreffer bei drei Tankern in Hormus",
+      "text": "Laut Irans Revolutionsgarden sind am Sonntag drei Öltanker in der Straße von Hormus auf Minen gelaufen und explodiert. Außenminister Araghchi sagte laut Staatsagentur Irna, das Angebot, die Meerenge binnen zwei Tagen zu öffnen, gelte, wenn die USA Irans Forderungen erfüllten.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu"
-        }
-      ]
-    },
-    {
-      "headline": "Huthi melden Angriffe auf Hafen von Dschidda",
-      "text": "Die Huthi aus dem Jemen haben nach eigenen Angaben den saudischen Hafen Dschidda und zwei Gasanlagen in der Ostprovinz angegriffen. Zuvor hatten sie Vergeltung für einen saudischen Angriff auf den Treibstoffhafen Ras Isa angekündigt. Saudi-Arabien bestätigte die Angriffe nicht.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://www.asiaone.com/asia/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmx2rd4glgy0o"
+          "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Schweitzer verteidigt Rentenentwurf gegen Kritik der Union",
-      "text": "Arbeitsminister Schweitzer bleibt bei seinem Plan, die abschlagsfreie Rente nach 45 Beitragsjahren zu erhalten, Zeiten mit Arbeitslosen- oder Krankengeld aber nicht mehr anzurechnen. Unionsfraktionschef Frei rügt, Punkte zur Finanzierung seien verschoben oder weggelassen worden.",
+      "headline": "Kritik an Schweitzers Rentenentwurf hält an",
+      "text": "Arbeitsminister Schweitzer hält im Kern an der Frührente ohne Abschläge nach 45 Versicherungsjahren fest. Unionspolitiker und Arbeitgeber warnen vor hohen Kosten. Unionsfraktionschef Frei vermisst gesicherte Finanzierung. Schweitzer nennt sein Papier eine gute Einigungsgrundlage.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-koalition-winkel-regierung-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-vorschlag-reaktionen-100.html"
         },
         {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/inland/rentenreform-schweitzer-sorgt-mit-alleingang-fuer-frust-in-der-koalition-accg-201727071.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/union-verlangt-vom-arbeitsminister-korrekturen-am-rentenkonzept-fratzscher-kritisiert-belastung-fuer-100.html"
         }
       ]
     },
     {
-      "headline": "BSW sucht weiter Alternative zu AfD-Kandidat Siegmund",
-      "text": "Das BSW in Sachsen-Anhalt will laut Vize-Fraktionschefin Wittig weiter einen überparteilichen Kandidaten für das Ministerpräsidentenamt finden und AfD-Bewerber Siegmund nicht wählen. Der BSW-Parteitag lehnte zuvor mehr Distanz zur AfD ab, etwa 30 Mitglieder traten aus.",
+      "headline": "Bundestagsfraktionen planen Protest gegen Wahl Siegmunds",
+      "text": "Die Bundestagsfraktionen von SPD, Linken und Grünen wollen am 8. Dezember in Magdeburg gegen die mögliche Wahl Siegmunds (AfD) zum Regierungschef demonstrieren. Die BSW-Fraktion will sich im dritten Wahlgang enthalten. Der BSW-Parteitag billigte ihre Kooperation mit der AfD.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/landtagswahlen/sachsen-anhalt-kandidatensuche-ministerpraesident-bsw-wittig-100.html"
+          "url": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html"
         },
         {
           "name": "NZZ",
@@ -95,26 +91,30 @@
       ]
     },
     {
-      "headline": "FDP kippt Abgrenzung zur AfD bei Abstimmungen",
-      "text": "Der FDP-Vorstand hat einen Beschluss von 2020 gekippt, der es untersagte, Vorhaben mit Hilfe von AfD-Stimmen durchzusetzen. Absprachen und Koalitionen mit extremen Parteien bleiben ausgeschlossen. Laut Parteichef Kubicki war eine Anpassung an die Wirklichkeit nötig.",
+      "headline": "FDP lockert Abgrenzung zur AfD bei Abstimmungen",
+      "text": "Die FDP will laut Vorstandsbeschluss nach Inhalten abstimmen, egal wie andere Parteien votieren. Bisher durften FDP-Abgeordnete Vorhaben nicht mit AfD-Stimmen durchsetzen. Absprachen mit extremen Parteien bleiben tabu. Parteichef Kubicki sprach von Anpassung an die Wirklichkeit.",
       "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html"
-        },
         {
           "name": "Spiegel",
           "url": "https://www.spiegel.de/politik/deutschland/afd-fdp-gibt-brandmauer-bei-abstimmungen-auf-a-edb734c1-17e0-4bb3-af14-b553584306ab"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-strack-zimmermann-nach-fdp-beschluss-die-afd-ist-nicht-unser-partner-faz-110093143.html"
         }
       ]
     },
     {
-      "headline": "Zentralrat der Juden bestätigt Schuster im Amt",
-      "text": "Die Ratsversammlung des Zentralrats der Juden hat Josef Schuster in Frankfurt ohne Gegenkandidaten für eine vierte Amtszeit gewählt. Der 72-Jährige sieht die Lage der Juden in Deutschland seit dem Hamas-Angriff vom 7. Oktober 2023 deutlich verschlechtert.",
+      "headline": "Merz besucht Papst Leo und trifft Meloni",
+      "text": "Bundeskanzler Merz besucht heute Papst Leo XIV. zu einer Privataudienz, als erster katholischer Kanzler seit fast 30 Jahren. Danach trifft er Italiens Regierungschefin Meloni. Themen dürften laut Berichten der Ukraine-Krieg, der EU-Haushalt und die Spanien-Wahl sein.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html"
+          "url": "https://www.tagesschau.de/ausland/europa/merz-papstaudienz-leo-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/merz-besucht-papst-und-meloni-102.html"
         }
       ]
     }
