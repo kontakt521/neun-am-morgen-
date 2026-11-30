@@ -1,100 +1,92 @@
 {
-  "datum": "2026-11-29",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-11-30",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "PP liegt bei Spaniens Parlamentswahl vorn",
-      "text": "In Spanien führt die konservative PP nach Auszählung von 12,5 Prozent der Stimmen mit 131 Sitzen. Laut dem Institut Sigma Dos könnte sie mit der rechtsextremen Vox die absolute Mehrheit von 176 Sitzen erreichen. Die Beteiligung um 18 Uhr war die höchste in Spaniens Demokratie.",
+      "headline": "Rechtes Lager gewinnt Parlamentswahl in Spanien",
+      "text": "Nach Auszählung fast aller Stimmen kommen die konservative PP von Alberto Núñez Feijóo und die rechtsextreme Vox laut Prognosen zusammen auf 186 der 350 Sitze im Parlament. Ministerpräsident Sánchez räumte die Niederlage ein. Die Wahlbeteiligung lag bei 79,5 Prozent.",
       "quellen": [
         {
-          "name": "Vozpópuli",
-          "url": "https://www.vozpopuli.com/espana/elecciones-generales-29n-en-directo-resultado-quien-va-ganando-escrutinio-participacion-recuento-y-ultima-hora-del-ganador-hoy.html"
-        },
-        {
-          "name": "Outlook India",
-          "url": "https://www.outlookindia.com/international/spain-election-2026-record-voter-turnout-pp-vox-majority-exit-poll"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
         }
       ]
     },
     {
-      "headline": "Netanjahu und Eisenkot ohne Einigung über Einheitsregierung",
-      "text": "Nach Gesprächen von Israels Übergangspremier Netanjahu und Oppositionsführer Eisenkot bestehen laut israelischen Medien weiter große Differenzen. Eisenkot will laut Haaretz nun mit den Parteien seines Lagers verhandeln. Seine Frist zur Regierungsbildung endet am 6. Dezember.",
+      "headline": "Israel erlaubt Testeinsatz internationaler Truppe in Gaza",
+      "text": "Israels Übergangsregierung hat laut Außenministerium einen ersten Pilot-Einsatz der internationalen Stabilisierungstruppe in Gaza gebilligt. Einziger Auftrag sei die Entwaffnung der Hamas. Wann und mit wie vielen Soldaten aus welchen Ländern sie kommt, blieb offen.",
       "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c862pnqlx73wo"
-        },
         {
           "name": "Reuters",
-          "url": "https://www.channelnewsasia.com/world/netanyahu-eisenkot-israel-coalition-talks-6590566"
-        }
-      ]
-    },
-    {
-      "headline": "Pakistan schickt Soldaten zur Verteidigung Saudi-Arabiens",
-      "text": "Pakistan entsendet laut Al Jazeera rund 100 Soldaten nach Saudi-Arabien, um die Verteidigung des Königreichs gegen Angriffe der Huthi aus dem Jemen zu stärken. Die saudisch geführte Koalition will den militärischen Druck aufrechterhalten, bis die Huthi verhandeln.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+          "url": "https://www.al-monitor.com/originals/2026/11/israel-approves-limited-international-stabilization-force-mission-enter-gaza"
         },
         {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/saudi-arabia/yemen-war-can-end-tomorrow-if-houthis-sit-at-negotiation-table-coalition-spokesperson-3014481"
-        }
-      ]
-    },
-    {
-      "headline": "Mindestens drei Tote bei russischen Angriffen auf die Ukraine",
-      "text": "Bei russischen Luftangriffen starben laut ukrainischen Behörden mindestens drei Menschen, darunter eine Frau in Saporischschja. Russland meldet die zweite Nacht in Folge mehr als 1000 abgefangene Drohnen. Laut Selenskyj setzte Russland binnen einer Woche 1960 Drohnen ein.",
-      "quellen": [
-        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-25-over-past-day/"
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
         }
       ]
     },
     {
-      "headline": "Schweizer stimmen für lockerere Regeln bei Waffenexporten",
-      "text": "Die Schweizer haben per Volksabstimmung mit 54,3 Prozent lockereren Regeln für Rüstungsexporte zugestimmt. Erlaubt sind nun Lieferungen an 36 westliche Staaten auch im Kriegsfall, nicht aber an die Ukraine. Gegner sehen die Neutralität des Landes untergraben.",
+      "headline": "Prozess gegen Duterte beginnt in Den Haag",
+      "text": "Am Internationalen Strafgerichtshof beginnt heute der Prozess gegen den früheren philippinischen Präsidenten Duterte. Die Anklage wertet Tötungen in seinem Drogenkrieg als Verbrechen gegen die Menschlichkeit. Duterte bestreitet, außergerichtliche Tötungen genehmigt zu haben.",
       "quellen": [
+        {
+          "name": "AP",
+          "url": "https://www.koreatimes.co.kr/world/20261130/ex-philippine-president-dutertes-trial-opens-at-international-criminal-court-over-drug-crackdown"
+        },
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm93r0zgwnreo"
-        },
+          "url": "https://www.bbc.com/news/articles/cqlym41jnezgo"
+        }
+      ]
+    },
+    {
+      "headline": "Keine weiteren Treffen von Eisenkot und Netanjahu geplant",
+      "text": "Nach einem zweistündigen Treffen mit Übergangspremier Netanjahu sind laut einem Sprecher von Oppositionsführer Eisenkot keine weiteren Treffen geplant. Laut Berichten sieht sich Eisenkot seinen Partnern verpflichtet. Seine Frist für eine Parlamentsmehrheit endet am 6. Dezember.",
+      "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"
+          "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu"
+        }
+      ]
+    },
+    {
+      "headline": "Huthi melden Angriffe auf Hafen von Dschidda",
+      "text": "Die Huthi aus dem Jemen haben nach eigenen Angaben den saudischen Hafen Dschidda und zwei Gasanlagen in der Ostprovinz angegriffen. Zuvor hatten sie Vergeltung für einen saudischen Angriff auf den Treibstoffhafen Ras Isa angekündigt. Saudi-Arabien bestätigte die Angriffe nicht.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://www.asiaone.com/asia/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmx2rd4glgy0o"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Frei sieht großen Nachbesserungsbedarf beim Rentenentwurf",
-      "text": "Unionsfraktionschef Frei kritisiert den Rentenentwurf von Arbeitsminister Schweitzer. Die Kapitalrente stehe nicht im Gesetzestext, zudem gebe es eine Finanzierungslücke von rund zehn Milliarden Euro. Eine Einigung mit der SPD hält er dennoch für möglich.",
+      "headline": "Schweitzer verteidigt Rentenentwurf gegen Kritik der Union",
+      "text": "Arbeitsminister Schweitzer bleibt bei seinem Plan, die abschlagsfreie Rente nach 45 Beitragsjahren zu erhalten, Zeiten mit Arbeitslosen- oder Krankengeld aber nicht mehr anzurechnen. Unionsfraktionschef Frei rügt, Punkte zur Finanzierung seien verschoben oder weggelassen worden.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-koalition-winkel-regierung-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/union-verlangt-vom-arbeitsminister-korrekturen-am-rentenkonzept-100.html"
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/rentenreform-schweitzer-sorgt-mit-alleingang-fuer-frust-in-der-koalition-accg-201727071.html"
         }
       ]
     },
     {
-      "headline": "Bundestagsabgeordnete planen Protest gegen Wahl Siegmunds",
-      "text": "Laut Bild wollen die SPD- und die Linksfraktion im Bundestag samt vielen Grünen-Abgeordneten am 8. Dezember in Magdeburg gegen die mögliche Wahl des AfD-Kandidaten Siegmund zum Ministerpräsidenten Sachsen-Anhalts demonstrieren. Siegmund braucht 42 Stimmen, die AfD hat 39 Sitze.",
+      "headline": "BSW sucht weiter Alternative zu AfD-Kandidat Siegmund",
+      "text": "Das BSW in Sachsen-Anhalt will laut Vize-Fraktionschefin Wittig weiter einen überparteilichen Kandidaten für das Ministerpräsidentenamt finden und AfD-Bewerber Siegmund nicht wählen. Der BSW-Parteitag lehnte zuvor mehr Distanz zur AfD ab, etwa 30 Mitglieder traten aus.",
       "quellen": [
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/bundestagsfraktionen-von-spd-linken-und-gruenen-wollen-gegen-ministerpraesidentenwahl-in-sachsen-anh-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/landtagswahlen/sachsen-anhalt-kandidatensuche-ministerpraesident-bsw-wittig-100.html"
         },
         {
           "name": "NZZ",
@@ -103,30 +95,26 @@
       ]
     },
     {
-      "headline": "Jusos fordern Trennung von SPD-Vorsitz und Ministeramt",
-      "text": "Beim Kongress in Bochum sprachen sich die Jusos gegen eine erneute Kandidatur von Parteichef Klingbeil aus, falls dieser Minister bleibt. Der SPD-Nachwuchs wünscht sich eine Parteichefin. Einziger offizieller Bewerber ist bislang Hubertus Heil. Gewählt wird im Januar.",
+      "headline": "FDP kippt Abgrenzung zur AfD bei Abstimmungen",
+      "text": "Der FDP-Vorstand hat einen Beschluss von 2020 gekippt, der es untersagte, Vorhaben mit Hilfe von AfD-Stimmen durchzusetzen. Absprachen und Koalitionen mit extremen Parteien bleiben ausgeschlossen. Laut Parteichef Kubicki war eine Anpassung an die Wirklichkeit nötig.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html"
         },
         {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/lars-klingbeil-das-ist-stand-jetzt-der-parteivorsitzende-der-spd-spottet-man-beim-juso-bundeskongress-in-bochum-ld.10077120"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/afd-fdp-gibt-brandmauer-bei-abstimmungen-auf-a-edb734c1-17e0-4bb3-af14-b553584306ab"
         }
       ]
     },
     {
-      "headline": "Dobrindt warnt vor Schattenfront aus Spionage und Sabotage",
-      "text": "Innenminister Dobrindt sieht Deutschland ständig verdeckt angegriffen, Ziel seien die Infrastruktur und der Zusammenhalt. Man werde zurückschlagen. Laut Bild am Sonntag zählte sein Ministerium 2026 bislang 285 Spionagedelikte und 216 Sabotagefälle an Verkehrswegen.",
+      "headline": "Zentralrat der Juden bestätigt Schuster im Amt",
+      "text": "Die Ratsversammlung des Zentralrats der Juden hat Josef Schuster in Frankfurt ohne Gegenkandidaten für eine vierte Amtszeit gewählt. Der 72-Jährige sieht die Lage der Juden in Deutschland seit dem Hamas-Angriff vom 7. Oktober 2023 deutlich verschlechtert.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/dobrindt-spionage-sabotage-infrastruktur-warnung-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/dobrindt-sieht-angesichts-von-spionage-und-sabotage-schattenfront-in-deutschland-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html"
         }
       ]
     }
