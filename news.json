@@ -1,20 +1,38 @@
 {
   "datum": "2026-11-30",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Feijóo und Vox erringen Mehrheit in Spanien",
-      "text": "Die konservative PP von Alberto Núñez Feijóo hat die vorgezogene Wahl gewonnen. Mit der rechtsextremen Vox und einem kleinen Partner aus Navarra steuert sie laut BBC auf eine Mehrheit von zehn Sitzen zu. Der abgewählte Sánchez sagte, sein Lager sei nicht stark genug gewesen.",
+      "headline": "Sánchez gibt nach Wahlniederlage den Parteivorsitz ab",
+      "text": "Spaniens Regierungschef Sánchez hat nach der Wahlniederlage den Vorsitz der Sozialisten abgegeben, bleibt aber geschäftsführend im Amt. Wahlsieger Feijóo (PP) braucht für eine stabile Regierung die rechtsextreme Vox. Deren Chef Abascal nannte Forderungen, etwa Steuersenkungen.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cmly52nyq0ldo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat"
         }
       ]
     },
     {
-      "headline": "Israel billigt ersten Einsatz internationaler Truppe in Gaza",
-      "text": "Israels Übergangsregierung hat laut Außenministerium einen Pilot-Einsatz der internationalen Stabilisierungstruppe gebilligt, einziger Auftrag sei die Entwaffnung der Hamas. Laut israelischen Medien stimmte nur Minister Ben-Gvir dagegen. Termin und Truppenstärke sind offen.",
+      "headline": "Berufungsgericht bestätigt Haftstrafe für Sarkozy",
+      "text": "Ein Pariser Berufungsgericht hat Frankreichs Ex-Präsidenten Sarkozy wegen krimineller Vereinigung erneut zu fünf Jahren Haft verurteilt. Laut Gericht bemühte er sich um libysche Gelder für den Wahlkampf 2007. Vorerst bleibt er frei, seine Anwälte kündigten Revision an.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/condamne-a-cinq-ans-de-prison-ferme-en-appel-dans-le-dossier-libyen-sarkozy-se-pourvoit-en-cassation-2c74734f226f5ba67799d7bd8f6c0e47"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case"
+        }
+      ]
+    },
+    {
+      "headline": "Israel billigt Pilot-Einsatz internationaler Truppe in Gaza",
+      "text": "Israels Übergangsregierung hat laut Außenministerium einen ersten Einsatz der internationalen Stabilisierungstruppe gebilligt, allein zur Entwaffnung der Hamas. Gaza-Gesandter Mladenov begrüßte das. Die Hamas erklärte, dies dürfe nicht von Israels Zusagen ablenken.",
       "quellen": [
         {
           "name": "Reuters",
@@ -27,94 +45,88 @@
       ]
     },
     {
-      "headline": "Duterte plädiert in Den Haag auf nicht schuldig",
-      "text": "Zum Prozessbeginn am Weltstrafgericht hat der philippinische Ex-Präsident Duterte auf nicht schuldig plädiert. Die Anklage wirft dem 81-Jährigen vor, im Drogenkrieg Todesschwadronen geschaffen, finanziert und bewaffnet zu haben. Ein Urteil wird nicht vor 2028 erwartet.",
+      "headline": "Duterte weist Anklage in Den Haag zurück",
+      "text": "Zum Prozessbeginn am Internationalen Strafgerichtshof hat Ex-Präsident Duterte auf nicht schuldig plädiert. Laut Anklage wurden Opfer im Drogenkrieg so dargestellt, als hätten sie sich gegen die Polizei gewehrt. Ein Urteil gilt vor 2028 als unwahrscheinlich.",
       "quellen": [
         {
           "name": "GMA News",
           "url": "https://www.gmanetwork.com/news/topstories/nation/1011150/rodrigo-duterte-pleads-not-guilty-in-icc-trial/story/"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
-        }
-      ]
-    },
-    {
-      "headline": "Kim Jong Un reist zu Staatsbesuch nach China",
-      "text": "Nordkoreas Machthaber folgt laut Staatsmedien beider Länder einer Einladung von Xi Jinping. Laut südkoreanischen Medien reist Kim am Montag per Zug ab und kehrt am Donnerstag zurück. Zwei Wochen später trifft Xi beim G20-Gipfel in Florida US-Präsident Trump.",
-      "quellen": [
-        {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6zjrp3lk84zo"
+          "url": "https://www.bbc.com/news/live/ck5y173gz1vlt"
         }
       ]
     },
     {
-      "headline": "Iran meldet Minentreffer bei drei Tankern in Hormus",
-      "text": "Laut Irans Revolutionsgarden sind am Sonntag drei Öltanker in der Straße von Hormus auf Minen gelaufen und explodiert. Außenminister Araghchi sagte laut Staatsagentur Irna, das Angebot, die Meerenge binnen zwei Tagen zu öffnen, gelte, wenn die USA Irans Forderungen erfüllten.",
+      "headline": "Iran sieht keine Fortschritte in Gesprächen mit den USA",
+      "text": "Irans Außenminister Araghchi sieht laut Staatsfernsehen keine nennenswerte Entwicklung in den Gesprächen mit den USA. Der Zwei-Tage-Plan gelte. Danach würde Iran Hormus binnen 48 Stunden öffnen, wenn die USA unter anderem die Blockade iranischer Häfen und Sanktionen aufheben.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+          "name": "Bernama/Anadolu",
+          "url": "https://www.bernama.com/en/world/news.php?id=2641363"
+        },
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/region/irans-foreign-minister-says-no-notable-progress-in-talks-with-us-3233488"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Kritik an Schweitzers Rentenentwurf hält an",
-      "text": "Arbeitsminister Schweitzer hält im Kern an der Frührente ohne Abschläge nach 45 Versicherungsjahren fest. Unionspolitiker und Arbeitgeber warnen vor hohen Kosten. Unionsfraktionschef Frei vermisst gesicherte Finanzierung. Schweitzer nennt sein Papier eine gute Einigungsgrundlage.",
+      "headline": "Koalition einigt sich auf Ökostrom-Reform und Netzpaket",
+      "text": "Union und SPD einigten sich laut einem Schreiben ihrer Fraktionsvizes auf ein Energiepaket. Die feste Vergütung für neue Solaranlagen bis 20 Kilowatt auf Einfamilienhäusern bleibt fünf weitere Jahre. In überlasteten Netzen soll weniger Wind- und Solarstrom eingespeist werden.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-vorschlag-reaktionen-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/koalition-eeg-novelle-netzpaket-einigung-100.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/union-verlangt-vom-arbeitsminister-korrekturen-am-rentenkonzept-fratzscher-kritisiert-belastung-fuer-100.html"
+          "url": "https://www.deutschlandfunk.de/koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-104.html"
         }
       ]
     },
     {
-      "headline": "Bundestagsfraktionen planen Protest gegen Wahl Siegmunds",
-      "text": "Die Bundestagsfraktionen von SPD, Linken und Grünen wollen am 8. Dezember in Magdeburg gegen die mögliche Wahl Siegmunds (AfD) zum Regierungschef demonstrieren. Die BSW-Fraktion will sich im dritten Wahlgang enthalten. Der BSW-Parteitag billigte ihre Kooperation mit der AfD.",
+      "headline": "Weihnachtsmarkt in Trier wegen Gefährdungslage geräumt",
+      "text": "Weil Hinweise auf eine mögliche Gefahr vorlagen, hat die Polizei den Trierer Weihnachtsmarkt geräumt und rät, die Innenstadt zu meiden. Laut dpa geht der Einsatz nach Angaben von Sicherheitskreisen auf einen ausländischen Geheimdienst zurück. Ein Mann ist in Gewahrsam.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html"
+          "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449689/"
+        }
+      ]
+    },
+    {
+      "headline": "Ökonomen kritisieren Schweitzers Rentenentwurf",
+      "text": "Am Rentenentwurf von Arbeitsminister Schweitzer (SPD) üben neben der Union auch Ökonomen Kritik. DIW-Präsident Fratzscher vermisst eine Antwort, wie die Rente auf Dauer bezahlt werden soll. Laut Vizeregierungssprecher Meyer sucht die Regierung mit Hochdruck einen Kompromiss.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html"
         },
         {
           "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/bsw-parteitag-spricht-sich-gegen-staerkere-abgrenzung-von-der-afd-aus-ld.10077209"
+          "url": "https://www.nzz.ch/deutschland/politik/eigentlich-waren-sich-doch-alle-einig-wieso-der-streit-ueber-die-rente-mit-63-wieder-aufflammt-ld.10078415"
         }
       ]
     },
     {
-      "headline": "FDP lockert Abgrenzung zur AfD bei Abstimmungen",
-      "text": "Die FDP will laut Vorstandsbeschluss nach Inhalten abstimmen, egal wie andere Parteien votieren. Bisher durften FDP-Abgeordnete Vorhaben nicht mit AfD-Stimmen durchsetzen. Absprachen mit extremen Parteien bleiben tabu. Parteichef Kubicki sprach von Anpassung an die Wirklichkeit.",
+      "headline": "Zwei sächsische Landtagsabgeordnete verlassen das BSW",
+      "text": "Nach dem BSW-Parteitagsbeschluss, eine Kooperation mit der AfD nicht auszuschließen, sind die sächsischen Abgeordneten Rudolph und Biebrach ausgetreten. In Sachsen-Anhalt hofft AfD-Kandidat Siegmund bei der Wahl am 8. Dezember auf Stimmen des BSW und einzelner CDU-Abgeordneter.",
       "quellen": [
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/afd-fdp-gibt-brandmauer-bei-abstimmungen-auf-a-edb734c1-17e0-4bb3-af14-b553584306ab"
-        },
-        {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-strack-zimmermann-nach-fdp-beschluss-die-afd-ist-nicht-unser-partner-faz-110093143.html"
-        }
-      ]
-    },
-    {
-      "headline": "Merz besucht Papst Leo und trifft Meloni",
-      "text": "Bundeskanzler Merz besucht heute Papst Leo XIV. zu einer Privataudienz, als erster katholischer Kanzler seit fast 30 Jahren. Danach trifft er Italiens Regierungschefin Meloni. Themen dürften laut Berichten der Ukraine-Krieg, der EU-Haushalt und die Spanien-Wahl sein.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/ausland/europa/merz-papstaudienz-leo-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/nach-umstrittenen-afd-beschluss-bsw-landtagsabgeordnete-treten-aus-partei-aus-100.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/merz-besucht-papst-und-meloni-102.html"
+          "url": "https://www.deutschlandfunk.de/bundestagsfraktionen-von-spd-linken-und-gruenen-wollen-gegen-ministerpraesidentenwahl-in-sachsen-anh-116.html"
         }
       ]
     }
