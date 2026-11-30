@@ -1,10 +1,10 @@
 {
   "datum": "2026-11-30",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Sánchez gibt nach Wahlniederlage den Parteivorsitz ab",
-      "text": "Spaniens Regierungschef Sánchez hat nach der Wahlniederlage den Vorsitz der Sozialisten abgegeben, bleibt aber geschäftsführend im Amt. Wahlsieger Feijóo (PP) braucht für eine stabile Regierung die rechtsextreme Vox. Deren Chef Abascal nannte Forderungen, etwa Steuersenkungen.",
+      "headline": "Spaniens Rechte steuert nach Wahlsieg auf Koalition zu",
+      "text": "Nach ihrem Sieg über Regierungschef Sánchez werden Koalitionsgespräche von PP und Vox erwartet. Beide kamen zusammen auf mehr als 48,6 Prozent. Sánchez trat als Chef der Sozialisten zurück. Vox-Chef Abascal nannte als Ziele Steuersenkungen und Änderungen der Migrationspolitik.",
       "quellen": [
         {
           "name": "BBC",
@@ -12,27 +12,27 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat"
+          "url": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez"
         }
       ]
     },
     {
       "headline": "Berufungsgericht bestätigt Haftstrafe für Sarkozy",
-      "text": "Ein Pariser Berufungsgericht hat Frankreichs Ex-Präsidenten Sarkozy wegen krimineller Vereinigung erneut zu fünf Jahren Haft verurteilt. Laut Gericht bemühte er sich um libysche Gelder für den Wahlkampf 2007. Vorerst bleibt er frei, seine Anwälte kündigten Revision an.",
+      "text": "Ein Pariser Berufungsgericht hat Frankreichs Ex-Präsidenten Sarkozy wegen krimineller Vereinigung erneut zu fünf Jahren Haft verurteilt. Er bemühte sich demnach um libysche Gelder für den Wahlkampf 2007. Vorerst bleibt er frei, seine Anwälte kündigten Revision an.",
       "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmp3vxqnk3p4o"
+        },
         {
           "name": "Reuters",
           "url": "https://www.boursorama.com/actualite-economique/actualites/condamne-a-cinq-ans-de-prison-ferme-en-appel-dans-le-dossier-libyen-sarkozy-se-pourvoit-en-cassation-2c74734f226f5ba67799d7bd8f6c0e47"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case"
         }
       ]
     },
     {
       "headline": "Israel billigt Pilot-Einsatz internationaler Truppe in Gaza",
-      "text": "Israels Übergangsregierung hat laut Außenministerium einen ersten Einsatz der internationalen Stabilisierungstruppe gebilligt, allein zur Entwaffnung der Hamas. Gaza-Gesandter Mladenov begrüßte das. Die Hamas erklärte, dies dürfe nicht von Israels Zusagen ablenken.",
+      "text": "Israels Übergangsregierung hat einen ersten Einsatz der internationalen Stabilisierungstruppe in Gaza gebilligt, laut Außenministerium allein zur Entwaffnung der Hamas. Das UN-Mandat sieht weitere Aufgaben vor, etwa den Schutz von Zivilisten. Wann der Einsatz beginnt, ist offen.",
       "quellen": [
         {
           "name": "Reuters",
@@ -40,61 +40,75 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
         }
       ]
     },
     {
       "headline": "Duterte weist Anklage in Den Haag zurück",
-      "text": "Zum Prozessbeginn am Internationalen Strafgerichtshof hat Ex-Präsident Duterte auf nicht schuldig plädiert. Laut Anklage wurden Opfer im Drogenkrieg so dargestellt, als hätten sie sich gegen die Polizei gewehrt. Ein Urteil gilt vor 2028 als unwahrscheinlich.",
+      "text": "Zum Prozessauftakt am Internationalen Strafgerichtshof hat der frühere philippinische Präsident Duterte auf nicht schuldig plädiert. Ihm werden Verbrechen gegen die Menschlichkeit im Drogenkrieg vorgeworfen. Laut Anklage setzte er Polizisten und Auftragsmörder ein.",
       "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/ckjre0jn2y9zo"
+        },
         {
           "name": "GMA News",
           "url": "https://www.gmanetwork.com/news/topstories/nation/1011150/rodrigo-duterte-pleads-not-guilty-in-icc-trial/story/"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/live/ck5y173gz1vlt"
         }
       ]
     },
     {
-      "headline": "Iran sieht keine Fortschritte in Gesprächen mit den USA",
-      "text": "Irans Außenminister Araghchi sieht laut Staatsfernsehen keine nennenswerte Entwicklung in den Gesprächen mit den USA. Der Zwei-Tage-Plan gelte. Danach würde Iran Hormus binnen 48 Stunden öffnen, wenn die USA unter anderem die Blockade iranischer Häfen und Sanktionen aufheben.",
+      "headline": "Trump will vor neuen Iran-Angriffen stabile Regierung in Israel",
+      "text": "Israel sollte laut US-Präsident Trump keine neuen Angriffe auf Iran starten, bevor eine stabile Regierung gebildet ist. Grünes Licht habe er Netanjahu nicht gegeben. Irans Außenminister Araghchi sieht laut Staatssender IRIB keine neuen Entwicklungen in den Gesprächen mit den USA.",
       "quellen": [
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-916589"
+        },
         {
           "name": "Bernama/Anadolu",
           "url": "https://www.bernama.com/en/world/news.php?id=2641363"
-        },
-        {
-          "name": "Türkiye Today",
-          "url": "https://www.turkiyetoday.com/region/irans-foreign-minister-says-no-notable-progress-in-talks-with-us-3233488"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Koalition einigt sich auf Ökostrom-Reform und Netzpaket",
-      "text": "Union und SPD einigten sich laut einem Schreiben ihrer Fraktionsvizes auf ein Energiepaket. Die feste Vergütung für neue Solaranlagen bis 20 Kilowatt auf Einfamilienhäusern bleibt fünf weitere Jahre. In überlasteten Netzen soll weniger Wind- und Solarstrom eingespeist werden.",
+      "headline": "Koalition verhandelt am Abend erneut über die Rente",
+      "text": "Ab 20 Uhr beraten Arbeitsminister Schweitzer (SPD) und führende Unionsvertreter im Kanzleramt erneut über die Rente, laut ZDFheute ohne den Kanzler. Als größter Streitpunkt gilt die Frührente ohne Abschläge nach 45 Beitragsjahren, die Schweitzer erhalten, aber einschränken will.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/koalition-eeg-novelle-netzpaket-einigung-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-104.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-vorschlag-spd-cdu-schweitzer-100.html"
         }
       ]
     },
     {
-      "headline": "Weihnachtsmarkt in Trier wegen Gefährdungslage geräumt",
-      "text": "Weil Hinweise auf eine mögliche Gefahr vorlagen, hat die Polizei den Trierer Weihnachtsmarkt geräumt und rät, die Innenstadt zu meiden. Laut dpa geht der Einsatz nach Angaben von Sicherheitskreisen auf einen ausländischen Geheimdienst zurück. Ein Mann ist in Gewahrsam.",
+      "headline": "FDP hebt Abgrenzungsbeschluss zur AfD auf",
+      "text": "Der FDP-Vorstand hat einen Beschluss von 2020 gekippt, der es untersagte, eigene Vorhaben mithilfe von AfD-Stimmen durchzusetzen. Laut neuem Beschluss gibt es mit extremen Parteien keine Absprachen oder Koalitionen. Parteichef Kubicki sprach von Anpassung an die Wirklichkeit.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/lauterbach-kritisiert-fdp-spitze-fuer-brandmauer-beschluss-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Polizei nimmt nach Gefährdungslage in Trier Verdächtigen fest",
+      "text": "Nach stundenlanger Gefährdungslage hat die Trierer Polizei einen 22-jährigen Studenten aus Jordanien gefasst. Der Weihnachtsmarkt war geschlossen worden. Auslöser war laut Polizei ein Video im Internet. Laut dpa kamen Hinweise von einem ausländischen Geheimdienst.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/panorama/weihnachtsmarkt-trier-gefaehrdungslage-100.html"
         },
         {
           "name": "ORF",
@@ -103,30 +117,16 @@
       ]
     },
     {
-      "headline": "Ökonomen kritisieren Schweitzers Rentenentwurf",
-      "text": "Am Rentenentwurf von Arbeitsminister Schweitzer (SPD) üben neben der Union auch Ökonomen Kritik. DIW-Präsident Fratzscher vermisst eine Antwort, wie die Rente auf Dauer bezahlt werden soll. Laut Vizeregierungssprecher Meyer sucht die Regierung mit Hochdruck einen Kompromiss.",
+      "headline": "Teuerung in Deutschland lässt im November weiter nach",
+      "text": "Die Verbraucherpreise lagen im November nach erster Schätzung des Statistischen Bundesamts 2,6 Prozent über dem Vorjahresmonat, im Oktober waren es 2,8 Prozent. Energie verteuerte sich um 9,6 Prozent und damit weniger stark als zuvor. Die Kerninflation stieg auf 2,2 Prozent.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html"
-        },
-        {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/politik/eigentlich-waren-sich-doch-alle-einig-wieso-der-streit-ueber-die-rente-mit-63-wieder-aufflammt-ld.10078415"
-        }
-      ]
-    },
-    {
-      "headline": "Zwei sächsische Landtagsabgeordnete verlassen das BSW",
-      "text": "Nach dem BSW-Parteitagsbeschluss, eine Kooperation mit der AfD nicht auszuschließen, sind die sächsischen Abgeordneten Rudolph und Biebrach ausgetreten. In Sachsen-Anhalt hofft AfD-Kandidat Siegmund bei der Wahl am 8. Dezember auf Stimmen des BSW und einzelner CDU-Abgeordneter.",
-      "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/nach-umstrittenen-afd-beschluss-bsw-landtagsabgeordnete-treten-aus-partei-aus-100.html"
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/bundestagsfraktionen-von-spd-linken-und-gruenen-wollen-gegen-ministerpraesidentenwahl-in-sachsen-anh-116.html"
+          "url": "https://www.deutschlandfunk.de/verbraucherpreise-im-november-voraussichtlich-um-2-6-prozent-gestiegen-100.html"
         }
       ]
     }
