@@ -1,14 +1,14 @@
 {
   "datum": "2026-12-01",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Kim Jong Un reist zu erstem Staatsbesuch nach China",
-      "text": "Nordkoreas Machthaber Kim Jong Un ist laut Staatsagentur KCNA im Privatzug zu seinem ersten Staatsbesuch nach China aufgebrochen, auf Einladung von Präsident Xi Jinping. Ihn begleitet unter anderem Außenministerin Choe Son Hui. In Peking werden Gespräche mit Xi erwartet.",
+      "headline": "Kim Jong Un zu erstem Staatsbesuch in Peking eingetroffen",
+      "text": "Nordkoreas Machthaber Kim Jong Un ist in Peking eingetroffen, laut Staatsagentur Xinhua auf Einladung von Präsident Xi Jinping. Es ist der erste Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982. Gespräche mit Xi wurden laut Yonhap am Dienstagabend erwartet.",
       "quellen": [
         {
           "name": "Yonhap",
-          "url": "https://en.yna.co.kr/view/AEN20261201000354315?section=nk/nk"
+          "url": "https://en.yna.co.kr/view/AEN20261201000356315?section=nk/nk"
         },
         {
           "name": "Al Jazeera",
@@ -17,72 +17,90 @@
       ]
     },
     {
-      "headline": "Estland schließt alle Straßenübergänge nach Russland",
-      "text": "Estland hat seine Straßen- und Fußgängerübergänge nach Russland für mindestens sechs Monate geschlossen. Grund ist ein versuchter Brandanschlag auf eine Rüstungsfirma, den Tallinn Russlands Militärgeheimdienst anlastet. Der Kreml weist das zurück, Moskau droht mit Gegenmaßnahmen.",
+      "headline": "Russland greift Kiew am Tag mit Raketen und Drohnen an",
+      "text": "Russland hat Kiew am Dienstag bei Tageslicht mit Raketen und Drohnen angegriffen. Laut Bürgermeister Klitschko starben mindestens zwei Menschen, ein Wohnhaus und ein Krankenhaus im Bezirk Obolonskyj wurden beschädigt. Die Polizei sperrte zeitweise alle Brücken der Stadt.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck0531v1551yo"
-        },
-        {
-          "name": "ERR News",
-          "url": "https://news.err.ee/1610211259/interior-minister-eastern-border-closure-will-not-allow-exceptions"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/"
         }
       ]
     },
     {
-      "headline": "Spaniens Wahlsieger Feijóo ist auf Vox angewiesen",
-      "text": "Nach dem Wahlsieg seiner Volkspartei braucht Feijóo die Rechtsaußenpartei Vox, um Regierungschef zu werden. Vox-Chef Abascal fordert unter anderem Vorrang für Spanier bei öffentlichen Leistungen und die Remigration von Migranten, die laut Vox nicht zur Wirtschaft beitragen.",
+      "headline": "Huthi-Angriff tötet laut AFP 60 jemenitische Soldaten",
+      "text": "Ein nächtlicher Raketenangriff der Huthi auf eine Militäreinheit im saudischen Grenzdorf Al-Thuwaylah hat laut drei jemenitischen Militärquellen 60 Soldaten getötet und über 150 verletzt, so AFP. Am Montag traf laut Koalition eine Huthi-Drohne eine saudische Tankstelle.",
+      "quellen": [
+        {
+          "name": "AFP",
+          "url": "https://www.24newshd.tv/01-Dec-2026/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+        }
+      ]
+    },
+    {
+      "headline": "Estland hat seine Landgrenze zu Russland geschlossen",
+      "text": "Estlands fünf Landübergänge nach Russland sind seit Montag 19 Uhr für vorerst sechs Monate zu. Auslöser war ein versuchter Brandanschlag auf eine Rüstungsfirma, den estnische Behörden Russlands Militärgeheimdienst GRU anlasten. Moskau bestreitet das und droht mit Gegenmaßnahmen.",
+      "quellen": [
+        {
+          "name": "ERR News",
+          "url": "https://news.err.ee/1610210860/photos-few-people-lined-up-on-final-day-of-narva-border-crossing"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/ck0531v1551yo"
+        }
+      ]
+    },
+    {
+      "headline": "Feijóo braucht für Regierungsbildung in Spanien die Vox",
+      "text": "Nach dem Wahlsieg seiner Volkspartei braucht Feijóo die Rechtsaußenpartei Vox, um Regierungschef zu werden. Konservative und Rechtsaußen haben 184 der 350 Sitze. Vox-Chef Abascal verlangt etwa Vorrang für Spanier bei öffentlichen Leistungen und die Remigration von Migranten.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/c65y1pjx4nrqo"
-        }
-      ]
-    },
-    {
-      "headline": "US-Richter stoppt Hinrichtung des Fort-Hood-Attentäters",
-      "text": "Ein US-Bundesrichter hat die für Donnerstag geplante Militärhinrichtung von Nidal Hasan per Erschießungskommando ausgesetzt, laut BBC bis mindestens zum 1. Juni 2027. Hasan hatte 2009 auf dem Stützpunkt Fort Hood 13 Menschen getötet. Die Regierung hat Berufung eingelegt.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw30gv1myq3vo"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan"
-        }
-      ]
-    },
-    {
-      "headline": "Huthi-Drohne trifft Tankstelle in Saudi-Arabien",
-      "text": "Die jemenitischen Huthi haben laut saudisch geführter Koalition eine Tankstelle in Khamis Mushait per Drohne angegriffen. Es gab einen begrenzten Brand, aber keine zivilen Opfer. Im Jemen sind durch neue Kämpfe laut Welternährungsprogramm über 370.000 Menschen vertrieben worden.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/conservatives-far-right-set-to-form-government-in-spain-following-election-victory/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Kein Zwischenstand nach Rentenberatung im Kanzleramt",
-      "text": "Spitzenpolitiker von Union und SPD, darunter Arbeitsminister Schweitzer, haben im Kanzleramt stundenlang über die Rente beraten. Ergebnisse wurden nicht bekannt. Strittig ist vor allem die Rente ohne Abschläge nach 45 Beitragsjahren. Laut tagesschau wackelt Merz' Zeitplan.",
+      "headline": "Ford beendet laut Berichten die Autoproduktion in Köln",
+      "text": "Der US-Autobauer Ford will Medienberichten zufolge Mitte 2028 keine Fahrzeuge mehr in Köln bauen. Laut n-tv wären 2.500 Stellen betroffen. Verwaltung, Ersatzteilfertigung und Entwicklung sollen bleiben. Ford äußerte sich zunächst nicht. Das Kölner Werk besteht seit 1931.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/abendliche-verhandlungen-im-kanzleramt-ueber-rentenreform-stillschweigen-100.html"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449777/"
         }
       ]
     },
     {
-      "headline": "Koalition einigt sich auf Energiepaket",
-      "text": "Unterhändler von Union und SPD haben sich auf eine Novelle des Erneuerbare-Energien-Gesetzes und ein Netzpaket geeinigt. Kleine Dach-Solaranlagen sollen vorerst weiter feste Vergütungen erhalten, anders als von Ministerin Reiche geplant. Ob die Unionsfraktion zustimmt, ist offen.",
+      "headline": "Weiter keine Einigung im Rentenstreit der Koalition",
+      "text": "Im Rentenstreit gibt es noch keine Einigung. Laut Deutschlandfunk war das Gespräch im Kanzleramt gut, Arbeiten am Inhalt und Berechnungen fehlen aber noch. Strittig ist vor allem die Rente ohne Abschläge nach 45 Beitragsjahren. Laut tagesschau droht Merz' Zeitplan zu scheitern.",
+      "quellen": [
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/gutes-gespraech-zur-rentenreform-aber-noch-keine-einigung-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Koalitionsunterhändler einigen sich auf Energiepaket",
+      "text": "Unterhändler von Union und SPD haben sich auf eine EEG-Novelle und ein Netzpaket verständigt. Neue kleine Dach-Solaranlagen sollen in den kommenden fünf Jahren weiter feste Vergütungen erhalten, anders als von Ministerin Reiche geplant. Ob die Unionsfraktion zustimmt, ist offen.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -95,26 +113,16 @@
       ]
     },
     {
-      "headline": "Trierer Weihnachtsmarkt ist wieder geöffnet",
-      "text": "Nach der Gefährdungslage in Trier ist der Weihnachtsmarkt laut SWR wieder offen. Die Polizei hatte einen 22 Jahre alten Studenten aus Jordanien festgenommen. Auslöser des Einsatzes war laut dpa der Hinweis eines ausländischen Geheimdienstes. Die Ermittlungen zum Motiv dauern an.",
+      "headline": "Angegriffener Professor in Hannover außer Lebensgefahr",
+      "text": "Der 65 Jahre alte Professor, der an der Hochschule Hannover mit Stichen verletzt wurde, ist laut Polizei außer Lebensgefahr. Nach dem Angreifer wird weiter gefahndet. Die Ermittler gehen davon aus, dass er und sein Opfer sich kannten. Am Dienstag bleibt der Campus zu.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-102.html"
+          "name": "NDR/tagesschau",
+          "url": "https://www.tagesschau.de/inland/regional/niedersachsen/durch-stiche-verletzt-professor-schwebt-nicht-mehr-in-lebensgefahr,professor-102.html"
         },
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3449724/"
-        }
-      ]
-    },
-    {
-      "headline": "Lauterbach kritisiert FDP-Kurs gegenüber der AfD",
-      "text": "Lauterbach (SPD) hält der FDP vor, gegen ihre Bedeutungslosigkeit Halt bei der AfD zu suchen. Der FDP-Vorstand hatte einen Beschluss aus dem Jahr 2020 geändert, der FDP-Abgeordneten verbot, eigene Pläne mit Unterstützung der AfD durchzubringen. FDP-Chef Kubicki wies das zurück.",
-      "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/lauterbach-kritisiert-fdp-spitze-fuer-brandmauer-beschluss-102.html"
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/panorama/deutsche-hochschule-schliesst-campus-nach-angriff-auf-professor-ld.10079524"
         }
       ]
     }
