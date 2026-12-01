@@ -1,128 +1,124 @@
 {
   "datum": "2026-12-01",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Kim Jong Un zu erstem Staatsbesuch in Peking eingetroffen",
-      "text": "Nordkoreas Machthaber Kim Jong Un ist in Peking eingetroffen, laut Staatsagentur Xinhua auf Einladung von Präsident Xi Jinping. Es ist der erste Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982. Gespräche mit Xi wurden laut Yonhap am Dienstagabend erwartet.",
+      "headline": "Xi und Kim verhandeln bei erstem Staatsbesuch in Peking",
+      "text": "Chinas Präsident Xi Jinping und Nordkoreas Machthaber Kim Jong Un verhandelten in Peking. Laut chinesischen Staatsmedien rief Xi dazu auf, die strategischen Interessen beider Länder zu wahren und stabile Wirtschafts- und Handelsbeziehungen zu fördern.",
       "quellen": [
-        {
-          "name": "Yonhap",
-          "url": "https://en.yna.co.kr/view/AEN20261201000356315?section=nk/nk"
-        },
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+        },
+        {
+          "name": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261201000400315?section=nk/nk"
         }
       ]
     },
     {
-      "headline": "Russland greift Kiew am Tag mit Raketen und Drohnen an",
-      "text": "Russland hat Kiew am Dienstag bei Tageslicht mit Raketen und Drohnen angegriffen. Laut Bürgermeister Klitschko starben mindestens zwei Menschen, ein Wohnhaus und ein Krankenhaus im Bezirk Obolonskyj wurden beschädigt. Die Polizei sperrte zeitweise alle Brücken der Stadt.",
+      "headline": "Russischer Angriff am Tag tötet fünf Menschen in Kiew",
+      "text": "Bei einem seltenen russischen Angriff am Dienstag starben in Kiew laut den Behörden fünf Menschen, mehr als 50 wurden verletzt. Russland setzte laut Selenskyj 36 Marschflugkörper und vier ballistische Raketen ein. Getroffen wurde auch eine große Dnipro-Brücke bei Tscherkassy.",
       "quellen": [
         {
           "name": "Kyiv Independent",
           "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cxj0514zge6yo"
         }
       ]
     },
     {
-      "headline": "Huthi-Angriff tötet laut AFP 60 jemenitische Soldaten",
-      "text": "Ein nächtlicher Raketenangriff der Huthi auf eine Militäreinheit im saudischen Grenzdorf Al-Thuwaylah hat laut drei jemenitischen Militärquellen 60 Soldaten getötet und über 150 verletzt, so AFP. Am Montag traf laut Koalition eine Huthi-Drohne eine saudische Tankstelle.",
+      "headline": "Eisenkot einigt sich mit Bennett und Lapid auf Koalition",
+      "text": "Die Partei von Israels Ex-Armeechef Gadi Eisenkot hat nach eigenen Angaben Koalitionsverträge mit Naftali Bennett und Yair Lapid geschlossen. Für 61 der 120 Sitze in der Knesset reicht es laut Al Jazeera noch nicht. Die Frist endet am 6. Dezember und ist verlängerbar.",
       "quellen": [
         {
-          "name": "AFP",
-          "url": "https://www.24newshd.tv/01-Dec-2026/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+        }
+      ]
+    },
+    {
+      "headline": "Feijóo will in Spanien eine stabile Regierung bilden",
+      "text": "Wahlsieger Feijóo strebt eine stabile Regierung an. Seiner Volkspartei mit 132 Sitzen fehlt ohne die Rechtsaußenpartei Vox mit 52 Sitzen eine Mehrheit. Vox-Chef Abascal verlangt etwa Vorrang für Spanier. Der scheidende Premier Sánchez trat als Parteichef und Abgeordneter zurück.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm1ew48pzg1jo"
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia-Chef Huang äußert sich vor US-Abgeordneten zu Affäre",
+      "text": "Nvidia-Chef Jensen Huang erklärte vor einer geschlossenen Anhörung im US-Repräsentantenhaus, er habe einer mutmaßlichen chinesischen Spionin, mit der er eine Affäre hatte, seines Wissens keine vertraulichen Informationen gegeben. Am Donnerstag befragt ihn ein Senatsausschuss.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cj5y12ge4rd3o"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
-        }
-      ]
-    },
-    {
-      "headline": "Estland hat seine Landgrenze zu Russland geschlossen",
-      "text": "Estlands fünf Landübergänge nach Russland sind seit Montag 19 Uhr für vorerst sechs Monate zu. Auslöser war ein versuchter Brandanschlag auf eine Rüstungsfirma, den estnische Behörden Russlands Militärgeheimdienst GRU anlasten. Moskau bestreitet das und droht mit Gegenmaßnahmen.",
-      "quellen": [
-        {
-          "name": "ERR News",
-          "url": "https://news.err.ee/1610210860/photos-few-people-lined-up-on-final-day-of-narva-border-crossing"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck0531v1551yo"
-        }
-      ]
-    },
-    {
-      "headline": "Feijóo braucht für Regierungsbildung in Spanien die Vox",
-      "text": "Nach dem Wahlsieg seiner Volkspartei braucht Feijóo die Rechtsaußenpartei Vox, um Regierungschef zu werden. Konservative und Rechtsaußen haben 184 der 350 Sitze. Vox-Chef Abascal verlangt etwa Vorrang für Spanier bei öffentlichen Leistungen und die Remigration von Migranten.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c65y1pjx4nrqo"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/conservatives-far-right-set-to-form-government-in-spain-following-election-victory/"
+          "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Ford beendet laut Berichten die Autoproduktion in Köln",
-      "text": "Der US-Autobauer Ford will Medienberichten zufolge Mitte 2028 keine Fahrzeuge mehr in Köln bauen. Laut n-tv wären 2.500 Stellen betroffen. Verwaltung, Ersatzteilfertigung und Entwicklung sollen bleiben. Ford äußerte sich zunächst nicht. Das Kölner Werk besteht seit 1931.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html"
-        },
-        {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3449777/"
-        }
-      ]
-    },
-    {
-      "headline": "Weiter keine Einigung im Rentenstreit der Koalition",
-      "text": "Im Rentenstreit gibt es noch keine Einigung. Laut Deutschlandfunk war das Gespräch im Kanzleramt gut, Arbeiten am Inhalt und Berechnungen fehlen aber noch. Strittig ist vor allem die Rente ohne Abschläge nach 45 Beitragsjahren. Laut tagesschau droht Merz' Zeitplan zu scheitern.",
-      "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/gutes-gespraech-zur-rentenreform-aber-noch-keine-einigung-100.html"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Koalitionsunterhändler einigen sich auf Energiepaket",
-      "text": "Unterhändler von Union und SPD haben sich auf eine EEG-Novelle und ein Netzpaket verständigt. Neue kleine Dach-Solaranlagen sollen in den kommenden fünf Jahren weiter feste Vergütungen erhalten, anders als von Ministerin Reiche geplant. Ob die Unionsfraktion zustimmt, ist offen.",
+      "headline": "Koalition schränkt abschlagsfreie Frührente schrittweise ein",
+      "text": "Union und SPD haben sich laut Regierungskreisen bei der Rente nach 45 Beitragsjahren geeinigt. Ab 2047 soll man ein statt zwei Jahre vor der Regelaltersgrenze ohne Abschläge in Rente gehen können. Arbeitslosen- und Krankheitszeiten zählen weiter. Das Gesamtpaket ist offen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/eilmeldung/energiepolitik-einigung-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-110.html"
-        }
-      ]
-    },
-    {
-      "headline": "Angegriffener Professor in Hannover außer Lebensgefahr",
-      "text": "Der 65 Jahre alte Professor, der an der Hochschule Hannover mit Stichen verletzt wurde, ist laut Polizei außer Lebensgefahr. Nach dem Angreifer wird weiter gefahndet. Die Ermittler gehen davon aus, dass er und sein Opfer sich kannten. Am Dienstag bleibt der Campus zu.",
-      "quellen": [
-        {
-          "name": "NDR/tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/niedersachsen/durch-stiche-verletzt-professor-schwebt-nicht-mehr-in-lebensgefahr,professor-102.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html"
         },
         {
           "name": "NZZ",
-          "url": "https://www.nzz.ch/panorama/deutsche-hochschule-schliesst-campus-nach-angriff-auf-professor-ld.10079524"
+          "url": "https://www.nzz.ch/deutschland/international/koalition-einigt-sich-laut-medienbericht-auf-kompromiss-bei-der-rente-ld.10079592"
+        }
+      ]
+    },
+    {
+      "headline": "Ford beendet Mitte 2028 den Autobau in Köln",
+      "text": "Ford will die Fahrzeugfertigung in Köln-Niehl Mitte 2028 einstellen, rund 2.300 Stellen fallen weg. Als Gründe nennt Ford Verluste mit Autos in Europa, hohe Kosten und billigere Konkurrenz aus China. Entwicklung, Verwaltung und Ersatzteilfertigung sollen in Köln bleiben.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Mann in Trier soll Selbstmordanschlag angekündigt haben",
+      "text": "Die Generalstaatsanwaltschaft Koblenz ermittelt gegen einen in Trier festgenommenen 22-jährigen Jordanier wegen mutmaßlicher Androhung einer Terrortat. Er soll online einen Suizidanschlag angekündigt haben. Er war laut Ermittlern unbewaffnet und sitzt in Untersuchungshaft.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/trier-gefahrenlage-generalstaatsanwaltschaft-ermittlungen-attentat-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449810/"
+        }
+      ]
+    },
+    {
+      "headline": "Noch kein überparteilicher Gegenkandidat zu Siegmund",
+      "text": "Vor der Wahl des Regierungschefs von Sachsen-Anhalt am 8. Dezember suchen Linke, SPD, Grüne und CDU einen überparteilichen Gegenkandidaten zu Ulrich Siegmund (AfD). In den ersten zwei Wahlgängen braucht er 42 Stimmen, die AfD hat 39 Sitze. Die CDU legt sich erst am Wahltag fest.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-cdu-dilemma-100.html"
         }
       ]
     }
