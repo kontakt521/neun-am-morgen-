@@ -1,132 +1,120 @@
 {
-  "datum": "2026-11-30",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-01",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Spaniens Rechte steuert nach Wahlsieg auf Koalition zu",
-      "text": "Nach ihrem Sieg über Regierungschef Sánchez werden Koalitionsgespräche von PP und Vox erwartet. Beide kamen zusammen auf mehr als 48,6 Prozent. Sánchez trat als Chef der Sozialisten zurück. Vox-Chef Abascal nannte als Ziele Steuersenkungen und Änderungen der Migrationspolitik.",
+      "headline": "Kim Jong Un reist zu erstem Staatsbesuch nach China",
+      "text": "Nordkoreas Machthaber Kim Jong Un ist laut Staatsagentur KCNA im Privatzug zu seinem ersten Staatsbesuch nach China aufgebrochen, auf Einladung von Präsident Xi Jinping. Ihn begleitet unter anderem Außenministerin Choe Son Hui. In Peking werden Gespräche mit Xi erwartet.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmly52nyq0ldo"
+          "name": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261201000354315?section=nk/nk"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez"
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
         }
       ]
     },
     {
-      "headline": "Berufungsgericht bestätigt Haftstrafe für Sarkozy",
-      "text": "Ein Pariser Berufungsgericht hat Frankreichs Ex-Präsidenten Sarkozy wegen krimineller Vereinigung erneut zu fünf Jahren Haft verurteilt. Er bemühte sich demnach um libysche Gelder für den Wahlkampf 2007. Vorerst bleibt er frei, seine Anwälte kündigten Revision an.",
+      "headline": "Estland schließt alle Straßenübergänge nach Russland",
+      "text": "Estland hat seine Straßen- und Fußgängerübergänge nach Russland für mindestens sechs Monate geschlossen. Grund ist ein versuchter Brandanschlag auf eine Rüstungsfirma, den Tallinn Russlands Militärgeheimdienst anlastet. Der Kreml weist das zurück, Moskau droht mit Gegenmaßnahmen.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmp3vxqnk3p4o"
+          "url": "https://www.bbc.com/news/articles/ck0531v1551yo"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.boursorama.com/actualite-economique/actualites/condamne-a-cinq-ans-de-prison-ferme-en-appel-dans-le-dossier-libyen-sarkozy-se-pourvoit-en-cassation-2c74734f226f5ba67799d7bd8f6c0e47"
+          "name": "ERR News",
+          "url": "https://news.err.ee/1610211259/interior-minister-eastern-border-closure-will-not-allow-exceptions"
         }
       ]
     },
     {
-      "headline": "Israel billigt Pilot-Einsatz internationaler Truppe in Gaza",
-      "text": "Israels Übergangsregierung hat einen ersten Einsatz der internationalen Stabilisierungstruppe in Gaza gebilligt, laut Außenministerium allein zur Entwaffnung der Hamas. Das UN-Mandat sieht weitere Aufgaben vor, etwa den Schutz von Zivilisten. Wann der Einsatz beginnt, ist offen.",
+      "headline": "Spaniens Wahlsieger Feijóo ist auf Vox angewiesen",
+      "text": "Nach dem Wahlsieg seiner Volkspartei braucht Feijóo die Rechtsaußenpartei Vox, um Regierungschef zu werden. Vox-Chef Abascal fordert unter anderem Vorrang für Spanier bei öffentlichen Leistungen und die Remigration von Migranten, die laut Vox nicht zur Wirtschaft beitragen.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://www.al-monitor.com/originals/2026/11/israel-approves-limited-international-stabilization-force-mission-enter-gaza"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c65y1pjx4nrqo"
+        }
+      ]
+    },
+    {
+      "headline": "US-Richter stoppt Hinrichtung des Fort-Hood-Attentäters",
+      "text": "Ein US-Bundesrichter hat die für Donnerstag geplante Militärhinrichtung von Nidal Hasan per Erschießungskommando ausgesetzt, laut BBC bis mindestens zum 1. Juni 2027. Hasan hatte 2009 auf dem Stützpunkt Fort Hood 13 Menschen getötet. Die Regierung hat Berufung eingelegt.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw30gv1myq3vo"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
+          "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan"
         }
       ]
     },
     {
-      "headline": "Duterte weist Anklage in Den Haag zurück",
-      "text": "Zum Prozessauftakt am Internationalen Strafgerichtshof hat der frühere philippinische Präsident Duterte auf nicht schuldig plädiert. Ihm werden Verbrechen gegen die Menschlichkeit im Drogenkrieg vorgeworfen. Laut Anklage setzte er Polizisten und Auftragsmörder ein.",
+      "headline": "Huthi-Drohne trifft Tankstelle in Saudi-Arabien",
+      "text": "Die jemenitischen Huthi haben laut saudisch geführter Koalition eine Tankstelle in Khamis Mushait per Drohne angegriffen. Es gab einen begrenzten Brand, aber keine zivilen Opfer. Im Jemen sind durch neue Kämpfe laut Welternährungsprogramm über 370.000 Menschen vertrieben worden.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckjre0jn2y9zo"
-        },
-        {
-          "name": "GMA News",
-          "url": "https://www.gmanetwork.com/news/topstories/nation/1011150/rodrigo-duterte-pleads-not-guilty-in-icc-trial/story/"
-        }
-      ]
-    },
-    {
-      "headline": "Trump will vor neuen Iran-Angriffen stabile Regierung in Israel",
-      "text": "Israel sollte laut US-Präsident Trump keine neuen Angriffe auf Iran starten, bevor eine stabile Regierung gebildet ist. Grünes Licht habe er Netanjahu nicht gegeben. Irans Außenminister Araghchi sieht laut Staatssender IRIB keine neuen Entwicklungen in den Gesprächen mit den USA.",
-      "quellen": [
-        {
-          "name": "Jerusalem Post",
-          "url": "https://www.jpost.com/middle-east/iran-news/article-916589"
-        },
-        {
-          "name": "Bernama/Anadolu",
-          "url": "https://www.bernama.com/en/world/news.php?id=2641363"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Koalition verhandelt am Abend erneut über die Rente",
-      "text": "Ab 20 Uhr beraten Arbeitsminister Schweitzer (SPD) und führende Unionsvertreter im Kanzleramt erneut über die Rente, laut ZDFheute ohne den Kanzler. Als größter Streitpunkt gilt die Frührente ohne Abschläge nach 45 Beitragsjahren, die Schweitzer erhalten, aber einschränken will.",
+      "headline": "Kein Zwischenstand nach Rentenberatung im Kanzleramt",
+      "text": "Spitzenpolitiker von Union und SPD, darunter Arbeitsminister Schweitzer, haben im Kanzleramt stundenlang über die Rente beraten. Ergebnisse wurden nicht bekannt. Strittig ist vor allem die Rente ohne Abschläge nach 45 Beitragsjahren. Laut tagesschau wackelt Merz' Zeitplan.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html"
-        },
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-vorschlag-spd-cdu-schweitzer-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "FDP hebt Abgrenzungsbeschluss zur AfD auf",
-      "text": "Der FDP-Vorstand hat einen Beschluss von 2020 gekippt, der es untersagte, eigene Vorhaben mithilfe von AfD-Stimmen durchzusetzen. Laut neuem Beschluss gibt es mit extremen Parteien keine Absprachen oder Koalitionen. Parteichef Kubicki sprach von Anpassung an die Wirklichkeit.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/lauterbach-kritisiert-fdp-spitze-fuer-brandmauer-beschluss-100.html"
+          "url": "https://www.deutschlandfunk.de/abendliche-verhandlungen-im-kanzleramt-ueber-rentenreform-stillschweigen-100.html"
         }
       ]
     },
     {
-      "headline": "Polizei nimmt nach Gefährdungslage in Trier Verdächtigen fest",
-      "text": "Nach stundenlanger Gefährdungslage hat die Trierer Polizei einen 22-jährigen Studenten aus Jordanien gefasst. Der Weihnachtsmarkt war geschlossen worden. Auslöser war laut Polizei ein Video im Internet. Laut dpa kamen Hinweise von einem ausländischen Geheimdienst.",
+      "headline": "Koalition einigt sich auf Energiepaket",
+      "text": "Unterhändler von Union und SPD haben sich auf eine Novelle des Erneuerbare-Energien-Gesetzes und ein Netzpaket geeinigt. Kleine Dach-Solaranlagen sollen vorerst weiter feste Vergütungen erhalten, anders als von Ministerin Reiche geplant. Ob die Unionsfraktion zustimmt, ist offen.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/panorama/weihnachtsmarkt-trier-gefaehrdungslage-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/eilmeldung/energiepolitik-einigung-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-110.html"
+        }
+      ]
+    },
+    {
+      "headline": "Trierer Weihnachtsmarkt ist wieder geöffnet",
+      "text": "Nach der Gefährdungslage in Trier ist der Weihnachtsmarkt laut SWR wieder offen. Die Polizei hatte einen 22 Jahre alten Studenten aus Jordanien festgenommen. Auslöser des Einsatzes war laut dpa der Hinweis eines ausländischen Geheimdienstes. Die Ermittlungen zum Motiv dauern an.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-102.html"
         },
         {
           "name": "ORF",
-          "url": "https://orf.at/stories/3449689/"
+          "url": "https://orf.at/stories/3449724/"
         }
       ]
     },
     {
-      "headline": "Teuerung in Deutschland lässt im November weiter nach",
-      "text": "Die Verbraucherpreise lagen im November nach erster Schätzung des Statistischen Bundesamts 2,6 Prozent über dem Vorjahresmonat, im Oktober waren es 2,8 Prozent. Energie verteuerte sich um 9,6 Prozent und damit weniger stark als zuvor. Die Kerninflation stieg auf 2,2 Prozent.",
+      "headline": "Lauterbach kritisiert FDP-Kurs gegenüber der AfD",
+      "text": "Lauterbach (SPD) hält der FDP vor, gegen ihre Bedeutungslosigkeit Halt bei der AfD zu suchen. Der FDP-Vorstand hatte einen Beschluss aus dem Jahr 2020 geändert, der FDP-Abgeordneten verbot, eigene Pläne mit Unterstützung der AfD durchzubringen. FDP-Chef Kubicki wies das zurück.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html"
-        },
-        {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/verbraucherpreise-im-november-voraussichtlich-um-2-6-prozent-gestiegen-100.html"
+          "url": "https://www.deutschlandfunk.de/lauterbach-kritisiert-fdp-spitze-fuer-brandmauer-beschluss-102.html"
         }
       ]
     }
