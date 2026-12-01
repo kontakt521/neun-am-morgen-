@@ -1,66 +1,74 @@
 {
   "datum": "2026-12-01",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Xi und Kim verhandeln bei erstem Staatsbesuch in Peking",
-      "text": "Chinas Präsident Xi Jinping und Nordkoreas Machthaber Kim Jong Un verhandelten in Peking. Laut chinesischen Staatsmedien rief Xi dazu auf, die strategischen Interessen beider Länder zu wahren und stabile Wirtschafts- und Handelsbeziehungen zu fördern.",
+      "headline": "Russischer Tagesangriff tötet mindestens fünf Menschen in Kiew",
+      "text": "Bei russischen Raketenangriffen am Tag sind in Kiew laut Behörden mindestens fünf Menschen getötet und 58 verletzt worden, ein weiterer Mensch starb im Umland. Laut Selenskyj setzte Russland vier ballistische Raketen, 36 Marschflugkörper und fast 100 Drohnen ein.",
       "quellen": [
+        {
+          "name": "AFP",
+          "url": "https://www.yahoo.com/news/world/articles/russian-day-time-missile-strikes-114658493.html"
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
-        },
-        {
-          "name": "Yonhap",
-          "url": "https://en.yna.co.kr/view/AEN20261201000400315?section=nk/nk"
+          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
         }
       ]
     },
     {
-      "headline": "Russischer Angriff am Tag tötet fünf Menschen in Kiew",
-      "text": "Bei einem seltenen russischen Angriff am Dienstag starben in Kiew laut den Behörden fünf Menschen, mehr als 50 wurden verletzt. Russland setzte laut Selenskyj 36 Marschflugkörper und vier ballistische Raketen ein. Getroffen wurde auch eine große Dnipro-Brücke bei Tscherkassy.",
+      "headline": "Xi sichert Kim in Peking feste Unterstützung zu",
+      "text": "Chinas Präsident Xi Jinping hat Nordkoreas Machthaber Kim Jong Un bei dessen erstem Staatsbesuch in China laut Staatsmedien feste Unterstützung zugesagt. Beide sprachen rund zwei Stunden. Kim nannte engere Beziehungen zu China seine beständigste strategische Wahl.",
       "quellen": [
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6zjrp3lk84zo"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cxj0514zge6yo"
+          "name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288"
         }
       ]
     },
     {
-      "headline": "Eisenkot einigt sich mit Bennett und Lapid auf Koalition",
-      "text": "Die Partei von Israels Ex-Armeechef Gadi Eisenkot hat nach eigenen Angaben Koalitionsverträge mit Naftali Bennett und Yair Lapid geschlossen. Für 61 der 120 Sitze in der Knesset reicht es laut Al Jazeera noch nicht. Die Frist endet am 6. Dezember und ist verlängerbar.",
+      "headline": "Eisenkot schließt Koalitionsvertrag mit Bennett und Lapid",
+      "text": "Israels Ex-Armeechef Gadi Eisenkot hat sich laut seiner Partei Yashar mit Naftali Bennett und Yair Lapid auf eine Koalition geeinigt. Die nötige Mehrheit von 61 der 120 Sitze fehlt ihm noch. Die Frist zur Regierungsbildung endet am Sonntag und ist um 14 Tage verlängerbar.",
       "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says"
         }
       ]
     },
     {
-      "headline": "Feijóo will in Spanien eine stabile Regierung bilden",
-      "text": "Wahlsieger Feijóo strebt eine stabile Regierung an. Seiner Volkspartei mit 132 Sitzen fehlt ohne die Rechtsaußenpartei Vox mit 52 Sitzen eine Mehrheit. Vox-Chef Abascal verlangt etwa Vorrang für Spanier. Der scheidende Premier Sánchez trat als Parteichef und Abgeordneter zurück.",
+      "headline": "Demokraten wählen Schumer zum Mehrheitsführer im US-Senat",
+      "text": "Die Demokraten im US-Senat haben Chuck Schumer zum künftigen Mehrheitsführer bestimmt. Er setzte sich in geheimer Wahl gegen Chris Van Hollen durch, laut AP mit 38 zu 12 Stimmen. Nach den Zwischenwahlen kontrollieren die Demokraten ab 3. Januar beide Kammern des Kongresses.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm1ew48pzg1jo"
+          "url": "https://www.bbc.com/news/articles/c6ly52eezxd7o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race"
         }
       ]
     },
     {
-      "headline": "Nvidia-Chef Huang äußert sich vor US-Abgeordneten zu Affäre",
-      "text": "Nvidia-Chef Jensen Huang erklärte vor einer geschlossenen Anhörung im US-Repräsentantenhaus, er habe einer mutmaßlichen chinesischen Spionin, mit der er eine Affäre hatte, seines Wissens keine vertraulichen Informationen gegeben. Am Donnerstag befragt ihn ein Senatsausschuss.",
+      "headline": "Huang äußert sich vor US-Kongress zu Spionageverdacht",
+      "text": "Nvidia-Chef Jensen Huang sagte bei einer geschlossenen Befragung im US-Repräsentantenhaus, er glaube nicht, einer mutmaßlichen chinesischen Spionin, mit der er eine Affäre hatte, Sensibles verraten zu haben. Am Donnerstag befragt ihn der Bankenausschuss des Senats.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cj5y12ge4rd3o"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
         }
       ]
     }
@@ -68,11 +76,11 @@
   "national": [
     {
       "headline": "Koalition schränkt abschlagsfreie Frührente schrittweise ein",
-      "text": "Union und SPD haben sich laut Regierungskreisen bei der Rente nach 45 Beitragsjahren geeinigt. Ab 2047 soll man ein statt zwei Jahre vor der Regelaltersgrenze ohne Abschläge in Rente gehen können. Arbeitslosen- und Krankheitszeiten zählen weiter. Das Gesamtpaket ist offen.",
+      "text": "Union und SPD wollen die Rente nach 45 Beitragsjahren laut Regierungskreisen erhalten, aber einschränken. Statt zwei soll man ab 2047 nur ein Jahr früher als regulär abschlagsfrei in Rente gehen können. Arbeitslosen- und Krankheitszeiten zählen weiter. Das Gesamtpaket ist offen.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/rente-mit-63-schwarz-rot-100.html"
         },
         {
           "name": "NZZ",
@@ -82,43 +90,43 @@
     },
     {
       "headline": "Ford beendet Mitte 2028 den Autobau in Köln",
-      "text": "Ford will die Fahrzeugfertigung in Köln-Niehl Mitte 2028 einstellen, rund 2.300 Stellen fallen weg. Als Gründe nennt Ford Verluste mit Autos in Europa, hohe Kosten und billigere Konkurrenz aus China. Entwicklung, Verwaltung und Ersatzteilfertigung sollen in Köln bleiben.",
+      "text": "Ford will die Fahrzeugfertigung in Köln-Niehl Mitte 2028 einstellen, rund 2.300 Stellen fallen weg. Ford verweist auf hohe Kosten und billigere Konkurrenz aus China. Die Ersatzteilfertigung soll in Köln bleiben. Betriebsrat und IG Metall zweifeln an der Zukunft des Standorts.",
       "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html"
-        },
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Mann in Trier soll Selbstmordanschlag angekündigt haben",
-      "text": "Die Generalstaatsanwaltschaft Koblenz ermittelt gegen einen in Trier festgenommenen 22-jährigen Jordanier wegen mutmaßlicher Androhung einer Terrortat. Er soll online einen Suizidanschlag angekündigt haben. Er war laut Ermittlern unbewaffnet und sitzt in Untersuchungshaft.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/trier-gefahrenlage-generalstaatsanwaltschaft-ermittlungen-attentat-100.html"
         },
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3449810/"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-rund-2300-arbeitsplaetze-betroffen-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2"
         }
       ]
     },
     {
-      "headline": "Noch kein überparteilicher Gegenkandidat zu Siegmund",
-      "text": "Vor der Wahl des Regierungschefs von Sachsen-Anhalt am 8. Dezember suchen Linke, SPD, Grüne und CDU einen überparteilichen Gegenkandidaten zu Ulrich Siegmund (AfD). In den ersten zwei Wahlgängen braucht er 42 Stimmen, die AfD hat 39 Sitze. Die CDU legt sich erst am Wahltag fest.",
+      "headline": "Terrorverdacht in Trier offenbar ohne reale Gefahr",
+      "text": "Von dem in Trier festgenommenen 22-jährigen Jordanier ging laut ARD offenbar keine reale Gefahr aus. Wegen eines Videos sah das BKA laut Spiegel Hinweise auf einen Selbstmordanschlag. Waffen oder Sprengstoff fand die Polizei nicht, Hinweise auf Radikalisierung fehlen bisher.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/terrorwarnung-trier-100.html"
+        },
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/panorama/justiz/trier-student-aus-jordanien-kommilitonen-machten-polizei-auf-video-von-ihm-aufmerksam-a-5b38289b-19c5-49a2-8164-5ca010432fa5"
+        }
+      ]
+    },
+    {
+      "headline": "Noch kein gemeinsamer Gegenkandidat zu Siegmund",
+      "text": "Vor der Wahl des Regierungschefs von Sachsen-Anhalt am 8. Dezember haben Linke, SPD, Grüne und CDU noch keinen gemeinsamen Gegenkandidaten zu Ulrich Siegmund (AfD) gefunden. Für die ersten zwei Wahlgänge braucht er 42 Stimmen, die AfD hat 39 Sitze. Das BSW will sich enthalten.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-cdu-dilemma-100.html"
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/deutschland/politik/keine-stimme-fuer-niemand-das-planen-die-parteien-vor-der-ministerpraesidentenwahl-in-sachsen-anhalt-ld.10079830"
         }
       ]
     }
