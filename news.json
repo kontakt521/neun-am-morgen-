@@ -1,132 +1,120 @@
 {
-  "datum": "2026-12-01",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-02",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Russischer Tagesangriff tötet mindestens fünf Menschen in Kiew",
-      "text": "Bei russischen Raketenangriffen am Tag sind in Kiew laut Behörden mindestens fünf Menschen getötet und 58 verletzt worden, ein weiterer Mensch starb im Umland. Laut Selenskyj setzte Russland vier ballistische Raketen, 36 Marschflugkörper und fast 100 Drohnen ein.",
+      "headline": "Starinvestor Warren Buffett mit 96 Jahren gestorben",
+      "text": "Der US-Investor Warren Buffett ist am Dienstag mit 96 Jahren gestorben, wie Berkshire Hathaway mitteilte. Ab 1965 baute er die einst marode Textilfirma zu einem der größten Konzerne der Welt aus. Berkshire-Aktien im Wert von mehr als 76 Milliarden Dollar hat er gespendet.",
       "quellen": [
         {
-          "name": "AFP",
-          "url": "https://www.yahoo.com/news/world/articles/russian-day-time-missile-strikes-114658493.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
-        }
-      ]
-    },
-    {
-      "headline": "Xi sichert Kim in Peking feste Unterstützung zu",
-      "text": "Chinas Präsident Xi Jinping hat Nordkoreas Machthaber Kim Jong Un bei dessen erstem Staatsbesuch in China laut Staatsmedien feste Unterstützung zugesagt. Beide sprachen rund zwei Stunden. Kim nannte engere Beziehungen zu China seine beständigste strategische Wahl.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6zjrp3lk84zo"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
         },
         {
           "name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288"
+          "url": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556"
         }
       ]
     },
     {
-      "headline": "Eisenkot schließt Koalitionsvertrag mit Bennett und Lapid",
-      "text": "Israels Ex-Armeechef Gadi Eisenkot hat sich laut seiner Partei Yashar mit Naftali Bennett und Yair Lapid auf eine Koalition geeinigt. Die nötige Mehrheit von 61 der 120 Sitze fehlt ihm noch. Die Frist zur Regierungsbildung endet am Sonntag und ist um 14 Tage verlängerbar.",
+      "headline": "Iran droht mit Blockade der Ölexporte vom Golf",
+      "text": "Irans Parlamentspräsident Ghalibaf droht, Ölexporte der Golfstaaten zu verhindern, solange die USA iranische Häfen blockieren. US-Präsident Trump sagte, er strebe kein Abkommen mit Teheran mehr an. Laut Revolutionsgarden liefen drei Tanker in der Straße von Hormus auf Minen.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says"
+          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
         }
       ]
     },
     {
-      "headline": "Demokraten wählen Schumer zum Mehrheitsführer im US-Senat",
-      "text": "Die Demokraten im US-Senat haben Chuck Schumer zum künftigen Mehrheitsführer bestimmt. Er setzte sich in geheimer Wahl gegen Chris Van Hollen durch, laut AP mit 38 zu 12 Stimmen. Nach den Zwischenwahlen kontrollieren die Demokraten ab 3. Januar beide Kammern des Kongresses.",
+      "headline": "Mehr als 220 Migranten sterben vor Mauretanien",
+      "text": "Vor der Küste Mauretaniens ist ein Boot mit Migranten auf dem Weg von Senegal nach Spanien gekentert. Laut einem senegalesischen Behördenvertreter starben mindestens 224 Menschen, nur 171 der 395 Insassen überlebten. Das Boot war in Bargny gestartet und kenterte nahe Nouadhibou.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6ly52eezxd7o"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race"
+          "url": "https://www.bbc.com/news/articles/cqkg7d1z4yv1o"
         }
       ]
     },
     {
-      "headline": "Huang äußert sich vor US-Kongress zu Spionageverdacht",
-      "text": "Nvidia-Chef Jensen Huang sagte bei einer geschlossenen Befragung im US-Repräsentantenhaus, er glaube nicht, einer mutmaßlichen chinesischen Spionin, mit der er eine Affäre hatte, Sensibles verraten zu haben. Am Donnerstag befragt ihn der Bankenausschuss des Senats.",
+      "headline": "Republikaner werfen Nvidia-Chef Huang Ausflüchte vor",
+      "text": "Nach ganztägiger nichtöffentlicher Befragung im US-Repräsentantenhaus warf der Republikaner Brian Mast Nvidia-Chef Jensen Huang bewusste Blindheit für die nationale Sicherheit vor. Huang bestritt, einer mutmaßlichen chinesischen Spionin Sensibles weitergegeben zu haben.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cj5y12ge4rd3o"
+          "url": "https://www.bbc.com/news/articles/ckjrej1x8zdno"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+          "name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-02/huang-appears-before-us-committee/107449668"
+        }
+      ]
+    },
+    {
+      "headline": "Kim und Xi vereinbaren engere Zusammenarbeit",
+      "text": "Nordkoreas Machthaber Kim Jong Un und Chinas Präsident Xi Jinping haben in Peking laut nordkoreanischen Staatsmedien engere politische und wirtschaftliche Zusammenarbeit vereinbart. Xi sicherte Kims Führung laut chinesischen Staatsmedien feste Unterstützung zu.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6j9myvpx1xvo"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Koalition schränkt abschlagsfreie Frührente schrittweise ein",
-      "text": "Union und SPD wollen die Rente nach 45 Beitragsjahren laut Regierungskreisen erhalten, aber einschränken. Statt zwei soll man ab 2047 nur ein Jahr früher als regulär abschlagsfrei in Rente gehen können. Arbeitslosen- und Krankheitszeiten zählen weiter. Das Gesamtpaket ist offen.",
+      "headline": "Union und SPD schränken abschlagsfreie Frührente ein",
+      "text": "Union und SPD haben sich laut Medienberichten im Streit um die Rente nach 45 Beitragsjahren geeinigt. Ab 2047 soll der Ruhestand ohne Abschläge nur ein statt zwei Jahre vor der Regelaltersgrenze möglich sein. Arbeitslosen- und Krankheitszeiten zählen weiter.",
       "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/rente-mit-63-schwarz-rot-100.html"
-        },
         {
           "name": "NZZ",
           "url": "https://www.nzz.ch/deutschland/international/koalition-einigt-sich-laut-medienbericht-auf-kompromiss-bei-der-rente-ld.10079592"
-        }
-      ]
-    },
-    {
-      "headline": "Ford beendet Mitte 2028 den Autobau in Köln",
-      "text": "Ford will die Fahrzeugfertigung in Köln-Niehl Mitte 2028 einstellen, rund 2.300 Stellen fallen weg. Ford verweist auf hohe Kosten und billigere Konkurrenz aus China. Die Ersatzteilfertigung soll in Köln bleiben. Betriebsrat und IG Metall zweifeln an der Zukunft des Standorts.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html"
         },
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-rund-2300-arbeitsplaetze-betroffen-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/unionsfraktionschef-frei-bestaetigt-gespraeche-ueber-rentenreform-kurz-vor-der-einigung-102.html"
         }
       ]
     },
     {
-      "headline": "Terrorverdacht in Trier offenbar ohne reale Gefahr",
-      "text": "Von dem in Trier festgenommenen 22-jährigen Jordanier ging laut ARD offenbar keine reale Gefahr aus. Wegen eines Videos sah das BKA laut Spiegel Hinweise auf einen Selbstmordanschlag. Waffen oder Sprengstoff fand die Polizei nicht, Hinweise auf Radikalisierung fehlen bisher.",
+      "headline": "Kabinett soll heute Spritpreisdeckel beschließen",
+      "text": "Union und SPD haben sich laut Reuters und dpa auf einen Spritpreisdeckel geeinigt. Das Kabinett soll den Entwurf an diesem Mittwoch beschließen. Bisher geplant waren ab 4. Januar werktäglich bundesweite Höchstpreise für Super und Diesel. Der Tankrabatt endet zum Jahreswechsel.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/terrorwarnung-trier-100.html"
-        },
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/panorama/justiz/trier-student-aus-jordanien-kommilitonen-machten-polizei-auf-video-von-ihm-aufmerksam-a-5b38289b-19c5-49a2-8164-5ca010432fa5"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html"
         }
       ]
     },
     {
-      "headline": "Noch kein gemeinsamer Gegenkandidat zu Siegmund",
-      "text": "Vor der Wahl des Regierungschefs von Sachsen-Anhalt am 8. Dezember haben Linke, SPD, Grüne und CDU noch keinen gemeinsamen Gegenkandidaten zu Ulrich Siegmund (AfD) gefunden. Für die ersten zwei Wahlgänge braucht er 42 Stimmen, die AfD hat 39 Sitze. Das BSW will sich enthalten.",
+      "headline": "NRW fordert von Ford Perspektiven für Kölner Belegschaft",
+      "text": "Ford will die Autoproduktion in Köln Mitte 2028 beenden, rund 2.300 Jobs gehen verloren. NRW-Arbeitsminister Laumann (CDU) fordert Anschlussperspektiven für möglichst viele Beschäftigte. Ford verweist auf Pkw-Verluste. Verwaltung und Ersatzteilproduktion sollen bleiben.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html"
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/nrw-landesregierung-fordert-ford-koeln-zu-einsatz-fuer-neue-arbeitsplaetze-auf-102.html"
+        }
+      ]
+    },
+    {
+      "headline": "Zwei mutmaßliche Russland-Spione in München angeklagt",
+      "text": "Die Bundesanwaltschaft klagt einen Ukrainer und eine Frau an. Sie sollen für einen russischen Geheimdienst den Chef einer niederbayerischen Drohnenfirma ausgespäht haben, die die Ukraine beliefert. Laut Anklage sollte damit eine Tötung vorbereitet werden. Beide sind in U-Haft.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/regional/bayern/geplante-toetungsoperation-russland-spione-100.html"
         },
         {
           "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/politik/keine-stimme-fuer-niemand-das-planen-die-parteien-vor-der-ministerpraesidentenwahl-in-sachsen-anhalt-ld.10079830"
+          "url": "https://www.nzz.ch/deutschland/mutmassliche-mitglieder-islamistischer-terrorgruppe-gefasst-sie-sollen-anschlag-auf-synagoge-geplant-haben-ld.10075395"
         }
       ]
     }
