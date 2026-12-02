@@ -1,48 +1,60 @@
 {
   "datum": "2026-12-02",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Iran meldet erneut Explosionen an zwei Öltankern",
-      "text": "Laut dem iranischen Staatsradio sind in der Nacht zwei Öltanker in der Straße von Hormus auf Seeminen gelaufen, unabhängig überprüfbar war das nicht. Irans Parlamentspräsident Ghalibaf droht, Ölexporte der Golfstaaten zu stoppen, solange die USA iranische Häfen blockieren.",
+      "headline": "LNG-Tanker in der Straße von Hormus getroffen",
+      "text": "Ein Flüssiggastanker ist am Mittwoch in der Straße von Hormus laut UKMTO von einem unbekannten Geschoss getroffen worden, die Besatzung ist demnach in Sicherheit. Irans Parlamentschef Ghalibaf droht, Ölexporte der Golfstaaten zu stoppen, solange die USA Irans Häfen blockieren.",
       "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
         },
         {
-          "name": "dpa International (Yahoo)",
-          "url": "https://www.yahoo.com/news/world/articles/iran-says-two-oil-tankers-090325717.html"
+          "name": "The Peninsula",
+          "url": "https://thepeninsulaqatar.com/article/02/12/2026/lng-tanker-struck-by-unknown-projectile-in-strait-of-hormuz-ukmto"
         }
       ]
     },
     {
-      "headline": "Obama und Clinton würdigen den verstorbenen Buffett",
-      "text": "Nach dem Tod des US-Investors Warren Buffett im Alter von 96 Jahren haben die früheren US-Präsidenten Barack Obama und Bill Clinton ihn gewürdigt. Laut Berkshire Hathaway starb er am Dienstag friedlich. Auch der ukrainische Präsident Selenskyj kondolierte der Familie.",
+      "headline": "Russische Drohne explodiert vor deutscher Botschaft in Kiew",
+      "text": "Bei russischen Angriffen auf Kiew und andere Städte der Ukraine sind am Mittwoch mindestens 17 Menschen getötet worden, laut Behörden acht davon in Kiew. Vor der deutschen Botschaft schlug eine Drohne ein. In Charkiw starben laut Selenskyj sechs Menschen an einem Busbahnhof.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://english.aawsat.com/world/5348281-russia-pounds-ukraine-waves-drones-kills-least-17"
+        },
+        {
+          "name": "dpa International (Yahoo)",
+          "url": "https://ca.news.yahoo.com/russian-attack-kyiv-kills-four-153918154.html"
+        }
+      ]
+    },
+    {
+      "headline": "Rubio warnt vor Ausweitung des Ukraine-Kriegs",
+      "text": "US-Außenminister Rubio hat beim NATO-Treffen in Brüssel gewarnt, der Krieg in der Ukraine könne auf andere Länder übergreifen. Den Vorschlag Polens und Kiews, russische Raketen über der Ukraine abzuschießen, reagierten laut Al Jazeera die meisten Minister zurückhaltend.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqe85n2mmkg3o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
+        }
+      ]
+    },
+    {
+      "headline": "Obama, Clinton und Gates würdigen Warren Buffett",
+      "text": "Nach dem Tod des US-Investors Warren Buffett im Alter von 96 Jahren haben die früheren US-Präsidenten Barack Obama und Bill Clinton sowie Microsoft-Mitgründer Bill Gates ihn gewürdigt. Laut Berkshire Hathaway starb er am Dienstag friedlich. Auch Selenskyj kondolierte der Familie.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cm1dvznyq7eko"
-        }
-      ]
-    },
-    {
-      "headline": "Xi und Kim loben vertiefte Zusammenarbeit",
-      "text": "Am zweiten Tag von Kim Jong Uns erstem Staatsbesuch in China lobten beide Länder ihre engere Kooperation. Xi Jinping sprach laut dem Staatssender CCTV von neuem Konsens über Austausch auf hoher Ebene. Kim nannte die Beziehungen zu China laut KCNA vorrangig für seine Außenpolitik.",
-      "quellen": [
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
-        }
-      ]
-    },
-    {
-      "headline": "Russland meldet Abwehr von mehr als 850 Drohnen",
-      "text": "Russland hat laut eigenen Angaben über Nacht mehr als 850 Drohnen bei einem der größten ukrainischen Angriffe des Krieges abgeschossen. In Brjansk starben laut dem Gouverneur drei Menschen. Russische Angriffe kappten laut Kiews Vize-Energieminister in acht Regionen den Strom.",
-      "quellen": [
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+          "url": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett"
         }
       ]
     },
@@ -59,36 +71,40 @@
   ],
   "national": [
     {
-      "headline": "Koalition will abschlagsfreie Frührente einschränken",
-      "text": "Union und SPD haben sich laut ARD-Hauptstadtstudio auf Einschnitte bei der Frührente nach 45 Beitragsjahren verständigt. Ohne Abschläge soll man statt 24 Monaten vor der Regelaltersgrenze 2035 nur 18 und ab 2047 zwölf Monate früher gehen können. Arbeitslosenzeiten zählen weiter.",
+      "headline": "Kabinett beschließt verschärften Spritpreisdeckel",
+      "text": "Das Kabinett hat einen strengeren Spritpreisdeckel als zunächst geplant beschlossen, auch Autobahntankstellen sind erfasst. Der Höchstpreis soll ab 5. Januar gelten, Bundestag und Bundesrat müssen noch zustimmen. Das RWI rechnet im Schnitt mit 10 bis 15 Euro Entlastung im Jahr.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Kabinett beschließt Spritpreisdeckel ab Januar",
-      "text": "Das Kabinett beschloss am Mittwoch den Spritpreisdeckel. Ab 4. Januar legt die Markttransparenzstelle des Kartellamts täglich Höchstpreise für Benzin und Diesel fest. Tankstellen erhalten kleinere Margen als von Ministerin Reiche geplant. Autobahntankstellen sind einbezogen.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Innenminister beraten über Abschiebung obdachloser EU-Bürger",
-      "text": "In Hamburg hat die Innenministerkonferenz begonnen. Laut Spiegel sieht eine Vorlage vor, dass Obdachlose aus anderen EU-Staaten künftig ihre Arbeitssuche nachweisen müssen, sonst müssten sie heimkehren. Inoffiziell geht es auch um eine mögliche AfD-Regierung in Sachsen-Anhalt.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-vorbereitung-auf-afd-regierung-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/innenminister-planen-laut-spiegel-abschiebung-von-obdachlosen-aus-anderen-eu-staaten-100.html"
+          "url": "https://www.deutschlandfunk.de/kritik-am-geplanten-spritpreisdeckel-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "SPD legt sich beim Rentenkompromiss nicht fest",
+      "text": "SPD-Generalsekretär Klüssendorf lässt offen, ob die SPD den Kompromiss zur abschlagsfreien Rente mitträgt. Laut Regierungskreisen soll der abschlagsfreie Vorlauf nach 45 Beitragsjahren bis 2047 schrittweise von zwei auf ein Jahr sinken. Das Kabinett soll im Dezember entscheiden.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/kluessendorf-rente-debatte-streit-spd-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Innenminister wollen Obdachlose leichter abschieben",
+      "text": "Die Landesinnenminister wollen obdachlose EU-Ausländer leichter abschieben. Nach einem Vorschlag von Hamburgs Innensenator Grote müssten Betroffene selbst belegen, dass sie die Bedingungen der Freizügigkeit erfüllen. Uneins sind die Minister über ein AfD-Verbotsverfahren.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/antrag-auf-afd-verbotsverfahren-vor-innenministerkonferenz-weiter-umstritten-100.html"
         }
       ]
     },
