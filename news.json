@@ -1,38 +1,24 @@
 {
   "datum": "2026-12-02",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "LNG-Tanker in der Straße von Hormus getroffen",
-      "text": "Ein Flüssiggastanker ist am Mittwoch in der Straße von Hormus laut UKMTO von einem unbekannten Geschoss getroffen worden, die Besatzung ist demnach in Sicherheit. Irans Parlamentschef Ghalibaf droht, Ölexporte der Golfstaaten zu stoppen, solange die USA Irans Häfen blockieren.",
+      "headline": "Russische Drohnen beschädigen deutsche Botschaft in Kiew",
+      "text": "Russische Drohnen haben in Kiew und Umgebung am Mittwoch laut Selenskyj acht Menschen getötet, Bürgermeister Klitschko zählt 47 Verletzte in Kiew. Die Fassade der deutschen Botschaft wurde beschädigt, verletzt wurde dort laut Wadephul niemand. In Charkiw starben sechs Menschen.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
         },
         {
-          "name": "The Peninsula",
-          "url": "https://thepeninsulaqatar.com/article/02/12/2026/lng-tanker-struck-by-unknown-projectile-in-strait-of-hormuz-ukmto"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
         }
       ]
     },
     {
-      "headline": "Russische Drohne explodiert vor deutscher Botschaft in Kiew",
-      "text": "Bei russischen Angriffen auf Kiew und andere Städte der Ukraine sind am Mittwoch mindestens 17 Menschen getötet worden, laut Behörden acht davon in Kiew. Vor der deutschen Botschaft schlug eine Drohne ein. In Charkiw starben laut Selenskyj sechs Menschen an einem Busbahnhof.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://english.aawsat.com/world/5348281-russia-pounds-ukraine-waves-drones-kills-least-17"
-        },
-        {
-          "name": "dpa International (Yahoo)",
-          "url": "https://ca.news.yahoo.com/russian-attack-kyiv-kills-four-153918154.html"
-        }
-      ]
-    },
-    {
-      "headline": "Rubio warnt vor Ausweitung des Ukraine-Kriegs",
-      "text": "US-Außenminister Rubio hat beim NATO-Treffen in Brüssel gewarnt, der Krieg in der Ukraine könne auf andere Länder übergreifen. Den Vorschlag Polens und Kiews, russische Raketen über der Ukraine abzuschießen, reagierten laut Al Jazeera die meisten Minister zurückhaltend.",
+      "headline": "NATO uneins über Abschuss russischer Raketen",
+      "text": "Unter den NATO-Außenministern gibt es laut Generalsekretär Rutte keinen Konsens, ob Polen russische Raketen über der Ukraine abschießen könnte. Die meisten Minister reagierten zurückhaltend. US-Außenminister Rubio warnte in Brüssel, der Krieg könne auf andere Länder übergreifen.",
       "quellen": [
         {
           "name": "BBC",
@@ -45,16 +31,26 @@
       ]
     },
     {
-      "headline": "Obama, Clinton und Gates würdigen Warren Buffett",
-      "text": "Nach dem Tod des US-Investors Warren Buffett im Alter von 96 Jahren haben die früheren US-Präsidenten Barack Obama und Bill Clinton sowie Microsoft-Mitgründer Bill Gates ihn gewürdigt. Laut Berkshire Hathaway starb er am Dienstag friedlich. Auch Selenskyj kondolierte der Familie.",
+      "headline": "Iran meldet weitere Minentreffer bei Tankern in Hormus",
+      "text": "Laut Irans Marine ist am Mittwoch ein Tanker in der Straße von Hormus nach einem Minentreffer in Brand geraten. Die Revolutionsgarden melden fünf solche Fälle am Dienstag. Parlamentschef Ghalibaf droht, Ölexporte der Golfstaaten zu stoppen, solange die USA Irans Häfen blockieren.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm1dvznyq7eko"
+          "name": "Reuters",
+          "url": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett"
+          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+        }
+      ]
+    },
+    {
+      "headline": "US-Kongress billigt weiteres Gesetz zu Epstein-Akten",
+      "text": "Nach dem Repräsentantenhaus hat am Mittwoch auch der US-Senat ein Gesetz gebilligt, das die Freigabe weiterer Epstein-Akten erzwingen soll. Opfer, Generalstaatsanwälte der Bundesstaaten und Abgeordnete könnten das Justizministerium verklagen. Ob Trump unterschreibt, ist offen.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk"
         }
       ]
     },
@@ -71,40 +67,30 @@
   ],
   "national": [
     {
-      "headline": "Kabinett beschließt verschärften Spritpreisdeckel",
-      "text": "Das Kabinett hat einen strengeren Spritpreisdeckel als zunächst geplant beschlossen, auch Autobahntankstellen sind erfasst. Der Höchstpreis soll ab 5. Januar gelten, Bundestag und Bundesrat müssen noch zustimmen. Das RWI rechnet im Schnitt mit 10 bis 15 Euro Entlastung im Jahr.",
+      "headline": "Spritpreisdeckel bringt laut RWI kaum Entlastung",
+      "text": "Der geplante Spritpreisdeckel senkt die Preise laut RWI im Schnitt nur um etwa einen Cent je Liter. Zum Jahreswechsel endet der Tankrabatt und eine Umweltabgabe steigt, Experten rechnen mit 20 bis 30 Cent höheren Preisen. Zustimmen müssen noch Bundestag und Bundesrat.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/kritik-am-geplanten-spritpreisdeckel-100.html"
+          "url": "https://www.deutschlandfunk.de/wie-der-neue-spritpreisdeckel-funktionieren-soll-100.html"
         }
       ]
     },
     {
-      "headline": "SPD legt sich beim Rentenkompromiss nicht fest",
-      "text": "SPD-Generalsekretär Klüssendorf lässt offen, ob die SPD den Kompromiss zur abschlagsfreien Rente mitträgt. Laut Regierungskreisen soll der abschlagsfreie Vorlauf nach 45 Beitragsjahren bis 2047 schrittweise von zwei auf ein Jahr sinken. Das Kabinett soll im Dezember entscheiden.",
+      "headline": "Junge Union stellt sich gegen Rentenkompromiss",
+      "text": "NRW-JU-Chef Gniosdorz wirft der Koalition vor, beim Rentenkompromiss die Babyboomer zu schonen. Laut Regierungskreisen soll der abschlagsfreie Vorlauf bis 2047 schrittweise von zwei auf ein Jahr sinken. SPD-Generalsekretär Klüssendorf lässt die Zustimmung seiner Partei offen.",
       "quellen": [
+        {
+          "name": "dts (finanznachrichten.de)",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70289038-rentenkompromiss-junge-union-kritisiert-uebergangsfrist-bis-2047-003.htm"
+        },
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/kluessendorf-rente-debatte-streit-spd-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Innenminister wollen Obdachlose leichter abschieben",
-      "text": "Die Landesinnenminister wollen obdachlose EU-Ausländer leichter abschieben. Nach einem Vorschlag von Hamburgs Innensenator Grote müssten Betroffene selbst belegen, dass sie die Bedingungen der Freizügigkeit erfüllen. Uneins sind die Minister über ein AfD-Verbotsverfahren.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/antrag-auf-afd-verbotsverfahren-vor-innenministerkonferenz-weiter-umstritten-100.html"
         }
       ]
     },
@@ -119,6 +105,16 @@
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Bund plant laut Bericht Milliarden für Weltraumwaffen",
+      "text": "Das Verteidigungsministerium will laut von NDR, WDR und SZ eingesehenen Papieren im Dezember ein Paket über 6,7 Milliarden Euro für Offensivfähigkeiten im All durch den Bundestag bringen. Geplant ist etwa, feindliche Satelliten auch vom Boden aus zu bekämpfen.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/investigativ/ndr-wdr/weltraum-waffen-bundesregierung-100.html"
         }
       ]
     }
