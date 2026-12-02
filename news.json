@@ -1,28 +1,48 @@
 {
   "datum": "2026-12-02",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Starinvestor Warren Buffett mit 96 Jahren gestorben",
-      "text": "Der US-Investor Warren Buffett ist am Dienstag mit 96 Jahren gestorben, wie Berkshire Hathaway mitteilte. Ab 1965 baute er die einst marode Textilfirma zu einem der größten Konzerne der Welt aus. Berkshire-Aktien im Wert von mehr als 76 Milliarden Dollar hat er gespendet.",
-      "quellen": [
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
-        },
-        {
-          "name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556"
-        }
-      ]
-    },
-    {
-      "headline": "Iran droht mit Blockade der Ölexporte vom Golf",
-      "text": "Irans Parlamentspräsident Ghalibaf droht, Ölexporte der Golfstaaten zu verhindern, solange die USA iranische Häfen blockieren. US-Präsident Trump sagte, er strebe kein Abkommen mit Teheran mehr an. Laut Revolutionsgarden liefen drei Tanker in der Straße von Hormus auf Minen.",
+      "headline": "Iran meldet erneut Explosionen an zwei Öltankern",
+      "text": "Laut dem iranischen Staatsradio sind in der Nacht zwei Öltanker in der Straße von Hormus auf Seeminen gelaufen, unabhängig überprüfbar war das nicht. Irans Parlamentspräsident Ghalibaf droht, Ölexporte der Golfstaaten zu stoppen, solange die USA iranische Häfen blockieren.",
       "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+        },
+        {
+          "name": "dpa International (Yahoo)",
+          "url": "https://www.yahoo.com/news/world/articles/iran-says-two-oil-tankers-090325717.html"
+        }
+      ]
+    },
+    {
+      "headline": "Obama und Clinton würdigen den verstorbenen Buffett",
+      "text": "Nach dem Tod des US-Investors Warren Buffett im Alter von 96 Jahren haben die früheren US-Präsidenten Barack Obama und Bill Clinton ihn gewürdigt. Laut Berkshire Hathaway starb er am Dienstag friedlich. Auch der ukrainische Präsident Selenskyj kondolierte der Familie.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm1dvznyq7eko"
+        }
+      ]
+    },
+    {
+      "headline": "Xi und Kim loben vertiefte Zusammenarbeit",
+      "text": "Am zweiten Tag von Kim Jong Uns erstem Staatsbesuch in China lobten beide Länder ihre engere Kooperation. Xi Jinping sprach laut dem Staatssender CCTV von neuem Konsens über Austausch auf hoher Ebene. Kim nannte die Beziehungen zu China laut KCNA vorrangig für seine Außenpolitik.",
+      "quellen": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+        }
+      ]
+    },
+    {
+      "headline": "Russland meldet Abwehr von mehr als 850 Drohnen",
+      "text": "Russland hat laut eigenen Angaben über Nacht mehr als 850 Drohnen bei einem der größten ukrainischen Angriffe des Krieges abgeschossen. In Brjansk starben laut dem Gouverneur drei Menschen. Russische Angriffe kappten laut Kiews Vize-Energieminister in acht Regionen den Strom.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
         }
       ]
     },
@@ -35,86 +55,54 @@
           "url": "https://www.bbc.com/news/articles/cqkg7d1z4yv1o"
         }
       ]
-    },
-    {
-      "headline": "Republikaner werfen Nvidia-Chef Huang Ausflüchte vor",
-      "text": "Nach ganztägiger nichtöffentlicher Befragung im US-Repräsentantenhaus warf der Republikaner Brian Mast Nvidia-Chef Jensen Huang bewusste Blindheit für die nationale Sicherheit vor. Huang bestritt, einer mutmaßlichen chinesischen Spionin Sensibles weitergegeben zu haben.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckjrej1x8zdno"
-        },
-        {
-          "name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-02/huang-appears-before-us-committee/107449668"
-        }
-      ]
-    },
-    {
-      "headline": "Kim und Xi vereinbaren engere Zusammenarbeit",
-      "text": "Nordkoreas Machthaber Kim Jong Un und Chinas Präsident Xi Jinping haben in Peking laut nordkoreanischen Staatsmedien engere politische und wirtschaftliche Zusammenarbeit vereinbart. Xi sicherte Kims Führung laut chinesischen Staatsmedien feste Unterstützung zu.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6j9myvpx1xvo"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
-        }
-      ]
     }
   ],
   "national": [
     {
-      "headline": "Union und SPD schränken abschlagsfreie Frührente ein",
-      "text": "Union und SPD haben sich laut Medienberichten im Streit um die Rente nach 45 Beitragsjahren geeinigt. Ab 2047 soll der Ruhestand ohne Abschläge nur ein statt zwei Jahre vor der Regelaltersgrenze möglich sein. Arbeitslosen- und Krankheitszeiten zählen weiter.",
-      "quellen": [
-        {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/international/koalition-einigt-sich-laut-medienbericht-auf-kompromiss-bei-der-rente-ld.10079592"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/unionsfraktionschef-frei-bestaetigt-gespraeche-ueber-rentenreform-kurz-vor-der-einigung-102.html"
-        }
-      ]
-    },
-    {
-      "headline": "Kabinett soll heute Spritpreisdeckel beschließen",
-      "text": "Union und SPD haben sich laut Reuters und dpa auf einen Spritpreisdeckel geeinigt. Das Kabinett soll den Entwurf an diesem Mittwoch beschließen. Bisher geplant waren ab 4. Januar werktäglich bundesweite Höchstpreise für Super und Diesel. Der Tankrabatt endet zum Jahreswechsel.",
+      "headline": "Koalition will abschlagsfreie Frührente einschränken",
+      "text": "Union und SPD haben sich laut ARD-Hauptstadtstudio auf Einschnitte bei der Frührente nach 45 Beitragsjahren verständigt. Ohne Abschläge soll man statt 24 Monaten vor der Regelaltersgrenze 2035 nur 18 und ab 2047 zwölf Monate früher gehen können. Arbeitslosenzeiten zählen weiter.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html"
         }
       ]
     },
     {
-      "headline": "NRW fordert von Ford Perspektiven für Kölner Belegschaft",
-      "text": "Ford will die Autoproduktion in Köln Mitte 2028 beenden, rund 2.300 Jobs gehen verloren. NRW-Arbeitsminister Laumann (CDU) fordert Anschlussperspektiven für möglichst viele Beschäftigte. Ford verweist auf Pkw-Verluste. Verwaltung und Ersatzteilproduktion sollen bleiben.",
+      "headline": "Kabinett beschließt Spritpreisdeckel ab Januar",
+      "text": "Das Kabinett beschloss am Mittwoch den Spritpreisdeckel. Ab 4. Januar legt die Markttransparenzstelle des Kartellamts täglich Höchstpreise für Benzin und Diesel fest. Tankstellen erhalten kleinere Margen als von Ministerin Reiche geplant. Autobahntankstellen sind einbezogen.",
       "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Innenminister beraten über Abschiebung obdachloser EU-Bürger",
+      "text": "In Hamburg hat die Innenministerkonferenz begonnen. Laut Spiegel sieht eine Vorlage vor, dass Obdachlose aus anderen EU-Staaten künftig ihre Arbeitssuche nachweisen müssen, sonst müssten sie heimkehren. Inoffiziell geht es auch um eine mögliche AfD-Regierung in Sachsen-Anhalt.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-vorbereitung-auf-afd-regierung-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/innenminister-planen-laut-spiegel-abschiebung-von-obdachlosen-aus-anderen-eu-staaten-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Ford beendet Autobau in Köln, 2.300 Stellen entfallen",
+      "text": "Ford will die Autoproduktion in Köln bis Mitte 2028 einstellen, etwa 2.300 Jobs entfallen. Ford nennt als Gründe hohe Kosten, Konkurrenz aus China und CO2-Vorgaben der EU. Verwaltung und Ersatzteilfertigung sollen bleiben. Das kostet Ford laut Konzern etwa 2,2 Milliarden Dollar.",
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3449785/"
+        },
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/nrw-landesregierung-fordert-ford-koeln-zu-einsatz-fuer-neue-arbeitsplaetze-auf-102.html"
-        }
-      ]
-    },
-    {
-      "headline": "Zwei mutmaßliche Russland-Spione in München angeklagt",
-      "text": "Die Bundesanwaltschaft klagt einen Ukrainer und eine Frau an. Sie sollen für einen russischen Geheimdienst den Chef einer niederbayerischen Drohnenfirma ausgespäht haben, die die Ukraine beliefert. Laut Anklage sollte damit eine Tötung vorbereitet werden. Beide sind in U-Haft.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/bayern/geplante-toetungsoperation-russland-spione-100.html"
-        },
-        {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/mutmassliche-mitglieder-islamistischer-terrorgruppe-gefasst-sie-sollen-anschlag-auf-synagoge-geplant-haben-ld.10075395"
         }
       ]
     }
