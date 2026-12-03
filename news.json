@@ -1,52 +1,52 @@
 {
-  "datum": "2026-12-02",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-03",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Russische Drohnen beschädigen deutsche Botschaft in Kiew",
-      "text": "Russische Drohnen haben in Kiew und Umgebung am Mittwoch laut Selenskyj acht Menschen getötet, Bürgermeister Klitschko zählt 47 Verletzte in Kiew. Die Fassade der deutschen Botschaft wurde beschädigt, verletzt wurde dort laut Wadephul niemand. In Charkiw starben sechs Menschen.",
+      "headline": "Russische Angriffe töten 25 Menschen in der Ukraine",
+      "text": "Russische Angriffe haben am Mittwoch laut Behörden mindestens 25 Menschen getötet, mindestens zehn davon in Kiew. Dort wurde die Fassade der deutschen Botschaft beschädigt, laut deutschen Angaben ohne Verletzte. In Charkiw starben sechs Menschen, in Saporischschja vier.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/4-killed-14-injured-in-zaporizhzhia-following-russian-glide-bomb-attack/"
+        }
+      ]
+    },
+    {
+      "headline": "Rubio offen für Abschuss russischer Raketen über der Ukraine",
+      "text": "US-Außenminister Rubio hat sich beim NATO-Treffen in Brüssel offen für Polens Vorschlag gezeigt, russische Raketen schon über der Ukraine abzuschießen. Laut Generalsekretär Rutte gibt es dazu keinen Konsens im Bündnis. Rubio warnte zudem vor einer Ausweitung des Krieges.",
       "quellen": [
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
+          "url": "https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/"
         },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
-        }
-      ]
-    },
-    {
-      "headline": "NATO uneins über Abschuss russischer Raketen",
-      "text": "Unter den NATO-Außenministern gibt es laut Generalsekretär Rutte keinen Konsens, ob Polen russische Raketen über der Ukraine abschießen könnte. Die meisten Minister reagierten zurückhaltend. US-Außenminister Rubio warnte in Brüssel, der Krieg könne auf andere Länder übergreifen.",
-      "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cqe85n2mmkg3o"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
         }
       ]
     },
     {
-      "headline": "Iran meldet weitere Minentreffer bei Tankern in Hormus",
-      "text": "Laut Irans Marine ist am Mittwoch ein Tanker in der Straße von Hormus nach einem Minentreffer in Brand geraten. Die Revolutionsgarden melden fünf solche Fälle am Dienstag. Parlamentschef Ghalibaf droht, Ölexporte der Golfstaaten zu stoppen, solange die USA Irans Häfen blockieren.",
+      "headline": "Trümmer einer Huthi-Rakete verletzen vier Menschen in Riad",
+      "text": "Trümmer eines abgefangenen Marschflugkörpers der Huthi sind am Donnerstag in Riad auf ein Bürohochhaus gestürzt, laut Zivilschutz gab es vier Verletzte. Das US-Militär warnt Iran davor, die Seeblockade der USA zu durchbrechen, wie es iranische Kommandeure angekündigt hatten.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/"
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/saudi/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+          "name": "Arab News",
+          "url": "https://www.arabnews.jp/en/saudi-arabia/four-injured-as-debris-from-intercepted-houthi-missile-falls-on-riyadh-tower-3001731"
         }
       ]
     },
     {
       "headline": "US-Kongress billigt weiteres Gesetz zu Epstein-Akten",
-      "text": "Nach dem Repräsentantenhaus hat am Mittwoch auch der US-Senat ein Gesetz gebilligt, das die Freigabe weiterer Epstein-Akten erzwingen soll. Opfer, Generalstaatsanwälte der Bundesstaaten und Abgeordnete könnten das Justizministerium verklagen. Ob Trump unterschreibt, ist offen.",
+      "text": "Nach dem Repräsentantenhaus hat am Mittwoch auch der US-Senat ohne Einwände ein Gesetz gebilligt, das die Freigabe weiterer Epstein-Akten erzwingen soll. Opfer, Generalstaatsanwälte und Abgeordnete könnten das Justizministerium verklagen. Ob Trump unterschreibt, ist offen.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -55,38 +55,56 @@
       ]
     },
     {
-      "headline": "Mehr als 220 Migranten sterben vor Mauretanien",
-      "text": "Vor der Küste Mauretaniens ist ein Boot mit Migranten auf dem Weg von Senegal nach Spanien gekentert. Laut einem senegalesischen Behördenvertreter starben mindestens 224 Menschen, nur 171 der 395 Insassen überlebten. Das Boot war in Bargny gestartet und kenterte nahe Nouadhibou.",
+      "headline": "Oberstes US-Gericht verhandelt über Verbote von Sturmgewehren",
+      "text": "Der Supreme Court der USA hat am Mittwoch über Verbote halbautomatischer Gewehre wie des AR-15 in Connecticut und im Bezirk Cook County in Illinois verhandelt. Die Richter wirkten gespalten. Elf Bundesstaaten verbieten solche Waffen. Ein Urteil wird bis zum Sommer 2027 erwartet.",
       "quellen": [
         {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles"
+        },
+        {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqkg7d1z4yv1o"
+          "url": "https://www.bbc.com/news/articles/c3174x15x75wo"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Spritpreisdeckel bringt laut RWI kaum Entlastung",
-      "text": "Der geplante Spritpreisdeckel senkt die Preise laut RWI im Schnitt nur um etwa einen Cent je Liter. Zum Jahreswechsel endet der Tankrabatt und eine Umweltabgabe steigt, Experten rechnen mit 20 bis 30 Cent höheren Preisen. Zustimmen müssen noch Bundestag und Bundesrat.",
+      "headline": "Merkel warnt vor Wahl eines AfD-Ministerpräsidenten",
+      "text": "Altkanzlerin Merkel warnt davor, den AfD-Politiker Siegmund am 8. Dezember zum Regierungschef Sachsen-Anhalts zu wählen. Die AfD hat 39 Sitze, nötig sind in den ersten zwei Wahlgängen 42 Stimmen. Die übrigen Parteien suchen bisher erfolglos einen überparteilichen Gegenkandidaten.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-warnt-vor-wahl-von-afd-politiker-ulrich-siegmund-a-175eb7df-32df-418f-90df-2a685f493107"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/wie-der-neue-spritpreisdeckel-funktionieren-soll-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html"
         }
       ]
     },
     {
-      "headline": "Junge Union stellt sich gegen Rentenkompromiss",
-      "text": "NRW-JU-Chef Gniosdorz wirft der Koalition vor, beim Rentenkompromiss die Babyboomer zu schonen. Laut Regierungskreisen soll der abschlagsfreie Vorlauf bis 2047 schrittweise von zwei auf ein Jahr sinken. SPD-Generalsekretär Klüssendorf lässt die Zustimmung seiner Partei offen.",
+      "headline": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
+      "text": "Das Kabinett hat einen strengeren Spritpreisdeckel als zunächst geplant beschlossen, der auch Autobahntankstellen erfasst und ab Januar den Tankrabatt ablösen soll. Bundestag und Bundesrat sollen bis 18. Dezember zustimmen. Tankstellenverband und Monopolkommission üben Kritik.",
       "quellen": [
         {
-          "name": "dts (finanznachrichten.de)",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70289038-rentenkompromiss-junge-union-kritisiert-uebergangsfrist-bis-2047-003.htm"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/kritik-am-geplanten-spritpreisdeckel-102.html"
+        }
+      ]
+    },
+    {
+      "headline": "Koalition will abschlagsfreie Frührente schrittweise kürzen",
+      "text": "Laut Regierungskreisen will die Koalition die Zeit, die Versicherte nach 45 Beitragsjahren ohne Abschläge früher in Rente gehen können, bis 2047 schrittweise von zwei Jahren auf eines verkürzen. SPD-Generalsekretär Klüssendorf lässt die Zustimmung offen.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html"
         },
         {
           "name": "ZDFheute",
@@ -95,26 +113,12 @@
       ]
     },
     {
-      "headline": "Ford beendet Autobau in Köln, 2.300 Stellen entfallen",
-      "text": "Ford will die Autoproduktion in Köln bis Mitte 2028 einstellen, etwa 2.300 Jobs entfallen. Ford nennt als Gründe hohe Kosten, Konkurrenz aus China und CO2-Vorgaben der EU. Verwaltung und Ersatzteilfertigung sollen bleiben. Das kostet Ford laut Konzern etwa 2,2 Milliarden Dollar.",
+      "headline": "Innenminister beraten in Hamburg über hybride Bedrohungen",
+      "text": "Die Innenminister des Bundes und der Länder haben in Hamburg ihre dreitägige Herbstsitzung begonnen. Themen sind die Abhängigkeit von Technik aus den USA, hybride Gefahren besonders aus Russland, von Banden angeworbene junge Straftäter und die EU-Freizügigkeit für Obdachlose.",
       "quellen": [
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3449785/"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Bund plant laut Bericht Milliarden für Weltraumwaffen",
-      "text": "Das Verteidigungsministerium will laut von NDR, WDR und SZ eingesehenen Papieren im Dezember ein Paket über 6,7 Milliarden Euro für Offensivfähigkeiten im All durch den Bundestag bringen. Geplant ist etwa, feindliche Satelliten auch vom Boden aus zu bekämpfen.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/investigativ/ndr-wdr/weltraum-waffen-bundesregierung-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/innenminister-von-bund-und-laendern-beraten-in-hamburg-110.html"
         }
       ]
     }
