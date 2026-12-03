@@ -1,24 +1,24 @@
 {
   "datum": "2026-12-03",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Russische Angriffe töten 25 Menschen in der Ukraine",
-      "text": "Russische Angriffe haben am Mittwoch laut Behörden mindestens 25 Menschen getötet, mindestens zehn davon in Kiew. Dort wurde die Fassade der deutschen Botschaft beschädigt, laut deutschen Angaben ohne Verletzte. In Charkiw starben sechs Menschen, in Saporischschja vier.",
+      "headline": "Russischer Angriff trifft Einkaufszentrum in Kiew",
+      "text": "Ein russischer Angriff auf ein Einkaufszentrum in Kiew hat am Donnerstag laut Bürgermeister Klitschko mindestens vier Menschen getötet. Am Vortag starben landesweit 25 Menschen. Deutschland bestellte wegen Schäden an der deutschen Botschaft den russischen Botschafter ein.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo"
+          "url": "https://www.bbc.com/news/articles/ck879rx3ywxxo"
         },
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/4-killed-14-injured-in-zaporizhzhia-following-russian-glide-bomb-attack/"
+          "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
         }
       ]
     },
     {
-      "headline": "Rubio offen für Abschuss russischer Raketen über der Ukraine",
-      "text": "US-Außenminister Rubio hat sich beim NATO-Treffen in Brüssel offen für Polens Vorschlag gezeigt, russische Raketen schon über der Ukraine abzuschießen. Laut Generalsekretär Rutte gibt es dazu keinen Konsens im Bündnis. Rubio warnte zudem vor einer Ausweitung des Krieges.",
+      "headline": "Rubio zeigt Offenheit für Raketenabschuss über der Ukraine",
+      "text": "US-Außenminister Rubio hat beim NATO-Treffen in Brüssel Offenheit für Polens Vorschlag signalisiert, russische Raketen schon über der Ukraine abzuschießen. Laut Generalsekretär Rutte gibt es dazu keinen Konsens im Bündnis. Rubio warnte zudem vor einer Ausweitung des Krieges.",
       "quellen": [
         {
           "name": "Kyiv Independent",
@@ -31,22 +31,22 @@
       ]
     },
     {
-      "headline": "Trümmer einer Huthi-Rakete verletzen vier Menschen in Riad",
-      "text": "Trümmer eines abgefangenen Marschflugkörpers der Huthi sind am Donnerstag in Riad auf ein Bürohochhaus gestürzt, laut Zivilschutz gab es vier Verletzte. Das US-Militär warnt Iran davor, die Seeblockade der USA zu durchbrechen, wie es iranische Kommandeure angekündigt hatten.",
+      "headline": "Iran meldet Minentreffer bei Tanker in der Straße von Hormus",
+      "text": "Ein Öltanker ist laut Irans Revolutionsgarden auf eine Mine gelaufen und explodiert. In Riad verletzten Trümmer eines abgefangenen Huthi-Marschflugkörpers vier Menschen. Das US-Militär sieht sich bereit, iranische Versuche zum Bruch der Seeblockade abzuwehren.",
       "quellen": [
         {
           "name": "Gulf News",
           "url": "https://gulfnews.com/world/gulf/saudi/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
         },
         {
-          "name": "Arab News",
-          "url": "https://www.arabnews.jp/en/saudi-arabia/four-injured-as-debris-from-intercepted-houthi-missile-falls-on-riyadh-tower-3001731"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
         }
       ]
     },
     {
       "headline": "US-Kongress billigt weiteres Gesetz zu Epstein-Akten",
-      "text": "Nach dem Repräsentantenhaus hat am Mittwoch auch der US-Senat ohne Einwände ein Gesetz gebilligt, das die Freigabe weiterer Epstein-Akten erzwingen soll. Opfer, Generalstaatsanwälte und Abgeordnete könnten das Justizministerium verklagen. Ob Trump unterschreibt, ist offen.",
+      "text": "Nach dem Repräsentantenhaus hat am Mittwoch auch der US-Senat ohne Einwände ein Gesetz gebilligt, das die Freigabe weiterer Epstein-Akten erzwingen soll. Opfer, Generalstaatsanwälte und Kongressmitglieder könnten das Justizministerium verklagen. Ob Trump unterschreibt, ist offen.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -56,7 +56,7 @@
     },
     {
       "headline": "Oberstes US-Gericht verhandelt über Verbote von Sturmgewehren",
-      "text": "Der Supreme Court der USA hat am Mittwoch über Verbote halbautomatischer Gewehre wie des AR-15 in Connecticut und im Bezirk Cook County in Illinois verhandelt. Die Richter wirkten gespalten. Elf Bundesstaaten verbieten solche Waffen. Ein Urteil wird bis zum Sommer 2027 erwartet.",
+      "text": "Der Supreme Court hat am Mittwoch über Verbote halbautomatischer Gewehre wie des AR-15 in Connecticut und Cook County verhandelt. Die Richter wirkten gespalten. Mindestens elf weitere Bundesstaaten haben laut Giffords Law Center solche Verbote. Ein Urteil wird 2027 erwartet.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -71,40 +71,40 @@
   ],
   "national": [
     {
-      "headline": "Merkel warnt vor Wahl eines AfD-Ministerpräsidenten",
-      "text": "Altkanzlerin Merkel warnt davor, den AfD-Politiker Siegmund am 8. Dezember zum Regierungschef Sachsen-Anhalts zu wählen. Die AfD hat 39 Sitze, nötig sind in den ersten zwei Wahlgängen 42 Stimmen. Die übrigen Parteien suchen bisher erfolglos einen überparteilichen Gegenkandidaten.",
+      "headline": "Linke stellt von Angern gegen AfD-Kandidaten Siegmund auf",
+      "text": "Die Linke hat für die Ministerpräsidentenwahl in Sachsen-Anhalt am 8. Dezember Fraktionschefin von Angern gegen den AfD-Politiker Siegmund nominiert. Die AfD hat 39 Sitze, nötig sind zunächst 42 Stimmen. Merkel warnte vor seiner Wahl. Die CDU will sich erst am Wahltag festlegen.",
       "quellen": [
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-warnt-vor-wahl-von-afd-politiker-ulrich-siegmund-a-175eb7df-32df-418f-90df-2a685f493107"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/lanz-von-angern-throm-betschka-bsw-afd-siegmund-sachsen-anhalt-100.html"
         },
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/merkel-sachsen-anhalt-100.html"
         }
       ]
     },
     {
-      "headline": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
-      "text": "Das Kabinett hat einen strengeren Spritpreisdeckel als zunächst geplant beschlossen, der auch Autobahntankstellen erfasst und ab Januar den Tankrabatt ablösen soll. Bundestag und Bundesrat sollen bis 18. Dezember zustimmen. Tankstellenverband und Monopolkommission üben Kritik.",
+      "headline": "Spritpreisdeckel spart laut RWI nur etwa einen Cent je Liter",
+      "text": "Der ab Januar geplante Spritpreisdeckel senkt die Preise laut RWI im Schnitt nur um etwa einen Cent je Liter, also 10 bis 15 Euro im Jahr für einen Durchschnittsfahrer. Wegen des Endes des Tankrabatts und der höheren THG-Quote erwarten Experten rund 20 bis 30 Cent je Liter mehr.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/kritik-am-geplanten-spritpreisdeckel-102.html"
+          "url": "https://www.deutschlandfunk.de/wie-der-neue-spritpreisdeckel-funktionieren-soll-100.html"
         }
       ]
     },
     {
-      "headline": "Koalition will abschlagsfreie Frührente schrittweise kürzen",
-      "text": "Laut Regierungskreisen will die Koalition die Zeit, die Versicherte nach 45 Beitragsjahren ohne Abschläge früher in Rente gehen können, bis 2047 schrittweise von zwei Jahren auf eines verkürzen. SPD-Generalsekretär Klüssendorf lässt die Zustimmung offen.",
+      "headline": "Ökonomen kritisieren Rentenkompromiss der Koalition",
+      "text": "Die Koalition will die abschlagsfreie Rente nach 45 Beitragsjahren bis 2047 von zwei auf ein Jahr vor der Regelaltersgrenze begrenzen. Die Ökonomen Bofinger und Werding halten das für zu wenig oder zu spät. SPD-Generalsekretär Klüssendorf lässt die Zustimmung offen.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/renten-experte-kritisiert-homoeopathischen-beitrag-zur-stabilisierung-a-73b9bf2a-6bd1-46df-9a83-5b5da84e87ec"
         },
         {
           "name": "ZDFheute",
@@ -113,12 +113,16 @@
       ]
     },
     {
-      "headline": "Innenminister beraten in Hamburg über hybride Bedrohungen",
-      "text": "Die Innenminister des Bundes und der Länder haben in Hamburg ihre dreitägige Herbstsitzung begonnen. Themen sind die Abhängigkeit von Technik aus den USA, hybride Gefahren besonders aus Russland, von Banden angeworbene junge Straftäter und die EU-Freizügigkeit für Obdachlose.",
+      "headline": "Innenminister wollen obdachlose EU-Bürger leichter abschieben",
+      "text": "Die Landesinnenminister wollen laut Spiegel den Bund prüfen lassen, ob obdachlose Bürger anderer EU-Staaten leichter abgeschoben werden können. Konferenzchef Grote nennt vor allem Bürger Bulgariens, Polens und Rumäniens. Ein Verband der Wohnungslosenhilfe übt Kritik.",
       "quellen": [
         {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html"
+        },
+        {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/innenminister-von-bund-und-laendern-beraten-in-hamburg-110.html"
+          "url": "https://www.deutschlandfunk.de/innenminister-plaene-fuer-abschiebung-von-obdachlosen-aus-anderen-eu-staaten-110.html"
         }
       ]
     }
