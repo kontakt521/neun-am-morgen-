@@ -1,38 +1,34 @@
 {
   "datum": "2026-12-03",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Russland setzt Angriffe auf Kiew auch tagsüber fort",
-      "text": "Bei einem russischen Angriff auf ein Einkaufszentrum in Kiew sind am Donnerstag mindestens fünf Menschen getötet worden. Landesweit starben nach örtlichen Angaben binnen eines Tages 33 Menschen, 124 wurden verletzt. Bürgermeister Klitschko kündigte für Freitag einen Trauertag an.",
+      "headline": "Russischer Angriff trifft Einkaufszentrum in Kiew",
+      "text": "Bei einem russischen Angriff auf ein Einkaufszentrum im Kiewer Bezirk Obolon sind am Donnerstag mindestens fünf Menschen getötet worden. Tags zuvor wurde auch die deutsche Botschaft beschädigt, Berlin bestellte den russischen Botschafter ein. Am Freitag ist in Kiew Trauertag.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/ck879rx3ywxxo"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-kill-33-injure-124-across-ukraine-over-past-day-after-massive-daytime-attack-hits-kyiv/"
         }
       ]
     },
     {
       "headline": "Trump verteidigt Hegseth und lobt Seeblockade gegen Iran",
-      "text": "US-Präsident Trump bestreitet einen Bericht der Washington Post, er wolle Verteidigungsminister Hegseth ablösen. Die USA setzten Iran mit der besten Seeblockade der Marinegeschichte zu, schrieb er. Laut Irans Revolutionsgarden brennt ein weiterer Tanker nach einem Minentreffer.",
+      "text": "US-Präsident Trump bestreitet einen Bericht, er wolle Verteidigungsminister Hegseth ablösen. Die Blockade gegen Iran nannte er die beste der Marinegeschichte. Laut US-Zentralkommando wurden 163 Schiffe umgeleitet. Iran meldet erneut einen brennenden Tanker nach Minentreffer.",
       "quellen": [
         {
           "name": "CBS News",
           "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
         },
         {
-          "name": "Iran International",
-          "url": "https://www.iranintl.com/en/202612038577"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
         }
       ]
     },
     {
       "headline": "Tech-Konzerne drängen nach NSA-Warnung zu neuer Verschlüsselung",
-      "text": "Acht Tech-Konzerne wie Google, Microsoft, OpenAI und Anthropic rufen zum raschen Umstieg auf Post-Quanten-Verschlüsselung auf. Der US-Geheimdienst NSA hatte gewarnt, Entdeckungen von KI-Firmen gefährdeten ältere Standards. Eine akute und breite Gefahr sieht er nicht.",
+      "text": "Acht US-Tech-Konzerne wie Google, Microsoft, OpenAI und Anthropic rufen zum raschen Umstieg auf Post-Quanten-Verschlüsselung auf. Der Geheimdienst NSA hatte gewarnt, Entdeckungen von KI-Firmen gefährdeten ältere Standards. Eine akute und breite Gefahr sehen die US-Behörden nicht.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -46,7 +42,7 @@
     },
     {
       "headline": "Nvidia-Chef Huang räumt Schmuggel von Chips nach China ein",
-      "text": "Nvidia-Chef Huang hat vor dem Bankenausschuss des US-Senats eingeräumt, dass Computer mit Nvidia-Chips nach China geschmuggelt wurden. Er bestritt, dass Nvidia bewusst Technik umgeleitet oder Exportregeln verletzt habe. Senatorin Warren warf ihm vor, öffentlich gelogen zu haben.",
+      "text": "Nvidia-Chef Huang hat vor dem Bankenausschuss des US-Senats eingeräumt, dass Computer mit Nvidia-Chips nach China geschmuggelt wurden. Bewusst umgeleitet habe Nvidia keine Technik. Senatorin Warren forderte, ihn bei nachgewiesenen Straftaten mit aller Härte zu verfolgen.",
       "quellen": [
         {
           "name": "The Korea Times",
@@ -63,12 +59,12 @@
       "text": "Der aktuelle El Niño ist laut der Weltwetterorganisation WMO der stärkste seit Beginn moderner Datenreihen 1950 und soll im Dezember und Januar seinen Höhepunkt erreichen. Laut vorläufigen Daten lag der November als erster Monat mehr als 2 Grad über dem vorindustriellen Niveau.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns"
-        },
-        {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cklyexwdev96o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns"
         }
       ]
     }
@@ -76,53 +72,53 @@
   "national": [
     {
       "headline": "SPD und Grüne schicken Grimm-Benne gegen Siegmund ins Rennen",
-      "text": "SPD und Grüne wollen Sozialministerin Grimm-Benne laut MDR und Spiegel bei der Wahl des Regierungschefs von Sachsen-Anhalt am 8. Dezember gegen den AfD-Kandidaten Siegmund aufstellen. Vorgestellt werden soll sie am Freitag. Für die absolute Mehrheit fehlen Siegmund drei Stimmen.",
+      "text": "SPD und Grüne wollen Landesministerin Grimm-Benne laut ARD-Hauptstadtstudio am Dienstag bei der Wahl des Regierungschefs von Sachsen-Anhalt gegen den AfD-Kandidaten Siegmund aufstellen. Vorgestellt werden soll sie am Freitag. Der AfD fehlen drei Sitze zur absoluten Mehrheit.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
         },
         {
-          "name": "t-online",
-          "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101560356/wahl-in-sachsen-anhalt-petra-grimm-benne-tritt-gegen-ulrich-siegmund-an.html"
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/deutschland/politik/in-sachsen-anhalt-bahnt-sich-eine-afd-regierung-an-einige-bundeslaender-drohen-mit-einem-ende-der-kooperation-ld.10079551"
         }
       ]
     },
     {
       "headline": "Börsenstrompreis erreicht Rekordhoch",
-      "text": "Der Großhandelspreis für Strom am Spotmarkt stieg am Donnerstag um 16.45 Uhr auf 994,19 Euro je Megawattstunde, den höchsten Wert seit 2018. Ursachen sind teures Gas wegen des Irankriegs, Windflaute und Kälte. Spürbar ist das vor allem für Kunden mit dynamischen Tarifen.",
+      "text": "Der Großhandelspreis für Strom am Spotmarkt lag am Donnerstag um 16.45 Uhr bei 994,19 Euro je Megawattstunde, so hoch wie nie seit Bildung der gemeinsamen Preiszone mit Luxemburg 2018. Als Gründe nennen Experten teures Gas wegen des Irankriegs, leere Speicher und Kälte.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html"
-        },
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e"
         }
       ]
     },
     {
-      "headline": "Rentenversicherung erwartet stärkeren Beitragsanstieg",
-      "text": "Die Deutsche Rentenversicherung erwartet für 2028 einen Beitragssatz von 19,8 statt 19,7 Prozent, derzeit sind es 18,6 Prozent. Ursache ist die von der Koalition beschlossene Senkung des Bundeszuschusses um drei Milliarden Euro im Jahr 2027. DRV-Chefin Piel nennt das willkürlich.",
+      "headline": "BKA sieht wachsende Gefahr durch türkische Mafia",
+      "text": "Das Bundeskriminalamt warnt laut einem vertraulichen Lagebericht vor türkeistämmigen Verbrecherbanden. Es rechnet ihnen knapp 1300 Menschen und 146 Gruppen zu, Schwerpunkte sind Berlin und Nordrhein-Westfalen. Darüber berichten WDR, NDR und SZ. Das BKA äußert sich nicht dazu.",
       "quellen": [
         {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/bka-warnung-tuerkische-mafia-100.html"
+        },
+        {
           "name": "Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/rentenversicherung-warnt-buerger-vor-steigenden-beitraegen-a-4694a614-77c5-4b2f-be7f-07d1a3c1b35c"
+          "url": "https://www.spiegel.de/panorama/justiz/organisierte-kriminalitaet-bka-warnt-vor-gewaltbereiten-tuerkischen-banden-a-c44739c4-7a59-4f82-b7f1-94a9b0cce9d9"
         }
       ]
     },
     {
       "headline": "Linnemann verspricht Kassenpatienten schnellere Facharzttermine",
-      "text": "Gesetzlich Versicherte sollen laut Gesundheitsminister Linnemann (CDU) binnen sieben Werktagen einen Facharzttermin bekommen, wenn ihr Hausarzt dringenden Bedarf feststellt. Ein Test in zwei oder drei Bundesländern ist ab Herbst 2027 geplant. Krankenkassen begrüßen den Plan.",
+      "text": "Gesetzlich Versicherte sollen laut Gesundheitsminister Linnemann (CDU) binnen sieben Werktagen einen Facharzttermin bekommen, wenn ihr Hausarzt dringenden Bedarf feststellt. Ab Herbst 2027 soll das in zwei bis drei Ländern erprobt werden. Krankenkassen begrüßen den Plan.",
       "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/facharzt-garantie-sieben-tage-linnemann-100.html"
+        },
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/gesundheitsministerium-facharzt-termin-garantie-100.html"
-        },
-        {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-ld.10075395"
         }
       ]
     }
