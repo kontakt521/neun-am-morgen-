@@ -1,10 +1,10 @@
 {
   "datum": "2026-12-03",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Russischer Angriff trifft Einkaufszentrum in Kiew",
-      "text": "Ein russischer Angriff auf ein Einkaufszentrum in Kiew hat am Donnerstag laut Bürgermeister Klitschko mindestens vier Menschen getötet. Am Vortag starben landesweit 25 Menschen. Deutschland bestellte wegen Schäden an der deutschen Botschaft den russischen Botschafter ein.",
+      "headline": "Russland setzt Angriffe auf Kiew auch tagsüber fort",
+      "text": "Bei einem russischen Angriff auf ein Einkaufszentrum in Kiew sind am Donnerstag mindestens fünf Menschen getötet worden. Landesweit starben nach örtlichen Angaben binnen eines Tages 33 Menschen, 124 wurden verletzt. Bürgermeister Klitschko kündigte für Freitag einen Trauertag an.",
       "quellen": [
         {
           "name": "BBC",
@@ -12,117 +12,117 @@
         },
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+          "url": "https://kyivindependent.com/russian-attacks-kill-33-injure-124-across-ukraine-over-past-day-after-massive-daytime-attack-hits-kyiv/"
         }
       ]
     },
     {
-      "headline": "Rubio zeigt Offenheit für Raketenabschuss über der Ukraine",
-      "text": "US-Außenminister Rubio hat beim NATO-Treffen in Brüssel Offenheit für Polens Vorschlag signalisiert, russische Raketen schon über der Ukraine abzuschießen. Laut Generalsekretär Rutte gibt es dazu keinen Konsens im Bündnis. Rubio warnte zudem vor einer Ausweitung des Krieges.",
+      "headline": "Trump verteidigt Hegseth und lobt Seeblockade gegen Iran",
+      "text": "US-Präsident Trump bestreitet einen Bericht der Washington Post, er wolle Verteidigungsminister Hegseth ablösen. Die USA setzten Iran mit der besten Seeblockade der Marinegeschichte zu, schrieb er. Laut Irans Revolutionsgarden brennt ein weiterer Tanker nach einem Minentreffer.",
       "quellen": [
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+        },
+        {
+          "name": "Iran International",
+          "url": "https://www.iranintl.com/en/202612038577"
+        }
+      ]
+    },
+    {
+      "headline": "Tech-Konzerne drängen nach NSA-Warnung zu neuer Verschlüsselung",
+      "text": "Acht Tech-Konzerne wie Google, Microsoft, OpenAI und Anthropic rufen zum raschen Umstieg auf Post-Quanten-Verschlüsselung auf. Der US-Geheimdienst NSA hatte gewarnt, Entdeckungen von KI-Firmen gefährdeten ältere Standards. Eine akute und breite Gefahr sieht er nicht.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
         },
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqe85n2mmkg3o"
+          "url": "https://www.bbc.com/news/articles/cm9w9xrkqk5no"
         }
       ]
     },
     {
-      "headline": "Iran meldet Minentreffer bei Tanker in der Straße von Hormus",
-      "text": "Ein Öltanker ist laut Irans Revolutionsgarden auf eine Mine gelaufen und explodiert. In Riad verletzten Trümmer eines abgefangenen Huthi-Marschflugkörpers vier Menschen. Das US-Militär sieht sich bereit, iranische Versuche zum Bruch der Seeblockade abzuwehren.",
+      "headline": "Nvidia-Chef Huang räumt Schmuggel von Chips nach China ein",
+      "text": "Nvidia-Chef Huang hat vor dem Bankenausschuss des US-Senats eingeräumt, dass Computer mit Nvidia-Chips nach China geschmuggelt wurden. Er bestritt, dass Nvidia bewusst Technik umgeleitet oder Exportregeln verletzt habe. Senatorin Warren warf ihm vor, öffentlich gelogen zu haben.",
       "quellen": [
         {
-          "name": "Gulf News",
-          "url": "https://gulfnews.com/world/gulf/saudi/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261204/jensen-huang-acknowledges-nvidia-chip-smuggling-into-china"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+          "name": "CBC",
+          "url": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733"
         }
       ]
     },
     {
-      "headline": "US-Kongress billigt weiteres Gesetz zu Epstein-Akten",
-      "text": "Nach dem Repräsentantenhaus hat am Mittwoch auch der US-Senat ohne Einwände ein Gesetz gebilligt, das die Freigabe weiterer Epstein-Akten erzwingen soll. Opfer, Generalstaatsanwälte und Kongressmitglieder könnten das Justizministerium verklagen. Ob Trump unterschreibt, ist offen.",
+      "headline": "Weltwetterorganisation meldet stärksten El Niño seit 1950",
+      "text": "Der aktuelle El Niño ist laut der Weltwetterorganisation WMO der stärkste seit Beginn moderner Datenreihen 1950 und soll im Dezember und Januar seinen Höhepunkt erreichen. Laut vorläufigen Daten lag der November als erster Monat mehr als 2 Grad über dem vorindustriellen Niveau.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk"
-        }
-      ]
-    },
-    {
-      "headline": "Oberstes US-Gericht verhandelt über Verbote von Sturmgewehren",
-      "text": "Der Supreme Court hat am Mittwoch über Verbote halbautomatischer Gewehre wie des AR-15 in Connecticut und Cook County verhandelt. Die Richter wirkten gespalten. Mindestens elf weitere Bundesstaaten haben laut Giffords Law Center solche Verbote. Ein Urteil wird 2027 erwartet.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles"
+          "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns"
         },
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c3174x15x75wo"
+          "url": "https://www.bbc.com/news/articles/cklyexwdev96o"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Linke stellt von Angern gegen AfD-Kandidaten Siegmund auf",
-      "text": "Die Linke hat für die Ministerpräsidentenwahl in Sachsen-Anhalt am 8. Dezember Fraktionschefin von Angern gegen den AfD-Politiker Siegmund nominiert. Die AfD hat 39 Sitze, nötig sind zunächst 42 Stimmen. Merkel warnte vor seiner Wahl. Die CDU will sich erst am Wahltag festlegen.",
+      "headline": "SPD und Grüne schicken Grimm-Benne gegen Siegmund ins Rennen",
+      "text": "SPD und Grüne wollen Sozialministerin Grimm-Benne laut MDR und Spiegel bei der Wahl des Regierungschefs von Sachsen-Anhalt am 8. Dezember gegen den AfD-Kandidaten Siegmund aufstellen. Vorgestellt werden soll sie am Freitag. Für die absolute Mehrheit fehlen Siegmund drei Stimmen.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/lanz-von-angern-throm-betschka-bsw-afd-siegmund-sachsen-anhalt-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/merkel-sachsen-anhalt-100.html"
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101560356/wahl-in-sachsen-anhalt-petra-grimm-benne-tritt-gegen-ulrich-siegmund-an.html"
         }
       ]
     },
     {
-      "headline": "Spritpreisdeckel spart laut RWI nur etwa einen Cent je Liter",
-      "text": "Der ab Januar geplante Spritpreisdeckel senkt die Preise laut RWI im Schnitt nur um etwa einen Cent je Liter, also 10 bis 15 Euro im Jahr für einen Durchschnittsfahrer. Wegen des Endes des Tankrabatts und der höheren THG-Quote erwarten Experten rund 20 bis 30 Cent je Liter mehr.",
+      "headline": "Börsenstrompreis erreicht Rekordhoch",
+      "text": "Der Großhandelspreis für Strom am Spotmarkt stieg am Donnerstag um 16.45 Uhr auf 994,19 Euro je Megawattstunde, den höchsten Wert seit 2018. Ursachen sind teures Gas wegen des Irankriegs, Windflaute und Kälte. Spürbar ist das vor allem für Kunden mit dynamischen Tarifen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
+          "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/wie-der-neue-spritpreisdeckel-funktionieren-soll-100.html"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e"
         }
       ]
     },
     {
-      "headline": "Ökonomen kritisieren Rentenkompromiss der Koalition",
-      "text": "Die Koalition will die abschlagsfreie Rente nach 45 Beitragsjahren bis 2047 von zwei auf ein Jahr vor der Regelaltersgrenze begrenzen. Die Ökonomen Bofinger und Werding halten das für zu wenig oder zu spät. SPD-Generalsekretär Klüssendorf lässt die Zustimmung offen.",
+      "headline": "Rentenversicherung erwartet stärkeren Beitragsanstieg",
+      "text": "Die Deutsche Rentenversicherung erwartet für 2028 einen Beitragssatz von 19,8 statt 19,7 Prozent, derzeit sind es 18,6 Prozent. Ursache ist die von der Koalition beschlossene Senkung des Bundeszuschusses um drei Milliarden Euro im Jahr 2027. DRV-Chefin Piel nennt das willkürlich.",
       "quellen": [
         {
           "name": "Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/renten-experte-kritisiert-homoeopathischen-beitrag-zur-stabilisierung-a-73b9bf2a-6bd1-46df-9a83-5b5da84e87ec"
-        },
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/kluessendorf-rente-debatte-streit-spd-100.html"
+          "url": "https://www.spiegel.de/wirtschaft/rentenversicherung-warnt-buerger-vor-steigenden-beitraegen-a-4694a614-77c5-4b2f-be7f-07d1a3c1b35c"
         }
       ]
     },
     {
-      "headline": "Innenminister wollen obdachlose EU-Bürger leichter abschieben",
-      "text": "Die Landesinnenminister wollen laut Spiegel den Bund prüfen lassen, ob obdachlose Bürger anderer EU-Staaten leichter abgeschoben werden können. Konferenzchef Grote nennt vor allem Bürger Bulgariens, Polens und Rumäniens. Ein Verband der Wohnungslosenhilfe übt Kritik.",
+      "headline": "Linnemann verspricht Kassenpatienten schnellere Facharzttermine",
+      "text": "Gesetzlich Versicherte sollen laut Gesundheitsminister Linnemann (CDU) binnen sieben Werktagen einen Facharzttermin bekommen, wenn ihr Hausarzt dringenden Bedarf feststellt. Ein Test in zwei oder drei Bundesländern ist ab Herbst 2027 geplant. Krankenkassen begrüßen den Plan.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html"
+          "url": "https://www.tagesschau.de/inland/gesundheitsministerium-facharzt-termin-garantie-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/innenminister-plaene-fuer-abschiebung-von-obdachlosen-aus-anderen-eu-staaten-110.html"
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/deutschland/dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-ld.10075395"
         }
       ]
     }
