@@ -1,10 +1,10 @@
 {
   "datum": "2026-12-04",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Explosion in russischem Atomzentrum tötet fünf Mitarbeiter",
-      "text": "Im russischen Atomforschungszentrum Sarow starben bei einer Explosion fünf Mitarbeiter. Laut dem Institut detonierte von selbst eine Treibladung in einer Anlage für herkömmliche Munition, spaltbares Material sei nicht bedroht gewesen. Die IAEA bemüht sich um Informationen.",
+      "headline": "Explosion in russischem Atomzentrum tötet fünf Menschen",
+      "text": "Im Atomforschungszentrum Sarow starben bei einer Explosion fünf Mitarbeiter. Laut dem Institut detonierte bei geplanten Arbeiten in einer Anlage für herkömmliche Munition eine Treibladung von selbst. Russland teilte der IAEA mit, es habe keine äußere Einwirkung gegeben.",
       "quellen": [
         {
           "name": "BBC",
@@ -17,12 +17,12 @@
       ]
     },
     {
-      "headline": "Russische Angriffe töten in der Ukraine mindestens elf Menschen",
-      "text": "Russische Angriffe haben in der Ukraine binnen eines Tages laut den örtlichen Behörden mindestens elf Menschen getötet und 77 verletzt, allein in Kiew starben fünf. Laut Energieminister Schmyhal griff Russland in den ersten drei Wintertagen mehr als 40-mal das Energienetz an.",
+      "headline": "Russische Raketen treffen Wohnhäuser in Kiew",
+      "text": "Russland hat Kiew am späten Freitagabend mit Raketen und Drohnen angegriffen. Laut der Militärverwaltung der Stadt wurden zwei Wohnhäuser im Bezirk Dniprowskyj getroffen. Bürgermeister Klitschko meldete einen Toten und zwei verletzte Jugendliche, Kinder könnten verschüttet sein.",
       "quellen": [
         {
           "name": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/at-least-11-killed-77-injured-in-russian-attacks-across-ukraine-over-past-day-as-moscow-ramps-up-strikes-on-ukrainian-energy-infrastructure/"
+          "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
         }
       ]
     },
@@ -37,18 +37,18 @@
       ]
     },
     {
-      "headline": "Trump stellt sich nach Senatsanhörung hinter Nvidia-Chef Huang",
-      "text": "US-Präsident Trump hat Nvidia-Chef Huang nach dessen Senatsanhörung verteidigt und nach eigenen Worten nichts Kriminelles erkannt. Huang hatte gesagt, er glaube, dass Computer mit Nvidia-Chips geschmuggelt werden. Die Nvidia-Aktie eröffnete am Freitag rund sieben Prozent tiefer.",
+      "headline": "Trumps früherer Berater Bolton muss sechs Monate in Haft",
+      "text": "Trumps früherer Sicherheitsberater John Bolton ist wegen unrechtmäßig aufbewahrter Geheimdokumente zu sechs Monaten Haft verurteilt worden. Die Anklage hatte fünf Jahre gefordert. Bolton hatte sich im Juni schuldig bekannt und muss die Haft am 8. Februar antreten.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm4gn0k3yl1do"
+          "url": "https://www.bbc.com/news/articles/cwvg2ryy4np3o"
         }
       ]
     },
     {
-      "headline": "Eisenkots Partei verlangt trotz Angeboten Netanjahus Ablösung",
-      "text": "Israels Regierungschef Netanjahu bietet eine staatliche Untersuchung zum 7. Oktober 2023 und das Einfrieren seiner Justizreform an. Eisenkots Partei Yashar besteht dennoch auf seiner Ablösung. Eisenkots Frist zur Regierungsbildung endet am Sonntag.",
+      "headline": "Eisenkot deutet Regierungsbildung ohne Netanjahu an",
+      "text": "Israels Regierungschef Netanjahu bietet eine staatliche Untersuchung zum 7. Oktober 2023 und das Einfrieren seiner Justizreform an. Eisenkots Partei Yashar verlangt dennoch seine Ablösung. Eisenkot deutete an, er sei einer Regierung ohne Netanjahu nahe.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -60,7 +60,7 @@
   "national": [
     {
       "headline": "CDU-Abgeordnete halten Grimm-Benne für nicht wählbar",
-      "text": "SPD und Grüne schicken Sozialministerin Grimm-Benne in Sachsen-Anhalt gegen den AfD-Kandidaten Siegmund ins Rennen. Mehrere CDU-Abgeordnete lehnen sie ab. Laut NZZ erwägt die CDU-Fraktion, bei der Wahl des Regierungschefs am Dienstag im Saal zu bleiben, aber nicht abzustimmen.",
+      "text": "SPD und Grüne schicken Sozialministerin Grimm-Benne in Sachsen-Anhalt gegen den AfD-Kandidaten Siegmund ins Rennen. Mehrere CDU-Abgeordnete lehnen sie ab. Die CDU wollte bei der Wahl am 8. Dezember den Saal verlassen, laut ZDFheute zeichnet sich nun eine Kehrtwende ab.",
       "quellen": [
         {
           "name": "ZDFheute",
@@ -74,7 +74,7 @@
     },
     {
       "headline": "Koalition entschärft Sparpläne bei der Pflege",
-      "text": "Die Koalition hat die Pflegereform nachgebessert. Die Verhinderungspflege bleibt, ihr Anteil am Jahresbudget von 3.539 Euro wird nach Pflegegrad gestaffelt. Bei Pflegegrad 1 bleibt es bis Mitte 2028 bei 131 Euro Entlastungsbetrag. Der Bundestag soll sie nächste Woche beschließen.",
+      "text": "Die Koalition hat die Pflegereform nachgebessert. Laut der Einigung bleibt die Verhinderungspflege, ihr Anteil am Jahresbudget von 3.539 Euro wird nach Pflegegrad gestaffelt. Wer 2026 bei Pflegegrad 1 Anspruch auf 131 Euro Entlastungsbetrag hat, behält ihn bis Mitte 2028.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -82,13 +82,13 @@
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/koalition-einigt-sich-auf-aenderungen-an-pflegereform-100.html"
+          "url": "https://www.deutschlandfunk.de/was-kuenftig-in-der-pflege-gelten-soll-100.html"
         }
       ]
     },
     {
       "headline": "Innenminister einigen sich auf gemeinsame Drohnenabwehr",
-      "text": "Bund und Länder wollen bei der Abwehr von Drohnen künftig zusammenarbeiten, das beschloss die Innenministerkonferenz in Hamburg. Tiefgaragen und U-Bahn-Stationen sollen als Schutzräume hergerichtet werden, neue Bunker sind nicht geplant. Beim Böllerverbot gab es keine Einigung.",
+      "text": "Die Innenministerkonferenz in Hamburg beschloss eine Strategie von Bund und Ländern zur Drohnenabwehr. Statt neuer Bunker sollen U-Bahn-Stationen und Tiefgaragen als Schutzräume dienen. Beim Böllerverbot gab es keine Einigung, dieses Silvester gibt es keine strengeren Regeln.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -96,21 +96,21 @@
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/innenministerkonferenz-einigt-sich-auf-drohnenabwehrstrategie-100.html"
+          "url": "https://www.deutschlandfunk.de/innenminister-einigen-sich-auf-drohnenabwehrstrategie-und-unterstuetzten-hamburger-obdachlosen-vorst-100.html"
         }
       ]
     },
     {
       "headline": "Grüne stimmen auf Parteitag erneut über Satzung ab",
-      "text": "In Berlin hat der Grünen-Parteitag begonnen. Über 800 Delegierte sollen die neue Satzung bestätigen, die ein Gericht für unwirksam erklärt hatte. Laut ZDFheute sollen etwa 90 zunächst abgelehnte Anträge nun doch behandelt werden. Brantner und Banaszak wollen wiedergewählt werden.",
+      "text": "Der dreitägige Grünen-Parteitag in Berlin soll erneut über die Satzung abstimmen, die das Landgericht Berlin per Eilbeschluss beanstandet hatte. Laut ZDFheute sollen rund 90 zunächst nicht zugelassene Anträge doch behandelt werden. Brantner und Banaszak wollen bestätigt werden.",
       "quellen": [
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/gruene-parteitag-wahlen-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/gruene-beginnen-bundesparteitag-in-berlin-neue-parteisatzung-soll-nach-rechtsstreit-offiziell-beschl-106.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html"
         }
       ]
     }
