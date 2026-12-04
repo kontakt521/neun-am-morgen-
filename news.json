@@ -1,74 +1,74 @@
 {
   "datum": "2026-12-04",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Kiew trauert nach drei Tagen russischer Angriffe",
-      "text": "Kiew begeht am Freitag einen Trauertag. Bei russischen Drohnenangriffen auf die Stadt und ihr Umland wurden am Donnerstag laut Behörden mindestens sechs Menschen getötet, mehrere davon in einem Einkaufszentrum in Obolon. Deutschland will weitere Iris-T-Raketen liefern.",
+      "headline": "Fünf Tote bei Brand in russischem Atomforschungszentrum",
+      "text": "Im russischen Atomforschungszentrum in Sarow starben bei einem Brand laut dem Katastrophenschutzministerium fünf Menschen. Es brannte an einer nicht nuklearen Produktionsstätte. Anlagen mit spaltbarem Material waren laut dem Institut nicht bedroht. Die Ursache ist unklar.",
+      "quellen": [
+        {
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/04/at-least-5-killed-in-fire-at-nuclear-research-facility-in-nizhny-novgorod-a812449"
+        },
+        {
+          "name": "CBC",
+          "url": "https://www.cbc.ca/news/world/workers-killed-nuclear-research-facility-russian-9.7447695"
+        }
+      ]
+    },
+    {
+      "headline": "Kiew trauert um Opfer russischer Drohnenangriffe",
+      "text": "Kiew hat den Freitag zum Trauertag erklärt. Russische Angriffe haben dort seit Dienstag laut der Stadtverwaltung mindestens 19 Menschen getötet. Am Mittwoch schlug eine Drohne wenige Meter vor der deutschen Botschaft ein, Berlin bestellte Russlands Botschafter ein.",
       "quellen": [
         {
           "name": "The Kyiv Independent",
           "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck879rx3ywxxo"
-        }
-      ]
-    },
-    {
-      "headline": "Trümmer einer Huthi-Rakete verletzen vier Menschen in Riad",
-      "text": "Die jemenitischen Huthis haben einen Marschflugkörper auf die saudische Hauptstadt Riad abgefeuert. Nach dem Abfangen trafen Trümmer ein Bürohochhaus und verletzten laut dem saudischen Zivilschutz vier Menschen. Die Huthis meldeten am Donnerstag vier Angriffe auf Saudi-Arabien.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
-        }
-      ]
-    },
-    {
-      "headline": "Nvidia-Chef Huang geht von Chip-Schmuggel nach China aus",
-      "text": "Nvidia-Chef Huang sagte vor dem Bankenausschuss des US-Senats, er glaube, dass Computer mit Nvidia-Chips nach China geschmuggelt werden. Die Affäre mit einer mutmaßlichen chinesischen Spionin räumte er ein. Präsident Trump stützt ihn, schließt einen Sinneswandel aber nicht aus.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmrrgn7k29wdo"
-        },
-        {
           "name": "CBC",
-          "url": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733"
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-embassies-9.7446468"
         }
       ]
     },
     {
-      "headline": "Bitcoin stürzt auf tiefsten Stand seit zwei Jahren",
-      "text": "Der Bitcoin ist auf den tiefsten Stand seit zwei Jahren gefallen. Grund ist die Sorge, Quantencomputer oder KI könnten Verschlüsselung knacken, nachdem die NSA und acht Tech-Konzerne zu neuen Standards gedrängt hatten. Am Donnerstag lag er zeitweise 13,7 Prozent im Minus.",
+      "headline": "Iran meldet drei Minentreffer in der Straße von Hormus",
+      "text": "Laut der Marine der iranischen Revolutionsgarden sind seit Donnerstagnacht drei Tanker in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten. Sicherheitsratschef Rezaei erklärte, die Meerenge bleibe zu, bis alle sieben Bedingungen Irans erfüllt seien.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw5y12262y5no"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
+          "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war"
         }
       ]
     },
     {
-      "headline": "Bennetts Fraktion verhandelt ohne ihn mit Eisenkot",
-      "text": "In Israel wollen sechs Abgeordnete der Fraktion von Naftali Bennett ohne ihn mit Eisenkot über eine Regierung verhandeln. Bennett hatte eine Regierung abgelehnt, die von der arabisch geführten Vereinten Liste abhinge. Premier Netanjahus Optionen schwinden laut einem Analysten.",
+      "headline": "Huang schildert Rolle von Vance bei seiner Rückkehr",
+      "text": "Nvidia-Chef Huang sagte vor dem Bankenausschuss des Senats, Vizepräsident Vance habe ihn angerufen und dem Verwaltungsrat Zugang zur Regierung angeboten, um Bedenken gegen seine Rückkehr auszuräumen. Zudem glaubt Huang an Schmuggel von Computern mit Nvidia-Chips nach China.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw1l0r63np6qo"
+        }
+      ]
+    },
+    {
+      "headline": "Bennetts Abgeordnete verhandeln ohne ihn mit Eisenkot",
+      "text": "In Israel wollen alle sechs Abgeordneten der Fraktion von Naftali Bennett ohne ihn mit Eisenkot über eine Regierung verhandeln. Bennett lehnt eine Minderheitsregierung ab, die sich auf die arabisch geführte Vereinte Liste stützt. Eisenkot hat zunächst bis 6. Dezember Zeit.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt"
+          "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Grimm-Benne soll gegen AfD-Kandidaten Siegmund antreten",
-      "text": "SPD und Grüne wollen laut dpa und ARD Sozialministerin Grimm-Benne bei der Ministerpräsidentenwahl in Sachsen-Anhalt am Dienstag aufstellen und sie am Freitag vorstellen. Der AfD fehlen mit 39 von 83 Sitzen drei Stimmen. Ob die Linke ihre Kandidatin zurückzieht, ist offen.",
+      "headline": "CDU-Abgeordnete lehnen Grimm-Benne als Regierungschefin ab",
+      "text": "SPD und Grüne wollen laut ARD Sozialministerin Grimm-Benne bei der Wahl des Regierungschefs am Dienstag in Sachsen-Anhalt gegen den AfD-Kandidaten Siegmund aufstellen. Mehrere CDU-Abgeordnete lehnen sie ab. Laut NZZ wappnen sich andere Länder bereits gegen eine Regierung der AfD.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -76,13 +76,23 @@
         },
         {
           "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-ld.10075395"
+          "url": "https://www.nzz.ch/deutschland/politik/in-sachsen-anhalt-bahnt-sich-eine-afd-regierung-an-einige-bundeslaender-drohen-mit-einem-ende-der-kooperation-ld.10079551"
         }
       ]
     },
     {
-      "headline": "Koalition ringt weiter um das Energiepaket",
-      "text": "Der Bundestag beschließt das Energiepaket der Koalition samt EEG-Reform kommende Woche nicht. In der Unionsfraktion fehlt laut Regierungskreisen eine Mehrheit für den Kompromiss vom Montag. Der Bundesverband Erneuerbare Energie fürchtet ab 2027 eine Lücke bei der Förderung.",
+      "headline": "Koalition rückt von Kürzungen bei der Pflege ab",
+      "text": "Die Koalition will laut einem Papier, das ZDFheute vorliegt, Sparpläne der Pflegereform teils zurücknehmen. Pflegegrad 1 mit 131 Euro Entlastungsbeitrag soll bis Ende Juni 2028 bleiben. Die Verhinderungspflege soll gesichert bleiben, das Pflegegeld dafür etwas weniger steigen.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-aenderungen-koalition-spd-linnemann-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "SPD-Politikerin Scheer greift Ministerin Reiche scharf an",
+      "text": "Das Energiepaket samt EEG-Reform wird nächste Woche nicht beschlossen, weil der Unionsfraktion laut Regierungskreisen die Mehrheit für den Kompromiss fehlt. SPD-Politikerin Scheer warf Ministerin Reiche Einschüchterung vor. Eine Sprecherin Reiches bestritt eine Rücktrittsdrohung.",
       "quellen": [
         {
           "name": "ZDFheute",
@@ -91,19 +101,13 @@
       ]
     },
     {
-      "headline": "Börsenstrompreis erreicht Rekordhoch",
-      "text": "Der Großhandelspreis für Strom am Spotmarkt hat mit 994,19 Euro je Megawattstunde um 16.45 Uhr einen Rekord erreicht. Höher lag er nie seit Bildung der gemeinsamen Preiszone mit Luxemburg 2018. Als Gründe nennen Experten teures Gas wegen des Irankriegs, leere Speicher und Kälte.",
+      "headline": "Grüne beginnen Parteitag im Schatten des Satzungsstreits",
+      "text": "In Berlin hat der Bundesparteitag der Grünen begonnen. Über 800 Delegierte sollen die neue Satzung offiziell bestätigen, die ein Gericht für unwirksam erklärt hatte, weil nur die Urabstimmung sie beschlossen hatte. Brantner und Banaszak wollen am Wochenende wiedergewählt werden.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Gericht bremst Grüne vor dem Parteitag",
-      "text": "Vor dem Grünen-Parteitag am Wochenende hat das Berliner Landgericht per einstweiliger Verfügung entschieden, dass die neue Satzung nur ein Parteitag beschließen kann. Einzelne Regeln waren nach der Urabstimmung schon angewendet worden. Parteichefin Brantner reagierte gelassen.",
-      "quellen": [
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/gruene-beginnen-bundesparteitag-in-berlin-neue-parteisatzung-soll-nach-rechtsstreit-offiziell-beschl-106.html"
+        },
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/gruene-satzung-gerichtsurteil-100.html"
