@@ -1,116 +1,116 @@
 {
   "datum": "2026-12-04",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Fünf Tote bei Brand in russischem Atomforschungszentrum",
-      "text": "Im russischen Atomforschungszentrum in Sarow starben bei einem Brand laut dem Katastrophenschutzministerium fünf Menschen. Es brannte an einer nicht nuklearen Produktionsstätte. Anlagen mit spaltbarem Material waren laut dem Institut nicht bedroht. Die Ursache ist unklar.",
+      "headline": "Explosion in russischem Atomzentrum tötet fünf Mitarbeiter",
+      "text": "Im russischen Atomforschungszentrum Sarow starben bei einer Explosion fünf Mitarbeiter. Laut dem Institut detonierte von selbst eine Treibladung in einer Anlage für herkömmliche Munition, spaltbares Material sei nicht bedroht gewesen. Die IAEA bemüht sich um Informationen.",
       "quellen": [
         {
-          "name": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/04/at-least-5-killed-in-fire-at-nuclear-research-facility-in-nizhny-novgorod-a812449"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c8zx9325q13eo"
         },
         {
-          "name": "CBC",
-          "url": "https://www.cbc.ca/news/world/workers-killed-nuclear-research-facility-russian-9.7447695"
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/04/explosion-kills-5-at-top-nuclear-research-facility-in-nizhny-novgorod-a812449"
         }
       ]
     },
     {
-      "headline": "Kiew trauert um Opfer russischer Drohnenangriffe",
-      "text": "Kiew hat den Freitag zum Trauertag erklärt. Russische Angriffe haben dort seit Dienstag laut der Stadtverwaltung mindestens 19 Menschen getötet. Am Mittwoch schlug eine Drohne wenige Meter vor der deutschen Botschaft ein, Berlin bestellte Russlands Botschafter ein.",
+      "headline": "Russische Angriffe töten in der Ukraine mindestens elf Menschen",
+      "text": "Russische Angriffe haben in der Ukraine binnen eines Tages laut den örtlichen Behörden mindestens elf Menschen getötet und 77 verletzt, allein in Kiew starben fünf. Laut Energieminister Schmyhal griff Russland in den ersten drei Wintertagen mehr als 40-mal das Energienetz an.",
       "quellen": [
         {
           "name": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
-        },
-        {
-          "name": "CBC",
-          "url": "https://www.cbc.ca/news/world/russia-ukraine-embassies-9.7446468"
+          "url": "https://kyivindependent.com/at-least-11-killed-77-injured-in-russian-attacks-across-ukraine-over-past-day-as-moscow-ramps-up-strikes-on-ukrainian-energy-infrastructure/"
         }
       ]
     },
     {
-      "headline": "Iran meldet drei Minentreffer in der Straße von Hormus",
-      "text": "Laut der Marine der iranischen Revolutionsgarden sind seit Donnerstagnacht drei Tanker in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten. Sicherheitsratschef Rezaei erklärte, die Meerenge bleibe zu, bis alle sieben Bedingungen Irans erfüllt seien.",
+      "headline": "Iran meldet Minentreffer bei drei Tankern in Hormus",
+      "text": "Laut der Marine der iranischen Revolutionsgarden sind seit Donnerstagnacht drei Tanker in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten, zwei weitere kehrten um. Präsident Peseschkian sagte beim ECO-Gipfel in Teheran, Iran wolle den Krieg friedlich beenden.",
       "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war"
         }
       ]
     },
     {
-      "headline": "Huang schildert Rolle von Vance bei seiner Rückkehr",
-      "text": "Nvidia-Chef Huang sagte vor dem Bankenausschuss des Senats, Vizepräsident Vance habe ihn angerufen und dem Verwaltungsrat Zugang zur Regierung angeboten, um Bedenken gegen seine Rückkehr auszuräumen. Zudem glaubt Huang an Schmuggel von Computern mit Nvidia-Chips nach China.",
+      "headline": "Trump stellt sich nach Senatsanhörung hinter Nvidia-Chef Huang",
+      "text": "US-Präsident Trump hat Nvidia-Chef Huang nach dessen Senatsanhörung verteidigt und nach eigenen Worten nichts Kriminelles erkannt. Huang hatte gesagt, er glaube, dass Computer mit Nvidia-Chips geschmuggelt werden. Die Nvidia-Aktie eröffnete am Freitag rund sieben Prozent tiefer.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw1l0r63np6qo"
+          "url": "https://www.bbc.com/news/articles/cm4gn0k3yl1do"
         }
       ]
     },
     {
-      "headline": "Bennetts Abgeordnete verhandeln ohne ihn mit Eisenkot",
-      "text": "In Israel wollen alle sechs Abgeordneten der Fraktion von Naftali Bennett ohne ihn mit Eisenkot über eine Regierung verhandeln. Bennett lehnt eine Minderheitsregierung ab, die sich auf die arabisch geführte Vereinte Liste stützt. Eisenkot hat zunächst bis 6. Dezember Zeit.",
+      "headline": "Eisenkots Partei verlangt trotz Angeboten Netanjahus Ablösung",
+      "text": "Israels Regierungschef Netanjahu bietet eine staatliche Untersuchung zum 7. Oktober 2023 und das Einfrieren seiner Justizreform an. Eisenkots Partei Yashar besteht dennoch auf seiner Ablösung. Eisenkots Frist zur Regierungsbildung endet am Sonntag.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
+          "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "CDU-Abgeordnete lehnen Grimm-Benne als Regierungschefin ab",
-      "text": "SPD und Grüne wollen laut ARD Sozialministerin Grimm-Benne bei der Wahl des Regierungschefs am Dienstag in Sachsen-Anhalt gegen den AfD-Kandidaten Siegmund aufstellen. Mehrere CDU-Abgeordnete lehnen sie ab. Laut NZZ wappnen sich andere Länder bereits gegen eine Regierung der AfD.",
+      "headline": "CDU-Abgeordnete halten Grimm-Benne für nicht wählbar",
+      "text": "SPD und Grüne schicken Sozialministerin Grimm-Benne in Sachsen-Anhalt gegen den AfD-Kandidaten Siegmund ins Rennen. Mehrere CDU-Abgeordnete lehnen sie ab. Laut NZZ erwägt die CDU-Fraktion, bei der Wahl des Regierungschefs am Dienstag im Saal zu bleiben, aber nicht abzustimmen.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-grimm-benne-afd-gegenkandidatin-100.html"
         },
         {
           "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/politik/in-sachsen-anhalt-bahnt-sich-eine-afd-regierung-an-einige-bundeslaender-drohen-mit-einem-ende-der-kooperation-ld.10079551"
+          "url": "https://www.nzz.ch/deutschland/politik/nicht-waehlbar-und-eine-farce-ueberparteiliche-kandidatin-von-spd-und-gruenen-faellt-schon-bei-der-vorstellung-durch-ld.10082973"
         }
       ]
     },
     {
-      "headline": "Koalition rückt von Kürzungen bei der Pflege ab",
-      "text": "Die Koalition will laut einem Papier, das ZDFheute vorliegt, Sparpläne der Pflegereform teils zurücknehmen. Pflegegrad 1 mit 131 Euro Entlastungsbeitrag soll bis Ende Juni 2028 bleiben. Die Verhinderungspflege soll gesichert bleiben, das Pflegegeld dafür etwas weniger steigen.",
+      "headline": "Koalition entschärft Sparpläne bei der Pflege",
+      "text": "Die Koalition hat die Pflegereform nachgebessert. Die Verhinderungspflege bleibt, ihr Anteil am Jahresbudget von 3.539 Euro wird nach Pflegegrad gestaffelt. Bei Pflegegrad 1 bleibt es bis Mitte 2028 bei 131 Euro Entlastungsbetrag. Der Bundestag soll sie nächste Woche beschließen.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/koalition-einigt-sich-auf-aenderungen-an-pflegereform-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Innenminister einigen sich auf gemeinsame Drohnenabwehr",
+      "text": "Bund und Länder wollen bei der Abwehr von Drohnen künftig zusammenarbeiten, das beschloss die Innenministerkonferenz in Hamburg. Tiefgaragen und U-Bahn-Stationen sollen als Schutzräume hergerichtet werden, neue Bunker sind nicht geplant. Beim Böllerverbot gab es keine Einigung.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/innenministerkonferenz-einigt-sich-auf-drohnenabwehrstrategie-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Grüne stimmen auf Parteitag erneut über Satzung ab",
+      "text": "In Berlin hat der Grünen-Parteitag begonnen. Über 800 Delegierte sollen die neue Satzung bestätigen, die ein Gericht für unwirksam erklärt hatte. Laut ZDFheute sollen etwa 90 zunächst abgelehnte Anträge nun doch behandelt werden. Brantner und Banaszak wollen wiedergewählt werden.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-aenderungen-koalition-spd-linnemann-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "SPD-Politikerin Scheer greift Ministerin Reiche scharf an",
-      "text": "Das Energiepaket samt EEG-Reform wird nächste Woche nicht beschlossen, weil der Unionsfraktion laut Regierungskreisen die Mehrheit für den Kompromiss fehlt. SPD-Politikerin Scheer warf Ministerin Reiche Einschüchterung vor. Eine Sprecherin Reiches bestritt eine Rücktrittsdrohung.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/energiepaket-reiche-koalition-einigung-eeg-netzpaket-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Grüne beginnen Parteitag im Schatten des Satzungsstreits",
-      "text": "In Berlin hat der Bundesparteitag der Grünen begonnen. Über 800 Delegierte sollen die neue Satzung offiziell bestätigen, die ein Gericht für unwirksam erklärt hatte, weil nur die Urabstimmung sie beschlossen hatte. Brantner und Banaszak wollen am Wochenende wiedergewählt werden.",
-      "quellen": [
+          "url": "https://www.zdfheute.de/politik/deutschland/gruene-parteitag-wahlen-100.html"
+        },
         {
           "name": "Deutschlandfunk",
           "url": "https://www.deutschlandfunk.de/gruene-beginnen-bundesparteitag-in-berlin-neue-parteisatzung-soll-nach-rechtsstreit-offiziell-beschl-106.html"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gruene-satzung-gerichtsurteil-100.html"
         }
       ]
     }
