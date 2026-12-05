@@ -1,24 +1,54 @@
 {
   "datum": "2026-12-05",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "US-Kampfjet stürzt nahe der Straße von Hormus ab",
-      "text": "Ein F-16-Kampfjet der US-Luftwaffe ist am Freitag nahe der Straße von Hormus abgestürzt. Laut Centcom stieg der Pilot nahe der Küste Omans per Schleudersitz aus und wurde gerettet, die Ursache wird untersucht. Laut CBS hält ein US-Vertreter einen Abschuss für wahrscheinlich.",
+      "headline": "Iran spricht nach F-16-Absturz von Beschuss durch US-Jet",
+      "text": "Nach dem Absturz eines US-Kampfjets vom Typ F-16 nahe der Straße von Hormus erklärte Irans gemeinsames Militärkommando, eine andere US-F-16 habe die Maschine abgeschossen. Laut Centcom wurde der Pilot gerettet, die Ursache wird untersucht. Trump hält einen Treffer für möglich.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+        }
+      ]
+    },
+    {
+      "headline": "Russische Angriffe töten sieben Menschen in der Ukraine",
+      "text": "Bei russischen Angriffen auf die Ukraine sind laut örtlichen Behörden binnen eines Tages sieben Menschen getötet und 57 verletzt worden. In Kiew starben laut Bürgermeister Klitschko zwei Menschen. Die Luftwaffe meldete den Abschuss von 25 Marschflugkörpern und 92 Schahed-Drohnen.",
+      "quellen": [
+        {
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/"
+        }
+      ]
+    },
+    {
+      "headline": "Separatisten nehmen Dutzende Geiseln an Mine in Pakistan",
+      "text": "Bei einem Angriff auf das Kupferbergbauprojekt Reko Diq in der pakistanischen Region Belutschistan sind fünf Menschen getötet worden. Die Separatistengruppe BLF bekannte sich und hält nach eigenen Angaben 46 Geiseln, darunter je zwei Südafrikaner und Australier.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+        }
+      ]
+    },
+    {
+      "headline": "26 Tote bei Brand in chinesischem Autobahntunnel",
+      "text": "Im Jikeng-Tunnel in der Provinz Fujian ist am späten Freitagabend ein Lastwagen in Brand geraten. Laut Staatsmedien starben 26 Menschen, die meisten saßen in einem Bus hinter dem Anhänger. Der Fahrer hatte die Zugmaschine abgekoppelt und war weggefahren. Er wurde festgenommen.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
         }
       ]
     },
     {
       "headline": "Fünf Tote bei Explosion in russischem Atomzentrum Sarow",
-      "text": "Im Atomforschungszentrum Sarow sind bei einer Explosion fünf Mitarbeiter ums Leben gekommen. Laut dem Institut detonierte bei geplanten Arbeiten in einer Anlage für herkömmliche Munition eine Treibladung von selbst. Die Ukraine bestritt, das Zentrum angegriffen zu haben.",
+      "text": "In Russlands Atomzentrum Sarow starben bei einer Explosion fünf Mitarbeiter. Laut dem Institut detonierte in einer Anlage für herkömmliche Munition eine Treibladung von selbst. Die IAEA wurde nach eigenen Angaben von Russland informiert. Die Ukraine bestritt einen Angriff.",
       "quellen": [
         {
           "name": "BBC",
@@ -29,92 +59,62 @@
           "url": "https://www.themoscowtimes.com/2026/12/04/explosion-kills-5-at-top-nuclear-research-facility-in-nizhny-novgorod-a812449"
         }
       ]
-    },
-    {
-      "headline": "Mindestens zwei Tote bei nächtlichen Angriffen auf Kiew",
-      "text": "Russland hat Kiew in der Nacht zum Samstag mit Raketen und Drohnen angegriffen. Laut den Behörden starben mindestens zwei Menschen, im Bezirk Dniprowskyj wurden sechs Wohnhäuser getroffen. Bürgermeister Klitschko meldete 17 Verletzte, darunter einen schwer verletzten 15-Jährigen.",
-      "quellen": [
-        {
-          "name": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
-        }
-      ]
-    },
-    {
-      "headline": "26 Tote bei Brand in chinesischem Autobahntunnel",
-      "text": "In einem Tunnel der Autobahn Shenyang-Haikou in der Provinz Fujian ist am späten Freitagabend ein Sattelzug in Brand geraten, das Feuer erfasste weitere Fahrzeuge. Laut Staatsmedien starben 26 Menschen, 22 von ihnen noch am Unglücksort. Die Ursache ist bisher unklar.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
-        }
-      ]
-    },
-    {
-      "headline": "Trumps früherer Berater Bolton muss sechs Monate in Haft",
-      "text": "Trumps früherer Sicherheitsberater John Bolton ist wegen unrechtmäßig aufbewahrter Geheiminformationen zu sechs Monaten Haft verurteilt worden. Die Anklage hatte fünf Jahre gefordert. Bolton muss zudem 2,25 Millionen Dollar zahlen und die Haft am 8. Februar antreten.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cwvg2ryy4np3o"
-        },
-        {
-          "name": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/former-us-national-security-advisor-john-bolton-sentenced-to-6-months-in-prison/"
-        }
-      ]
     }
   ],
   "national": [
     {
-      "headline": "Grüne beschließen neue Satzung nur zum Teil",
-      "text": "Die Grünen haben auf ihrem Parteitag in Berlin die neue Satzung nur teilweise gebilligt. Keine Zweidrittelmehrheit fand etwa der Plan, Ortsverbänden das Antragsrecht auf Parteitagen zu nehmen. Am Samstag wollen sich Brantner und Banaszak wiederwählen lassen.",
+      "headline": "Grünen-Spitze unterliegt bei Vermögensteuer auf Parteitag",
+      "text": "Die Grünen wollen Vermögen von 100 Millionen Euro an besteuern. Beim Berliner Parteitag setzte sich damit ein Vorschlag der Grünen Jugend durch, die Parteiführung hatte 500 Millionen Euro als Grenze vorgeschlagen. Ein Leitantrag sieht zudem eine niedrigere Stromsteuer vor.",
       "quellen": [
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/neue-satzung-nur-in-teilen-beschlossen-106.html"
+          "url": "https://www.deutschlandfunk.de/gruene-wollen-mit-neuem-wirtschaftskurs-zurueck-in-die-regierung-102.html"
+        },
+        {
+          "name": "Der Standard",
+          "url": "https://www.derstandard.at/story/3000000352778/gr252nen-spitze-unterliegt-auf-parteitag-bei-verm246gensteuer"
         }
       ]
     },
     {
-      "headline": "CDU-Abgeordnete lehnen SPD-Politikerin Grimm-Benne ab",
-      "text": "SPD und Grüne schicken Sozialministerin Grimm-Benne am Dienstag gegen den AfD-Kandidaten Siegmund in die Ministerpräsidentenwahl. Mehrere CDU-Abgeordnete lehnen sie ab, das BSW will sich enthalten. Die AfD hat 39 von 83 Sitzen, in den ersten zwei Wahlgängen sind 42 Stimmen nötig.",
+      "headline": "Sepp Müller wird neuer CDU-Chef in Sachsen-Anhalt",
+      "text": "Sachsen-Anhalts CDU wird nun vom Bundestagsabgeordneten Sepp Müller geführt. In Zerbst gewann er mit 110 zu 97 Stimmen gegen Artjom Pusch und lehnte eine Zusammenarbeit mit AfD und Linken ab. Am Dienstag will sich der AfD-Politiker Siegmund zum Ministerpräsidenten wählen lassen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"
         },
         {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/politik/nicht-waehlbar-und-eine-farce-ueberparteiliche-kandidatin-von-spd-und-gruenen-faellt-schon-bei-der-vorstellung-durch-ld.10082973"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-sepp-mueller-zum-cdu-landesvorsitzenden-gewaehlt-a-853757f0-9b73-40b9-8fa5-f0c5126fd1b3"
         }
       ]
     },
     {
-      "headline": "Koalition entschärft Sparpläne bei der Pflege",
-      "text": "Die Pflegereform wird nachgebessert. Die Verhinderungspflege bleibt, ihr Anteil am Jahresbudget von 3.539 Euro wird nach Pflegegrad auf 1.100 bis 3.000 Euro begrenzt. Wer 2026 bei Pflegegrad 1 Anspruch auf 131 Euro Entlastungsbetrag hat, soll ihn bis zum 30. Juni 2028 behalten.",
+      "headline": "Großspender verlassen BSW wegen Annäherung an die AfD",
+      "text": "Das Unternehmerpaar Salingré und Stanger verlässt das BSW und kritisiert dessen Annäherung an die AfD. Die Eheleute haben der Partei über acht Millionen Euro gespendet. Vier Vizevorsitzende, darunter Leye und Tatti, werfen dem BSW vor, den Gründungskonsens verlassen zu haben.",
       "quellen": [
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/was-kuenftig-in-der-pflege-gelten-soll-104.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bsw-verliert-nach-parteitagsbeschluss-zur-afd-weitere-gruendungsmitglieder-und-grossspender-100.html"
         }
       ]
     },
     {
-      "headline": "Innenminister einigen sich auf gemeinsame Drohnenabwehr",
-      "text": "Auf der Innenministerkonferenz in Hamburg haben sich Bund und Länder auf eine gemeinsame Drohnenabwehrstrategie geeinigt. U-Bahnhöfe und Tiefgaragen sollen als Schutzräume dienen. Beim privaten Feuerwerk gab es keine Einigung, zum Jahreswechsel gelten keine strengeren Regeln.",
+      "headline": "Klingbeil drängt Union zur Einigung bei der Steuerreform",
+      "text": "Finanzminister Klingbeil fordert die Union auf, ihre Blockade der Einkommensteuerreform aufzugeben, die ab Januar gelten soll. Der Bundestag könne sie nächste Woche beschließen. Die Union will die höhere Reichensteuer nur mittragen, wenn zugleich die Arbeitsmarktreform kommt.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/innenminister-einigen-sich-auf-drohnenabwehrstrategie-und-unterstuetzten-hamburger-obdachlosen-vorst-102.html"
+          "url": "https://www.deutschlandfunk.de/klingbeil-dringt-auf-verabschiedung-der-einkommensteuerreform-112.html"
         }
       ]
     }
