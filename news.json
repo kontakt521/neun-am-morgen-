@@ -1,21 +1,53 @@
 {
   "datum": "2026-12-05",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Iran spricht nach F-16-Absturz von Beschuss durch US-Jet",
-      "text": "Nach dem Absturz eines US-Kampfjets vom Typ F-16 nahe der Straße von Hormus erklärte Irans gemeinsames Militärkommando, eine andere US-F-16 habe die Maschine abgeschossen. Laut Centcom wurde der Pilot gerettet, die Ursache wird untersucht. Trump hält einen Treffer für möglich.",
+      "headline": "Teheran sieht Eigenbeschuss hinter Absturz einer US-F-16",
+      "text": "In der Straße von Hormus ist ein US-Kampfjet vom Typ F-16 niedergegangen, ein unbemanntes Boot barg den Piloten. Laut Centcom wird die Ursache untersucht. Irans Militärführung spricht von Beschuss durch eine andere US-F-16, ein US-Beamter laut CBS von einer Boden-Luft-Rakete.",
       "quellen": [
         {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
+        },
+        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
         }
       ]
     },
     {
-      "headline": "Russische Angriffe töten sieben Menschen in der Ukraine",
-      "text": "Bei russischen Angriffen auf die Ukraine sind laut örtlichen Behörden binnen eines Tages sieben Menschen getötet und 57 verletzt worden. In Kiew starben laut Bürgermeister Klitschko zwei Menschen. Die Luftwaffe meldete den Abschuss von 25 Marschflugkörpern und 92 Schahed-Drohnen.",
+      "headline": "Acht Zivilisten bei Angriff auf Mine in Pakistan getötet",
+      "text": "Pakistans Regierung hat den Einsatz am Bergbauprojekt Reko Diq in Belutschistan beendet. Zu dem Angriff bekannte sich die Separatistengruppe BLF. Laut Regierung starben acht Zivilisten, darunter ein Australier und zwei Südafrikaner, sowie ein Soldat und alle sieben Angreifer.",
       "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"
+        }
+      ]
+    },
+    {
+      "headline": "US-Militär richtet Fort-Hood-Attentäter Hasan hin",
+      "text": "Ein Erschießungskommando der US-Armee hat Nidal Hasan hingerichtet, der 2009 in Fort Hood in Texas 13 Militärangehörige erschoss. Es ist die erste Hinrichtung durch das US-Militär seit 1961. Zuvor hatte der Supreme Court einen letzten Antrag auf Aufschub abgelehnt.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cv8e0507432jo"
+        }
+      ]
+    },
+    {
+      "headline": "Mindestens zwölf Tote bei russischen Angriffen auf Ukraine",
+      "text": "Bei russischen Angriffen seit Freitagabend sind laut Al Jazeera mindestens zwölf Menschen in der Ukraine getötet worden, etwa in Kiew, Kaniw und Saporischschja. Bei Kaniw wurde ein Damm beschädigt und gesperrt. Selenskyj bat um Patriot-Raketen gegen ballistische Geschosse.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+        },
         {
           "name": "The Kyiv Independent",
           "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/"
@@ -23,98 +55,66 @@
       ]
     },
     {
-      "headline": "Separatisten nehmen Dutzende Geiseln an Mine in Pakistan",
-      "text": "Bei einem Angriff auf das Kupferbergbauprojekt Reko Diq in der pakistanischen Region Belutschistan sind fünf Menschen getötet worden. Die Separatistengruppe BLF bekannte sich und hält nach eigenen Angaben 46 Geiseln, darunter je zwei Südafrikaner und Australier.",
+      "headline": "Chinas Staatsrat lässt tödlichen Tunnelbrand untersuchen",
+      "text": "Nach dem Brand eines Sattelzugs in einem Autobahntunnel in Fujian mit 26 Toten überwacht laut dem Staatssender CGTN ein Büro des Staatsrats die Ermittlungen. Verantwortliche sollen zur Rechenschaft gezogen werden. Zudem kündigten Beamte ein hartes Vorgehen gegen Überladung an.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
-        }
-      ]
-    },
-    {
-      "headline": "26 Tote bei Brand in chinesischem Autobahntunnel",
-      "text": "Im Jikeng-Tunnel in der Provinz Fujian ist am späten Freitagabend ein Lastwagen in Brand geraten. Laut Staatsmedien starben 26 Menschen, die meisten saßen in einem Bus hinter dem Anhänger. Der Fahrer hatte die Zugmaschine abgekoppelt und war weggefahren. Er wurde festgenommen.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
-        }
-      ]
-    },
-    {
-      "headline": "Fünf Tote bei Explosion in russischem Atomzentrum Sarow",
-      "text": "In Russlands Atomzentrum Sarow starben bei einer Explosion fünf Mitarbeiter. Laut dem Institut detonierte in einer Anlage für herkömmliche Munition eine Treibladung von selbst. Die IAEA wurde nach eigenen Angaben von Russland informiert. Die Ukraine bestritt einen Angriff.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c8zx9325q13eo"
-        },
-        {
-          "name": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/04/explosion-kills-5-at-top-nuclear-research-facility-in-nizhny-novgorod-a812449"
+          "name": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-05/State-Council-to-oversee-probe-into-deadly-east-China-tunnel-fire-1SDleolrUAM/p.html"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Grünen-Spitze unterliegt bei Vermögensteuer auf Parteitag",
-      "text": "Die Grünen wollen Vermögen von 100 Millionen Euro an besteuern. Beim Berliner Parteitag setzte sich damit ein Vorschlag der Grünen Jugend durch, die Parteiführung hatte 500 Millionen Euro als Grenze vorgeschlagen. Ein Leitantrag sieht zudem eine niedrigere Stromsteuer vor.",
+      "headline": "Grüne bestätigen Banaszak und Brantner an der Spitze",
+      "text": "Die Grünen haben auf ihrem Berliner Parteitag Franziska Brantner mit 80,26 und Felix Banaszak mit 81,77 Prozent der Stimmen als Vorsitzende wiedergewählt. Banaszak hatte zwei Gegenkandidaten. Bei der Vermögensteuer unterlag die Parteispitze zuvor der Grünen Jugend.",
       "quellen": [
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/gruene-wollen-mit-neuem-wirtschaftskurs-zurueck-in-die-regierung-102.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/eilmeldung/gruene-vorsitzende-banaszak-brantner-100.html"
         },
         {
-          "name": "Der Standard",
-          "url": "https://www.derstandard.at/story/3000000352778/gr252nen-spitze-unterliegt-auf-parteitag-bei-verm246gensteuer"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450212/"
         }
       ]
     },
     {
-      "headline": "Sepp Müller wird neuer CDU-Chef in Sachsen-Anhalt",
-      "text": "Sachsen-Anhalts CDU wird nun vom Bundestagsabgeordneten Sepp Müller geführt. In Zerbst gewann er mit 110 zu 97 Stimmen gegen Artjom Pusch und lehnte eine Zusammenarbeit mit AfD und Linken ab. Am Dienstag will sich der AfD-Politiker Siegmund zum Ministerpräsidenten wählen lassen.",
+      "headline": "Mercedes-Benz sichert alle deutschen Werke",
+      "text": "Mercedes-Benz und die IG Metall haben sich im Arbeitskostenstreit geeinigt. Kein deutsches Werk schließt, zudem sind sieben Milliarden Euro Investitionen vereinbart. Dafür arbeiten Beschäftigte 2,5 Stunden mehr pro Woche ohne Lohnausgleich. Die Gremien müssen noch zustimmen.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/einigung-bei-mercedes-benz-werke-bleiben-erhalten-2-5-stunden-mehrarbeit-pro-woche-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Sepp Müller übernimmt CDU-Vorsitz in Sachsen-Anhalt",
+      "text": "Sachsen-Anhalts CDU hat den Bundestagsabgeordneten Sepp Müller zum Vorsitzenden gewählt. In Zerbst schlug er Artjom Pusch mit 110 zu 97 Stimmen und schloss eine Zusammenarbeit mit AfD und Linken aus. Der AfD-Politiker Siegmund will am Dienstag Regierungschef werden.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"
         },
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-sepp-mueller-zum-cdu-landesvorsitzenden-gewaehlt-a-853757f0-9b73-40b9-8fa5-f0c5126fd1b3"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bundestagsabgeordneter-mueller-ist-neuer-cdu-vorsitzender-in-sachsen-anhalt-100.html"
         }
       ]
     },
     {
-      "headline": "Großspender verlassen BSW wegen Annäherung an die AfD",
-      "text": "Das Unternehmerpaar Salingré und Stanger verlässt das BSW und kritisiert dessen Annäherung an die AfD. Die Eheleute haben der Partei über acht Millionen Euro gespendet. Vier Vizevorsitzende, darunter Leye und Tatti, werfen dem BSW vor, den Gründungskonsens verlassen zu haben.",
+      "headline": "Großspender wenden sich vom BSW ab",
+      "text": "Das Ehepaar Salingré und Stanger will das BSW verlassen und kritisiert dessen neuen Rechtskurs. Es spendete der Partei seit der Gründung über acht Millionen Euro. Vier Vizechefs werfen dem BSW vor, den Gründungskonsens aufgegeben zu haben. Wagenknecht bedauerte die Austritte.",
       "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"
-        },
         {
           "name": "Deutschlandfunk",
           "url": "https://www.deutschlandfunk.de/bsw-verliert-nach-parteitagsbeschluss-zur-afd-weitere-gruendungsmitglieder-und-grossspender-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Klingbeil drängt Union zur Einigung bei der Steuerreform",
-      "text": "Finanzminister Klingbeil fordert die Union auf, ihre Blockade der Einkommensteuerreform aufzugeben, die ab Januar gelten soll. Der Bundestag könne sie nächste Woche beschließen. Die Union will die höhere Reichensteuer nur mittragen, wenn zugleich die Arbeitsmarktreform kommt.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/klingbeil-dringt-auf-verabschiedung-der-einkommensteuerreform-112.html"
         }
       ]
     }
