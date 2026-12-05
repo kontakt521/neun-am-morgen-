@@ -1,10 +1,24 @@
 {
-  "datum": "2026-12-04",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-05",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Explosion in russischem Atomzentrum tötet fünf Menschen",
-      "text": "Im Atomforschungszentrum Sarow starben bei einer Explosion fünf Mitarbeiter. Laut dem Institut detonierte bei geplanten Arbeiten in einer Anlage für herkömmliche Munition eine Treibladung von selbst. Russland teilte der IAEA mit, es habe keine äußere Einwirkung gegeben.",
+      "headline": "US-Kampfjet stürzt nahe der Straße von Hormus ab",
+      "text": "Ein F-16-Kampfjet der US-Luftwaffe ist am Freitag nahe der Straße von Hormus abgestürzt. Laut Centcom stieg der Pilot nahe der Küste Omans per Schleudersitz aus und wurde gerettet, die Ursache wird untersucht. Laut CBS hält ein US-Vertreter einen Abschuss für wahrscheinlich.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+        }
+      ]
+    },
+    {
+      "headline": "Fünf Tote bei Explosion in russischem Atomzentrum Sarow",
+      "text": "Im Atomforschungszentrum Sarow sind bei einer Explosion fünf Mitarbeiter ums Leben gekommen. Laut dem Institut detonierte bei geplanten Arbeiten in einer Anlage für herkömmliche Munition eine Treibladung von selbst. Die Ukraine bestritt, das Zentrum angegriffen zu haben.",
       "quellen": [
         {
           "name": "BBC",
@@ -17,8 +31,8 @@
       ]
     },
     {
-      "headline": "Russische Raketen treffen Wohnhäuser in Kiew",
-      "text": "Russland hat Kiew am späten Freitagabend mit Raketen und Drohnen angegriffen. Laut der Militärverwaltung der Stadt wurden zwei Wohnhäuser im Bezirk Dniprowskyj getroffen. Bürgermeister Klitschko meldete einen Toten und zwei verletzte Jugendliche, Kinder könnten verschüttet sein.",
+      "headline": "Mindestens zwei Tote bei nächtlichen Angriffen auf Kiew",
+      "text": "Russland hat Kiew in der Nacht zum Samstag mit Raketen und Drohnen angegriffen. Laut den Behörden starben mindestens zwei Menschen, im Bezirk Dniprowskyj wurden sechs Wohnhäuser getroffen. Bürgermeister Klitschko meldete 17 Verletzte, darunter einen schwer verletzten 15-Jährigen.",
       "quellen": [
         {
           "name": "The Kyiv Independent",
@@ -27,44 +41,48 @@
       ]
     },
     {
-      "headline": "Iran meldet Minentreffer bei drei Tankern in Hormus",
-      "text": "Laut der Marine der iranischen Revolutionsgarden sind seit Donnerstagnacht drei Tanker in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten, zwei weitere kehrten um. Präsident Peseschkian sagte beim ECO-Gipfel in Teheran, Iran wolle den Krieg friedlich beenden.",
+      "headline": "26 Tote bei Brand in chinesischem Autobahntunnel",
+      "text": "In einem Tunnel der Autobahn Shenyang-Haikou in der Provinz Fujian ist am späten Freitagabend ein Sattelzug in Brand geraten, das Feuer erfasste weitere Fahrzeuge. Laut Staatsmedien starben 26 Menschen, 22 von ihnen noch am Unglücksort. Die Ursache ist bisher unklar.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
         }
       ]
     },
     {
       "headline": "Trumps früherer Berater Bolton muss sechs Monate in Haft",
-      "text": "Trumps früherer Sicherheitsberater John Bolton ist wegen unrechtmäßig aufbewahrter Geheimdokumente zu sechs Monaten Haft verurteilt worden. Die Anklage hatte fünf Jahre gefordert. Bolton hatte sich im Juni schuldig bekannt und muss die Haft am 8. Februar antreten.",
+      "text": "Trumps früherer Sicherheitsberater John Bolton ist wegen unrechtmäßig aufbewahrter Geheiminformationen zu sechs Monaten Haft verurteilt worden. Die Anklage hatte fünf Jahre gefordert. Bolton muss zudem 2,25 Millionen Dollar zahlen und die Haft am 8. Februar antreten.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cwvg2ryy4np3o"
-        }
-      ]
-    },
-    {
-      "headline": "Eisenkot deutet Regierungsbildung ohne Netanjahu an",
-      "text": "Israels Regierungschef Netanjahu bietet eine staatliche Untersuchung zum 7. Oktober 2023 und das Einfrieren seiner Justizreform an. Eisenkots Partei Yashar verlangt dennoch seine Ablösung. Eisenkot deutete an, er sei einer Regierung ohne Netanjahu nahe.",
-      "quellen": [
+        },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions"
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/former-us-national-security-advisor-john-bolton-sentenced-to-6-months-in-prison/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "CDU-Abgeordnete halten Grimm-Benne für nicht wählbar",
-      "text": "SPD und Grüne schicken Sozialministerin Grimm-Benne in Sachsen-Anhalt gegen den AfD-Kandidaten Siegmund ins Rennen. Mehrere CDU-Abgeordnete lehnen sie ab. Die CDU wollte bei der Wahl am 8. Dezember den Saal verlassen, laut ZDFheute zeichnet sich nun eine Kehrtwende ab.",
+      "headline": "Grüne beschließen neue Satzung nur zum Teil",
+      "text": "Die Grünen haben auf ihrem Parteitag in Berlin die neue Satzung nur teilweise gebilligt. Keine Zweidrittelmehrheit fand etwa der Plan, Ortsverbänden das Antragsrecht auf Parteitagen zu nehmen. Am Samstag wollen sich Brantner und Banaszak wiederwählen lassen.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-grimm-benne-afd-gegenkandidatin-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/neue-satzung-nur-in-teilen-beschlossen-106.html"
+        }
+      ]
+    },
+    {
+      "headline": "CDU-Abgeordnete lehnen SPD-Politikerin Grimm-Benne ab",
+      "text": "SPD und Grüne schicken Sozialministerin Grimm-Benne am Dienstag gegen den AfD-Kandidaten Siegmund in die Ministerpräsidentenwahl. Mehrere CDU-Abgeordnete lehnen sie ab, das BSW will sich enthalten. Die AfD hat 39 von 83 Sitzen, in den ersten zwei Wahlgängen sind 42 Stimmen nötig.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html"
         },
         {
           "name": "NZZ",
@@ -74,21 +92,21 @@
     },
     {
       "headline": "Koalition entschärft Sparpläne bei der Pflege",
-      "text": "Die Koalition hat die Pflegereform nachgebessert. Laut der Einigung bleibt die Verhinderungspflege, ihr Anteil am Jahresbudget von 3.539 Euro wird nach Pflegegrad gestaffelt. Wer 2026 bei Pflegegrad 1 Anspruch auf 131 Euro Entlastungsbetrag hat, behält ihn bis Mitte 2028.",
+      "text": "Die Pflegereform wird nachgebessert. Die Verhinderungspflege bleibt, ihr Anteil am Jahresbudget von 3.539 Euro wird nach Pflegegrad auf 1.100 bis 3.000 Euro begrenzt. Wer 2026 bei Pflegegrad 1 Anspruch auf 131 Euro Entlastungsbetrag hat, soll ihn bis zum 30. Juni 2028 behalten.",
       "quellen": [
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/was-kuenftig-in-der-pflege-gelten-soll-104.html"
+        },
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/was-kuenftig-in-der-pflege-gelten-soll-100.html"
         }
       ]
     },
     {
       "headline": "Innenminister einigen sich auf gemeinsame Drohnenabwehr",
-      "text": "Die Innenministerkonferenz in Hamburg beschloss eine Strategie von Bund und Ländern zur Drohnenabwehr. Statt neuer Bunker sollen U-Bahn-Stationen und Tiefgaragen als Schutzräume dienen. Beim Böllerverbot gab es keine Einigung, dieses Silvester gibt es keine strengeren Regeln.",
+      "text": "Auf der Innenministerkonferenz in Hamburg haben sich Bund und Länder auf eine gemeinsame Drohnenabwehrstrategie geeinigt. U-Bahnhöfe und Tiefgaragen sollen als Schutzräume dienen. Beim privaten Feuerwerk gab es keine Einigung, zum Jahreswechsel gelten keine strengeren Regeln.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -96,21 +114,7 @@
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/innenminister-einigen-sich-auf-drohnenabwehrstrategie-und-unterstuetzten-hamburger-obdachlosen-vorst-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Grüne stimmen auf Parteitag erneut über Satzung ab",
-      "text": "Der dreitägige Grünen-Parteitag in Berlin soll erneut über die Satzung abstimmen, die das Landgericht Berlin per Eilbeschluss beanstandet hatte. Laut ZDFheute sollen rund 90 zunächst nicht zugelassene Anträge doch behandelt werden. Brantner und Banaszak wollen bestätigt werden.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/gruene-parteitag-wahlen-100.html"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html"
+          "url": "https://www.deutschlandfunk.de/innenminister-einigen-sich-auf-drohnenabwehrstrategie-und-unterstuetzten-hamburger-obdachlosen-vorst-102.html"
         }
       ]
     }
