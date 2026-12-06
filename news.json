@@ -1,38 +1,34 @@
 {
   "datum": "2026-12-06",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Geschoss trifft Büroturm in Riad",
-      "text": "Ein Geschoss hat am Sonntag laut der saudisch geführten Koalition einen Büroturm in Riad getroffen, Verletzte wurden zunächst nicht gemeldet. Die Huthi hatten tags zuvor mit einem Angriff auf ein Hochhaus gedroht. Nahe der Straße von Hormus wurde laut UKMTO ein Tanker getroffen.",
+      "headline": "Eisenkot meldet Herzog die Bildung einer Regierung",
+      "text": "Gadi Eisenkot hat Präsident Herzog am Sonntagabend wenige Stunden vor Ablauf seiner Frist mitgeteilt, dass er eine Regierung gebildet hat. Eine Einigung mit der ultraorthodoxen Partei UTJ fehlt noch. Möglich ist eine Minderheitsregierung, gestützt von arabischen Parteien.",
       "quellen": [
         {
-          "name": "Gulf News",
-          "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797"
-        },
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/saudi-arabia/office-tower-in-riyadh-hit-by-projectile-coalition-says-3015404"
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
         }
       ]
     },
     {
-      "headline": "Eisenkots Frist zur Regierungsbildung läuft ab",
-      "text": "Gadi Eisenkot muss bis Sonntag um Mitternacht Ortszeit melden, ob er eine Regierung gebildet hat, sonst kann er Präsident Herzog um zwei Wochen Aufschub bitten. Die ultraorthodoxe Partei UTJ sah noch offene Fragen. Laut CNN signalisierte Eisenkot, darauf verzichten zu wollen.",
+      "headline": "Huthi greifen erneut Büroturm in Riad an",
+      "text": "In Riad ist am Sonntag laut der saudisch geführten Koalition ein Büroturm von einem Geschoss getroffen worden. Am Abend traf laut Zivilschutz eine Drohne der Huthi einen Büroturm, Verletzte gab es nicht. Die Huthi reklamierten einen Treffer auf den Al-Faisaliah-Turm für sich.",
       "quellen": [
         {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/06/eisenkots-talks-with-ultra-orthodox-party-keep-israel-waiting-for-new-government/"
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/saudi-arabia/office-tower-in-riyadh-hit-by-projectile-coalition-says-3015404"
         },
         {
-          "name": "CNN",
-          "url": "https://keyt.com/news/national-world/cnn-world/2026/12/06/netanyahu-rival-faces-looming-deadline-to-announce-new-government/"
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797"
         }
       ]
     },
     {
       "headline": "Israel tötet Chef des Hamas-Militärflügels in Gaza",
-      "text": "Israel hat bei einem nächtlichen Luftangriff in Gaza-Stadt den Anführer des militärischen Arms der Hamas, Nafez Sabih, getötet. Ein Hamas-Sprecher bestätigte seinen Tod. Laut dem von der Hamas geführten Gesundheitsministerium starben insgesamt sechs Menschen.",
+      "text": "Israel hat bei einem nächtlichen Luftangriff in Gaza-Stadt den Anführer des militärischen Arms der Hamas, Nafez Sabih, getötet. Ein Hamas-Sprecher bestätigte seinen Tod. Laut dem von der Hamas geführten Gesundheitsministerium starben sechs Menschen, zwölf wurden verletzt.",
       "quellen": [
         {
           "name": "BBC",
@@ -45,38 +41,34 @@
       ]
     },
     {
-      "headline": "Neun Tote bei Angriff auf Mine in Pakistan",
-      "text": "Bei einem Angriff auf das Bergbauprojekt Reko Diq in Belutschistan sind laut Pakistans Innenminister Naqvi neun Menschen getötet worden, darunter ein Australier und zwei Südafrikaner. Die Separatistengruppe BLF bekannte sich dazu. Miteigentümer Barrick stoppte alle Arbeiten.",
+      "headline": "Acht Tote bei Angriff auf Mine in Pakistan",
+      "text": "Beim Angriff von Separatisten auf das Minenprojekt Reko Diq in Belutschistan sind laut Behörden drei Ausländer und fünf Pakistaner getötet worden, darunter ein Australier und zwei Südafrikaner. Alle sieben Angreifer starben bei der Befreiungsaktion. Barrick stoppte die Arbeiten.",
       "quellen": [
         {
-          "name": "CNN",
-          "url": "https://www.yahoo.com/news/world/articles/foreigners-among-hostages-taken-attack-235529918.html"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"
+          "name": "Reuters",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1011783/australian-south-african-citizens-among-8-killed-in-pakistan-s-barrick-s-gold-mine-attack/story/"
         }
       ]
     },
     {
-      "headline": "WHO sieht Ebola-Bekämpfung im Kongo durch Gewalt bedroht",
-      "text": "Kämpfe im Osten der DR Kongo behindern laut WHO-Chef Tedros den Kampf gegen Ebola, ohne Ende der Gewalt sei der Ausbruch kaum einzudämmen. Am Samstag wurden zwei Fahrer getötet, die Nachschub für die Ebola-Hilfe transportierten. Seit Mai starben laut WHO mehr als 6000 Menschen.",
+      "headline": "Dutzende Tote bei Angriffen auf Dörfer in Nigeria",
+      "text": "Bei Angriffen auf mindestens elf Dörfer im nigerianischen Bundesstaat Plateau sind laut einer örtlichen Jugendorganisation mehr als 80 Menschen getötet worden, laut Amnesty International mindestens 72. Offizielle Zahlen fehlen. Mehr als 1000 Häuser wurden laut Berichten zerstört.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c69vw0vj8v13o"
+          "url": "https://www.bbc.com/news/articles/c6ewv711r4n0o"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
+          "name": "Blueprint",
+          "url": "https://blueprint.ng/plateau-attacks-mutfwang-imposes-fresh-curfew-as-death-toll-rises/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "CDU in Sachsen-Anhalt erwägt eigenen Kandidaten",
-      "text": "Vor der Ministerpräsidentenwahl am Dienstag erlaubt der neue CDU-Landesvorstand in Sachsen-Anhalt der Landtagsfraktion, einen eigenen Kandidaten zu nominieren. Ob sie das tut, entscheidet die Fraktion selbst. Der AfD fehlen für die Wahl ihres Kandidaten Siegmund drei Stimmen.",
+      "headline": "CDU in Sachsen-Anhalt erwägt Gegenkandidaten zu Siegmund",
+      "text": "Der neue CDU-Landesvorstand in Sachsen-Anhalt stellt es der Fraktion frei, zur Wahl des Ministerpräsidenten am Dienstag einen eigenen Bewerber gegen AfD-Kandidat Siegmund zu nominieren. Grünen-Chef Banaszak zeigte sich offen für ein gemeinsames Votum. Der AfD fehlen drei Stimmen.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -90,43 +82,39 @@
     },
     {
       "headline": "Grüne wollen auch als Wirtschaftspartei gelten",
-      "text": "Der Grünen-Parteitag in Berlin hat Franziska Brantner mit rund 80 und Felix Banaszak mit knapp 82 Prozent als Vorsitzende bestätigt. Die Delegierten billigten einen Antrag, wonach die Partei auch Wirtschaftspartei sein will. Offen ist, wer sie in die nächste Bundestagswahl führt.",
+      "text": "Der Grünen-Parteitag in Berlin hat Brantner mit 80,3 und Banaszak mit 81,8 Prozent als Vorsitzende bestätigt. Laut einem Beschluss will die Partei auch Wirtschaftspartei sein. Bei der Vermögenssteuer setzte die Grüne Jugend eine Grenze von 100 Millionen Euro durch.",
       "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-vorsitzende-parteitag-100.html"
+        },
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html"
-        },
-        {
-          "name": "ZDFheute",
-          "url": "https://zdfheute.de/politik/deutschland/gruene-brantner-banaszak-vorsitzende-parteitag-100.html"
         }
       ]
     },
     {
-      "headline": "Vier Vizechefs verlassen das BSW im Streit um die AfD",
-      "text": "Die vier bisherigen Vizechefs des BSW, darunter Christian Leye und Jessica Tatti, sind aus der Partei ausgetreten. Sie begründen das mit einem Rechtskurs und der Nähe zur AfD. Parteigründerin Wagenknecht bedauerte den Schritt und nannte die AfD einen politischen Gegner.",
+      "headline": "Weitere Austritte im BSW nach Streit um die AfD",
+      "text": "Nach den vier bisherigen Vizechefs des BSW, darunter Christian Leye und Jessica Tatti, haben zwölf weitere Mitglieder ihren Austritt angekündigt, ebenso zwei Großspender. Die Kritiker werfen der Führung einen Rechtskurs vor. Wagenknecht nannte die AfD einen politischen Gegner.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html"
         },
         {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/streit-ueber-ausrichtung-wagenknecht-bedauert-austritt-von-gruendungsmitgliedern/100275324.html"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte-a-0524c79c-f3f1-41b9-971b-32845473688b"
         }
       ]
     },
     {
-      "headline": "Mercedes-Benz sichert Erhalt aller deutschen Werke zu",
-      "text": "Mercedes-Benz, Gesamtbetriebsrat und IG Metall haben sich im Streit um Arbeitskosten geeinigt. Alle deutschen Werke bleiben, investiert werden über sieben Milliarden Euro. Beschäftigte arbeiten bis längstens Ende 2031 pro Woche 2,5 Stunden mehr ohne Lohnausgleich.",
+      "headline": "Steinmeier ruft Israel zu Offenheit für Kritik auf",
+      "text": "Bundespräsident Steinmeier hat bei seiner Abschiedsvisite in Israel für eine Zweistaatenlösung geworben. Israel solle auf Kritik nicht pauschal scharf reagieren. Er forderte mehr Hilfe für Gaza und äußerte Sorge über wachsenden Antisemitismus in Deutschland.",
       "quellen": [
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3450221/"
-        },
-        {
-          "name": "heise",
-          "url": "https://www.heise.de/news/Mercedes-Benz-und-IG-Metall-einigen-sich-im-Tarifstreit-11550888.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/steinmeier-jerusalem-israel-kritik-100.html"
         }
       ]
     }
