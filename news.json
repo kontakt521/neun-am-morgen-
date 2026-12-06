@@ -1,124 +1,112 @@
 {
   "datum": "2026-12-06",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Iran meldet Brände auf fünf Tankern in der Straße von Hormus",
-      "text": "Laut der Marine der iranischen Revolutionsgarden sind am Samstag im Osten der Straße von Hormus fünf Öltanker nach Explosionen in Brand geraten. Sie hätten nicht erlaubte Routen genutzt. Die britische Stelle UKMTO meldete zudem mehrere Angriffe auf Tanker vor den Emiraten.",
+      "headline": "US-Kampfjet stürzt in der Straße von Hormus ab",
+      "text": "Ein F-16-Jet der US-Luftwaffe ist am Freitag nahe der Küste Omans abgestürzt, der Pilot wurde gerettet. Laut dem US-Zentralkommando wird die Ursache untersucht, Medien berichten von möglichem Eigenbeschuss. Die britische Stelle UKMTO meldete seit Freitag Treffer auf fünf Tanker.",
       "quellen": [
         {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
+        },
+        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war"
         }
       ]
     },
     {
-      "headline": "Eisenkots Frist zur Regierungsbildung in Israel läuft ab",
-      "text": "Das Mandat von Präsident Herzog für Gadi Eisenkot läuft am Sonntag um Mitternacht aus. Am Samstagabend verkündete er noch keine Regierung, die ultraorthodoxe Partei UTJ hat über ein Bündnis nicht entschieden. Laut Ynet will Eisenkot notfalls eine Notstandsregierung bilden.",
+      "headline": "Eisenkots Frist zur Regierungsbildung endet am Sonntag",
+      "text": "Gadi Eisenkot muss Präsident Herzog bis Sonntag 23.59 Uhr Ortszeit melden, ob er eine Regierung gebildet hat. Laut israelischen Medien will er das ohne Verlängerung tun. Offen ist ein Bündnis mit der ultraorthodoxen Partei UTJ, deren zwei geistliche Führer zustimmen müssen.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
         },
         {
-          "name": "Ynet",
-          "url": "https://www.ynetnews.com/article/hkptlzzx7g"
+          "name": "AP",
+          "url": "https://www.kiro7.com/news/world/eisenkots-coalition/VWAE2HARMIZZXBNAHDX5SMLZNI/?outputType=amp"
+        }
+      ]
+    },
+    {
+      "headline": "Israel tötet Chef des Hamas-Militärflügels in Gaza",
+      "text": "Israel hat nach Angaben von Premier Netanjahu und Verteidigungsminister Katz den Anführer des militärischen Arms der Hamas, Nafez Sabih, bei einem Luftangriff in Gaza-Stadt getötet. Ein Verwandter bestätigte laut Al Jazeera seinen Tod. Die Hamas äußerte sich zunächst nicht.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+        }
+      ]
+    },
+    {
+      "headline": "Acht Beschäftigte bei Angriff auf Mine in Pakistan getötet",
+      "text": "Beim Angriff militanter Separatisten auf das Bergbauprojekt Reko Diq in Belutschistan sind laut Pakistans Regierung drei Ausländer und fünf Pakistaner getötet worden, darunter ein Australier. Die Gruppe BLF bekannte sich zu der Tat. Miteigentümer Barrick setzte den Betrieb aus.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"
         }
       ]
     },
     {
       "headline": "US-Militär richtet Fort-Hood-Attentäter Hasan hin",
-      "text": "Ein Erschießungskommando der US-Armee hat am Samstag Nidal Hasan hingerichtet, der 2009 in Fort Hood in Texas 13 unbewaffnete Militärangehörige tötete. Es ist die erste Hinrichtung durch das US-Militär seit 1961. Präsident Trump sprach von einem Akt der Gerechtigkeit.",
+      "text": "Ein Erschießungskommando hat Nidal Hasan in Fort Hood in Texas hingerichtet. Laut einem Armeesprecher ist es die erste Hinrichtung durch das US-Militär seit 1961. Der frühere Militärpsychiater hatte 2009 auf dem Stützpunkt 13 Menschen erschossen und 32 verletzt.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cv8e0507432jo"
-        }
-      ]
-    },
-    {
-      "headline": "MI6-Chefin wirft Russland Sabotage und Mordanschläge vor",
-      "text": "MI6-Chefin Blaise Metreweli hat Russland beim Doha-Forum in Katar Sabotage, Mordanschläge und Cyberangriffe in Europa vorgeworfen. Großbritannien strebe keine strategische Niederlage Russlands an. Einen russischen Medienbericht über Burnham und Macron nannte sie erfunden.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c63rgz4d957qo"
-        },
-        {
-          "name": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/mi6-chief-blasts-fake-macron-burnham-call-warns-of-russian-disinformation/"
-        }
-      ]
-    },
-    {
-      "headline": "23 Verletzte nach russischem Angriff auf Saporischschja",
-      "text": "Bei russischen Angriffen auf Saporischschja am Samstagabend sind laut der regionalen Militärverwaltung 23 Menschen verletzt worden, darunter vier Kinder. Die Ukraine griff laut Beobachtungskanälen in der Nacht zum Sonntag ein Chemiewerk in der russischen Region Twer an.",
-      "quellen": [
-        {
-          "name": "Ukrinform",
-          "url": "https://www.ukrinform.net/rubric-ato/4192145-russian-strike-on-zaporizhzhia-injures-23-including-four-children.html"
-        },
-        {
-          "name": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/"
+          "name": "Anadolu",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "CDU droht Siegmund-Unterstützern mit Parteiausschluss",
-      "text": "Vor der Wahl des Ministerpräsidenten in Sachsen-Anhalt am Dienstag droht CDU-Generalsekretärin Hoppermann Abgeordneten, die den AfD-Politiker Siegmund wählen, mit dem Rauswurf. Für einen Sieg in den ersten zwei Runden fehlen ihm drei Stimmen. Die AfD hält 39 der 83 Landtagssitze.",
+      "headline": "CDU-Spitze warnt Abgeordnete vor Wahl Siegmunds",
+      "text": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt am Dienstag warnt CDU-Generalsekretärin Hoppermann eigene Abgeordnete vor Stimmen für AfD-Kandidat Siegmund. Landeschef Müller ist sicher, dass Siegmund keine CDU-Stimme bekommt. Ihm fehlen drei Stimmen zur absoluten Mehrheit.",
       "quellen": [
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-generalsekretaerin-franziska-hoppermann-droht-siegmund-unterstuetzern-a-bf0912c7-aa1f-4f0c-81de-e26bcb3f17ee"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html"
         },
         {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/politik/sepp-mueller-wird-neuer-chef-der-cdu-in-sachsen-anhalt-ld.10084043"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3441438/"
         }
       ]
     },
     {
-      "headline": "Grüne bestätigen Banaszak und Brantner an der Spitze",
-      "text": "Die Grünen haben Franziska Brantner mit 80,26 und Felix Banaszak mit 81,77 Prozent als Vorsitzende wiedergewählt. Erstmals bekommt die Partei einen Generalsekretär, Parteivize Giegold übernimmt das Amt. Bei der Vermögensteuer unterlag der Bundesvorstand der Grünen Jugend.",
+      "headline": "Brantner will Grüne stärker auf Wachstum ausrichten",
+      "text": "Die wiedergewählte Grünen-Chefin Brantner sieht ihre Partei auf Wachstumskurs. Deutschland solle sich gegen unfaire Konkurrenz aus China wappnen und Bürokratie abbauen. Bei der Vermögensteuer setzte die Grüne Jugend eine Schwelle von 100 statt 500 Millionen Euro durch.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/eilmeldung/gruene-vorsitzende-banaszak-brantner-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/merz-gratuliert-brantner-und-banaszak-zur-wiederwahl-als-gruenen-vorsitzende-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-vorsitzende-parteitag-100.html"
         }
       ]
     },
     {
-      "headline": "Mercedes-Benz sichert alle deutschen Werke",
-      "text": "Mercedes-Benz hat den Streit mit der Arbeitnehmerseite um Arbeitskosten beigelegt. Alle deutschen Werke bleiben, sieben Milliarden Euro Investitionen sind vereinbart. Beschäftigte arbeiten bis Ende 2031 pro Woche 2,5 Stunden mehr ohne Lohnausgleich. Gremien müssen noch zustimmen.",
+      "headline": "Mercedes-Benz will alle deutschen Werke erhalten",
+      "text": "Mercedes-Benz, Gesamtbetriebsrat und IG Metall haben sich im Streit um Arbeitskosten geeinigt. Alle deutschen Werke sollen bleiben, investiert werden mehr als sieben Milliarden Euro. Beschäftigte arbeiten bis längstens Ende 2031 pro Woche 2,5 Stunden mehr ohne Lohnausgleich.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/einigung-bei-mercedes-benz-werke-bleiben-erhalten-2-5-stunden-mehrarbeit-pro-woche-100.html"
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/mercedes-benz-will-werke-erhalten-accg-201748123.html"
         }
       ]
     },
     {
-      "headline": "Vier Vizechefs und Großspender verlassen das BSW",
-      "text": "Die BSW-Vizechefs Tatti, Leye, Rabieh und Suikat sind ausgetreten, weil sich die Partei aus ihrer Sicht der AfD annähert. Auch das Spenderpaar Salingré und Stanger, das über acht Millionen Euro gab, geht. Wagenknecht bedauerte die Austritte, die AfD sei ein politischer Gegner.",
+      "headline": "Deutlich mehr Anträge auf Pflegegrade vor Reform",
+      "text": "Große Pflegekassen verzeichnen vor der Reform zum Jahreswechsel laut einer dpa-Umfrage deutlich mehr Anträge auf Einstufung. Wer bis 31. Dezember beantragt, fällt noch unter das alte Recht. Die DAK meldet seit August 46 Prozent mehr Anträge auf Höherstufung.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"
-        },
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/sahra-wagenknecht-bedauert-austritt-von-bsw-gruendungsmitgliedern-a-2653bc0a-7269-4847-896a-1b1de3329c50"
+          "url": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html"
         }
       ]
     }
