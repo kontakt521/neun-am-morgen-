@@ -1,38 +1,38 @@
 {
   "datum": "2026-12-06",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "US-Kampfjet stürzt in der Straße von Hormus ab",
-      "text": "Ein F-16-Jet der US-Luftwaffe ist am Freitag nahe der Küste Omans abgestürzt, der Pilot wurde gerettet. Laut dem US-Zentralkommando wird die Ursache untersucht, Medien berichten von möglichem Eigenbeschuss. Die britische Stelle UKMTO meldete seit Freitag Treffer auf fünf Tanker.",
+      "headline": "Geschoss trifft Büroturm in Riad",
+      "text": "Ein Geschoss hat am Sonntag laut der saudisch geführten Koalition einen Büroturm in Riad getroffen, Verletzte wurden zunächst nicht gemeldet. Die Huthi hatten tags zuvor mit einem Angriff auf ein Hochhaus gedroht. Nahe der Straße von Hormus wurde laut UKMTO ein Tanker getroffen.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war"
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/saudi-arabia/office-tower-in-riyadh-hit-by-projectile-coalition-says-3015404"
         }
       ]
     },
     {
-      "headline": "Eisenkots Frist zur Regierungsbildung endet am Sonntag",
-      "text": "Gadi Eisenkot muss Präsident Herzog bis Sonntag 23.59 Uhr Ortszeit melden, ob er eine Regierung gebildet hat. Laut israelischen Medien will er das ohne Verlängerung tun. Offen ist ein Bündnis mit der ultraorthodoxen Partei UTJ, deren zwei geistliche Führer zustimmen müssen.",
+      "headline": "Eisenkots Frist zur Regierungsbildung läuft ab",
+      "text": "Gadi Eisenkot muss bis Sonntag um Mitternacht Ortszeit melden, ob er eine Regierung gebildet hat, sonst kann er Präsident Herzog um zwei Wochen Aufschub bitten. Die ultraorthodoxe Partei UTJ sah noch offene Fragen. Laut CNN signalisierte Eisenkot, darauf verzichten zu wollen.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/06/eisenkots-talks-with-ultra-orthodox-party-keep-israel-waiting-for-new-government/"
         },
         {
-          "name": "AP",
-          "url": "https://www.kiro7.com/news/world/eisenkots-coalition/VWAE2HARMIZZXBNAHDX5SMLZNI/?outputType=amp"
+          "name": "CNN",
+          "url": "https://keyt.com/news/national-world/cnn-world/2026/12/06/netanyahu-rival-faces-looming-deadline-to-announce-new-government/"
         }
       ]
     },
     {
       "headline": "Israel tötet Chef des Hamas-Militärflügels in Gaza",
-      "text": "Israel hat nach Angaben von Premier Netanjahu und Verteidigungsminister Katz den Anführer des militärischen Arms der Hamas, Nafez Sabih, bei einem Luftangriff in Gaza-Stadt getötet. Ein Verwandter bestätigte laut Al Jazeera seinen Tod. Die Hamas äußerte sich zunächst nicht.",
+      "text": "Israel hat bei einem nächtlichen Luftangriff in Gaza-Stadt den Anführer des militärischen Arms der Hamas, Nafez Sabih, getötet. Ein Hamas-Sprecher bestätigte seinen Tod. Laut dem von der Hamas geführten Gesundheitsministerium starben insgesamt sechs Menschen.",
       "quellen": [
         {
           "name": "BBC",
@@ -40,14 +40,18 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
         }
       ]
     },
     {
-      "headline": "Acht Beschäftigte bei Angriff auf Mine in Pakistan getötet",
-      "text": "Beim Angriff militanter Separatisten auf das Bergbauprojekt Reko Diq in Belutschistan sind laut Pakistans Regierung drei Ausländer und fünf Pakistaner getötet worden, darunter ein Australier. Die Gruppe BLF bekannte sich zu der Tat. Miteigentümer Barrick setzte den Betrieb aus.",
+      "headline": "Neun Tote bei Angriff auf Mine in Pakistan",
+      "text": "Bei einem Angriff auf das Bergbauprojekt Reko Diq in Belutschistan sind laut Pakistans Innenminister Naqvi neun Menschen getötet worden, darunter ein Australier und zwei Südafrikaner. Die Separatistengruppe BLF bekannte sich dazu. Miteigentümer Barrick stoppte alle Arbeiten.",
       "quellen": [
+        {
+          "name": "CNN",
+          "url": "https://www.yahoo.com/news/world/articles/foreigners-among-hostages-taken-attack-235529918.html"
+        },
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"
@@ -55,58 +59,74 @@
       ]
     },
     {
-      "headline": "US-Militär richtet Fort-Hood-Attentäter Hasan hin",
-      "text": "Ein Erschießungskommando hat Nidal Hasan in Fort Hood in Texas hingerichtet. Laut einem Armeesprecher ist es die erste Hinrichtung durch das US-Militär seit 1961. Der frühere Militärpsychiater hatte 2009 auf dem Stützpunkt 13 Menschen erschossen und 32 verletzt.",
+      "headline": "WHO sieht Ebola-Bekämpfung im Kongo durch Gewalt bedroht",
+      "text": "Kämpfe im Osten der DR Kongo behindern laut WHO-Chef Tedros den Kampf gegen Ebola, ohne Ende der Gewalt sei der Ausbruch kaum einzudämmen. Am Samstag wurden zwei Fahrer getötet, die Nachschub für die Ebola-Hilfe transportierten. Seit Mai starben laut WHO mehr als 6000 Menschen.",
       "quellen": [
         {
-          "name": "Anadolu",
-          "url": "https://aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c69vw0vj8v13o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "CDU-Spitze warnt Abgeordnete vor Wahl Siegmunds",
-      "text": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt am Dienstag warnt CDU-Generalsekretärin Hoppermann eigene Abgeordnete vor Stimmen für AfD-Kandidat Siegmund. Landeschef Müller ist sicher, dass Siegmund keine CDU-Stimme bekommt. Ihm fehlen drei Stimmen zur absoluten Mehrheit.",
+      "headline": "CDU in Sachsen-Anhalt erwägt eigenen Kandidaten",
+      "text": "Vor der Ministerpräsidentenwahl am Dienstag erlaubt der neue CDU-Landesvorstand in Sachsen-Anhalt der Landtagsfraktion, einen eigenen Kandidaten zu nominieren. Ob sie das tut, entscheidet die Fraktion selbst. Der AfD fehlen für die Wahl ihres Kandidaten Siegmund drei Stimmen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html"
+          "url": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html"
         },
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3441438/"
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/international/am-dienstag-wird-wohl-ein-afd-politiker-zum-regierungschef-von-sachsen-anhalt-gewaehlt-was-sie-dazu-wissen-muessen-ld.10080695"
         }
       ]
     },
     {
-      "headline": "Brantner will Grüne stärker auf Wachstum ausrichten",
-      "text": "Die wiedergewählte Grünen-Chefin Brantner sieht ihre Partei auf Wachstumskurs. Deutschland solle sich gegen unfaire Konkurrenz aus China wappnen und Bürokratie abbauen. Bei der Vermögensteuer setzte die Grüne Jugend eine Schwelle von 100 statt 500 Millionen Euro durch.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-vorsitzende-parteitag-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Mercedes-Benz will alle deutschen Werke erhalten",
-      "text": "Mercedes-Benz, Gesamtbetriebsrat und IG Metall haben sich im Streit um Arbeitskosten geeinigt. Alle deutschen Werke sollen bleiben, investiert werden mehr als sieben Milliarden Euro. Beschäftigte arbeiten bis längstens Ende 2031 pro Woche 2,5 Stunden mehr ohne Lohnausgleich.",
-      "quellen": [
-        {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/mercedes-benz-will-werke-erhalten-accg-201748123.html"
-        }
-      ]
-    },
-    {
-      "headline": "Deutlich mehr Anträge auf Pflegegrade vor Reform",
-      "text": "Große Pflegekassen verzeichnen vor der Reform zum Jahreswechsel laut einer dpa-Umfrage deutlich mehr Anträge auf Einstufung. Wer bis 31. Dezember beantragt, fällt noch unter das alte Recht. Die DAK meldet seit August 46 Prozent mehr Anträge auf Höherstufung.",
+      "headline": "Grüne wollen auch als Wirtschaftspartei gelten",
+      "text": "Der Grünen-Parteitag in Berlin hat Franziska Brantner mit rund 80 und Felix Banaszak mit knapp 82 Prozent als Vorsitzende bestätigt. Die Delegierten billigten einen Antrag, wonach die Partei auch Wirtschaftspartei sein will. Offen ist, wer sie in die nächste Bundestagswahl führt.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://zdfheute.de/politik/deutschland/gruene-brantner-banaszak-vorsitzende-parteitag-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Vier Vizechefs verlassen das BSW im Streit um die AfD",
+      "text": "Die vier bisherigen Vizechefs des BSW, darunter Christian Leye und Jessica Tatti, sind aus der Partei ausgetreten. Sie begründen das mit einem Rechtskurs und der Nähe zur AfD. Parteigründerin Wagenknecht bedauerte den Schritt und nannte die AfD einen politischen Gegner.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/streit-ueber-ausrichtung-wagenknecht-bedauert-austritt-von-gruendungsmitgliedern/100275324.html"
+        }
+      ]
+    },
+    {
+      "headline": "Mercedes-Benz sichert Erhalt aller deutschen Werke zu",
+      "text": "Mercedes-Benz, Gesamtbetriebsrat und IG Metall haben sich im Streit um Arbeitskosten geeinigt. Alle deutschen Werke bleiben, investiert werden über sieben Milliarden Euro. Beschäftigte arbeiten bis längstens Ende 2031 pro Woche 2,5 Stunden mehr ohne Lohnausgleich.",
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450221/"
+        },
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/Mercedes-Benz-und-IG-Metall-einigen-sich-im-Tarifstreit-11550888.html"
         }
       ]
     }
