@@ -1,120 +1,120 @@
 {
-  "datum": "2026-12-06",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-07",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Eisenkot meldet Herzog die Bildung einer Regierung",
-      "text": "Gadi Eisenkot hat Präsident Herzog am Sonntagabend wenige Stunden vor Ablauf seiner Frist mitgeteilt, dass er eine Regierung gebildet hat. Eine Einigung mit der ultraorthodoxen Partei UTJ fehlt noch. Möglich ist eine Minderheitsregierung, gestützt von arabischen Parteien.",
+      "headline": "Eisenkot will Minderheitsregierung in Israel bilden",
+      "text": "Gadi Eisenkot hat Präsident Herzog am Sonntag kurz vor Fristende mitgeteilt, dass er eine Notregierung bilden will. Ohne eigene Mehrheit braucht er in der Knesset Stimmen arabischer oder ultraorthodoxer Abgeordneter. Die Vertrauensabstimmung muss binnen sieben Tagen folgen.",
       "quellen": [
         {
-          "name": "The Jerusalem Post",
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
-        }
-      ]
-    },
-    {
-      "headline": "Huthi greifen erneut Büroturm in Riad an",
-      "text": "In Riad ist am Sonntag laut der saudisch geführten Koalition ein Büroturm von einem Geschoss getroffen worden. Am Abend traf laut Zivilschutz eine Drohne der Huthi einen Büroturm, Verletzte gab es nicht. Die Huthi reklamierten einen Treffer auf den Al-Faisaliah-Turm für sich.",
-      "quellen": [
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/saudi-arabia/office-tower-in-riyadh-hit-by-projectile-coalition-says-3015404"
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/07/gadi-eisenkot-israel-government/"
         },
         {
-          "name": "Gulf News",
-          "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno"
         }
       ]
     },
     {
-      "headline": "Israel tötet Chef des Hamas-Militärflügels in Gaza",
-      "text": "Israel hat bei einem nächtlichen Luftangriff in Gaza-Stadt den Anführer des militärischen Arms der Hamas, Nafez Sabih, getötet. Ein Hamas-Sprecher bestätigte seinen Tod. Laut dem von der Hamas geführten Gesundheitsministerium starben sechs Menschen, zwölf wurden verletzt.",
+      "headline": "US-Militär räumt Eigenbeschuss bei F-16-Absturz ein",
+      "text": "Der am Freitag nahe der Straße von Hormus abgestürzte US-Kampfjet F-16 ist laut dem Zentralkommando Centcom vermutlich von einem anderen US-Flugzeug getroffen worden. Der Pilot rettete sich per Schleudersitz und ist wohlauf. Eine vollständige Untersuchung läuft.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo"
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
         }
       ]
     },
     {
-      "headline": "Acht Tote bei Angriff auf Mine in Pakistan",
-      "text": "Beim Angriff von Separatisten auf das Minenprojekt Reko Diq in Belutschistan sind laut Behörden drei Ausländer und fünf Pakistaner getötet worden, darunter ein Australier und zwei Südafrikaner. Alle sieben Angreifer starben bei der Befreiungsaktion. Barrick stoppte die Arbeiten.",
+      "headline": "Huthi-Drohne trifft Al-Faisaliah-Turm in Riad",
+      "text": "Eine Drohne hat am Sonntag den Al-Faisaliah-Turm in Riad getroffen und laut dem saudischen Zivilschutz begrenzten Sachschaden verursacht. Verletzte gab es nach ersten Angaben nicht. Die Huthi im Jemen reklamierten den Angriff für sich, nachdem sie ihn am Samstag angedroht hatten.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://www.gmanetwork.com/news/topstories/world/1011783/australian-south-african-citizens-among-8-killed-in-pakistan-s-barrick-s-gold-mine-attack/story/"
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/"
         }
       ]
     },
     {
-      "headline": "Dutzende Tote bei Angriffen auf Dörfer in Nigeria",
-      "text": "Bei Angriffen auf mindestens elf Dörfer im nigerianischen Bundesstaat Plateau sind laut einer örtlichen Jugendorganisation mehr als 80 Menschen getötet worden, laut Amnesty International mindestens 72. Offizielle Zahlen fehlen. Mehr als 1000 Häuser wurden laut Berichten zerstört.",
+      "headline": "Zahl der Toten in Nigeria steigt auf mindestens 98",
+      "text": "Nach Angriffen auf Dörfer im Bundesstaat Plateau in Nigeria ist die Zahl der Toten laut dem Chef einer Jugendorganisation der Berom auf mindestens 98 gestiegen, elf Menschen werden vermisst. Die Behörden hatten mindestens 80 Tote gemeldet. Wer dahintersteht, ist unklar.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6ewv711r4n0o"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+        }
+      ]
+    },
+    {
+      "headline": "Pakistan macht Indien für Angriff auf Mine verantwortlich",
+      "text": "Pakistans Innenminister Naqvi beschuldigt Indiens Geheimdienst RAW, den Angriff auf das Minenprojekt Reko Diq gesteuert zu haben. Dabei starben acht Menschen, darunter drei Ausländer. Indien wies das als haltlos zurück. Laut Naqvi nutzten die Angreifer eine Autobombe.",
+      "quellen": [
+        {
+          "name": "Dawn",
+          "url": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp"
         },
         {
-          "name": "Blueprint",
-          "url": "https://blueprint.ng/plateau-attacks-mutfwang-imposes-fresh-curfew-as-death-toll-rises/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "CDU in Sachsen-Anhalt erwägt Gegenkandidaten zu Siegmund",
-      "text": "Der neue CDU-Landesvorstand in Sachsen-Anhalt stellt es der Fraktion frei, zur Wahl des Ministerpräsidenten am Dienstag einen eigenen Bewerber gegen AfD-Kandidat Siegmund zu nominieren. Grünen-Chef Banaszak zeigte sich offen für ein gemeinsames Votum. Der AfD fehlen drei Stimmen.",
+      "headline": "CDU nominiert Zieschang für Wahl in Sachsen-Anhalt",
+      "text": "Sachsen-Anhalts CDU-Fraktion will laut ARD und dpa am Dienstag Innenministerin Tamara Zieschang bei der Ministerpräsidentenwahl gegen AfD-Kandidat Ulrich Siegmund aufstellen. Auch SPD und Linke haben Kandidatinnen. Siegmund fehlen in den ersten zwei Wahlgängen drei Stimmen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html"
+          "url": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html"
         },
         {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/international/am-dienstag-wird-wohl-ein-afd-politiker-zum-regierungschef-von-sachsen-anhalt-gewaehlt-was-sie-dazu-wissen-muessen-ld.10080695"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-cdu-zieschang-wahl-ministerpraesidentin-100.html"
         }
       ]
     },
     {
-      "headline": "Grüne wollen auch als Wirtschaftspartei gelten",
-      "text": "Der Grünen-Parteitag in Berlin hat Brantner mit 80,3 und Banaszak mit 81,8 Prozent als Vorsitzende bestätigt. Laut einem Beschluss will die Partei auch Wirtschaftspartei sein. Bei der Vermögenssteuer setzte die Grüne Jugend eine Grenze von 100 Millionen Euro durch.",
+      "headline": "Hamburger Gericht urteilt über mutmaßlichen „White Tiger“",
+      "text": "Das Landgericht Hamburg will am Montag das Urteil gegen einen 22-Jährigen sprechen, der als „White Tiger“ online Minderjährige missbraucht haben soll. Angeklagt sind 204 Taten, darunter Mord. Die Anklage fordert zehn Jahre Jugendstrafe und vorbehaltene Sicherungsverwahrung.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-vorsitzende-parteitag-100.html"
+          "url": "https://www.zdfheute.de/panorama/kriminalitaet/white-tiger-urteil-prozess-hamburg-100.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/urteil-gegen-mutmasslichen-paedokriminellen-white-tiger-erwartet-100.html"
         }
       ]
     },
     {
-      "headline": "Weitere Austritte im BSW nach Streit um die AfD",
-      "text": "Nach den vier bisherigen Vizechefs des BSW, darunter Christian Leye und Jessica Tatti, haben zwölf weitere Mitglieder ihren Austritt angekündigt, ebenso zwei Großspender. Die Kritiker werfen der Führung einen Rechtskurs vor. Wagenknecht nannte die AfD einen politischen Gegner.",
+      "headline": "Deutsche Rüstungskonzerne steigern Umsatz um 20 Prozent",
+      "text": "Vier deutsche Rüstungsfirmen haben ihre Rüstungserlöse 2025 laut dem Friedensforschungsinstitut SIPRI inflationsbereinigt um 20 Prozent gesteigert. Weltweit stiegen die Umsätze der 100 größten Hersteller auf den Rekordwert von 766 Milliarden Dollar, ein Plus von 7,7 Prozent.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/sipri-friedensforschungsinstitut-umsaetze-deutscher-ruestungskonzerne-stiegen-2025-um-20-prozent-100.html"
         },
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte-a-0524c79c-f3f1-41b9-971b-32845473688b"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450304/"
         }
       ]
     },
     {
-      "headline": "Steinmeier ruft Israel zu Offenheit für Kritik auf",
-      "text": "Bundespräsident Steinmeier hat bei seiner Abschiedsvisite in Israel für eine Zweistaatenlösung geworben. Israel solle auf Kritik nicht pauschal scharf reagieren. Er forderte mehr Hilfe für Gaza und äußerte Sorge über wachsenden Antisemitismus in Deutschland.",
+      "headline": "Wadephul reist zu Gesprächen nach China",
+      "text": "Außenminister Wadephul reist erneut nach China. Laut seiner Sprecherin will er auf weniger Ungleichgewichte im Handel hinwirken. Zudem will er Peking drängen, auf Moskau für Friedensgespräche zur Ukraine einzuwirken. Geplant sind Treffen mit dem Außen- und dem Handelsminister.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/steinmeier-jerusalem-israel-kritik-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/wadephul-reise-china-102.html"
         }
       ]
     }
