@@ -1,14 +1,14 @@
 {
   "datum": "2026-12-07",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Eisenkot wirbt vor Vertrauensvotum um weitere Partner",
-      "text": "Israels Oppositionsführer Gadi Eisenkot will vor dem Votum über seine Minderheitsregierung eine ultraorthodoxe Partei gewinnen. Laut BBC wird die Abstimmung nicht vor Donnerstag erwartet. Präsident Herzog rief am Montag zur Einheit auf. Netanjahus Likud lehnt die Regierung ab.",
+      "headline": "Eisenkot braucht Hilfe von außen für Minderheitsregierung",
+      "text": "Gadi Eisenkot ist für seine Minderheitsregierung in Israel auf arabische oder ultraorthodoxe Parteien angewiesen. Das Vertrauensvotum in der Knesset ist laut israelischen Medien frühestens am Donnerstag. Netanjahus Likud ruft die Abgeordneten zur Ablehnung auf.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmp3e89w1k08o"
+          "url": "https://www.bbc.com/news/articles/cmkgv00kdye3o"
         },
         {
           "name": "Al Jazeera",
@@ -17,8 +17,22 @@
       ]
     },
     {
-      "headline": "Tesla und SpaceX brechen Fusionsgespräche ab",
-      "text": "Tesla und SpaceX haben ihre Gespräche über einen Zusammenschluss beendet. Die Sonderausschüsse beider Firmen konnten sich nicht auf die Bedingungen einigen, auch nicht auf die Bewertung. Die Tesla-Aktie fiel laut BBC um 11,8 Prozent. Beide Konzerne führt Elon Musk.",
+      "headline": "Großbritannien sagt Ukraine weitere Storm-Shadow-Raketen zu",
+      "text": "Premierminister Andy Burnham hat dem ukrainischen Präsidenten Selenskyj in London ein neues Paket mit Marschflugkörpern vom Typ Storm Shadow zugesagt. Die Lieferung soll im kommenden Monat folgen. Selenskyj warnte vor hybriden Angriffen Russlands auf Finanzplätze wie London.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cwm2m90e470zo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems"
+        }
+      ]
+    },
+    {
+      "headline": "Tesla und SpaceX beenden Gespräche über Fusion",
+      "text": "Tesla und SpaceX haben ihre Verhandlungen über einen Zusammenschluss abgebrochen. Die Sonderausschüsse beider Konzerne konnten sich nicht auf die Bedingungen einigen, auch nicht auf die Bewertung. Die Tesla-Aktie fiel laut BBC um 11,8 Prozent. Beide Unternehmen führt Elon Musk.",
       "quellen": [
         {
           "name": "BBC",
@@ -31,66 +45,72 @@
       ]
     },
     {
-      "headline": "US-Militär bestätigt Beschuss eigener F-16 bei Hormus",
-      "text": "Der am Freitag bei der Straße von Hormus abgestürzte US-Kampfjet F-16 wurde laut dem Zentralkommando Centcom wohl irrtümlich von einem anderen US-Flugzeug angegriffen. Der Pilot wurde gerettet. Irans Außenamtssprecher äußerte sich am Montag spöttisch. Eine Untersuchung läuft.",
+      "headline": "Dutzende Tote bei Kämpfen um Baidoa in Somalia",
+      "text": "Im Südwesten Somalias kämpfen Anhänger des im März abgesetzten Regionalpräsidenten Laftagareen den zweiten Tag gegen die Armee um Baidoa. Die Angaben zu Toten reichen von 20 bis fast 80. Laut Reuters nannten Anwohner mindestens 40 Tote. Al Jazeera konnte die Zahlen nicht prüfen.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cje39dnq1lplo"
-        },
-        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
+          "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"
         }
       ]
     },
     {
-      "headline": "Pakistan meldet Autobombe bei Angriff auf Mine",
-      "text": "Beim Angriff auf das Bergbauprojekt Reko Diq in Belutschistan explodierte laut Pakistans Innenminister Naqvi eine Autobombe mit 2000 Kilogramm Sprengstoff. Acht Menschen starben. Naqvi macht Indiens Geheimdienst RAW verantwortlich. Indien nennt die Vorwürfe haltlos.",
+      "headline": "Wasserstoffbrand legt Teile des Rotterdamer Hafens lahm",
+      "text": "Nach dem Bruch einer Wasserstoffleitung von Gasunie brennt es im Hafen von Rotterdam. Die Maasvlakte war abgeriegelt, dort ruhte der Betrieb. Das Feuer brach am Sonntag aus. Straßen werden schrittweise geöffnet, laut der Sicherheitsregion bleibt die Lage aber kritisch.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+          "name": "NL Times",
+          "url": "https://nltimes.nl/2026/12/07/hydrogen-fire-grinds-operations-large-part-rotterdam-port-area-halt"
         },
         {
-          "name": "Dawn",
-          "url": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp"
-        }
-      ]
-    },
-    {
-      "headline": "Israel tötet Chef des militärischen Hamas-Flügels",
-      "text": "Israel hat bei einem Luftangriff in Gaza-Stadt Nafez Sabih getötet, den Chef der Kassam-Brigaden der Hamas. Die Hamas bestätigte seinen Tod. Insgesamt starben sechs Menschen, laut einer Klinik auch zwei Kinder. Sabih ist der fünfte seit Oktober 2023 getötete Chef der Brigaden.",
-      "quellen": [
-        {
-          "name": "AFP",
-          "url": "https://www.yahoo.com/news/world/articles/israel-kills-hamas-military-chief-094319760.html"
-        },
-        {
-          "name": "The Jerusalem Post",
-          "url": "https://www.jpost.com/israel-news/defense-news/article-917222"
+          "name": "NL Times",
+          "url": "https://nltimes.nl/2026/12/07/average-evening-rush-hour-expected-roads-around-maasvlakte-hydrogen-fire-reopen"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "CDU stellt Zieschang gegen AfD-Kandidaten Siegmund auf",
-      "text": "Die CDU in Sachsen-Anhalt will laut ARD Ministerin Tamara Zieschang bei der Ministerpräsidentenwahl am Dienstag gegen Ulrich Siegmund von der AfD aufstellen. Laut ORF laufen Gespräche über eine gemeinsame Kandidatur mit SPD und Grünen. Der AfD fehlen drei Stimmen zur Mehrheit.",
+      "headline": "SPD und Grüne stützen Zieschang gegen Siegmund",
+      "text": "Vor der Wahl des Regierungschefs in Sachsen-Anhalt am Dienstag hat SPD-Ministerin Grimm-Benne ihre Kandidatur zurückgezogen. SPD und Grüne stützen nun CDU-Innenministerin Zieschang. AfD-Kandidat Siegmund braucht in den ersten zwei Wahlgängen drei Stimmen von anderen Fraktionen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-kandidatin-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
         },
         {
           "name": "ORF",
-          "url": "https://orf.at/stories/3450376/"
+          "url": "https://orf.at/stories/3450386/"
+        }
+      ]
+    },
+    {
+      "headline": "Audi will Werk Neckarsulm unter Bedingungen erhalten",
+      "text": "Audi will in Neckarsulm noch in den 2030er-Jahren ein E-Auto in hoher Stückzahl bauen, wenn Fertigungs- und Arbeitskosten deutlich sinken. Der Betriebsrat fürchtet laut einem Infoblatt, dass bis zu 12.500 zusätzliche Stellen in Deutschland wegfallen. Audi kommentierte das nicht.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html"
+        }
+      ]
+    },
+    {
+      "headline": "BND bereitet laut WDR Einsätze in der Ukraine vor",
+      "text": "Der BND plant laut einem WDR-Bericht, seine Hilfe für die Ukraine deutlich auszuweiten. Er soll demnach Ziele in Russland aufspüren und Personal in die Ukraine schicken. Grundlage ist ein neues Gesetz, das zum Jahresbeginn gelten soll. Die Regierung bestätigte das nicht.",
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450363/"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bnd-bereitet-sich-auf-einsatz-in-der-ukraine-vor-100.html"
         }
       ]
     },
     {
       "headline": "„White Tiger“ wegen Mordes zu Jugendstrafe verurteilt",
-      "text": "Das Hamburger Landgericht hat den als „White Tiger“ bekannten Shahriar J. zu neuneinhalb Jahren Jugendstrafe verurteilt, auch wegen Mordes an einem Jungen aus den USA. Laut Gericht ist es das erste deutsche Mordurteil, bei dem sich das Opfer in einem anderen Erdteil befand.",
+      "text": "Das Hamburger Landgericht hat Shahriar J. alias „White Tiger“ zu neuneinhalb Jahren Jugendstrafe verurteilt, auch wegen Mordes an einem in den USA lebenden 13-Jährigen. Laut Gericht ist es das erste deutsche Mordurteil über Kontinente hinweg. Die Verteidigung ging in Revision.",
       "quellen": [
         {
           "name": "ZDFheute",
@@ -99,34 +119,6 @@
         {
           "name": "ORF",
           "url": "https://orf.at/stories/3450337/"
-        }
-      ]
-    },
-    {
-      "headline": "Wadephul zieht vorsichtig optimistische China-Bilanz",
-      "text": "Nach Gesprächen in Peking sieht Außenminister Wadephul mit vorsichtigem Optimismus eine gewachsene Bereitschaft, außenpolitische Interessen gemeinsam zu verfolgen. Er forderte China auf, Russland stärker unter Druck zu setzen, damit der Krieg in der Ukraine endet.",
-      "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/wadephul-vorsichtig-optimistisch-nach-gespraechen-in-china-104.html"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Deutsche Rüstungsfirmen steigern Rüstungserlöse um 20 Prozent",
-      "text": "Vier deutsche Rüstungsfirmen steigerten ihre Rüstungserlöse 2025 laut dem Institut SIPRI inflationsbereinigt um 20 Prozent auf 19 Milliarden Dollar. Weltweit stiegen die Umsätze der 100 größten Hersteller auf den Rekordwert von 766 Milliarden Dollar, ein Plus von 7,7 Prozent.",
-      "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/sipri-friedensforschungsinstitut-umsaetze-deutscher-ruestungskonzerne-stiegen-2025-um-20-prozent-100.html"
-        },
-        {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3450304/"
         }
       ]
     }
