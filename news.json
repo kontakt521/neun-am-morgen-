@@ -1,108 +1,120 @@
 {
   "datum": "2026-12-08",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Trump droht bei Shutdown mit Truppenabzug aus Europa",
-      "text": "Trump hat für den Fall eines Shutdowns gedroht, Soldaten aus Asien, Europa und Afrika abzuziehen und keine Auslandshilfe mehr zu leisten, auch nicht für die Ukraine. Der Kongress muss bis Freitag einen Haushalt beschließen. Ob er die Hilfe ohne Kongress stoppen kann, ist offen.",
+      "headline": "Pentagon bereitet bei Shutdown Truppenabzug aus Europa vor",
+      "text": "US-Verteidigungsminister Hegseth hat laut BBC einen Erlass entworfen, der bei einem Shutdown alle Hilfe für die Ukraine stoppen und den Abzug von Soldaten aus Europa einleiten würde. Die Finanzierung des Bundes endet am Freitag. Analysten sehen darin vor allem ein Druckmittel.",
       "quellen": [
         {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmn503dlkgezo"
+        },
+        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"
         }
       ]
     },
     {
-      "headline": "Vereidigung von Eisenkots Regierung nicht vor Donnerstag",
-      "text": "Eisenkots israelische Regierung wird laut ynet nicht vor Donnerstag vereidigt. Er verhandelt weiter mit der ultraorthodoxen Partei Vereinigtes Thora-Judentum. Das Vertrauensvotum muss bis zum 14. Dezember stattfinden. Bis zur Vereidigung bleibt Netanjahu geschäftsführend im Amt.",
+      "headline": "Ultraorthodoxe Partei verhandelt mit Eisenkot über Eintritt",
+      "text": "Rabbiner Hirsch überlässt laut ynet die Entscheidung über einen Eintritt der Partei Vereinigtes Thora-Judentum in Eisenkots Koalition Rabbiner Landau, obwohl er selbst dagegen ist. Landau wies die Partei an, Verhandlungen voranzutreiben. Die Abstimmung ist für Donnerstag geplant.",
       "quellen": [
         {
           "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/hjmkmk4lqg"
-        },
-        {
-          "name": "European Jewish Press",
-          "url": "https://ejpress.org/confidence-vote-on-eisenkot-government-not-before-wednesday/"
+          "url": "https://www.ynetnews.com/article/b1uhxehx7g"
         }
       ]
     },
     {
-      "headline": "Katar wirft Iran Angriff auf Flüssiggastanker vor",
-      "text": "Katar hat einen Angriff auf seinen Flüssiggastanker Umm Salal scharf verurteilt und macht Iran verantwortlich. Das Schiff wurde laut der Reederei Nakilat im Golf von einem unbekannten Objekt getroffen, die Besatzung blieb unverletzt. Katar vermittelt zwischen Iran und den USA.",
+      "headline": "Golfstaaten stellen sich nach Tankerangriff hinter Katar",
+      "text": "Der Golf-Kooperationsrat und das Arabische Parlament verurteilen den Angriff auf den katarischen Flüssiggastanker Umm Salal, für den Katar Iran verantwortlich macht. Saudi-Arabien forderte Iran auf, Angriffe auf Nachbarländer zu beenden. Katar behält sich Schutzmaßnahmen vor.",
       "quellen": [
         {
           "name": "Arab News",
           "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-qatari-lng-tanker-3015623"
-        }
-      ]
-    },
-    {
-      "headline": "Tesla und SpaceX brechen Gespräche über Fusion ab",
-      "text": "Tesla und SpaceX haben ihre Gespräche über einen Zusammenschluss beendet. Laut einer Pflichtmitteilung von Tesla konnten sie sich nicht auf die Bedingungen einigen, auch nicht auf die Bewertung. Die Tesla-Aktie verlor im frühen Handel 12,3 Prozent. Beide Konzerne führt Elon Musk.",
-      "quellen": [
+        },
         {
-          "name": "CBS News (Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-call-off-merger-122633674.html"
+          "name": "Gulf Times",
+          "url": "https://www.gulf-times.com/article/739776/qatar/qatar-condemns-in-strongest-terms-iranian-attack-on-lng-carrier-umm-slal"
         }
       ]
     },
     {
-      "headline": "Großbritannien verbietet Kindern unter 16 soziale Medien",
-      "text": "Das britische Verbot sozialer Medien für Kinder unter 16 gilt ab dem 26. Mai 2027. Betroffen sind laut Regierung voraussichtlich YouTube, TikTok und Instagram. Plattformen müssen das Alter zuverlässig prüfen. Sonst drohen Strafen bis zu 10 Prozent des maßgeblichen Umsatzes.",
+      "headline": "Libanon hält trotz Protesten an Hisbollah-Verfahren fest",
+      "text": "Libanons Präsident Aoun hat per Dekret bekräftigt, dass der Justizrat den Fall um geschmuggelten Hisbollah-Sprengstoff verhandelt. Hisbollah-Anhänger blockieren weiter Straßen, auch in Beirut. In den ersten Protesttagen wurden laut Al Jazeera über 100 Sicherheitskräfte verletzt.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+          "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread"
+        },
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/ry1aqojgmx"
+        }
+      ]
+    },
+    {
+      "headline": "Frankreich will acht neue Atomreaktoren bauen",
+      "text": "Präsident Macron hat den Bau von acht neuen Atomreaktoren an vier Standorten angekündigt. EDF soll bis 2030 sechs weitere an drei Standorten prüfen. Hinzu kommen sechs 2022 angekündigte EPR2-Reaktoren, deren Finanzierung laut Macron die EU-Kommission gebilligt hat.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Siegmund verfehlt in Sachsen-Anhalt knapp die Mehrheit",
-      "text": "AfD-Kandidat Siegmund hat bei der Wahl zum Ministerpräsidenten von Sachsen-Anhalt im ersten Wahlgang 41 Stimmen erhalten, eine weniger als nötig. Die AfD-Fraktion hat 39 Sitze. CDU-Kandidatin Zieschang kam auf 26 Stimmen. Die Sitzung sollte um 12 Uhr weitergehen.",
+      "headline": "Siegmund ist erster AfD-Ministerpräsident",
+      "text": "Sachsen-Anhalts Landtag hat Siegmund im zweiten Durchgang zum Regierungschef gewählt. Er bekam 44 der 83 Stimmen, fünf über der Sitzzahl der AfD. Sein rein männliches Kabinett ist vereidigt. Kanzler Merz sieht einen tiefen Einschnitt. Mehrere Länder wollen ein AfD-Verbot prüfen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
+          "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html"
         },
         {
           "name": "ORF",
-          "url": "https://orf.at/stories/3450423/"
+          "url": "https://orf.at/stories/3450436/"
         }
       ]
     },
     {
-      "headline": "Koalition verschiebt Rentenreform ins nächste Jahr",
-      "text": "Die Koalition bringt die Rentenreform erst im kommenden Jahr ins Kabinett, nicht wie von Kanzler Merz gewünscht vor Weihnachten. Die Kapitalrente soll laut Regierungskreisen Teil eines Gesamtpakets sein und 2028 starten. CDU-Generalsekretärin Hoppermann verlangt Änderungen.",
+      "headline": "Union beharrt auf Kapitalrente im Rentenpaket",
+      "text": "Unionsfraktionschef Frei hat die Verschiebung der Rentenreform ins Jahr 2027 verteidigt. Qualität gehe vor Tempo. Die Union verlangt, dass die ab 2028 geplante Kapitalrente fest im Gesetzentwurf verankert wird. SPD-Fraktionschef Miersch betonte, die Reform sei nicht abgesagt.",
       "quellen": [
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/spd-fraktionschef-miersch-bestaetigt-rentenreform-wird-verschoben-und-kommt-erst-naechstes-jahr-ins--100.html"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c"
         },
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3450408/"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/koalition-verteidigt-verschiebung-der-rentenreform-ins-naechste-jahr-100.html"
         }
       ]
     },
     {
-      "headline": "Munich Re nimmt nach Cyberangriff Systeme vom Netz",
-      "text": "Munich Re hat nach einem Cyberangriff alle aus dem Internet erreichbaren Systeme abgeschaltet, auch bei Ergo und MEAG. Sie sollen schrittweise wieder starten. Auch Nestlé prüft Hinweise auf eine Attacke. Folgen für das Geschäft seien laut dem Konzern nicht festgestellt worden.",
+      "headline": "Firmenpleiten erreichen höchsten Stand seit 2012",
+      "text": "Laut Creditreform haben 2026 bisher 26.200 Firmen in Deutschland Insolvenz beantragt, 9,1 Prozent mehr als im Vorjahr. Mehr Fälle gab es zuletzt 2012. 305.000 Arbeitsplätze sind gefährdet. Dienstleister traf es am stärksten. Für 2027 erwartet Creditreform noch mehr Pleiten.",
+      "quellen": [
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Karlsruhe beanstandet Steuerregel für Aktienverluste",
+      "text": "Das Bundesverfassungsgericht hält es für grundgesetzwidrig, dass Verluste aus Aktienverkäufen nur mit Aktiengewinnen verrechenbar sind. Bis Ende 2027 muss der Gesetzgeber nachbessern, sodass auch Aktienfonds-Gewinne verrechenbar sind. Zinsen und Dividenden betrifft das nicht.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Audi könnte laut IG Metall bis zu 12.500 Arbeitsplätze streichen",
-      "text": "Bei Audi könnten in Deutschland laut IG Metall maximal 12.500 Arbeitsplätze wegfallen, zudem seien starke Kürzungen der Einkommen geplant. Laut Aufsichtsrat soll das Werk Neckarsulm über 2031 hinaus bestehen, sofern es seine Fertigungskosten erheblich senkt.",
-      "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/oezdemir-begruesst-beschluss-zu-audi-werk-in-neckarsulm-100.html"
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
         }
       ]
     }
