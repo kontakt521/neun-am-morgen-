@@ -1,34 +1,34 @@
 {
   "datum": "2026-12-08",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
       "headline": "Pentagon bereitet bei Shutdown Truppenabzug aus Europa vor",
-      "text": "US-Verteidigungsminister Hegseth hat laut BBC einen Erlass entworfen, der bei einem Shutdown alle Hilfe für die Ukraine stoppen und den Abzug von Soldaten aus Europa einleiten würde. Die Finanzierung des Bundes endet am Freitag. Analysten sehen darin vor allem ein Druckmittel.",
+      "text": "Pentagon-Chef Hegseth hat laut BBC einen Erlass entworfen, der bei einem Shutdown alle Unterstützung für die Ukraine stoppen und die Verlegung von Soldaten aus Europa einleiten würde. Der Bund ist bis Freitag 24 Uhr finanziert. Selenskyj hofft, dass es nicht so weit kommt.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cmn503dlkgezo"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"
         }
       ]
     },
     {
-      "headline": "Ultraorthodoxe Partei verhandelt mit Eisenkot über Eintritt",
-      "text": "Rabbiner Hirsch überlässt laut ynet die Entscheidung über einen Eintritt der Partei Vereinigtes Thora-Judentum in Eisenkots Koalition Rabbiner Landau, obwohl er selbst dagegen ist. Landau wies die Partei an, Verhandlungen voranzutreiben. Die Abstimmung ist für Donnerstag geplant.",
+      "headline": "Netanjahu ruft zu Protest gegen Eisenkots Regierung auf",
+      "text": "Interimsregierungschef Netanjahu ruft Anhänger auf, am Mittwoch mit ihm vor der Knesset gegen Eisenkots Regierungsbildung zu protestieren. Laut ynet treibt die Partei Vereinigtes Thora-Judentum Gespräche über einen Beitritt voran. Eisenkot strebt die Abstimmung am Donnerstag an.",
       "quellen": [
         {
           "name": "Ynetnews",
           "url": "https://www.ynetnews.com/article/b1uhxehx7g"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
         }
       ]
     },
     {
       "headline": "Golfstaaten stellen sich nach Tankerangriff hinter Katar",
-      "text": "Der Golf-Kooperationsrat und das Arabische Parlament verurteilen den Angriff auf den katarischen Flüssiggastanker Umm Salal, für den Katar Iran verantwortlich macht. Saudi-Arabien forderte Iran auf, Angriffe auf Nachbarländer zu beenden. Katar behält sich Schutzmaßnahmen vor.",
+      "text": "Der Golf-Kooperationsrat und das Arabische Parlament verurteilen den Angriff auf den katarischen Flüssiggastanker Umm Salal, für den Katar Iran verantwortlich macht. Saudi-Arabien verlangt von Iran ein Ende der Angriffe auf Nachbarn. Laut Reuters blieb die Besatzung unverletzt.",
       "quellen": [
         {
           "name": "Arab News",
@@ -42,7 +42,7 @@
     },
     {
       "headline": "Libanon hält trotz Protesten an Hisbollah-Verfahren fest",
-      "text": "Libanons Präsident Aoun hat per Dekret bekräftigt, dass der Justizrat den Fall um geschmuggelten Hisbollah-Sprengstoff verhandelt. Hisbollah-Anhänger blockieren weiter Straßen, auch in Beirut. In den ersten Protesttagen wurden laut Al Jazeera über 100 Sicherheitskräfte verletzt.",
+      "text": "Libanons Präsident Aoun hat per Dekret bekräftigt, dass der Fall um geschmuggelten Hisbollah-Sprengstoff vor den Justizrat kommt. Hisbollah-Anhänger blockieren weiter Straßen, auch in Beirut. In den ersten Protesttagen wurden laut Al Jazeera über 100 Sicherheitskräfte verletzt.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -68,21 +68,21 @@
   "national": [
     {
       "headline": "Siegmund ist erster AfD-Ministerpräsident",
-      "text": "Sachsen-Anhalts Landtag hat Siegmund im zweiten Durchgang zum Regierungschef gewählt. Er bekam 44 der 83 Stimmen, fünf über der Sitzzahl der AfD. Sein rein männliches Kabinett ist vereidigt. Kanzler Merz sieht einen tiefen Einschnitt. Mehrere Länder wollen ein AfD-Verbot prüfen.",
+      "text": "Sachsen-Anhalts Landtag hat Siegmund mit 44 der 83 Stimmen gewählt, obwohl seine Fraktion nur 39 Sitze hat. Die CDU-Spitze leitete den Ausschluss von Mohring ein, der einen Staatssekretärsposten bei Siegmund annahm. Zehn Länder wollen die Chancen eines AfD-Verbots ausloten.",
       "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html"
-        },
         {
           "name": "ORF",
           "url": "https://orf.at/stories/3450436/"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html"
         }
       ]
     },
     {
       "headline": "Union beharrt auf Kapitalrente im Rentenpaket",
-      "text": "Unionsfraktionschef Frei hat die Verschiebung der Rentenreform ins Jahr 2027 verteidigt. Qualität gehe vor Tempo. Die Union verlangt, dass die ab 2028 geplante Kapitalrente fest im Gesetzentwurf verankert wird. SPD-Fraktionschef Miersch betonte, die Reform sei nicht abgesagt.",
+      "text": "Unionsfraktionschef Frei verteidigt, dass das Rentenpaket erst 2027 ins Kabinett kommt. Qualität gehe vor Tempo. Die Union verlangt, dass die ab 2028 geplante Kapitalrente im Gesetzentwurf verankert wird. SPD-Fraktionschef Miersch betonte, die Reform sei nicht abgesagt.",
       "quellen": [
         {
           "name": "Spiegel",
@@ -96,7 +96,7 @@
     },
     {
       "headline": "Firmenpleiten erreichen höchsten Stand seit 2012",
-      "text": "Laut Creditreform haben 2026 bisher 26.200 Firmen in Deutschland Insolvenz beantragt, 9,1 Prozent mehr als im Vorjahr. Mehr Fälle gab es zuletzt 2012. 305.000 Arbeitsplätze sind gefährdet. Dienstleister traf es am stärksten. Für 2027 erwartet Creditreform noch mehr Pleiten.",
+      "text": "Laut Creditreform haben 2026 bisher 26.200 Firmen in Deutschland Insolvenz beantragt, 9,1 Prozent mehr als im Vorjahr. Mehr Fälle gab es zuletzt 2012. Gefährdet sind 305.000 Jobs. Besonders betroffen sind Dienstleister. Für 2027 erwartet Creditreform noch mehr Pleiten.",
       "quellen": [
         {
           "name": "Spiegel",
@@ -110,7 +110,7 @@
     },
     {
       "headline": "Karlsruhe beanstandet Steuerregel für Aktienverluste",
-      "text": "Das Bundesverfassungsgericht hält es für grundgesetzwidrig, dass Verluste aus Aktienverkäufen nur mit Aktiengewinnen verrechenbar sind. Bis Ende 2027 muss der Gesetzgeber nachbessern, sodass auch Aktienfonds-Gewinne verrechenbar sind. Zinsen und Dividenden betrifft das nicht.",
+      "text": "Das Bundesverfassungsgericht hält es für grundgesetzwidrig, dass Verluste aus Aktienverkäufen nur mit Aktiengewinnen verrechenbar sind. Bis Ende 2027 muss der Gesetzgeber nachbessern, sodass auch Gewinne aus Aktienfonds verrechenbar sind. Zinsen und Dividenden betrifft das nicht.",
       "quellen": [
         {
           "name": "tagesschau",
