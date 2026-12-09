@@ -1,24 +1,10 @@
 {
   "datum": "2026-12-09",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Huthi-Geschoss trifft Kingdom Tower in Riad",
-      "text": "Ein Huthi-Geschoss hat in der Nacht zu Mittwoch gegen 1.20 Uhr den Kingdom Tower in Riad getroffen. Laut Zivilschutz gab es 13 Verletzte, sieben Saudis und sechs Ausländer. Die Militärkoalition meldet zwei abgefangene Raketen. Eigentümer Alwaleed bin Talal ordnete Reparaturen an.",
-      "quellen": [
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/"
-        },
-        {
-          "name": "CBC",
-          "url": "https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773"
-        }
-      ]
-    },
-    {
-      "headline": "Eisenkot gewinnt Ultraorthodoxe vor Vertrauensvotum",
-      "text": "Israels Oppositionsführer Eisenkot hat einen Koalitionsvertrag mit dem Vereinigten Thora-Judentum unterzeichnet und kommt auf 54 der 120 Sitze. Abgestimmt wird am Donnerstag. Die Knesset kippte laut israelischen Medien mit 65 zu 44 Stimmen ein Gesetz aus Netanjahus Justizreform.",
+      "headline": "Knesset kippt Justizreform vor Vertrauensvotum für Eisenkot",
+      "text": "Israels Parlament hat laut israelischen Medien mit 65 zu 44 Stimmen ein Gesetz von 2025 zur Richterauswahl aufgehoben. Oppositionsführer Eisenkot kommt nach einem Vertrag mit dem Vereinigten Thora-Judentum auf 54 der 120 Sitze. Das Vertrauensvotum ist für Donnerstag angesetzt.",
       "quellen": [
         {
           "name": "BBC",
@@ -26,100 +12,102 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades"
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms"
         }
       ]
     },
     {
-      "headline": "Hisbollah-Anhänger legen Beirut stundenlang lahm",
-      "text": "Hisbollah-Anhänger haben am Mittwoch, dem neunten Protesttag in Folge, Straßen in und um Beirut blockiert, auch zum Flughafen. Nach rund vier Stunden gaben Armee und Sicherheitskräfte die meisten frei. Präsident Aoun sieht durch die Proteste den inneren Frieden bedroht.",
+      "headline": "US-Notenbank Fed erhöht den Leitzins erneut",
+      "text": "Die Fed hat den Leitzins am Mittwoch um einen Viertelpunkt auf 4 bis 4,25 Prozent angehoben, zum zweiten Mal 2026. Alle zwölf Mitglieder des Gremiums stimmten dafür. Präsident Trump hatte am Sonntag eine große Zinssenkung verlangt. Im November fielen in den USA 6000 Stellen weg.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests"
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+        }
+      ]
+    },
+    {
+      "headline": "US-Repräsentantenhaus beschließt Übergangshaushalt",
+      "text": "Das Repräsentantenhaus hat mit 344 zu 74 Stimmen einen Übergangshaushalt bis März beschlossen. Ob der Senat folgt, ist offen, sonst droht ab Freitag um Mitternacht ein Shutdown. Präsident Trump droht dann mit Truppenabzug aus Europa und einem Stopp der Ukraine-Hilfe.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+        }
+      ]
+    },
+    {
+      "headline": "Huthi-Angriff trifft Kingdom Tower in Riad",
+      "text": "Ein Huthi-Geschoss hat in der Nacht zu Mittwoch den Kingdom Tower in Riad getroffen. Laut Zivilschutz gab es 13 Verletzte, sieben Saudis und sechs Ausländer. Die Huthis hatten vorab gewarnt. Ihr Gesundheitsministerium meldet acht Tote durch einen saudischen Angriff in Sanaa.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cr782q4gv2glo"
         },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/"
+        }
+      ]
+    },
+    {
+      "headline": "Hisbollah-Anhänger blockieren Straßen in Beirut",
+      "text": "Hisbollah-Anhänger haben am Mittwoch, dem neunten Protesttag in Folge, Straßen in und um Beirut blockiert, auch zum Flughafen. Nach rund vier Stunden gaben Armee und Sicherheitskräfte die meisten frei. Anlass ist die Übergabe eines Sprengstofffalls an ein Sondergericht.",
+      "quellen": [
         {
           "name": "Arab News",
           "url": "https://www.arabnews.com/middle-east/lebanese-army-reopens-beirut-roads-after-hezbollah-supporters-block-them-in-protest-3015736"
-        }
-      ]
-    },
-    {
-      "headline": "Pentagon plant bei Shutdown Truppenabzug aus Europa",
-      "text": "Minister Hegseth hat laut Berichten einen Erlass entworfen, der bei einem Shutdown die Hilfe für die Ukraine stoppen und einen Teilabzug von Truppen aus Europa einleiten würde. Das Bundesgeld reicht bis Freitag 24 Uhr. Der Republikaner Tillis nannte Trumps Drohung gefährlich.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmn503dlkgezo"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/"
-        }
-      ]
-    },
-    {
-      "headline": "Iran schließt Behörden wegen Gasmangels und Grippe",
-      "text": "Iran hat für Mittwoch landesweit Behörden und öffentliche Einrichtungen geschlossen. Regierungssprecherin Mohajerani nannte Brennstoffsparen und die Grippewelle als Gründe. Schulen und Universitäten lehren online. Die offizielle Inflation erreichte im Dezember 80,1 Prozent.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm04w2vdw7d0o"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Merz weist Vorwurf von CDU-Stimmen für Siegmund zurück",
-      "text": "Kanzler Merz hat im Bundestag erneut bestritten, dass CDU-Abgeordnete Siegmund zum Regierungschef Sachsen-Anhalts gewählt haben. Der AfD-Politiker bekam 44 Stimmen, seine Partei hat 39 Sitze. Laut ORF will Niedersachsen keine sensiblen Informationen mehr mit dem Land teilen.",
+      "headline": "Bundestag beschließt Widerspruchslösung bei Organspende",
+      "text": "Der Bundestag hat die Widerspruchslösung beschlossen. 355 Abgeordnete stimmten dafür, 211 dagegen, 14 enthielten sich. Ab 2030 gelten Erwachsene als Organspender, wenn sie nicht widersprochen haben. Fraktionsvorgaben gab es keine. Rund 8200 Menschen warten auf ein Spenderorgan.",
       "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/eilmeldung/widerspruchsloesung-organspende-102.html"
+        },
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/merz-bundestag-regierungsbefragung-sachsen-anhalt-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/organspende-bundestag-widerspruch-einverstaendnis-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Tumulte im Bundestag nach Wahl von Siegmund",
+      "text": "Die Linke störte die Befragung von Kanzler Merz mit einem Banner und Zwischenrufen. Merz bestritt, dass CDU-Abgeordnete Siegmund gewählt haben, und verdächtigte das BSW. Der AfD-Politiker erhielt 44 Stimmen, seine Partei hat 39 Sitze. SPD-Fraktionschef Miersch will Aufklärung.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html"
         },
+        {
+          "name": "SRF",
+          "url": "https://www.srf.ch/news/international/afd-ministerpraesident-siegmund-die-afd-der-feueralarm-und-die-machtlosigkeit-des-kanzlers"
+        }
+      ]
+    },
+    {
+      "headline": "Schwesig will SPD-Vorsitzende werden",
+      "text": "Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig hat am Abend auf Instagram ihre Kandidatur für den SPD-Vorsitz erklärt. Sie strebt eine Doppelspitze an und will Regierungschefin bleiben. Bislang hatte sich nur Heil beworben. Die SPD wählt ihre Spitze im Januar in Bremen neu.",
+      "quellen": [
         {
           "name": "ORF",
-          "url": "https://orf.at/stories/3450521/"
-        }
-      ]
-    },
-    {
-      "headline": "Bundestag stimmt über Widerspruchslösung bei Organspende ab",
-      "text": "Der Bundestag entscheidet am Mittwoch über drei Anträge zur Organspende. Die Widerspruchslösung tragen 254 Abgeordnete aus Union, SPD, Linken und Grünen. Volljährige gälten dann als Spender, sofern sie nicht widersprechen. Rund 8200 Menschen warten derzeit auf ein Spenderorgan.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-organspende-widerspruchsloesung-100.html"
+          "url": "https://orf.at/stories/3450578/"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/worum-geht-es-bei-der-organspende-entscheidung-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Zehn Länder wollen AfD-Verbot prüfen lassen",
-      "text": "Zehn Bundesländer wollen am 18. Dezember über den Bundesrat eine Arbeitsgruppe anstoßen, die die Chancen eines AfD-Verbotsverfahrens prüft. Ihr Bericht soll bis November 2027 vorliegen. CSU-Chef Söder hält ein Verbot juristisch für aussichtslos, Kanzler Merz bleibt skeptisch.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/rehlinger-haelt-arbeitsgruppe-fuer-notwendig-soeder-sieht-keine-chance-fuer-afd-verbot-100.html"
+          "url": "https://www.deutschlandfunk.de/schwesig-kuendigt-kandidatur-fuer-spd-vorsitz-an-102.html"
         }
       ]
     },
     {
       "headline": "Union und SPD wollen Tankregel zum Jahresende kippen",
-      "text": "Seit April dürfen Tankstellen Spritpreise nur einmal am Tag um 12 Uhr anheben. Laut einem Änderungsantrag von Union und SPD soll das ab 1. Januar 2027 nicht mehr gelten. Begründet wird das mit dem hohen Kontrollaufwand der Länder. Der ADAC begrüßt den Schritt.",
+      "text": "Tankstellen dürfen Preise seit April nur einmal am Tag um 12 Uhr anheben. Union und SPD wollen diese Regel zum Jahreswechsel abschaffen. Laut SPD-Politiker Roloff führte sie zu höheren Preissprüngen am Mittag. Ab Januar ist ein Spritpreisdeckel geplant. Der ADAC begrüßt das.",
       "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html"
-        },
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/koalition-12-uhr-regel-tanken-100.html"
