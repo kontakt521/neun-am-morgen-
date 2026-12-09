@@ -1,52 +1,52 @@
 {
   "datum": "2026-12-09",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Huthi-Angriff beschädigt Kingdom Tower in Riad",
-      "text": "Bei einem Huthi-Angriff ist in der Nacht zu Mittwoch der Kingdom Tower in Riad beschädigt worden. Laut saudischem Zivilschutz gab es 13 Verletzte, sieben Saudis und sechs Ausländer. Die Militärkoalition meldet zwei abgefangene Raketen. Die Huthi hatten zur Räumung aufgerufen.",
+      "headline": "Huthi-Geschoss trifft Kingdom Tower in Riad",
+      "text": "Ein Huthi-Geschoss hat in der Nacht zu Mittwoch gegen 1.20 Uhr den Kingdom Tower in Riad getroffen. Laut Zivilschutz gab es 13 Verletzte, sieben Saudis und sechs Ausländer. Die Militärkoalition meldet zwei abgefangene Raketen. Eigentümer Alwaleed bin Talal ordnete Reparaturen an.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/"
         },
+        {
+          "name": "CBC",
+          "url": "https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773"
+        }
+      ]
+    },
+    {
+      "headline": "Eisenkot gewinnt Ultraorthodoxe vor Vertrauensvotum",
+      "text": "Israels Oppositionsführer Eisenkot hat einen Koalitionsvertrag mit dem Vereinigten Thora-Judentum unterzeichnet und kommt auf 54 der 120 Sitze. Abgestimmt wird am Donnerstag. Die Knesset kippte laut israelischen Medien mit 65 zu 44 Stimmen ein Gesetz aus Netanjahus Justizreform.",
+      "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cr782q4gv2glo"
-        }
-      ]
-    },
-    {
-      "headline": "Knesset stimmt am Donnerstag über Eisenkots Regierung ab",
-      "text": "Parlamentspräsident Kahana hat für Donnerstag 14 Uhr Ortszeit eine Sitzung zur Bildung der Regierung Eisenkot angesetzt. Laut Ynet kann Eisenkot mit 54 Stimmen rechnen, mit dem Vereinigten Thora-Judentum wären es 61. Netanjahu rief für Mittwoch zum Protest vor der Knesset auf.",
-      "quellen": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/bybxzdueqg"
+          "url": "https://www.bbc.com/news/articles/c54gn4yvp32jo"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+          "url": "https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades"
         }
       ]
     },
     {
-      "headline": "Hisbollah-Anhänger blockieren Straßen in Beirut",
-      "text": "Anhänger der Hisbollah haben am Mittwochmorgen wichtige Straßen in Beirut blockiert, auch die zum Flughafen. Armee und Sicherheitskräfte gaben die meisten wieder frei. Die Proteste richten sich dagegen, dass ein Fall um beschlagnahmten Sprengstoff vor den Justizrat kommt.",
+      "headline": "Hisbollah-Anhänger legen Beirut stundenlang lahm",
+      "text": "Hisbollah-Anhänger haben am Mittwoch, dem neunten Protesttag in Folge, Straßen in und um Beirut blockiert, auch zum Flughafen. Nach rund vier Stunden gaben Armee und Sicherheitskräfte die meisten frei. Präsident Aoun sieht durch die Proteste den inneren Frieden bedroht.",
       "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests"
+        },
         {
           "name": "Arab News",
           "url": "https://www.arabnews.com/middle-east/lebanese-army-reopens-beirut-roads-after-hezbollah-supporters-block-them-in-protest-3015736"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown"
         }
       ]
     },
     {
-      "headline": "Pentagon droht bei Shutdown mit Truppenabzug aus Europa",
-      "text": "Minister Hegseth hat laut BBC einen Erlass entworfen, der bei einem Shutdown die Hilfe für die Ukraine stoppen und einen Teilabzug der US-Truppen aus Europa einleiten würde. Das Geld des Bundes reicht bis Freitag um Mitternacht. Der Republikaner Tillis verurteilte Trumps Drohung.",
+      "headline": "Pentagon plant bei Shutdown Truppenabzug aus Europa",
+      "text": "Minister Hegseth hat laut Berichten einen Erlass entworfen, der bei einem Shutdown die Hilfe für die Ukraine stoppen und einen Teilabzug von Truppen aus Europa einleiten würde. Das Bundesgeld reicht bis Freitag 24 Uhr. Der Republikaner Tillis nannte Trumps Drohung gefährlich.",
       "quellen": [
         {
           "name": "BBC",
@@ -59,38 +59,34 @@
       ]
     },
     {
-      "headline": "Iran schließt Behörden wegen Brennstoffmangels und Grippe",
-      "text": "Iran hat für Mittwoch landesweit Behörden und öffentliche Einrichtungen geschlossen. Regierungssprecherin Mohajerani verwies auf nötiges Brennstoffsparen und die Grippewelle. Schulen und Universitäten lehren online. US-Finanzminister Bessent sieht darin eine Folge des US-Drucks.",
+      "headline": "Iran schließt Behörden wegen Gasmangels und Grippe",
+      "text": "Iran hat für Mittwoch landesweit Behörden und öffentliche Einrichtungen geschlossen. Regierungssprecherin Mohajerani nannte Brennstoffsparen und die Grippewelle als Gründe. Schulen und Universitäten lehren online. Die offizielle Inflation erreichte im Dezember 80,1 Prozent.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cm04w2vdw7d0o"
-        },
-        {
-          "name": "Iran International",
-          "url": "https://www.iranintl.com/en/202612084679"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Streit über Stimmen für Siegmund belastet die CDU",
-      "text": "Sachsen-Anhalts neuer Regierungschef Siegmund von der AfD erhielt 44 Stimmen, fünf mehr als die AfD Sitze hat. CDU-Chef Merz bestreitet, dass Stimmen aus der CDU kamen, CSU-Chef Söder hält das für möglich. SPD-Fraktionschef Miersch fordert von der CDU Klarheit.",
+      "headline": "Merz weist Vorwurf von CDU-Stimmen für Siegmund zurück",
+      "text": "Kanzler Merz hat im Bundestag erneut bestritten, dass CDU-Abgeordnete Siegmund zum Regierungschef Sachsen-Anhalts gewählt haben. Der AfD-Politiker bekam 44 Stimmen, seine Partei hat 39 Sitze. Laut ORF will Niedersachsen keine sensiblen Informationen mehr mit dem Land teilen.",
       "quellen": [
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3450488/"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/merz-bundestag-regierungsbefragung-sachsen-anhalt-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/siegmund-fuehrt-erste-punkte-kuenftiger-arbeit-auf-106.html"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450521/"
         }
       ]
     },
     {
-      "headline": "Bundestag entscheidet über Widerspruchslösung bei Organspende",
-      "text": "Der Bundestag stimmt am Mittwoch über drei Anträge zur Organspende ab. Den Antrag zur Widerspruchslösung tragen 254 Abgeordnete von Union, SPD, Linken und Grünen. Erwachsene wären dann Spender, wenn sie nicht widersprechen. Minister Linnemann will zustimmen, 2020 war er dagegen.",
+      "headline": "Bundestag stimmt über Widerspruchslösung bei Organspende ab",
+      "text": "Der Bundestag entscheidet am Mittwoch über drei Anträge zur Organspende. Die Widerspruchslösung tragen 254 Abgeordnete aus Union, SPD, Linken und Grünen. Volljährige gälten dann als Spender, sofern sie nicht widersprechen. Rund 8200 Menschen warten derzeit auf ein Spenderorgan.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -98,35 +94,35 @@
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/linnemann-wirbt-fuer-widerspruchsloesung-bei-organspende-100.html"
+          "url": "https://www.deutschlandfunk.de/worum-geht-es-bei-der-organspende-entscheidung-100.html"
         }
       ]
     },
     {
-      "headline": "Zehn Länder streben Prüfung eines AfD-Verbots an",
-      "text": "Zehn Bundesländer wollen über den Bundesrat eine Arbeitsgruppe von Bund und Ländern einsetzen, die ergebnisoffen ein AfD-Verbotsverfahren prüft. Ihr Bericht ist für November 2027 geplant. CDU-Chef Merz bleibt skeptisch und wartet eine Entscheidung des Verwaltungsgerichts Köln ab.",
+      "headline": "Zehn Länder wollen AfD-Verbot prüfen lassen",
+      "text": "Zehn Bundesländer wollen am 18. Dezember über den Bundesrat eine Arbeitsgruppe anstoßen, die die Chancen eines AfD-Verbotsverfahrens prüft. Ihr Bericht soll bis November 2027 vorliegen. CSU-Chef Söder hält ein Verbot juristisch für aussichtslos, Kanzler Merz bleibt skeptisch.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html"
         },
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3450488/"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/rehlinger-haelt-arbeitsgruppe-fuer-notwendig-soeder-sieht-keine-chance-fuer-afd-verbot-100.html"
         }
       ]
     },
     {
-      "headline": "Koalition will 12-Uhr-Regel für Tankstellen abschaffen",
-      "text": "Die im April eingeführte Regel, nach der Tankstellen Spritpreise nur einmal am Tag um 12 Uhr anheben dürfen, soll zum 1. Januar 2027 enden. Das sieht laut ARD ein Entwurf von Union und SPD vor. Begründet wird das mit hohem Kontrollaufwand der Länder und fehlender Preiswirkung.",
+      "headline": "Union und SPD wollen Tankregel zum Jahresende kippen",
+      "text": "Seit April dürfen Tankstellen Spritpreise nur einmal am Tag um 12 Uhr anheben. Laut einem Änderungsantrag von Union und SPD soll das ab 1. Januar 2027 nicht mehr gelten. Begründet wird das mit dem hohen Kontrollaufwand der Länder. Der ADAC begrüßt den Schritt.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/12-uhr-regel-fuer-tankstellen-soll-zum-jahreswechsel-abgeschafft-werden-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/koalition-12-uhr-regel-tanken-100.html"
         }
       ]
     }
