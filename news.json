@@ -1,128 +1,132 @@
 {
   "datum": "2026-12-09",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Huthi-Geschoss trifft Kingdom Tower in Riad",
-      "text": "Ein Geschoss der Huthi-Miliz hat in der Nacht zu Mittwoch den Kingdom Tower in Riad beschädigt. Laut saudischem Zivilschutz wurden 13 Menschen verletzt, sieben Saudis und sechs Ausländer. Die Huthi hatten am Dienstag zur Räumung des Turms aufgerufen.",
+      "headline": "Huthi-Angriff beschädigt Kingdom Tower in Riad",
+      "text": "Bei einem Huthi-Angriff ist in der Nacht zu Mittwoch der Kingdom Tower in Riad beschädigt worden. Laut saudischem Zivilschutz gab es 13 Verletzte, sieben Saudis und sechs Ausländer. Die Militärkoalition meldet zwei abgefangene Raketen. Die Huthi hatten zur Räumung aufgerufen.",
       "quellen": [
         {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
         },
         {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cr782q4gv2glo"
         }
       ]
     },
     {
-      "headline": "Netanjahu will vor der Knesset gegen Eisenkot protestieren",
-      "text": "Interimspremier Netanjahu ruft Anhänger auf, am Mittwoch mit ihm vor der Knesset gegen Eisenkots Regierungsbildung zu protestieren. Eisenkots Lager strebt die Abstimmung am Donnerstag an. Laut Kreisen des Vereinigten Thora-Judentums kommen Beitrittsgespräche deutlich voran.",
+      "headline": "Knesset stimmt am Donnerstag über Eisenkots Regierung ab",
+      "text": "Parlamentspräsident Kahana hat für Donnerstag 14 Uhr Ortszeit eine Sitzung zur Bildung der Regierung Eisenkot angesetzt. Laut Ynet kann Eisenkot mit 54 Stimmen rechnen, mit dem Vereinigten Thora-Judentum wären es 61. Netanjahu rief für Mittwoch zum Protest vor der Knesset auf.",
       "quellen": [
         {
           "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/b1uhxehx7g"
+          "url": "https://www.ynetnews.com/article/bybxzdueqg"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+        }
+      ]
+    },
+    {
+      "headline": "Hisbollah-Anhänger blockieren Straßen in Beirut",
+      "text": "Anhänger der Hisbollah haben am Mittwochmorgen wichtige Straßen in Beirut blockiert, auch die zum Flughafen. Armee und Sicherheitskräfte gaben die meisten wieder frei. Die Proteste richten sich dagegen, dass ein Fall um beschlagnahmten Sprengstoff vor den Justizrat kommt.",
+      "quellen": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/lebanese-army-reopens-beirut-roads-after-hezbollah-supporters-block-them-in-protest-3015736"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown"
         }
       ]
     },
     {
       "headline": "Pentagon droht bei Shutdown mit Truppenabzug aus Europa",
-      "text": "Verteidigungsminister Hegseth hat laut BBC einen Erlass entworfen, der bei einem Shutdown alle Unterstützung für die Ukraine stoppen und den Abzug von Soldaten aus Europa einleiten würde. Die Finanzierung des Bundes endet Freitag um Mitternacht. Eine Einigung fehlt noch.",
+      "text": "Minister Hegseth hat laut BBC einen Erlass entworfen, der bei einem Shutdown die Hilfe für die Ukraine stoppen und einen Teilabzug der US-Truppen aus Europa einleiten würde. Das Geld des Bundes reicht bis Freitag um Mitternacht. Der Republikaner Tillis verurteilte Trumps Drohung.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cmn503dlkgezo"
         },
         {
-          "name": "CTV News/CNN",
-          "url": "https://www.ctvnews.ca/world/article/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/"
         }
       ]
     },
     {
-      "headline": "Libanon hält trotz Protesten an Hisbollah-Verfahren fest",
-      "text": "Präsident Aoun hat per Dekret bekräftigt, dass der Fall um beschlagnahmten Hisbollah-Sprengstoff vor den Justizrat kommt. Hisbollah-Anhänger blockierten am Dienstagabend Straßen in Beirut, Sicherheitskräfte setzten Tränengas ein. Über 115 Einsatzkräfte wurden bislang verletzt.",
-      "quellen": [
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/hezbollah-supporters-protest-after-lebanon-president-vows-to-press-explosives-case-3015736"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread"
-        }
-      ]
-    },
-    {
-      "headline": "US-Justiz klagt Manager wegen Nvidia-Chips für China an",
-      "text": "Die US-Justiz wirft dem Chinesen Shuwei Shao vor, für die Firma Megaspeed aus Singapur Server mit Nvidia-Chips für mehr als 2,5 Milliarden Dollar nach China geschleust zu haben. Zwei Männer eines US-Serverherstellers sind mitangeklagt. Nvidia kooperiert nach eigenen Angaben.",
+      "headline": "Iran schließt Behörden wegen Brennstoffmangels und Grippe",
+      "text": "Iran hat für Mittwoch landesweit Behörden und öffentliche Einrichtungen geschlossen. Regierungssprecherin Mohajerani verwies auf nötiges Brennstoffsparen und die Grippewelle. Schulen und Universitäten lehren online. US-Finanzminister Bessent sieht darin eine Folge des US-Drucks.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm3wg2131z7yo"
+          "url": "https://www.bbc.com/news/articles/cm04w2vdw7d0o"
+        },
+        {
+          "name": "Iran International",
+          "url": "https://www.iranintl.com/en/202612084679"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "CDU will Mohring nach Wechsel in AfD-Regierung ausschließen",
-      "text": "Der CDU-Bundesvorstand hat beschlossen, ein Ausschlussverfahren gegen Thüringens Ex-Parteichef Mohring einzuleiten, der Staatssekretär in Siegmunds Regierung in Sachsen-Anhalt wurde. Mohring will in der CDU bleiben. Fünf Abgeordnete anderer Fraktionen hatten Siegmund gewählt.",
+      "headline": "Streit über Stimmen für Siegmund belastet die CDU",
+      "text": "Sachsen-Anhalts neuer Regierungschef Siegmund von der AfD erhielt 44 Stimmen, fünf mehr als die AfD Sitze hat. CDU-Chef Merz bestreitet, dass Stimmen aus der CDU kamen, CSU-Chef Söder hält das für möglich. SPD-Fraktionschef Miersch fordert von der CDU Klarheit.",
       "quellen": [
         {
           "name": "ORF",
-          "url": "https://orf.at/stories/3450472/"
+          "url": "https://orf.at/stories/3450488/"
         },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/siegmund-fuehrt-erste-punkte-kuenftiger-arbeit-auf-106.html"
+        }
+      ]
+    },
+    {
+      "headline": "Bundestag entscheidet über Widerspruchslösung bei Organspende",
+      "text": "Der Bundestag stimmt am Mittwoch über drei Anträge zur Organspende ab. Den Antrag zur Widerspruchslösung tragen 254 Abgeordnete von Union, SPD, Linken und Grünen. Erwachsene wären dann Spender, wenn sie nicht widersprechen. Minister Linnemann will zustimmen, 2020 war er dagegen.",
+      "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-organspende-widerspruchsloesung-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/linnemann-wirbt-fuer-widerspruchsloesung-bei-organspende-100.html"
         }
       ]
     },
     {
-      "headline": "Bundestag stimmt über Widerspruchslösung bei Organspende ab",
-      "text": "Der Bundestag entscheidet am Mittwoch, ob künftig jeder als Organspender gilt, der nicht förmlich widerspricht. Bisher ist eine Zustimmung zu Lebzeiten oder durch Angehörige nötig. Der CDU-Politiker Spahn hofft auf eine Mehrheit. 2020 war die Regelung im Bundestag gescheitert.",
+      "headline": "Zehn Länder streben Prüfung eines AfD-Verbots an",
+      "text": "Zehn Bundesländer wollen über den Bundesrat eine Arbeitsgruppe von Bund und Ländern einsetzen, die ergebnisoffen ein AfD-Verbotsverfahren prüft. Ihr Bericht ist für November 2027 geplant. CDU-Chef Merz bleibt skeptisch und wartet eine Entscheidung des Verwaltungsgerichts Köln ab.",
       "quellen": [
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/spahn-hofft-auf-mehrheit-fuer-widerspruchsloesung-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html"
         },
         {
-          "name": "Deutscher Bundestag",
-          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450488/"
         }
       ]
     },
     {
-      "headline": "Koalition einigt sich bei Ökostrom-Förderung",
-      "text": "Union und SPD haben sich laut mehreren Agenturen auf eine EEG-Reform und ein Netzpaket geeinigt. Die Vergütung für Strom aus kleinen Dach-Solaranlagen bleibt, befristet bis 2030. Wirtschaftsministerin Reiche wollte sie abschaffen. Der Bundestag könnte noch diese Woche zustimmen.",
+      "headline": "Koalition will 12-Uhr-Regel für Tankstellen abschaffen",
+      "text": "Die im April eingeführte Regel, nach der Tankstellen Spritpreise nur einmal am Tag um 12 Uhr anheben dürfen, soll zum 1. Januar 2027 enden. Das sieht laut ARD ein Entwurf von Union und SPD vor. Begründet wird das mit hohem Kontrollaufwand der Länder und fehlender Preiswirkung.",
       "quellen": [
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/koalition-findet-kompromiss-bei-reform-der-oekostrom-foerderung-100.html"
-        },
-        {
-          "name": "cash.ch/dpa",
-          "url": "https://www.cash.ch/news/union-und-spd-verkunden-einigung-bei-energiereformen-989266"
-        }
-      ]
-    },
-    {
-      "headline": "Union beharrt auf Kapitalrente im Rentenpaket",
-      "text": "Unionsfraktionschef Frei verteidigt, dass das Rentenpaket wohl erst 2027 ins Kabinett kommt. Ein gutes Ergebnis gehe vor Tempo. Die Union verlangt, die ab 2028 geplante Kapitalrente im Gesetz auszuformulieren. SPD-Fraktionschef Miersch betont, die Reform sei nicht abgesagt.",
-      "quellen": [
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/koalition-verteidigt-verschiebung-der-rentenreform-ins-naechste-jahr-106.html"
+          "url": "https://www.deutschlandfunk.de/12-uhr-regel-fuer-tankstellen-soll-zum-jahreswechsel-abgeschafft-werden-100.html"
         }
       ]
     }
