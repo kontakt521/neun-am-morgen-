@@ -1,116 +1,112 @@
 {
-  "datum": "2026-12-09",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-10",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Knesset kippt Justizreform vor Vertrauensvotum für Eisenkot",
-      "text": "Israels Parlament hat laut israelischen Medien mit 65 zu 44 Stimmen ein Gesetz von 2025 zur Richterauswahl aufgehoben. Oppositionsführer Eisenkot kommt nach einem Vertrag mit dem Vereinigten Thora-Judentum auf 54 der 120 Sitze. Das Vertrauensvotum ist für Donnerstag angesetzt.",
+      "headline": "Knesset stimmt über die Regierung Eisenkot ab",
+      "text": "Israels Parlament stimmt am Donnerstagnachmittag über die Regierung von Oppositionsführer Eisenkot ab. Nach einem Bündnis mit dem Vereinigten Thora-Judentum hat er 54 der 120 Sitze, Netanjahus Lager 46. Die zwei arabisch geführten Parteien haben zugesagt, sich zu enthalten.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/c54gn4yvp32jo"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms"
         }
       ]
     },
     {
-      "headline": "US-Notenbank Fed erhöht den Leitzins erneut",
-      "text": "Die Fed hat den Leitzins am Mittwoch um einen Viertelpunkt auf 4 bis 4,25 Prozent angehoben, zum zweiten Mal 2026. Alle zwölf Mitglieder des Gremiums stimmten dafür. Präsident Trump hatte am Sonntag eine große Zinssenkung verlangt. Im November fielen in den USA 6000 Stellen weg.",
+      "headline": "US-Notenbank Fed hebt den Leitzins erneut an",
+      "text": "Die Fed hat den Leitzins um einen Viertelpunkt auf 4 bis 4,25 Prozent erhöht, zum zweiten Mal in diesem Jahr. Der Beschluss fiel einstimmig. Fed-Chef Warsh nannte die Inflation weiter zu hoch. Präsident Trump kritisierte die Entscheidung und verlangt Zinssenkungen.",
       "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
         }
       ]
     },
     {
-      "headline": "US-Repräsentantenhaus beschließt Übergangshaushalt",
-      "text": "Das Repräsentantenhaus hat mit 344 zu 74 Stimmen einen Übergangshaushalt bis März beschlossen. Ob der Senat folgt, ist offen, sonst droht ab Freitag um Mitternacht ein Shutdown. Präsident Trump droht dann mit Truppenabzug aus Europa und einem Stopp der Ukraine-Hilfe.",
+      "headline": "Shutdown-Frist in den USA läuft am Freitag ab",
+      "text": "Ob der Senat den Übergangshaushalt des Repräsentantenhauses bis März übernimmt, ist offen. Ohne Einigung droht ab Freitag um Mitternacht ein Shutdown. Der Senat verfolgt ein breiteres Paket. Demokraten wollen dabei Mittel für Angriffe im Iran-Krieg sperren.",
       "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
-        }
-      ]
-    },
-    {
-      "headline": "Huthi-Angriff trifft Kingdom Tower in Riad",
-      "text": "Ein Huthi-Geschoss hat in der Nacht zu Mittwoch den Kingdom Tower in Riad getroffen. Laut Zivilschutz gab es 13 Verletzte, sieben Saudis und sechs Ausländer. Die Huthis hatten vorab gewarnt. Ihr Gesundheitsministerium meldet acht Tote durch einen saudischen Angriff in Sanaa.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cr782q4gv2glo"
         },
         {
           "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/"
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-senate-bills/"
         }
       ]
     },
     {
-      "headline": "Hisbollah-Anhänger blockieren Straßen in Beirut",
-      "text": "Hisbollah-Anhänger haben am Mittwoch, dem neunten Protesttag in Folge, Straßen in und um Beirut blockiert, auch zum Flughafen. Nach rund vier Stunden gaben Armee und Sicherheitskräfte die meisten frei. Anlass ist die Übergabe eines Sprengstofffalls an ein Sondergericht.",
+      "headline": "Saudi-Arabien verstärkt Luftangriffe auf Sanaa",
+      "text": "Jemens Regierungstruppen melden 133 Luftangriffe auf Huthi-Ziele in Sanaa binnen 24 Stunden, etwa auf Waffenlager. Die Huthis sprechen von 68 saudischen Angriffen in mehreren Provinzen. Am Mittwoch hatte ein Huthi-Angriff laut saudischen Behörden 13 Menschen in Riad verletzt.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+        }
+      ]
+    },
+    {
+      "headline": "Aoun sieht inneren Frieden im Libanon bedroht",
+      "text": "Libanons Präsident Aoun hat die Proteste von Hisbollah-Anhängern als Gefahr für den inneren Frieden bezeichnet. Sie blockierten am Mittwoch, dem neunten Protesttag, Straßen in Beirut und anderen Landesteilen. Laut Behörden wurden bisher mehr als 115 Sicherheitskräfte verletzt.",
       "quellen": [
         {
           "name": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/lebanese-army-reopens-beirut-roads-after-hezbollah-supporters-block-them-in-protest-3015736"
+          "url": "https://www.arabnews.com/middle-east/lebanons-aoun-warns-hezbollah-protests-threaten-civil-peace-as-unrest-spreads-3015821"
         }
       ]
     }
   ],
   "national": [
     {
+      "headline": "Siegmund erstmals bei der Ministerpräsidentenkonferenz",
+      "text": "Zwei Tage nach der Wahl zum Regierungschef Sachsen-Anhalts nimmt AfD-Politiker Siegmund am Donnerstag in Berlin an der Länderkonferenz teil, samt Schlussrunde mit Kanzler Merz. Die Kollegen wollen ihn höflich begrüßen. Niedersachsens Lies lehnt politische Zusammenarbeit ab.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
+        }
+      ]
+    },
+    {
       "headline": "Bundestag beschließt Widerspruchslösung bei Organspende",
-      "text": "Der Bundestag hat die Widerspruchslösung beschlossen. 355 Abgeordnete stimmten dafür, 211 dagegen, 14 enthielten sich. Ab 2030 gelten Erwachsene als Organspender, wenn sie nicht widersprochen haben. Fraktionsvorgaben gab es keine. Rund 8200 Menschen warten auf ein Spenderorgan.",
+      "text": "Der Bundestag hat die Widerspruchslösung beschlossen, mit 355 Ja-Stimmen bei 211 Gegenstimmen und 14 Enthaltungen. Erwachsene gelten voraussichtlich ab 2030 als Spender, wenn sie nicht widersprochen haben. Gesundheitsminister Linnemann stimmte anders als 2020 dafür.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/eilmeldung/widerspruchsloesung-organspende-102.html"
-        },
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/organspende-bundestag-widerspruch-einverstaendnis-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Tumulte im Bundestag nach Wahl von Siegmund",
-      "text": "Die Linke störte die Befragung von Kanzler Merz mit einem Banner und Zwischenrufen. Merz bestritt, dass CDU-Abgeordnete Siegmund gewählt haben, und verdächtigte das BSW. Der AfD-Politiker erhielt 44 Stimmen, seine Partei hat 39 Sitze. SPD-Fraktionschef Miersch will Aufklärung.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html"
-        },
-        {
-          "name": "SRF",
-          "url": "https://www.srf.ch/news/international/afd-ministerpraesident-siegmund-die-afd-der-feueralarm-und-die-machtlosigkeit-des-kanzlers"
-        }
-      ]
-    },
-    {
-      "headline": "Schwesig will SPD-Vorsitzende werden",
-      "text": "Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig hat am Abend auf Instagram ihre Kandidatur für den SPD-Vorsitz erklärt. Sie strebt eine Doppelspitze an und will Regierungschefin bleiben. Bislang hatte sich nur Heil beworben. Die SPD wählt ihre Spitze im Januar in Bremen neu.",
-      "quellen": [
-        {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3450578/"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/wissenschaft/mensch/organspende-parlament-fuehrt-automatische-spenderrolle-fuer-erwachsene-ein-a-cee42c53-4da8-402b-bc31-3db67f55c712"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/schwesig-kuendigt-kandidatur-fuer-spd-vorsitz-an-102.html"
+          "url": "https://www.deutschlandfunk.de/bundestag-stimmt-fuer-die-einfuehrung-der-widerspruchsregelung-bei-der-organspende-110.html"
         }
       ]
     },
     {
-      "headline": "Union und SPD wollen Tankregel zum Jahresende kippen",
-      "text": "Tankstellen dürfen Preise seit April nur einmal am Tag um 12 Uhr anheben. Union und SPD wollen diese Regel zum Jahreswechsel abschaffen. Laut SPD-Politiker Roloff führte sie zu höheren Preissprüngen am Mittag. Ab Januar ist ein Spritpreisdeckel geplant. Der ADAC begrüßt das.",
+      "headline": "Schwesig kandidiert für den SPD-Vorsitz",
+      "text": "Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig will die SPD in einer Doppelspitze führen und Regierungschefin bleiben. Die SPD stehe stabil gegen Rechtsextremismus, sagte sie. Bisher hatte sich nur Heil beworben. Die Partei wählt ihre Spitze im Januar in Bremen neu.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/koalition-12-uhr-regel-tanken-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/manuela-schwesig-spd-vorsitz-kandidatin-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450578/"
+        }
+      ]
+    },
+    {
+      "headline": "Koalition will Mittagsregel für Spritpreise kippen",
+      "text": "Union und SPD wollen die seit April geltende Vorgabe abschaffen, wonach Tankstellen Spritpreise nur um 12 Uhr anheben dürfen. Ab dem 1. Januar 2027 soll das Gesetz nicht mehr gelten. Untersuchungen zufolge senkte die Regel die Preise nicht. Der ADAC begrüßt den Schritt.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html"
         }
       ]
     }
