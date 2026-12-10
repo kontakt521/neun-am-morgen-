@@ -1,78 +1,102 @@
 {
   "datum": "2026-12-10",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Knesset stimmt über die Regierung Eisenkot ab",
-      "text": "Israels Parlament entscheidet am Donnerstag um 17.30 Uhr Ortszeit über die Minderheitsregierung von Gadi Eisenkot. Seine Koalition hat nach dem Beitritt des Vereinigten Thora-Judentums 54 der 120 Sitze, Netanjahus Lager 46. Die arabischen Parteien haben Enthaltung zugesagt.",
+      "headline": "Knesset debattiert über Regierung Eisenkot",
+      "text": "Im israelischen Parlament läuft die Debatte über die Minderheitsregierung von Ex-Armeechef Gadi Eisenkot, abgestimmt werden soll nach etwa drei Stunden. Ein knapper Sieg gilt als wahrscheinlich und würde Netanjahus Amtszeit beenden. Nötig sind mehr Ja- als Nein-Stimmen, nicht 61.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck868dxzxpgyo"
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government"
         }
       ]
     },
     {
-      "headline": "Trump greift Notenbank nach Zinserhöhung an",
-      "text": "Nach der einstimmigen Anhebung des US-Leitzinses auf 4 bis 4,25 Prozent wirft Präsident Trump der Fed vor, die Wirtschaft abwürgen zu wollen. Fed-Chef Warsh erwähnte er nicht. Für 2027 erwarten die Notenbanker im Mittel weitere Erhöhungen um mindestens einen halben Prozentpunkt.",
+      "headline": "Putin nennt Eroberung des Donbass unausweichlich",
+      "text": "In seiner jährlichen Fernsehsendung mit Bürgerfragen sagte Russlands Präsident Putin, das Tempo des Kriegs nehme zu. Ohne westliche Hilfe für Kiew ende er binnen Monaten. Laut Putin hält die Ukraine nur noch 8 Prozent der Region Donezk, unabhängige Schätzungen nennen 20 Prozent.",
       "quellen": [
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804"
-        },
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cxvg2mq375leo"
+        }
+      ]
+    },
+    {
+      "headline": "EU vertagt Haushaltsverhandlungen auf Januar",
+      "text": "Ratspräsident Costa verschiebt die Gespräche über den EU-Haushalt 2028 bis 2034 und die Ukraine-Hilfe für 2027 auf die zweite Januarhälfte. Spaniens geschäftsführender Regierungschef Sánchez hatte erklärt, nach seiner Wahlniederlage keine Zusagen machen zu können.",
+      "quellen": [
         {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate"
         }
       ]
     },
     {
       "headline": "Erderwärmung im November erstmals über zwei Grad",
-      "text": "Laut EU-Klimadienst Copernicus lag die globale Durchschnittstemperatur im November als erstem Monat mehr als 2 Grad über vorindustriellem Niveau. Ein Rekord-El-Niño trägt dazu bei. 2026 wird mit über 70 Prozent Wahrscheinlichkeit mindestens so warm wie das Rekordjahr 2024.",
+      "text": "Laut EU-Klimadienst Copernicus lag die globale Temperatur im November 2,05 Grad über dem vorindustriellen Mittel, als erster Monat über zwei Grad. Es war der wärmste November der Messreihe. 2026 wird mit rund 75 Prozent Wahrscheinlichkeit mindestens so warm wie 2024.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+          "name": "Copernicus",
+          "url": "https://climate.copernicus.eu/surface-air-temperature-november-2026"
         }
       ]
     },
     {
-      "headline": "Haushaltspaket scheitert vorerst im US-Senat",
-      "text": "Im US-Senat ist ein Verfahrensvotum über das umfassende Haushaltspaket der Senatsführung mit 45 zu 50 Stimmen gescheitert. Das Repräsentantenhaus billigte mit 344 zu 74 Stimmen einen Übergangshaushalt bis zum 19. März. Ohne Einigung droht nach Freitag ein Shutdown.",
+      "headline": "FBI-Chef Patel reiste unangekündigt nach Moskau",
+      "text": "Die US-Regierung hat bestätigt, dass FBI-Direktor Kash Patel am Wochenende Russland besucht hat. Justizminister Blanche verwies auf Gespräche über Cybersicherheit und Terrorabwehr. Laut Axios traf Patel den FSB-Chef Bortnikow. Zuletzt war 2013 ein FBI-Chef in Moskau.",
       "quellen": [
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
-        }
-      ]
-    },
-    {
-      "headline": "Saudi-Arabien verstärkt Luftangriffe auf Huthis im Jemen",
-      "text": "Jemens Regierungstruppen melden 133 Luftangriffe auf Huthi-Ziele in Sanaa binnen 24 Stunden. Die Huthis sprechen von 68 saudischen Angriffen in mehreren Provinzen. Bei einem Huthi-Angriff auf den Kingdom Tower in Riad wurden laut saudischen Behörden 13 Menschen verletzt.",
-      "quellen": [
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c9m2jrd2re1lo"
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Siegmund erstmals bei der Ministerpräsidentenkonferenz",
-      "text": "Sachsen-Anhalts AfD-Regierungschef Siegmund nimmt erstmals an der Länderkonferenz teil und trifft am Nachmittag Kanzler Merz. Er will die EU-Verträge neu aushandeln und Zahlungen an die EU drastisch kürzen. Niedersachsens Lies hält politische Zusammenarbeit für unmöglich.",
+      "headline": "Siegmund bei erster Länderrunde weitgehend isoliert",
+      "text": "Bei der Ministerpräsidentenkonferenz in Berlin haben weder die SPD- noch die unionsgeführten Länder Sachsen-Anhalts AfD-Regierungschef Siegmund zu ihren Vorgesprächen zugelassen. Siegmund beklagte das. Zum Abschluss kommen die Länderchefs mit Kanzler Merz im Kanzleramt zusammen.",
       "quellen": [
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert-a-dc315e5c-67e5-47ff-8a02-c18ab2a93aea"
+        },
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Bundestag billigt EEG-Reform und Netzpaket",
+      "text": "Der Bundestag hat die EEG-Novelle und das Netzpaket verabschiedet. Anders als von Ministerin Reiche geplant, bekommen kleine neue Solaranlagen mit weniger als 20 Kilowatt noch bis Ende 2030 eine feste Vergütung. Die Mehrkosten bis 2032 liegen bei etwa 3,2 Milliarden Euro.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Mercedes-Gewerkschafter stimmen Sparpakt zu",
+      "text": "Gewerkschaftlich organisierte Mercedes-Beschäftigte haben dem Sparpakt mit großer Mehrheit zugestimmt. Ohne Lohnausgleich soll die Wochenarbeitszeit auf 37,5 Stunden wachsen. Dafür sagt der Konzern den Erhalt der Werke im Inland und über sieben Milliarden Euro Investitionen zu.",
+      "quellen": [
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/ig-metall-mitglieder-bei-mercedes-stimmen-fuer-laengere-arbeitszeit-a-62acecd6-fe2e-4ce0-8b94-3b351ee17ff1"
         },
         {
-          "name": "Salzburger Nachrichten",
-          "url": "https://www.sn.at/politik/weltpolitik/afd-politiker-erstmals-bei-ministerpraesidentenkonferenz-art-688487"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450221/"
         }
       ]
     },
@@ -83,30 +107,6 @@
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Schwesig kandidiert für den SPD-Vorsitz",
-      "text": "Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig will Teil einer SPD-Doppelspitze werden und Regierungschefin bleiben. Zuvor hatte sich nur Ex-Arbeitsminister Heil beworben. Parteichef Klingbeil begrüßt das. Ob er selbst wieder antritt, ist offen. Gewählt wird im Januar.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Pistorius plant 150 neue Verbände für die Bundeswehr",
-      "text": "Verteidigungsminister Pistorius will in drei Jahren 150 zusätzliche Verbände und Dienststellen schaffen. Bis 2029 plant er bis zu 230.000 militärische Posten. 15 Standorte sollen deutlich wachsen, fünf kommen neu hinzu, etwa Emden. Ende Oktober hatte die Truppe 190.600 Soldaten.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/bundeswehr-neuaufstellung-waffen-verbaende-100.html"
-        },
-        {
-          "name": "Der Standard",
-          "url": "https://www.derstandard.de/story/3000000353366/neuaufstellung-der-deutschen-bundeswehr-mehr-verb228nde-und-waffen"
         }
       ]
     }
