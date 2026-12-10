@@ -1,62 +1,62 @@
 {
   "datum": "2026-12-10",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
       "headline": "Knesset stimmt über die Regierung Eisenkot ab",
-      "text": "Israels Parlament stimmt am Donnerstagnachmittag über die Regierung von Oppositionsführer Eisenkot ab. Nach einem Bündnis mit dem Vereinigten Thora-Judentum hat er 54 der 120 Sitze, Netanjahus Lager 46. Die zwei arabisch geführten Parteien haben zugesagt, sich zu enthalten.",
+      "text": "Israels Parlament entscheidet am Donnerstag um 17.30 Uhr Ortszeit über die Minderheitsregierung von Gadi Eisenkot. Seine Koalition hat nach dem Beitritt des Vereinigten Thora-Judentums 54 der 120 Sitze, Netanjahus Lager 46. Die arabischen Parteien haben Enthaltung zugesagt.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c54gn4yvp32jo"
+          "url": "https://www.bbc.com/news/articles/ck868dxzxpgyo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"
         }
       ]
     },
     {
-      "headline": "US-Notenbank Fed hebt den Leitzins erneut an",
-      "text": "Die Fed hat den Leitzins um einen Viertelpunkt auf 4 bis 4,25 Prozent erhöht, zum zweiten Mal in diesem Jahr. Der Beschluss fiel einstimmig. Fed-Chef Warsh nannte die Inflation weiter zu hoch. Präsident Trump kritisierte die Entscheidung und verlangt Zinssenkungen.",
+      "headline": "Trump greift Notenbank nach Zinserhöhung an",
+      "text": "Nach der einstimmigen Anhebung des US-Leitzinses auf 4 bis 4,25 Prozent wirft Präsident Trump der Fed vor, die Wirtschaft abwürgen zu wollen. Fed-Chef Warsh erwähnte er nicht. Für 2027 erwarten die Notenbanker im Mittel weitere Erhöhungen um mindestens einen halben Prozentpunkt.",
+      "quellen": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+        }
+      ]
+    },
+    {
+      "headline": "Erderwärmung im November erstmals über zwei Grad",
+      "text": "Laut EU-Klimadienst Copernicus lag die globale Durchschnittstemperatur im November als erstem Monat mehr als 2 Grad über vorindustriellem Niveau. Ein Rekord-El-Niño trägt dazu bei. 2026 wird mit über 70 Prozent Wahrscheinlichkeit mindestens so warm wie das Rekordjahr 2024.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+          "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
         }
       ]
     },
     {
-      "headline": "Shutdown-Frist in den USA läuft am Freitag ab",
-      "text": "Ob der Senat den Übergangshaushalt des Repräsentantenhauses bis März übernimmt, ist offen. Ohne Einigung droht ab Freitag um Mitternacht ein Shutdown. Der Senat verfolgt ein breiteres Paket. Demokraten wollen dabei Mittel für Angriffe im Iran-Krieg sperren.",
+      "headline": "Haushaltspaket scheitert vorerst im US-Senat",
+      "text": "Im US-Senat ist ein Verfahrensvotum über das umfassende Haushaltspaket der Senatsführung mit 45 zu 50 Stimmen gescheitert. Das Repräsentantenhaus billigte mit 344 zu 74 Stimmen einen Übergangshaushalt bis zum 19. März. Ohne Einigung droht nach Freitag ein Shutdown.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
-        },
-        {
           "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/government-shutdown-house-senate-bills/"
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
         }
       ]
     },
     {
-      "headline": "Saudi-Arabien verstärkt Luftangriffe auf Sanaa",
-      "text": "Jemens Regierungstruppen melden 133 Luftangriffe auf Huthi-Ziele in Sanaa binnen 24 Stunden, etwa auf Waffenlager. Die Huthis sprechen von 68 saudischen Angriffen in mehreren Provinzen. Am Mittwoch hatte ein Huthi-Angriff laut saudischen Behörden 13 Menschen in Riad verletzt.",
+      "headline": "Saudi-Arabien verstärkt Luftangriffe auf Huthis im Jemen",
+      "text": "Jemens Regierungstruppen melden 133 Luftangriffe auf Huthi-Ziele in Sanaa binnen 24 Stunden. Die Huthis sprechen von 68 saudischen Angriffen in mehreren Provinzen. Bei einem Huthi-Angriff auf den Kingdom Tower in Riad wurden laut saudischen Behörden 13 Menschen verletzt.",
       "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
-        }
-      ]
-    },
-    {
-      "headline": "Aoun sieht inneren Frieden im Libanon bedroht",
-      "text": "Libanons Präsident Aoun hat die Proteste von Hisbollah-Anhängern als Gefahr für den inneren Frieden bezeichnet. Sie blockierten am Mittwoch, dem neunten Protesttag, Straßen in Beirut und anderen Landesteilen. Laut Behörden wurden bisher mehr als 115 Sicherheitskräfte verletzt.",
-      "quellen": [
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/lebanons-aoun-warns-hezbollah-protests-threaten-civil-peace-as-unrest-spreads-3015821"
         }
       ]
     }
@@ -64,49 +64,49 @@
   "national": [
     {
       "headline": "Siegmund erstmals bei der Ministerpräsidentenkonferenz",
-      "text": "Zwei Tage nach der Wahl zum Regierungschef Sachsen-Anhalts nimmt AfD-Politiker Siegmund am Donnerstag in Berlin an der Länderkonferenz teil, samt Schlussrunde mit Kanzler Merz. Die Kollegen wollen ihn höflich begrüßen. Niedersachsens Lies lehnt politische Zusammenarbeit ab.",
+      "text": "Sachsen-Anhalts AfD-Regierungschef Siegmund nimmt erstmals an der Länderkonferenz teil und trifft am Nachmittag Kanzler Merz. Er will die EU-Verträge neu aushandeln und Zahlungen an die EU drastisch kürzen. Niedersachsens Lies hält politische Zusammenarbeit für unmöglich.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
+        },
+        {
+          "name": "Salzburger Nachrichten",
+          "url": "https://www.sn.at/politik/weltpolitik/afd-politiker-erstmals-bei-ministerpraesidentenkonferenz-art-688487"
         }
       ]
     },
     {
-      "headline": "Bundestag beschließt Widerspruchslösung bei Organspende",
-      "text": "Der Bundestag hat die Widerspruchslösung beschlossen, mit 355 Ja-Stimmen bei 211 Gegenstimmen und 14 Enthaltungen. Erwachsene gelten voraussichtlich ab 2030 als Spender, wenn sie nicht widersprochen haben. Gesundheitsminister Linnemann stimmte anders als 2020 dafür.",
+      "headline": "Organspende-Reform stößt auf Lob und Kritik",
+      "text": "Nach dem Bundestagsbeschluss gilt ab 2030 jeder Erwachsene als Organspender, der nicht widersprochen hat. Ärztevertreter sprechen von einem wichtigen Signal, Patientenschützer Brysch kritisiert, Schweigen gelte nun als Zustimmung. Rund 8.200 Menschen warten auf ein Spenderorgan.",
       "quellen": [
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/wissenschaft/mensch/organspende-parlament-fuehrt-automatische-spenderrolle-fuer-erwachsene-ein-a-cee42c53-4da8-402b-bc31-3db67f55c712"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/bundestag-stimmt-fuer-die-einfuehrung-der-widerspruchsregelung-bei-der-organspende-110.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html"
         }
       ]
     },
     {
       "headline": "Schwesig kandidiert für den SPD-Vorsitz",
-      "text": "Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig will die SPD in einer Doppelspitze führen und Regierungschefin bleiben. Die SPD stehe stabil gegen Rechtsextremismus, sagte sie. Bisher hatte sich nur Heil beworben. Die Partei wählt ihre Spitze im Januar in Bremen neu.",
+      "text": "Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig will Teil einer SPD-Doppelspitze werden und Regierungschefin bleiben. Zuvor hatte sich nur Ex-Arbeitsminister Heil beworben. Parteichef Klingbeil begrüßt das. Ob er selbst wieder antritt, ist offen. Gewählt wird im Januar.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/manuela-schwesig-spd-vorsitz-kandidatin-100.html"
-        },
-        {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3450578/"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html"
         }
       ]
     },
     {
-      "headline": "Koalition will Mittagsregel für Spritpreise kippen",
-      "text": "Union und SPD wollen die seit April geltende Vorgabe abschaffen, wonach Tankstellen Spritpreise nur um 12 Uhr anheben dürfen. Ab dem 1. Januar 2027 soll das Gesetz nicht mehr gelten. Untersuchungen zufolge senkte die Regel die Preise nicht. Der ADAC begrüßt den Schritt.",
+      "headline": "Pistorius plant 150 neue Verbände für die Bundeswehr",
+      "text": "Verteidigungsminister Pistorius will in drei Jahren 150 zusätzliche Verbände und Dienststellen schaffen. Bis 2029 plant er bis zu 230.000 militärische Posten. 15 Standorte sollen deutlich wachsen, fünf kommen neu hinzu, etwa Emden. Ende Oktober hatte die Truppe 190.600 Soldaten.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/bundeswehr-neuaufstellung-waffen-verbaende-100.html"
+        },
+        {
+          "name": "Der Standard",
+          "url": "https://www.derstandard.de/story/3000000353366/neuaufstellung-der-deutschen-bundeswehr-mehr-verb228nde-und-waffen"
         }
       ]
     }
