@@ -1,38 +1,52 @@
 {
   "datum": "2026-12-11",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Welt gratuliert Israels neuem Regierungschef Eisenkot",
-      "text": "Nach Netanjahus Ablösung haben Trump, Macron und die EU-Außenbeauftragte Kallas Gadi Eisenkot gratuliert. Laut Al Jazeera wollen sich Eisenkot und Trump bis Jahresende in Mar-a-Lago treffen. Die Hamas verlangt, dass die neue Regierung die Waffenruhe voll einhält.",
+      "headline": "Eisenkot löst Netanjahu als Israels Regierungschef ab",
+      "text": "Die Knesset hat die Regierung von Gadi Eisenkot mit 58 zu 50 Stimmen gebilligt, elf Abgeordnete enthielten sich. Eisenkot wurde gleich danach vereidigt, Netanjahu wechselt in die Opposition. Die arabische Partei Ra'am stimmte für die neue Regierung, die Joint List enthielt sich.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        }
+      ]
+    },
+    {
+      "headline": "Ausverkauf an Europas Börsen weitet sich aus",
+      "text": "Der Stoxx 600 fiel am Freitagvormittag um rund 2 Prozent auf den tiefsten Stand seit über zwei Wochen. Energiewerte verloren 4,6 Prozent, weil der Ölpreis so tief wie seit August nicht mehr lag. Laut Reuters bewerteten Anleger die Aussichten für Zinsen und Technologiewerte neu.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://live.euronext.com/en/financial-news/european-shares-hit-two-week-low-energy-and-banks-lead-selloff"
+        }
+      ]
+    },
+    {
+      "headline": "US-Senat stimmt über Haushalt gegen Shutdown ab",
+      "text": "Der US-Senat stimmt am Freitag über den Übergangshaushalt ab, den das Repräsentantenhaus mit 344 zu 74 Stimmen gebilligt hat. Die Finanzierung endet um Mitternacht. Für den ersten Verfahrensschritt sind 60 Stimmen nötig. Trump gab sich zuversichtlich, dass ein Shutdown ausbleibt.",
+      "quellen": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-senate-government-shutdown-congress-nvidia-live-updates-rcna614013"
         }
       ]
     },
     {
-      "headline": "Ausverkauf bei Tech-Aktien erfasst Europas Börsen",
-      "text": "Der Stoxx 600 fiel am Freitagvormittag um 1,6 Prozent, der Dax um 2,1 Prozent. Nach dem Kurssturz an der Wall Street traf es vor allem Technologie- und Chipwerte. Belastend wirken Zweifel an der Finanzierung des KI-Ausbaus und die Aussicht auf weitere Zinserhöhungen der Fed.",
+      "headline": "Putin nennt keinen Zeitpunkt für ein Kriegsende",
+      "text": "Bei seiner Jahrespressekonferenz ließ Kremlchef Putin offen, wann der Krieg gegen die Ukraine endet. Russland werde die gesamte Region Donezk einnehmen, fraglich sei nur der Zeitpunkt. Die Militärpräsenz in Kaliningrad will er ausbauen. Zudem verwies er auf Russlands Atomwaffen.",
       "quellen": [
         {
-          "name": "Investing.com via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html"
-        }
-      ]
-    },
-    {
-      "headline": "US-Repräsentantenhaus verlangt Rückzug aus Iran-Krieg",
-      "text": "Mit 213 zu 208 Stimmen hat das Repräsentantenhaus eine Resolution gebilligt, wonach Trump die US-Truppen aus nicht genehmigten Einsätzen gegen Iran abziehen soll. Vier Republikaner stimmten dafür. Ob der Senat vor Jahresende abstimmt, ist offen. Trump lehnt einen Abzug ab.",
-      "quellen": [
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+        },
         {
-          "name": "Stars and Stripes",
-          "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
         }
       ]
     },
@@ -45,40 +59,26 @@
           "url": "https://www.yahoo.com/news/politics/articles/von-der-leyen-plans-step-204909992.html"
         }
       ]
-    },
-    {
-      "headline": "Putin nennt keinen Zeitpunkt für ein Kriegsende",
-      "text": "Bei seiner Jahrespressekonferenz ließ Kremlchef Putin offen, wann der Krieg gegen die Ukraine endet. Russland werde die gesamte Region Donezk einnehmen, fraglich sei nur der Zeitpunkt. Die Militärpräsenz in Kaliningrad will er ausbauen. Zudem verwies er auf Russlands Atomwaffen.",
-      "quellen": [
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
-        }
-      ]
     }
   ],
   "national": [
     {
-      "headline": "Bundestag stimmt über Pflegereform ab",
-      "text": "Der Bundestag entscheidet am Freitag über ein Sparpaket für die Pflegeversicherung. Kinderlose sollen einen Zuschlag von 0,9 statt 0,6 Prozent zahlen, die Beitragsbemessungsgrenze soll um 300 Euro im Monat steigen. Minister Linnemann (CDU) nennt das einen ersten Schritt.",
+      "headline": "Bundestag beschließt Spargesetz für die Pflege",
+      "text": "Der Bundestag hat am Freitag das Pflegeneuordnungsgesetz verabschiedet, es soll am 1. Januar in Kraft treten. Wer neu in die Pflegegrade 1 bis 3 will, wird strenger begutachtet. Die Ersatzpflege wird gestaffelt und gekürzt. Grüne und Linke kritisierten die Einschnitte.",
       "quellen": [
         {
           "name": "taz",
-          "url": "https://taz.de/Reform-der-Pflegeversicherung/!6237748/"
-        },
-        {
-          "name": "dpa via Yahoo Nachrichten",
-          "url": "https://de.nachrichten.yahoo.com/pflege-tanken-wohngeld-diese-entscheidungen-094910692.html"
+          "url": "https://taz.de/Reform-im-Bundestag/!6237954"
         }
       ]
     },
     {
-      "headline": "Zehn Länder für Prüfung eines AfD-Verbots",
-      "text": "Zehn Länder unterstützen einen Antrag Hamburgs, eine Bund-Länder-Arbeitsgruppe die Chancen eines AfD-Verbotsverfahrens prüfen zu lassen. Er soll am 18. Dezember in den Bundesrat kommen, eine Mehrheit gilt als sicher. Ein Bericht soll bis November 2027 vorliegen.",
+      "headline": "Zehn Länder wollen AfD-Verbot prüfen lassen",
+      "text": "Zehn Länder unterstützen einen Antrag Hamburgs, die Aussichten eines AfD-Verbotsverfahrens in einer Bund-Länder-Arbeitsgruppe zu prüfen. Er kommt am 18. Dezember in den Bundesrat, eine Mehrheit gilt als sicher. Bundesjustizministerin Hubig (SPD) unterstützt die Arbeitsgruppe.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefverfahren-vorstoss-bundesrat-100.html"
+          "name": "LTO",
+          "url": "https://www.lto.de/recht/nachrichten/n/afd-verbot-parteiverbot-bund-laender-arbeitsgruppe-bundesrat"
         },
         {
           "name": "Der Standard",
@@ -87,26 +87,22 @@
       ]
     },
     {
-      "headline": "Sachsen-Anhalt verhängt Haushaltssperre",
-      "text": "Einen Tag nach Amtsantritt hat Sachsen-Anhalts Finanzminister Kurth eine Haushaltssperre erlassen. Erlaubt sind nur noch rechtlich zwingende Ausgaben, Azubis werden nicht neu eingestellt. Laut SPD-Fraktionschefin Pähle stocken auch vom Bund finanzierte Infrastrukturprojekte.",
+      "headline": "Bundestag beschließt Spritpreisdeckel",
+      "text": "Für Tankstellen kommt ein Spritpreisdeckel, der Bundestag stimmte am Freitag zu. Ab Januar sollen werktäglich Preisobergrenzen für Benzin und Diesel ermittelt werden. Die 12-Uhr-Regel entfällt, bei Verstößen drohen Bußgelder bis 100.000 Euro. Der Bundesrat muss zustimmen.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-haushaltssperre-afd-100.html"
-        },
-        {
-          "name": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/politik/dpa-neue-afd-regierung-sachsen-anhalts-finanzminister-erlasst-haushaltssperre-16392282.html"
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/deutschland/id_101572762/spritpreisdeckel-2027-bundestag-schafft-12-uhr-regel-an-tankstellen-ab.html"
         }
       ]
     },
     {
-      "headline": "Merz nennt Länderrunde mit Siegmund professionell",
-      "text": "Nach der ersten Ministerpräsidentenkonferenz mit AfD-Regierungschef Siegmund sprach Kanzler Merz von einem professionellen, aber nicht normalen Treffen. Uneins sei man nur bei der humanitären Ukraine-Hilfe gewesen. Darüber habe es einen kurzen Disput gegeben.",
+      "headline": "Sachsen-Anhalt verhängt Haushaltssperre",
+      "text": "Einen Tag nach Amtsantritt hat Sachsen-Anhalts Finanzminister Kurth eine Haushaltssperre erlassen. Erlaubt sind nur noch rechtlich zwingende Ausgaben, Azubis werden nicht neu eingestellt. Laut SPD-Fraktionschefin Pähle stoppt sie auch Infrastrukturprojekte aus Bundesmitteln.",
       "quellen": [
         {
-          "name": "Salzburger Nachrichten",
-          "url": "https://www.sn.at/politik/weltpolitik/siegmund-erstmals-bei-ministerpraesidentenkonferenz-in-berlin-art-688487"
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/dpa-neue-afd-regierung-sachsen-anhalts-finanzminister-erlasst-haushaltssperre-16392282.html"
         }
       ]
     }
