@@ -1,116 +1,108 @@
 {
-  "datum": "2026-12-10",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-11",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Knesset billigt Regierung Eisenkot, Netanjahu abgelöst",
-      "text": "Das israelische Parlament hat die Minderheitsregierung von Gadi Eisenkot mit 58 zu 50 Stimmen gebilligt und Netanjahu damit als Regierungschef abgelöst. Eisenkot stützt sich auch auf die arabische Raam-Partei. Er sagte eine staatliche Untersuchungskommission zum 7. Oktober zu.",
-      "quellen": [
-        {
-          "name": "JNS",
-          "url": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu"
-        },
-        {
-          "name": "Ynet",
-          "url": "https://www.ynetnews.com/article/skjqdhuexl"
-        }
-      ]
-    },
-    {
-      "headline": "Putin nennt Eroberung des Donbass unausweichlich",
-      "text": "In seiner jährlichen Fernsehsendung sagte Kremlchef Putin, das Tempo des Kriegs nehme zu. Ziel sei, die Region Donezk bis zum Frühjahr ganz einzunehmen. Einen Zeitplan für ein Kriegsende nannte er nicht. Die Militärpräsenz in Kaliningrad will er verstärken.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cxvg2mq375leo"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
-        }
-      ]
-    },
-    {
-      "headline": "EU vertagt Haushaltsverhandlungen auf Januar",
-      "text": "Ratspräsident Costa verschiebt die Gespräche über den EU-Haushalt 2028 bis 2034 auf die zweite Januarhälfte. Spaniens amtierender Regierungschef Sánchez sieht sich nach seiner Wahlniederlage dazu außerstande. Laut einem EU-Vertreter wird auch ein Ukraine-Kredit vertagt.",
+      "headline": "Eisenkot als Israels Regierungschef vereidigt",
+      "text": "Die Knesset hat die Regierung von Gadi Eisenkot mit 58 zu 50 Stimmen gebilligt und Netanjahu abgelöst. Eisenkot und sein Kabinett wurden direkt danach vereidigt. Die arabische Raam-Partei stützte ihn, die Joint List enthielt sich. Netanjahu will an die Macht zurückkehren.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate"
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
         }
       ]
     },
     {
-      "headline": "Erderwärmung im November erstmals über zwei Grad",
-      "text": "Laut dem Klimadienst Copernicus lag die globale Temperatur im November 2,05 Grad über dem vorindustriellen Mittel, als erster Monat über zwei Grad. Es war der wärmste November der Messreihe. 2026 wird mit rund 75 Prozent Wahrscheinlichkeit mindestens so warm wie 2024.",
+      "headline": "Kurssturz an der Wall Street nach Zinserhöhung",
+      "text": "Der Dow Jones fiel am Donnerstag um 3,13 Prozent auf 49.148,59 Punkte, der Nasdaq um 3,03 Prozent. Belastet haben Sorgen um die Finanzierung des KI-Ausbaus und die Aussicht auf weitere Zinserhöhungen. Die Fed hatte den Leitzins am Vortag um einen Viertelpunkt angehoben.",
       "quellen": [
         {
-          "name": "Copernicus",
-          "url": "https://climate.copernicus.eu/surface-air-temperature-november-2026"
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
         }
       ]
     },
     {
-      "headline": "FBI-Chef Patel reiste unangekündigt nach Moskau",
-      "text": "Die US-Regierung hat bestätigt, dass FBI-Direktor Kash Patel am Wochenende nach Moskau gereist ist. Justizminister Blanche verwies auf Gespräche über Cybersicherheit und Terrorabwehr. Angekündigt war die Reise nicht. Zuletzt hatte 2013 ein FBI-Chef Russland besucht.",
+      "headline": "US-Repräsentantenhaus verlangt Rückzug aus Iran-Krieg",
+      "text": "Mit 213 zu 208 Stimmen hat das Repräsentantenhaus eine Resolution gebilligt, wonach Trump die US-Truppen aus nicht genehmigten Einsätzen gegen Iran abziehen soll. Vier Republikaner stimmten dafür. Ob der Senat vor Jahresende abstimmt, ist offen. Trump lehnt einen Abzug ab.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c9m2jrd2re1lo"
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+        }
+      ]
+    },
+    {
+      "headline": "Von der Leyen strebt keine dritte Amtszeit an",
+      "text": "EU-Kommissionspräsidentin Ursula von der Leyen will nach zehn Jahren im Amt nicht erneut antreten. Das sagte sie am Donnerstag in Brüssel. Ihre Amtszeit endet im Oktober 2029. In Brüssel werden als mögliche Nachfolger unter anderem Roberta Metsola und Kyriakos Mitsotakis genannt.",
+      "quellen": [
+        {
+          "name": "dpa international",
+          "url": "https://www.yahoo.com/news/politics/articles/von-der-leyen-plans-step-204909992.html"
+        }
+      ]
+    },
+    {
+      "headline": "Putin nennt keinen Zeitpunkt für ein Kriegsende",
+      "text": "Bei seiner Jahrespressekonferenz ließ Kremlchef Putin offen, wann der Krieg gegen die Ukraine endet. Russland werde die gesamte Region Donezk einnehmen, fraglich sei nur der Zeitpunkt. Die Militärpräsenz in Kaliningrad will er ausbauen. Zudem verwies er auf Russlands Atomwaffen.",
+      "quellen": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Merz berichtet von Streit mit Siegmund über Ukraine",
-      "text": "Bei der ersten Ministerpräsidentenkonferenz mit AfD-Regierungschef Siegmund gab es laut Kanzler Merz über die Ukraine-Hilfe einen kurzen Streit. Siegmund forderte laut Reuters ein Ende der Hilfe. Laut Ministerpräsident Schnieder (CDU) fielen alle Beschlüsse einstimmig.",
+      "headline": "Hubig wirbt für Prüfung eines AfD-Verbots",
+      "text": "Justizministerin Hubig (SPD) unterstützt eine Bund-Länder-Arbeitsgruppe, die ein AfD-Verbotsverfahren prüfen soll. Laut CDU-Generalsekretärin Hoppermann befasst sich nächste Woche der Bundesrat damit. Kanzler Merz will vor weiteren Schritten ein Kölner Gerichtsurteil abwarten.",
+      "quellen": [
+        {
+          "name": "Nordkurier",
+          "url": "https://www.nordkurier.de/politik/afd-verbotsverfahren-hubig-wirbt-fuer-arbeitsgruppe-5077615"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-justizministerin-hubig-wirbt-fuer-arbeitsgruppe-zu-afd-verbotsverfahren/100137034.html"
+        }
+      ]
+    },
+    {
+      "headline": "Sachsen-Anhalt verhängt Haushaltssperre",
+      "text": "Einen Tag nach Amtsantritt hat Finanzminister Peter Kurth (parteilos) in der AfD-geführten Landesregierung eine Haushaltssperre erlassen. Erlaubt sind nur noch rechtlich zwingende Ausgaben, auch Azubis werden nicht neu eingestellt. Mehrere Landtagsfraktionen übten Kritik.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidenten-konferenz-merz-schnieder-lies-pressekonferenz-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-haushaltssperre-afd-100.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/dpa-neue-afd-regierung-sachsen-anhalts-finanzminister-erlasst-haushaltssperre-16392282.html"
         }
       ]
     },
     {
-      "headline": "AfD beantragt Kündigung der Rundfunkverträge",
-      "text": "Die AfD-Fraktion in Sachsen-Anhalt beantragt, die Medienstaatsverträge zum Jahresende 2029 zu kündigen. Der Landtag soll kommende Woche beraten. Die AfD hat 39 von 83 Sitzen und braucht drei weitere Stimmen. MDR und Journalistenverband DJV kritisierten den Vorstoß scharf.",
+      "headline": "Merz nennt Länderrunde mit Siegmund professionell",
+      "text": "Nach der ersten Ministerpräsidentenkonferenz mit AfD-Regierungschef Siegmund sprach Kanzler Merz von einem professionellen, aber nicht normalen Treffen. Uneins sei man nur bei der humanitären Ukraine-Hilfe gewesen. Darüber habe es einen kurzen Disput gegeben.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html"
-        },
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/afd-medien-staatsvertraege-sachsen-anhalt-kuendigung-100.html"
+          "name": "Salzburger Nachrichten",
+          "url": "https://www.sn.at/politik/weltpolitik/siegmund-erstmals-bei-ministerpraesidentenkonferenz-in-berlin-art-688487"
         }
       ]
     },
     {
-      "headline": "Bundestag billigt EEG-Reform und Netzpaket",
-      "text": "Der Bundestag hat die EEG-Novelle und das Netzpaket verabschiedet. Anders als von Ministerin Reiche geplant, erhalten Solaranlagen unter 20 Kilowatt, die bis Ende 2030 neu ans Netz gehen, weiter eine feste Vergütung. Die Mehrkosten bis 2032 liegen bei etwa 3,2 Milliarden Euro.",
+      "headline": "Mercedes-Aufsichtsrat billigt Sparpakt",
+      "text": "Nach den IG-Metall-Mitgliedern hat auch der Aufsichtsrat den Sparpakt bei Mercedes gebilligt. Die Vorstände geben ein Fünftel ihres Bonus für dieses Jahr ab. Fünf Jahre gilt die 37,5-Stunden-Woche ohne Lohnausgleich, dafür sagt der Konzern den Erhalt der Werke im Inland zu.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Mercedes-Gewerkschafter billigen Sparpakt",
-      "text": "Gewerkschaftlich organisierte Mercedes-Beschäftigte haben dem Sparpakt mit großer Mehrheit zugestimmt. Ohne Lohnausgleich soll die Wochenarbeitszeit auf 37,5 Stunden wachsen, im Gegenzug will der Konzern die Werke im Inland sichern. Der Vorstand schrumpft auf sieben Mitglieder.",
-      "quellen": [
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/ig-metall-mitglieder-bei-mercedes-stimmen-fuer-laengere-arbeitszeit-a-62acecd6-fe2e-4ce0-8b94-3b351ee17ff1"
-        },
-        {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3450221/"
+          "name": "Wirtschaftswoche",
+          "url": "https://www.wiwo.de/unternehmen/auto/gruenes-licht-fuer-spar-und-investitionspakt-tarifverzicht-fuer-investitionen-pakt-bei-mercedes-besiegelt/100276888.html"
         }
       ]
     }
