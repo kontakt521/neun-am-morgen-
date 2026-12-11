@@ -1,28 +1,28 @@
 {
   "datum": "2026-12-11",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Eisenkot als Israels Regierungschef vereidigt",
-      "text": "Die Knesset hat die Regierung von Gadi Eisenkot mit 58 zu 50 Stimmen gebilligt und Netanjahu abgelöst. Eisenkot und sein Kabinett wurden direkt danach vereidigt. Die arabische Raam-Partei stützte ihn, die Joint List enthielt sich. Netanjahu will an die Macht zurückkehren.",
+      "headline": "Welt gratuliert Israels neuem Regierungschef Eisenkot",
+      "text": "Nach Netanjahus Ablösung haben Trump, Macron und die EU-Außenbeauftragte Kallas Gadi Eisenkot gratuliert. Laut Al Jazeera wollen sich Eisenkot und Trump bis Jahresende in Mar-a-Lago treffen. Die Hamas verlangt, dass die neue Regierung die Waffenruhe voll einhält.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
         },
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/"
         }
       ]
     },
     {
-      "headline": "Kurssturz an der Wall Street nach Zinserhöhung",
-      "text": "Der Dow Jones fiel am Donnerstag um 3,13 Prozent auf 49.148,59 Punkte, der Nasdaq um 3,03 Prozent. Belastet haben Sorgen um die Finanzierung des KI-Ausbaus und die Aussicht auf weitere Zinserhöhungen. Die Fed hatte den Leitzins am Vortag um einen Viertelpunkt angehoben.",
+      "headline": "Ausverkauf bei Tech-Aktien erfasst Europas Börsen",
+      "text": "Der Stoxx 600 fiel am Freitagvormittag um 1,6 Prozent, der Dax um 2,1 Prozent. Nach dem Kurssturz an der Wall Street traf es vor allem Technologie- und Chipwerte. Belastend wirken Zweifel an der Finanzierung des KI-Ausbaus und die Aussicht auf weitere Zinserhöhungen der Fed.",
       "quellen": [
         {
-          "name": "Fox Business",
-          "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+          "name": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html"
         }
       ]
     },
@@ -59,22 +59,36 @@
   ],
   "national": [
     {
-      "headline": "Hubig wirbt für Prüfung eines AfD-Verbots",
-      "text": "Justizministerin Hubig (SPD) unterstützt eine Bund-Länder-Arbeitsgruppe, die ein AfD-Verbotsverfahren prüfen soll. Laut CDU-Generalsekretärin Hoppermann befasst sich nächste Woche der Bundesrat damit. Kanzler Merz will vor weiteren Schritten ein Kölner Gerichtsurteil abwarten.",
+      "headline": "Bundestag stimmt über Pflegereform ab",
+      "text": "Der Bundestag entscheidet am Freitag über ein Sparpaket für die Pflegeversicherung. Kinderlose sollen einen Zuschlag von 0,9 statt 0,6 Prozent zahlen, die Beitragsbemessungsgrenze soll um 300 Euro im Monat steigen. Minister Linnemann (CDU) nennt das einen ersten Schritt.",
       "quellen": [
         {
-          "name": "Nordkurier",
-          "url": "https://www.nordkurier.de/politik/afd-verbotsverfahren-hubig-wirbt-fuer-arbeitsgruppe-5077615"
+          "name": "taz",
+          "url": "https://taz.de/Reform-der-Pflegeversicherung/!6237748/"
         },
         {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-justizministerin-hubig-wirbt-fuer-arbeitsgruppe-zu-afd-verbotsverfahren/100137034.html"
+          "name": "dpa via Yahoo Nachrichten",
+          "url": "https://de.nachrichten.yahoo.com/pflege-tanken-wohngeld-diese-entscheidungen-094910692.html"
+        }
+      ]
+    },
+    {
+      "headline": "Zehn Länder für Prüfung eines AfD-Verbots",
+      "text": "Zehn Länder unterstützen einen Antrag Hamburgs, eine Bund-Länder-Arbeitsgruppe die Chancen eines AfD-Verbotsverfahrens prüfen zu lassen. Er soll am 18. Dezember in den Bundesrat kommen, eine Mehrheit gilt als sicher. Ein Bericht soll bis November 2027 vorliegen.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefverfahren-vorstoss-bundesrat-100.html"
+        },
+        {
+          "name": "Der Standard",
+          "url": "https://derstandard.de/story/3000000353649/deutsche-justizministerin-fuer-arbeitsgruppe-zu-afd-verbotsverfahren"
         }
       ]
     },
     {
       "headline": "Sachsen-Anhalt verhängt Haushaltssperre",
-      "text": "Einen Tag nach Amtsantritt hat Finanzminister Peter Kurth (parteilos) in der AfD-geführten Landesregierung eine Haushaltssperre erlassen. Erlaubt sind nur noch rechtlich zwingende Ausgaben, auch Azubis werden nicht neu eingestellt. Mehrere Landtagsfraktionen übten Kritik.",
+      "text": "Einen Tag nach Amtsantritt hat Sachsen-Anhalts Finanzminister Kurth eine Haushaltssperre erlassen. Erlaubt sind nur noch rechtlich zwingende Ausgaben, Azubis werden nicht neu eingestellt. Laut SPD-Fraktionschefin Pähle stocken auch vom Bund finanzierte Infrastrukturprojekte.",
       "quellen": [
         {
           "name": "ZDFheute",
@@ -93,16 +107,6 @@
         {
           "name": "Salzburger Nachrichten",
           "url": "https://www.sn.at/politik/weltpolitik/siegmund-erstmals-bei-ministerpraesidentenkonferenz-in-berlin-art-688487"
-        }
-      ]
-    },
-    {
-      "headline": "Mercedes-Aufsichtsrat billigt Sparpakt",
-      "text": "Nach den IG-Metall-Mitgliedern hat auch der Aufsichtsrat den Sparpakt bei Mercedes gebilligt. Die Vorstände geben ein Fünftel ihres Bonus für dieses Jahr ab. Fünf Jahre gilt die 37,5-Stunden-Woche ohne Lohnausgleich, dafür sagt der Konzern den Erhalt der Werke im Inland zu.",
-      "quellen": [
-        {
-          "name": "Wirtschaftswoche",
-          "url": "https://www.wiwo.de/unternehmen/auto/gruenes-licht-fuer-spar-und-investitionspakt-tarifverzicht-fuer-investitionen-pakt-bei-mercedes-besiegelt/100276888.html"
         }
       ]
     }
