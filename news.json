@@ -1,112 +1,124 @@
 {
   "datum": "2026-12-12",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Putin und Selenskyj tragen Feiertagswaffenruhen mit",
-      "text": "Nach Telefonaten mit Trump unterstützen Moskau und Kiew Feuerpausen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar. Über eine Waffenruhe vom 24. bis 26. Dezember wird beraten. Selenskyj lud Trump in die Ukraine ein. Laut Trump werden je 1702 Gefangene ausgetauscht.",
+      "headline": "Trump meldet Zusage Putins zu Waffenruhen über die Feiertage",
+      "text": "Laut Trump hat Putin Feuerpausen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar zugestimmt, auch der 24. bis 26. Dezember werde erwogen. Selenskyj unterstützt die Waffenruhen. In Kiew tötete eine Autobombe vier Menschen, laut RFE/RL darunter einen Brigadegeneral.",
+      "quellen": [
+        {
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html"
+        }
+      ]
+    },
+    {
+      "headline": "Explosion in Sprengstofffabrik bei Belgrad",
+      "text": "Eine Explosion in einer Sprengstofffabrik in Baric bei Belgrad hat am frühen Samstag Todesopfer gefordert, darunter einen Feuerwehrmann. Laut Behörden gibt es rund 700 Verletzte, unter ihnen Dutzende Kinder. Viele Häuser wurden beschädigt, der Ort geräumt. Die Ursache ist unklar.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+          "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
         },
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
         }
       ]
     },
     {
-      "headline": "US-Kongress wendet Shutdown vor den Feiertagen ab",
-      "text": "Der US-Senat billigte am Freitagabend kurz vor Fristende mit 82 zu 14 Stimmen ein bereits vom Repräsentantenhaus beschlossenes Haushaltspaket. Es finanziert die meisten Bundesbehörden bis 19. März. Grenzen für den Iran-Krieg enthält es nicht. Trump muss noch unterschreiben.",
+      "headline": "US-Senat verhindert Shutdown in letzter Minute",
+      "text": "Der US-Senat hat am Freitag vor Ablauf der Frist um Mitternacht mit 82 zu 14 Stimmen einen Übergangshaushalt gebilligt, den das Repräsentantenhaus am Mittwoch beschlossen hatte. Er finanziert die meisten Bundesbehörden bis 19. März. Trump hat signalisiert, dass er unterschreibt.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cwj0538ngd21o"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://www.aol.com/articles/senate-tees-friday-test-vote-144411000.html"
         }
       ]
     },
     {
-      "headline": "Tödlicher Angriff auf Moschee in Milwaukee",
-      "text": "Ein 19-Jähriger hat vor einer Moschee in Milwaukee einen Menschen erschossen und einen weiteren verletzt. Ein Bewaffneter schoss auf ihn, der Angreifer starb im Krankenhaus. Er trug eine Schutzweste mit Hakenkreuz. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
+      "headline": "Angriff auf Moschee in Milwaukee laut Schreiben lange geplant",
+      "text": "Der 19-Jährige, der vor einer Moschee in Milwaukee einen Menschen tötete und einen verletzte, plante die Tat laut einem ihm zugeschriebenen Schreiben, das AP vorliegt, monatelang. Es beklagt einen Wandel zulasten Weißer. Die Polizei spricht von gezieltem Angriff auf Muslime.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cq4gnd3v81dro"
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/us/article/police-respond-to-reports-of-shooting-at-milwaukee-islamic-center-202311301.html"
         },
+        {
+          "name": "NBC Chicago",
+          "url": "https://www.nbcchicago.com/news/local/what-to-know-about-milwaukee-mosque-shooting-targeted-attack-heroic-witness/4028562/"
+        }
+      ]
+    },
+    {
+      "headline": "Puigdemont kehrt nach fast neun Jahren nach Katalonien zurück",
+      "text": "Der frühere katalanische Regionalpräsident Carles Puigdemont ist am Samstag aus Belgien nach Spanien zurückgekehrt. Ihm droht keine Festnahme mehr, da der Oberste Gerichtshof im November die Amnestie auf ihn anwandte. Im Regionalparlament in Barcelona war ein Empfang geplant.",
+      "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
-        }
-      ]
-    },
-    {
-      "headline": "Russische Angriffe auf Busse töten 26 Menschen",
-      "text": "Bei zwei russischen Angriffen auf Busse in Saporischschja sind am Freitag nach ukrainischen Angaben 26 Menschen getötet und 33 verletzt worden. In einem Linienbus starben laut Regierungschef Korezkyj 20 Menschen. Selenskyj sprach von einem gezielten Angriff.",
-      "quellen": [
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
-        }
-      ]
-    },
-    {
-      "headline": "Trump gratuliert Israels neuem Regierungschef Eisenkot",
-      "text": "Trump hat Gadi Eisenkot laut Weißem Haus telefonisch zum Amtsantritt als Israels Regierungschef gratuliert. Ein Treffen in Mar-a-Lago wird laut Al Jazeera bis Jahresende erwartet. Eisenkot löste Netanjahu ab, seine Minderheitsregierung billigte die Knesset mit 58 zu 50 Stimmen.",
-      "quellen": [
-        {
-          "name": "CBC",
-          "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683"
+          "url": "https://aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
+          "name": "AP",
+          "url": "https://www.lanacion.com.ar/usa/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile-nid12122026/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "AfD-Innenminister fordert Akten des Verfassungsschutzes an",
-      "text": "Sachsen-Anhalts AfD-Innenminister Büttner hat alle Verfassungsschutzakten zur Beobachtung seiner Partei angefordert, um sie zu prüfen. Das sagte er bei der ersten Pressekonferenz der Regierung Siegmund. Finanzminister Kurth nahm 40 angehende Lehrer vom Einstellungsstopp aus.",
+      "headline": "Bundesweite Proteste gegen AfD-Regierung in Sachsen-Anhalt",
+      "text": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten sind am Samstag Kundgebungen in über 40 Städten geplant. Campact erwartet über 100.000 Teilnehmer und fordert, ein AfD-Verbot vorzubereiten. In Berlin soll ab 15 Uhr am Brandenburger Tor demonstriert werden.",
       "quellen": [
         {
-          "name": "MDR",
-          "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Klingbeil tritt nicht erneut als SPD-Chef an",
-      "text": "Vizekanzler Lars Klingbeil bewirbt sich beim SPD-Parteitag im Januar in Bremen nicht wieder um den Vorsitz. Das gab er per Instagram-Video bekannt und rief zu Geschlossenheit auf. Beste Chancen werden Manuela Schwesig eingeräumt. Auch Hubertus Heil kandidiert.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/proteste-geplant-demonstrationen-gegen-afd-regierung-an-bundesweit-40-orten/100276762.html"
         },
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3450777/"
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/auch-vor-dem-brandenburger-tor-bundesweite-demonstrationen-gegen-afd-regierung-geplant-10693860"
         }
       ]
     },
     {
-      "headline": "Bundestag beschließt Pflegereform",
-      "text": "Der Bundestag hat das Pflegeneuordnungsgesetz von Gesundheitsminister Linnemann (CDU) verabschiedet. Kinderlose zahlen mehr, für bislang beitragsfrei mitversicherte Ehepartner und für Minijobs werden Beiträge fällig. Die Einstufung in Pflegegrade dürfte strenger werden.",
+      "headline": "SPD-Präsidium berät über Doppelspitze mit Schwesig",
+      "text": "Nach Klingbeils Rückzug berät das SPD-Präsidium am Samstag über die künftige Parteiführung. Als gesetzt gilt Manuela Schwesig, die eine Doppelspitze will. Als Co-Chef ist Hubertus Heil im Gespräch, Pistorius und Bovenschulte winkten ab. Der Vorschlag soll am Mittwoch folgen.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/deutschland/id_101573690/schwesig-und-x-spd-auf-der-suche-nach-ihrer-spitze.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/spd-klingbeil-vorsitz-schwesig-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Bundestag billigt Pflegereform",
+      "text": "Der Bundestag hat die Pflegereform von Minister Linnemann (CDU) beschlossen. Sie soll eine Milliardenlücke schließen und den Beitragssatz stabil halten. Der Zuschlag für Kinderlose soll steigen, ebenso die Schwellen für Pflegegrade. Die Kassen sehen Grundprobleme ungelöst.",
+      "quellen": [
+        {
+          "name": "kma-online",
+          "url": "https://www.kma-online.de/aktuelles/politik/detail/pflegereform-2027-bundestag-beschliesst-pnog-56693"
+        },
+        {
+          "name": "Bundesgesundheitsministerium",
+          "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-pflegeneuordnungsgesetz"
         }
       ]
     },
     {
       "headline": "Iraker nach Hinweis auf Anschlagsplan in Köln in Gewahrsam",
-      "text": "Die Kölner Polizei hat einen 38-jährigen Iraker in Gewahrsam genommen. Nach einem Hinweis aus Sicherheitskreisen soll er einen Fahrzeuganschlag auf einen Weihnachtsmarkt mitgeplant haben. Ob es konkrete Pläne gab, ist offen. Die Polizei hält eine Falschbeschuldigung für möglich.",
+      "text": "Die Polizei in Köln hat am Donnerstag einen 38-jährigen Iraker in Gewahrsam genommen. Laut Polizei soll er IS-Verbindungen haben und einen Weihnachtsmarkt-Anschlag mitgeplant haben. Ob es die Pläne gab, ist offen. Eine gezielte Falschbeschuldigung hält die Polizei für möglich.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/weihnachtsmarkt-koeln-verhaftung-anschlagsplanung-100.html"
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101573260/koeln-anschlag-auf-weihnachtsmarkt-geplant-mann-in-gewahrsam.html"
         }
       ]
     }
