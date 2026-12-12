@@ -1,112 +1,112 @@
 {
-  "datum": "2026-12-11",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-12",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Trump verkündet Feiertagswaffenruhen in der Ukraine",
-      "text": "Trump zufolge hat Putin in einem Telefonat Waffenruhen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar zugestimmt. Laut Kreml kam der Vorschlag von Putin. Vereinbart sei auch ein Tausch von je 1702 Gefangenen. Eine Feuerpause zu Weihnachten wird geprüft.",
-      "quellen": [
-        {
-          "name": "AP",
-          "url": "https://abcnews.com/US/wireStory/trump-putin-agreed-2-holiday-ceasefires-ukraine-finalized-138851513"
-        },
-        {
-          "name": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin"
-        }
-      ]
-    },
-    {
-      "headline": "Eisenkot löst Netanjahu als Israels Regierungschef ab",
-      "text": "Die Knesset hat die Regierung von Gadi Eisenkot mit 58 zu 50 Stimmen gebilligt, elf Abgeordnete enthielten sich. Eisenkot wurde gleich danach vereidigt, Netanjahu wechselt in die Opposition. Die arabische Partei Ra'am stimmte für die neue Regierung, die Joint List enthielt sich.",
+      "headline": "Putin und Selenskyj tragen Feiertagswaffenruhen mit",
+      "text": "Nach Telefonaten mit Trump unterstützen Moskau und Kiew Feuerpausen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar. Über eine Waffenruhe vom 24. bis 26. Dezember wird beraten. Selenskyj lud Trump in die Ukraine ein. Laut Trump werden je 1702 Gefangene ausgetauscht.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
         }
       ]
     },
     {
-      "headline": "Autobombe tötet ukrainischen General in Kiew",
-      "text": "Bei einem Autobombenanschlag in Kiew starben am Freitag vier Menschen. Unter ihnen ist laut Sicherheitskreisen Brigadegeneral Serhij Sirtschenko, offiziell bestätigt ist das nicht. Ermittelt wird wegen Terrors, der SBU sieht ihn im Kontext russischer Destabilisierung.",
+      "headline": "US-Kongress wendet Shutdown vor den Feiertagen ab",
+      "text": "Der US-Senat billigte am Freitagabend kurz vor Fristende mit 82 zu 14 Stimmen ein bereits vom Repräsentantenhaus beschlossenes Haushaltspaket. Es finanziert die meisten Bundesbehörden bis 19. März. Grenzen für den Iran-Krieg enthält es nicht. Trump muss noch unterschreiben.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cwj0538ngd21o"
+        }
+      ]
+    },
+    {
+      "headline": "Tödlicher Angriff auf Moschee in Milwaukee",
+      "text": "Ein 19-Jähriger hat vor einer Moschee in Milwaukee einen Menschen erschossen und einen weiteren verletzt. Ein Bewaffneter schoss auf ihn, der Angreifer starb im Krankenhaus. Er trug eine Schutzweste mit Hakenkreuz. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cq4gnd3v81dro"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+        }
+      ]
+    },
+    {
+      "headline": "Russische Angriffe auf Busse töten 26 Menschen",
+      "text": "Bei zwei russischen Angriffen auf Busse in Saporischschja sind am Freitag nach ukrainischen Angaben 26 Menschen getötet und 33 verletzt worden. In einem Linienbus starben laut Regierungschef Korezkyj 20 Menschen. Selenskyj sprach von einem gezielten Angriff.",
       "quellen": [
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+          "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+        }
+      ]
+    },
+    {
+      "headline": "Trump gratuliert Israels neuem Regierungschef Eisenkot",
+      "text": "Trump hat Gadi Eisenkot laut Weißem Haus telefonisch zum Amtsantritt als Israels Regierungschef gratuliert. Ein Treffen in Mar-a-Lago wird laut Al Jazeera bis Jahresende erwartet. Eisenkot löste Netanjahu ab, seine Minderheitsregierung billigte die Knesset mit 58 zu 50 Stimmen.",
+      "quellen": [
+        {
+          "name": "CBC",
+          "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683"
         },
         {
-          "name": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/11/car-bomb-in-kyiv-kills-senior-military-officers-including-ukrainian-brigadier-general-serhiy-sirchenko"
-        }
-      ]
-    },
-    {
-      "headline": "US-Senat bringt Übergangshaushalt auf den Weg",
-      "text": "Der Übergangshaushalt, der die US-Regierung bis zum 19. März finanzieren soll, hat am Freitag im Senat eine Testabstimmung mit 85 zu 14 Stimmen bestanden. Wann die Schlussabstimmung folgt, war zunächst offen. Ohne Einigung aller Senatoren droht ein sehr kurzer Shutdown.",
-      "quellen": [
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
-        }
-      ]
-    },
-    {
-      "headline": "Von der Leyen strebt keine dritte Amtszeit an",
-      "text": "EU-Kommissionspräsidentin Ursula von der Leyen will nach zehn Jahren im Amt nicht erneut antreten. Das sagte sie am Donnerstag in Brüssel. Ihre Amtszeit endet im Oktober 2029. In Brüssel werden als mögliche Nachfolger unter anderem Roberta Metsola und Kyriakos Mitsotakis genannt.",
-      "quellen": [
-        {
-          "name": "dpa international",
-          "url": "https://www.yahoo.com/news/politics/articles/von-der-leyen-plans-step-204909992.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Klingbeil kandidiert nicht erneut als SPD-Chef",
-      "text": "Vizekanzler Lars Klingbeil tritt beim SPD-Parteitag im Januar nicht erneut für den Vorsitz an. Das gab er am Freitag per Instagram-Video bekannt und warnte vor Macht- und Flügelkämpfen. Beste Chancen werden Manuela Schwesig eingeräumt, die Teil einer Doppelspitze werden will.",
+      "headline": "AfD-Innenminister fordert Akten des Verfassungsschutzes an",
+      "text": "Sachsen-Anhalts AfD-Innenminister Büttner hat alle Verfassungsschutzakten zur Beobachtung seiner Partei angefordert, um sie zu prüfen. Das sagte er bei der ersten Pressekonferenz der Regierung Siegmund. Finanzminister Kurth nahm 40 angehende Lehrer vom Einstellungsstopp aus.",
       "quellen": [
         {
-          "name": "dpa-AFX",
-          "url": "https://www.finanzen.net/nachricht/aktien/roundup-2-klingbeil-tritt-nicht-fuer-spd-vorsitz-an-parteitag-des-aufbruchs-16114611"
+          "name": "MDR",
+          "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Klingbeil tritt nicht erneut als SPD-Chef an",
+      "text": "Vizekanzler Lars Klingbeil bewirbt sich beim SPD-Parteitag im Januar in Bremen nicht wieder um den Vorsitz. Das gab er per Instagram-Video bekannt und rief zu Geschlossenheit auf. Beste Chancen werden Manuela Schwesig eingeräumt. Auch Hubertus Heil kandidiert.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
         },
         {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/spd-klingbeil-kandidiert-nicht-wieder-als-spd-chef/100277168.html"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450777/"
         }
       ]
     },
     {
-      "headline": "Bundestag beschließt Spargesetz für die Pflege",
-      "text": "Der Bundestag hat am Freitag das Pflegeneuordnungsgesetz verabschiedet, es soll am 1. Januar in Kraft treten. Wer neu in die Pflegegrade 1 bis 3 will, wird strenger begutachtet. Die Ersatzpflege wird gestaffelt und gekürzt. Grüne und Linke kritisierten die Einschnitte.",
+      "headline": "Bundestag beschließt Pflegereform",
+      "text": "Der Bundestag hat das Pflegeneuordnungsgesetz von Gesundheitsminister Linnemann (CDU) verabschiedet. Kinderlose zahlen mehr, für bislang beitragsfrei mitversicherte Ehepartner und für Minijobs werden Beiträge fällig. Die Einstufung in Pflegegrade dürfte strenger werden.",
       "quellen": [
         {
-          "name": "taz",
-          "url": "https://taz.de/Reform-im-Bundestag/!6237954"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
         }
       ]
     },
     {
-      "headline": "Bundestag beschließt Spritpreisdeckel",
-      "text": "Der Bundestag billigte am Freitag einen Spritpreisdeckel für Tankstellen. Ab Januar sollen werktäglich Preisobergrenzen für Benzin und Diesel ermittelt werden. Die 12-Uhr-Regel entfällt, bei Verstößen drohen Bußgelder bis 100.000 Euro. Das Gesetz muss noch durch den Bundesrat.",
+      "headline": "Iraker nach Hinweis auf Anschlagsplan in Köln in Gewahrsam",
+      "text": "Die Kölner Polizei hat einen 38-jährigen Iraker in Gewahrsam genommen. Nach einem Hinweis aus Sicherheitskreisen soll er einen Fahrzeuganschlag auf einen Weihnachtsmarkt mitgeplant haben. Ob es konkrete Pläne gab, ist offen. Die Polizei hält eine Falschbeschuldigung für möglich.",
       "quellen": [
         {
-          "name": "t-online",
-          "url": "https://www.t-online.de/nachrichten/deutschland/id_101572762/spritpreisdeckel-2027-bundestag-schafft-12-uhr-regel-an-tankstellen-ab.html"
-        }
-      ]
-    },
-    {
-      "headline": "Zehn Länder wollen AfD-Verbot prüfen lassen",
-      "text": "Zehn Länder wollen ein AfD-Verbotsverfahren in einer Bund-Länder-Arbeitsgruppe prüfen lassen. Ergebnisse soll sie bis November 2027 liefern. Der Antrag steht kommende Woche im Bundesrat an, eine Mehrheit gilt laut Bremer Senat als sicher. Justizministerin Hubig (SPD) ist dafür.",
-      "quellen": [
-        {
-          "name": "LTO",
-          "url": "https://www.lto.de/recht/nachrichten/n/afd-verbot-parteiverbot-bund-laender-arbeitsgruppe-bundesrat"
-        },
-        {
-          "name": "Der Standard",
-          "url": "https://derstandard.de/story/3000000353649/deutsche-justizministerin-fuer-arbeitsgruppe-zu-afd-verbotsverfahren"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/weihnachtsmarkt-koeln-verhaftung-anschlagsplanung-100.html"
         }
       ]
     }
