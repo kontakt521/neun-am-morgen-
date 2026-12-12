@@ -1,28 +1,28 @@
 {
   "datum": "2026-12-12",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Elf Tote nach Explosionen in Sprengstofffabrik bei Belgrad",
-      "text": "Bei Explosionen in der staatlichen Fabrik Prva Iskra bei Belgrad sind am Samstag mindestens elf Menschen gestorben, darunter ein Feuerwehrmann. Über 1.600 wurden verletzt. Die Ursache ist unklar, laut dem amtierenden Verteidigungsminister Gasic wird auch Sabotage geprüft.",
+      "headline": "Elf Tote und über 1700 Verletzte nach Explosion bei Belgrad",
+      "text": "Bei Explosionen im Sprengstoffwerk Prva Iskra in Baric bei Belgrad sind am Samstag mindestens elf Menschen gestorben, darunter ein Feuerwehrmann. Laut Übergangspremier Macut werden mindestens 1772 Verletzte behandelt. Die Ursache ist unklar. Es folgen drei Tage Staatstrauer.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+          "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/crjeqjz25z27o"
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/"
         }
       ]
     },
     {
-      "headline": "Kiew und Moskau unterstützen Waffenruhen über die Feiertage",
-      "text": "Nach Telefonaten mit Trump befürworten die Ukraine und Russland Feuerpausen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar, auch der 24. bis 26. Dezember ist im Gespräch. Zudem sollen laut Trump 3.404 Gefangene ausgetauscht werden, 1.702 von jeder Seite.",
+      "headline": "Kiew und Moskau bereiten Feuerpausen und Gefangenentausch vor",
+      "text": "Nach Telefonaten Trumps mit Putin und Selenskyj sind laut Kiew Waffenruhen vom 24. bis 26. Dezember, 31. Dezember bis 2. Januar und 6. bis 8. Januar im Gespräch. Laut Trump werden 3404 Gefangene getauscht, 1702 je Seite. Laut Belarus ist der Tausch nächste Woche dort geplant.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6y80m73jd1go"
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/92758"
         },
         {
           "name": "Kyiv Independent",
@@ -32,79 +32,83 @@
     },
     {
       "headline": "Belgiens Premier De Wever tritt nach Haushaltsstreit zurück",
-      "text": "Bart De Wever ist zurückgetreten, nachdem seine Fünf-Parteien-Koalition sich monatelang nicht auf einen Haushalt einigen konnte. Laut Königspalast nahm König Philippe den Rücktritt an, die Regierung bleibt geschäftsführend. Neuwahlen 2027 gelten als möglich.",
+      "text": "Belgiens Regierungschef Bart De Wever ist am Samstag zurückgetreten, nachdem die Haushaltsgespräche seiner Fünf-Parteien-Koalition gescheitert waren. Laut Königspalast nahm König Philippe den Rücktritt an, die Regierung bleibt geschäftsführend. Ob es Neuwahlen gibt, ist offen.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c9772g3v4ng6o"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
-        }
-      ]
-    },
-    {
-      "headline": "US-Senat verhindert Shutdown in letzter Minute",
-      "text": "Der US-Senat hat am Freitag vor Ablauf der Frist um Mitternacht mit 82 zu 14 Stimmen einen Übergangshaushalt gebilligt, den das Repräsentantenhaus am Mittwoch beschlossen hatte. Er finanziert die meisten Bundesbehörden bis 19. März. Trump hat signalisiert, dass er unterschreibt.",
-      "quellen": [
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
-        }
-      ]
-    },
-    {
-      "headline": "Puigdemont kehrt nach fast neun Jahren nach Katalonien zurück",
-      "text": "Carles Puigdemont, früher Regionalpräsident Kataloniens, ist am Samstag aus Belgien heimgekehrt. Eine Festnahme droht ihm nicht mehr, seit der Oberste Gerichtshof im November die Amnestie auf ihn anwandte. Nächste Woche will er einen neuen Unabhängigkeitsplan vorlegen.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push"
+          "name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428"
         },
         {
           "name": "AP",
-          "url": "https://www.lanacion.com.ar/usa/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile-nid12122026/"
+          "url": "https://www.news4jax.com/business/2026/12/12/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/"
+        }
+      ]
+    },
+    {
+      "headline": "Trump unterschreibt Übergangshaushalt, kein Shutdown",
+      "text": "US-Präsident Trump hat laut Weißem Haus am Samstag das Gesetz unterzeichnet, das die Bundesbehörden bis 19. März finanziert. Der Senat billigte es am Freitag Stunden vor Fristablauf um Mitternacht. Im März stellen die Demokraten in beiden Kammern des Kongresses die Mehrheit.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://www.jpost.com/american-politics/article-917952"
+        },
+        {
+          "name": "International Business Times",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-signs-stopgap-bill-prevent-191029163.html"
+        }
+      ]
+    },
+    {
+      "headline": "Puigdemont kehrt nach neun Jahren Exil nach Katalonien zurück",
+      "text": "Kataloniens Ex-Regionalpräsident Carles Puigdemont ist am Samstag von Brüssel nach Barcelona geflogen, Tausende Anhänger empfingen ihn am Parlament. Möglich machte das eine Amnestie-Entscheidung des Obersten Gerichtshofs. Am 17. Dezember will er Unabhängigkeitspläne vorlegen.",
+      "quellen": [
+        {
+          "name": "Catalan News",
+          "url": "https://www.catalannews.com/politics/item/carles-puigdemont-returns-to-catalonia-december-12-2026"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-12-catalan-separatist-puigdemont-returns-from-exile-vows-to-revive-independence-drive/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Zehntausende protestieren bundesweit gegen AfD-Regierung",
-      "text": "Nachdem Ulrich Siegmund als erster AfD-Politiker Ministerpräsident wurde, haben bundesweit Zehntausende demonstriert, laut Organisatoren über 130.000. In Hamburg zählte die Polizei über 20.000 Teilnehmer, am Brandenburger Tor in Berlin laut Polizei 8000.",
+      "headline": "Zehntausende demonstrieren bundesweit gegen AfD-Regierung",
+      "text": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten protestierten am Samstag in über 40 Städten laut Organisatoren über 130.000 Menschen. Die Polizei zählte in Hamburg über 20.000, in Berlin rund 8000. Gefordert wurde auch, ein AfD-Verbot prüfen zu lassen.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html"
+          "url": "https://zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html"
         },
         {
           "name": "ORF",
-          "url": "https://orf.at/stories/3450859/"
+          "url": "https://orf.at/stories/3450867"
         }
       ]
     },
     {
-      "headline": "SPD nominiert Schwesig für Doppelspitze",
-      "text": "Präsidium und Vorstand der SPD haben Manuela Schwesig ohne Gegenstimme für eine Doppelspitze nominiert. Sie darf den Co-Chef vorschlagen und soll mit Parteichef Lars Klingbeil über das Team beraten. Außer ihr hat nur Hubertus Heil kandidiert. Gewählt wird im Januar in Bremen.",
+      "headline": "SPD nominiert Schwesig nach Klingbeils Rückzug für Vorsitz",
+      "text": "Präsidium und Vorstand der SPD nominierten Manuela Schwesig einstimmig als Parteichefin. Sie darf den Partner für die angestrebte Doppelspitze vorschlagen. Lars Klingbeil hatte am Freitag seinen Verzicht erklärt, bleibt aber Finanzminister. Gewählt wird im Januar in Bremen.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html"
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/einstimmig-nominiert-schwesig-soll-die-spd-fuehren-doch-mit-wem-10694377"
         },
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3"
+          "name": "dpa-AFX",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-2-klingbeil-tritt-nicht-fuer-spd-vorsitz-an-parteitag-des-aufbruchs-16114611"
         }
       ]
     },
     {
-      "headline": "Bundestag billigt Pflegereform",
-      "text": "Der Bundestag hat die Pflegereform von Minister Linnemann (CDU) beschlossen. Sie soll eine Milliardenlücke schließen und den Beitragssatz stabil halten. Der Zuschlag für Kinderlose soll steigen, ebenso die Schwellen für Pflegegrade. Die Kassen sehen Grundprobleme ungelöst.",
+      "headline": "Bundestag beschließt umstrittene Pflegereform",
+      "text": "Der Bundestag billigte die Pflegereform von Minister Linnemann (CDU). Sie soll Milliardenlücken der Pflegeversicherung schließen und den Beitrag stabil halten. Kinderlose und Gutverdiener zahlen mehr, neue Fälle strenger eingestuft. Am 18. Dezember folgt der Bundesrat.",
       "quellen": [
         {
-          "name": "kma-online",
-          "url": "https://www.kma-online.de/aktuelles/politik/detail/pflegereform-2027-bundestag-beschliesst-pnog-56693"
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/versorgung-bundestag-beschliesst-erste-hilfe-fuer-die-pflege/100276936.html"
         },
         {
           "name": "Bundesgesundheitsministerium",
@@ -114,11 +118,11 @@
     },
     {
       "headline": "Iraker nach Hinweis auf Anschlagsplan in Köln in Gewahrsam",
-      "text": "Die Kölner Polizei hat einen 38-jährigen Iraker in Gewahrsam genommen. Laut Polizei soll er IS-Verbindungen haben und Anschlagspläne gegen einen Weihnachtsmarkt koordiniert haben. Ob es die Pläne gab, ist offen, die Polizei hält eine gezielte Falschbeschuldigung für möglich.",
+      "text": "Kölns Polizei nahm einen 38-jährigen Iraker in Gewahrsam, ein Hinweis kam aus Sicherheitskreisen. Er soll IS-Kontakte haben und als Koordinator eines Fahrzeuganschlags auf einen Weihnachtsmarkt vorgesehen gewesen sein. Laut Polizei könnte er auch falsch beschuldigt worden sein.",
       "quellen": [
         {
           "name": "t-online",
-          "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101573260/koeln-anschlag-auf-weihnachtsmarkt-geplant-mann-in-gewahrsam.html"
+          "url": "https://koeln.t-online.de/region/koeln/id_101573254/koelner-weihnachtsmarkt-polizei-nimmt-mann-wegen-anschlagsverdacht-fest.html"
         }
       ]
     }
