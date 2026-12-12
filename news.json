@@ -1,28 +1,46 @@
 {
   "datum": "2026-12-12",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Trump meldet Zusage Putins zu Waffenruhen über die Feiertage",
-      "text": "Laut Trump hat Putin Feuerpausen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar zugestimmt, auch der 24. bis 26. Dezember werde erwogen. Selenskyj unterstützt die Waffenruhen. In Kiew tötete eine Autobombe vier Menschen, laut RFE/RL darunter einen Brigadegeneral.",
+      "headline": "Elf Tote nach Explosionen in Sprengstofffabrik bei Belgrad",
+      "text": "Bei Explosionen in der staatlichen Fabrik Prva Iskra bei Belgrad sind am Samstag mindestens elf Menschen gestorben, darunter ein Feuerwehrmann. Über 1.600 wurden verletzt. Die Ursache ist unklar, laut dem amtierenden Verteidigungsminister Gasic wird auch Sabotage geprüft.",
       "quellen": [
         {
-          "name": "RFE/RL",
-          "url": "https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/crjeqjz25z27o"
         }
       ]
     },
     {
-      "headline": "Explosion in Sprengstofffabrik bei Belgrad",
-      "text": "Eine Explosion in einer Sprengstofffabrik in Baric bei Belgrad hat am frühen Samstag Todesopfer gefordert, darunter einen Feuerwehrmann. Laut Behörden gibt es rund 700 Verletzte, unter ihnen Dutzende Kinder. Viele Häuser wurden beschädigt, der Ort geräumt. Die Ursache ist unklar.",
+      "headline": "Kiew und Moskau unterstützen Waffenruhen über die Feiertage",
+      "text": "Nach Telefonaten mit Trump befürworten die Ukraine und Russland Feuerpausen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar, auch der 24. bis 26. Dezember ist im Gespräch. Zudem sollen laut Trump 3.404 Gefangene ausgetauscht werden, 1.702 von jeder Seite.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6y80m73jd1go"
         },
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/"
+        }
+      ]
+    },
+    {
+      "headline": "Belgiens Premier De Wever tritt nach Haushaltsstreit zurück",
+      "text": "Bart De Wever ist zurückgetreten, nachdem seine Fünf-Parteien-Koalition sich monatelang nicht auf einen Haushalt einigen konnte. Laut Königspalast nahm König Philippe den Rücktritt an, die Regierung bleibt geschäftsführend. Neuwahlen 2027 gelten als möglich.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c9772g3v4ng6o"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
         }
       ]
     },
@@ -33,34 +51,16 @@
         {
           "name": "NBC News",
           "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://www.aol.com/articles/senate-tees-friday-test-vote-144411000.html"
-        }
-      ]
-    },
-    {
-      "headline": "Angriff auf Moschee in Milwaukee laut Schreiben lange geplant",
-      "text": "Der 19-Jährige, der vor einer Moschee in Milwaukee einen Menschen tötete und einen verletzte, plante die Tat laut einem ihm zugeschriebenen Schreiben, das AP vorliegt, monatelang. Es beklagt einen Wandel zulasten Weißer. Die Polizei spricht von gezieltem Angriff auf Muslime.",
-      "quellen": [
-        {
-          "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/us/article/police-respond-to-reports-of-shooting-at-milwaukee-islamic-center-202311301.html"
-        },
-        {
-          "name": "NBC Chicago",
-          "url": "https://www.nbcchicago.com/news/local/what-to-know-about-milwaukee-mosque-shooting-targeted-attack-heroic-witness/4028562/"
         }
       ]
     },
     {
       "headline": "Puigdemont kehrt nach fast neun Jahren nach Katalonien zurück",
-      "text": "Der frühere katalanische Regionalpräsident Carles Puigdemont ist am Samstag aus Belgien nach Spanien zurückgekehrt. Ihm droht keine Festnahme mehr, da der Oberste Gerichtshof im November die Amnestie auf ihn anwandte. Im Regionalparlament in Barcelona war ein Empfang geplant.",
+      "text": "Carles Puigdemont, früher Regionalpräsident Kataloniens, ist am Samstag aus Belgien heimgekehrt. Eine Festnahme droht ihm nicht mehr, seit der Oberste Gerichtshof im November die Amnestie auf ihn anwandte. Nächste Woche will er einen neuen Unabhängigkeitsplan vorlegen.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push"
+          "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push"
         },
         {
           "name": "AP",
@@ -71,30 +71,30 @@
   ],
   "national": [
     {
-      "headline": "Bundesweite Proteste gegen AfD-Regierung in Sachsen-Anhalt",
-      "text": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten sind am Samstag Kundgebungen in über 40 Städten geplant. Campact erwartet über 100.000 Teilnehmer und fordert, ein AfD-Verbot vorzubereiten. In Berlin soll ab 15 Uhr am Brandenburger Tor demonstriert werden.",
+      "headline": "Zehntausende protestieren bundesweit gegen AfD-Regierung",
+      "text": "Nachdem Ulrich Siegmund als erster AfD-Politiker Ministerpräsident wurde, haben bundesweit Zehntausende demonstriert, laut Organisatoren über 130.000. In Hamburg zählte die Polizei über 20.000 Teilnehmer, am Brandenburger Tor in Berlin laut Polizei 8000.",
       "quellen": [
         {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/proteste-geplant-demonstrationen-gegen-afd-regierung-an-bundesweit-40-orten/100276762.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html"
         },
         {
-          "name": "Berliner Zeitung",
-          "url": "https://www.berliner-zeitung.de/article/auch-vor-dem-brandenburger-tor-bundesweite-demonstrationen-gegen-afd-regierung-geplant-10693860"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3450859/"
         }
       ]
     },
     {
-      "headline": "SPD-Präsidium berät über Doppelspitze mit Schwesig",
-      "text": "Nach Klingbeils Rückzug berät das SPD-Präsidium am Samstag über die künftige Parteiführung. Als gesetzt gilt Manuela Schwesig, die eine Doppelspitze will. Als Co-Chef ist Hubertus Heil im Gespräch, Pistorius und Bovenschulte winkten ab. Der Vorschlag soll am Mittwoch folgen.",
+      "headline": "SPD nominiert Schwesig für Doppelspitze",
+      "text": "Präsidium und Vorstand der SPD haben Manuela Schwesig ohne Gegenstimme für eine Doppelspitze nominiert. Sie darf den Co-Chef vorschlagen und soll mit Parteichef Lars Klingbeil über das Team beraten. Außer ihr hat nur Hubertus Heil kandidiert. Gewählt wird im Januar in Bremen.",
       "quellen": [
         {
-          "name": "t-online",
-          "url": "https://www.t-online.de/nachrichten/deutschland/id_101573690/schwesig-und-x-spd-auf-der-suche-nach-ihrer-spitze.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/spd-klingbeil-vorsitz-schwesig-100.html"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3"
         }
       ]
     },
@@ -114,7 +114,7 @@
     },
     {
       "headline": "Iraker nach Hinweis auf Anschlagsplan in Köln in Gewahrsam",
-      "text": "Die Polizei in Köln hat am Donnerstag einen 38-jährigen Iraker in Gewahrsam genommen. Laut Polizei soll er IS-Verbindungen haben und einen Weihnachtsmarkt-Anschlag mitgeplant haben. Ob es die Pläne gab, ist offen. Eine gezielte Falschbeschuldigung hält die Polizei für möglich.",
+      "text": "Die Kölner Polizei hat einen 38-jährigen Iraker in Gewahrsam genommen. Laut Polizei soll er IS-Verbindungen haben und Anschlagspläne gegen einen Weihnachtsmarkt koordiniert haben. Ob es die Pläne gab, ist offen, die Polizei hält eine gezielte Falschbeschuldigung für möglich.",
       "quellen": [
         {
           "name": "t-online",
