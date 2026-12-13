@@ -1,128 +1,112 @@
 {
   "datum": "2026-12-13",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "13 Tote nach Explosionen in serbischer Sprengstofffabrik",
-      "text": "Nach den Explosionen im Werk Prva Iskra in Baric bei Belgrad ist die Zahl der Toten auf 13 gestiegen, über 1700 Menschen wurden verletzt. Serbien hält ab Sonntag drei Tage Staatstrauer. Die Ursache ist offen, laut Verteidigungsminister Gasic ist Sabotage nicht ausgeschlossen.",
+      "headline": "Serbien verstärkt Schutz von Rüstungsbetrieben nach Explosionen",
+      "text": "Nach den Explosionen im Sprengstoffwerk Prva Iskra in Barič mit 13 Toten und über 1700 Verletzten hat Serbien laut Interimspräsident Aleksandar Čupić die Sicherheit an Militär- und Rüstungsstandorten erhöht. Die Ursache wird untersucht, Sabotage wird nicht ausgeschlossen.",
       "quellen": [
-        {
-          "name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994"
-        },
         {
           "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927"
-        }
-      ]
-    },
-    {
-      "headline": "Krawalle bei Protest gegen Israels neue Regierung",
-      "text": "Tausende Anhänger von Ex-Premier Netanjahu blockierten am Samstag in Tel Aviv rund fünf Stunden die Ayalon-Autobahn aus Protest gegen die Regierung von Gadi Eisenkot. Die Polizei setzte Wasserwerfer ein und nahm laut Ynet 30 Menschen fest, Beamte wurden verletzt.",
-      "quellen": [
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/rkuuqlseqg"
+          "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608"
         },
         {
-          "name": "AFP",
-          "url": "https://www.koreatimes.co.kr/world/20261213/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror"
         }
       ]
     },
     {
-      "headline": "Russland und die Ukraine planen Tausch von 3404 Gefangenen",
-      "text": "Russland und die Ukraine wollen je 1702 Gefangene austauschen, der Kreml schlug den 15. und 16. Dezember vor. Belarus will den Tausch ausrichten. Laut Trump stimmte Putin Waffenruhen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar zu, laut Kreml schlug Putin sie vor.",
+      "headline": "Selenskyj kritisiert Trump vor G20-Gipfel in Doral",
+      "text": "Vor dem G20-Gipfel am 14. und 15. Dezember in Trumps Golfresort in Doral hat Selenskyj den US-Präsidenten kritisiert, weil er Russland empfängt und die Ukraine ausschließt. Putin nimmt per Video teil, Außenminister Lawrow führt die russische Delegation.",
       "quellen": [
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/"
+          "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/"
         },
         {
-          "name": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"
         }
       ]
     },
     {
-      "headline": "Putin soll laut Trump per Video am G20-Gipfel teilnehmen",
-      "text": "Russlands Präsident Putin wird laut US-Präsident Trump per Zoom am G20-Gipfel am Montag und Dienstag in Trumps Golfresort Doral bei Miami teilnehmen. Eine Bestätigung aus Moskau gab es zunächst nicht. Außenminister Lawrow kommt persönlich. Die Ukraine wurde nicht eingeladen.",
-      "quellen": [
-        {
-          "name": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/92819"
-        },
-        {
-          "name": "dpa",
-          "url": "https://www.newsbreak.com/dpa-2102879/5066950507965-putin-to-join-g20-via-video-trump-says"
-        }
-      ]
-    },
-    {
-      "headline": "Belgiens Premier De Wever tritt nach Haushaltsstreit zurück",
-      "text": "Belgiens Premier Bart De Wever ist am Samstag nach gescheiterten Haushaltsgesprächen zurückgetreten. Seine Fünf-Parteien-Koalition stritt darüber, wie das Defizit bis 2029 um zehn Milliarden Euro sinken soll. Der König nahm den Rücktritt an, die Regierung bleibt kommissarisch.",
+      "headline": "Eisenkot will Staatskommission zum 7. Oktober einsetzen",
+      "text": "Israels Premier Eisenkot will am Montag im Kabinett eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 beschließen. Die Mitglieder ernennt der Präsident des Obersten Gerichts. Ex-Premier Netanjahu steht wegen mutmaßlicher Versäumnisse in der Kritik.",
       "quellen": [
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation"
-        },
+          "url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks"
+        }
+      ]
+    },
+    {
+      "headline": "Belgiens Premier De Wever nach Haushaltsstreit zurückgetreten",
+      "text": "König Philippe hat am Samstag den Rücktritt von Belgiens Premier Bart De Wever angenommen. Dessen Fünf-Parteien-Koalition hatte sich monatelang nicht auf einen Haushalt einigen können. De Wever bleibt kommissarisch im Amt, möglich sind eine neue Koalition oder Neuwahlen.",
+      "quellen": [
         {
-          "name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428"
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c9772g3v4ng6o"
+        }
+      ]
+    },
+    {
+      "headline": "Kanada und Indien einigen sich auf Abbau fast aller Zölle",
+      "text": "Kanada und Indien haben ein Handelsabkommen ausgehandelt. Laut Premier Mark Carney sollen Zölle auf 95 Prozent des Handels sinken oder wegfallen. Unterzeichnet ist es noch nicht. Modi ist erstmals seit 2015 offiziell in Kanada, die Beziehungen waren belastet.",
+      "quellen": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cqp9deerlrgdo"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Zehntausende protestieren bundesweit gegen AfD-Regierung",
-      "text": "Gegen die AfD-Landesregierung von Ulrich Siegmund demonstrierten am Samstag nach Angaben der Organisatoren über 130.000 Menschen in über 40 Städten. Die Polizei zählte in Hamburg über 20.000, in Berlin etwa 8000. Gefordert wurde auch, ein AfD-Verbot prüfen zu lassen.",
+      "headline": "Woidke stellt Treffen der Ost-Regierungschefs infrage",
+      "text": "Seit AfD-Politiker Ulrich Siegmund Sachsen-Anhalt regiert, zweifelt Brandenburgs Ministerpräsident Dietmar Woidke am Fortbestand der Ost-Ministerpräsidentenkonferenz. Sachsen und Thüringen wollen weitermachen. Siegmund lud beide Länder zu einer eigenen mitteldeutschen Runde ein.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Oberbürgermeister wollen Burkhard Jung an der SPD-Spitze",
+      "text": "Mehrere Oberbürgermeister unterstützen Leipzigs Rathauschef Burkhard Jung als SPD-Co-Vorsitzenden neben Manuela Schwesig, die das Vorschlagsrecht hat. Jung schweigt bisher. Offiziell kandidiert Ex-Arbeitsminister Hubertus Heil. Am Mittwoch könnte die Parteispitze entscheiden.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html"
-        },
-        {
-          "name": "web.de/AFP",
-          "url": "https://web.de/magazine/politik/inland/afd-wahl-sachsen-anhalt-formiert-bundesweiter-widerstand-43045812"
+          "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-burkhard-jung-leipzig-oberbuergermeister-100.html"
         }
       ]
     },
     {
-      "headline": "Oberbürgermeister werben für Jung als SPD-Co-Chef",
-      "text": "Mehrere SPD-Oberbürgermeister wollen Leipzigs Rathauschef Burkhard Jung neben Manuela Schwesig an der Parteispitze sehen. Das Präsidium stützt Schwesig, Ex-Arbeitsminister Hubertus Heil will ebenfalls kandidieren. Klingbeil kandidiert nicht erneut. Gewählt wird Mitte Januar.",
+      "headline": "Zwei Tote bei Flixbus-Unfall auf verschneiter A24",
+      "text": "Auf der A24 bei Hagenow ist am Morgen ein Flixbus auf glatter Fahrbahn umgekippt. Zwei Menschen starben, laut Polizei wurden 20 verletzt, eine Schwangere schwer. Der Bus war von Vilnius nach Paris unterwegs. Schnee und Glätte führten im Norden zu Dutzenden Unfällen.",
       "quellen": [
         {
-          "name": "Westdeutsche Zeitung/dpa",
-          "url": "https://www.wz.de/nrw/mehrere-spd-obs-wollen-burkhard-jung-als-spd-co-vorsitzenden_aid-159949081"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/panorama/unfall-bus-a24-mecklenburg-vorpommern-100.html"
         }
       ]
     },
     {
-      "headline": "Ein Toter bei Flixbus-Unfall auf verschneiter A24",
-      "text": "Auf der A24 bei Hagenow ist am Sonntagmorgen ein Flixbus von Berlin nach Hamburg auf schneebedeckter Fahrbahn umgekippt. Ein Mensch starb, von den mehr als 20 Insassen wurden laut Polizei mehrere schwer oder leicht verletzt. Die A24 wurde in beide Richtungen gesperrt.",
+      "headline": "Fahrplanwechsel bringt neue ICE-Sprinter ohne Preiserhöhung",
+      "text": "Seit dem Fahrplanwechsel am 13. Dezember fahren neue ICE-Sprinter zwischen Hamburg und München in 5 Stunden 20 Minuten. Die Fernverkehrspreise steigen nicht. FlixTrain-Tickets sind nun auch bei der Bahn buchbar. Die Sanierung zwischen Hannover und Berlin verlängert Fahrzeiten.",
       "quellen": [
         {
-          "name": "Bote der Urschweiz/dpa",
-          "url": "https://www.bote.ch/nachrichten/schweizundwelt/reisebus-unfall-auf-a24-ein-toter-und-mehrere-verletzte-art-1736930"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html"
         },
         {
-          "name": "web.de/dpa",
-          "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/flixbus-kippt-toter-massenanfall-verletzten-43046586"
-        }
-      ]
-    },
-    {
-      "headline": "Bundestag beschließt erste Stufe der Pflegereform",
-      "text": "Der Bundestag hat das Spargesetz von Minister Linnemann gebilligt, das die Finanzlücke der Pflegeversicherung weitgehend schließen und den allgemeinen Beitragssatz stabil halten soll. Kinderlose zahlen 4,5 statt 4,2 Prozent, Gutverdiener mehr. Weitere Reformen sollen folgen.",
-      "quellen": [
-        {
-          "name": "Berliner Zeitung",
-          "url": "https://www.berliner-zeitung.de/article/bundestag-beschliesst-pflegereform-10691239"
-        },
-        {
-          "name": "AFP",
-          "url": "https://de.nachrichten.yahoo.com/linnemann-pflegereform-hilft-sicherung-versorgung-091456637.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/neuer-fahrplan-der-deutschen-bahn-das-aendert-sich-im-fern-und-regionalverkehr-100.html"
         }
       ]
     }
