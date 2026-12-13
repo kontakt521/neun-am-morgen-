@@ -1,128 +1,128 @@
 {
   "datum": "2026-12-13",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Elf Tote und über 1700 Verletzte nach Explosion bei Belgrad",
-      "text": "Bei Explosionen im Sprengstoffwerk Prva Iskra in Baric bei Belgrad starben am Samstag mindestens elf Menschen, darunter ein Feuerwehrmann. Laut Übergangspremier Macut suchten 1772 Menschen medizinische Hilfe. Die Ursache ist unklar. Am Sonntag tagt der Nationale Sicherheitsrat.",
+      "headline": "13 Tote nach Explosionen in serbischer Sprengstofffabrik",
+      "text": "Nach den Explosionen im Werk Prva Iskra in Baric bei Belgrad ist die Zahl der Toten auf 13 gestiegen, über 1700 Menschen wurden verletzt. Serbien hält ab Sonntag drei Tage Staatstrauer. Die Ursache ist offen, laut Verteidigungsminister Gasic ist Sabotage nicht ausgeschlossen.",
       "quellen": [
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+          "name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994"
         },
         {
-          "name": "bne IntelliNews",
-          "url": "https://www.intellinews.com/death-toll-from-blasts-at-serbias-prva-iskra-explosives-plant-rises-to-11-more-than-1700-seek-treatment/"
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927"
         }
       ]
     },
     {
-      "headline": "Kiew und Moskau bereiten Feuerpausen und Gefangenentausch vor",
-      "text": "Nach Gesprächen Trumps mit Putin und Selenskyj sind laut Selenskyj Waffenruhen vom 24. bis 26. Dezember, 31. Dezember bis 2. Januar und 6. bis 8. Januar im Gespräch. Laut Trump werden 3404 Gefangene getauscht, 1702 je Seite. Laut Belarus ist der Tausch nächste Woche dort geplant.",
+      "headline": "Krawalle bei Protest gegen Israels neue Regierung",
+      "text": "Tausende Anhänger von Ex-Premier Netanjahu blockierten am Samstag in Tel Aviv rund fünf Stunden die Ayalon-Autobahn aus Protest gegen die Regierung von Gadi Eisenkot. Die Polizei setzte Wasserwerfer ein und nahm laut Ynet 30 Menschen fest, Beamte wurden verletzt.",
       "quellen": [
         {
-          "name": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/92758"
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/rkuuqlseqg"
         },
+        {
+          "name": "AFP",
+          "url": "https://www.koreatimes.co.kr/world/20261213/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government"
+        }
+      ]
+    },
+    {
+      "headline": "Russland und die Ukraine planen Tausch von 3404 Gefangenen",
+      "text": "Russland und die Ukraine wollen je 1702 Gefangene austauschen, der Kreml schlug den 15. und 16. Dezember vor. Belarus will den Tausch ausrichten. Laut Trump stimmte Putin Waffenruhen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar zu, laut Kreml schlug Putin sie vor.",
+      "quellen": [
         {
           "name": "Kyiv Independent",
           "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/"
+        },
+        {
+          "name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin"
+        }
+      ]
+    },
+    {
+      "headline": "Putin soll laut Trump per Video am G20-Gipfel teilnehmen",
+      "text": "Russlands Präsident Putin wird laut US-Präsident Trump per Zoom am G20-Gipfel am Montag und Dienstag in Trumps Golfresort Doral bei Miami teilnehmen. Eine Bestätigung aus Moskau gab es zunächst nicht. Außenminister Lawrow kommt persönlich. Die Ukraine wurde nicht eingeladen.",
+      "quellen": [
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/92819"
+        },
+        {
+          "name": "dpa",
+          "url": "https://www.newsbreak.com/dpa-2102879/5066950507965-putin-to-join-g20-via-video-trump-says"
         }
       ]
     },
     {
       "headline": "Belgiens Premier De Wever tritt nach Haushaltsstreit zurück",
-      "text": "Belgiens Regierungschef Bart De Wever ist am Samstag zurückgetreten, nachdem die Haushaltsgespräche seiner Fünf-Parteien-Koalition gescheitert waren. Laut Königspalast nahm König Philippe den Rücktritt an, die Regierung bleibt geschäftsführend. Ob es Neuwahlen gibt, ist offen.",
+      "text": "Belgiens Premier Bart De Wever ist am Samstag nach gescheiterten Haushaltsgesprächen zurückgetreten. Seine Fünf-Parteien-Koalition stritt darüber, wie das Defizit bis 2029 um zehn Milliarden Euro sinken soll. Der König nahm den Rücktritt an, die Regierung bleibt kommissarisch.",
       "quellen": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation"
+        },
         {
           "name": "ABC News Australia",
           "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428"
-        },
-        {
-          "name": "AP",
-          "url": "https://www.news4jax.com/business/2026/12/12/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/"
-        }
-      ]
-    },
-    {
-      "headline": "Trump unterschreibt Übergangshaushalt, kein Shutdown",
-      "text": "US-Präsident Trump hat laut Weißem Haus am Samstag das Gesetz unterzeichnet, das die Bundesbehörden bis 19. März finanziert. Der Senat billigte es am Freitag Stunden vor Fristablauf um Mitternacht. Im März stellen die Demokraten in beiden Kammern des Kongresses die Mehrheit.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://www.jpost.com/american-politics/article-917952"
-        },
-        {
-          "name": "International Business Times",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-signs-stopgap-bill-prevent-191029163.html"
-        }
-      ]
-    },
-    {
-      "headline": "Puigdemont kehrt nach neun Jahren Exil nach Katalonien zurück",
-      "text": "Kataloniens Ex-Regionalpräsident Carles Puigdemont ist am Samstag von Brüssel nach Barcelona geflogen, Tausende Anhänger empfingen ihn am Parlament. Möglich machte das eine Amnestie-Entscheidung des Obersten Gerichtshofs. Am 17. Dezember will er Unabhängigkeitspläne vorlegen.",
-      "quellen": [
-        {
-          "name": "Catalan News",
-          "url": "https://www.catalannews.com/politics/item/carles-puigdemont-returns-to-catalonia-december-12-2026"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.timeslive.co.za/news/world/2026-12-12-catalan-separatist-puigdemont-returns-from-exile-vows-to-revive-independence-drive/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Zehntausende demonstrieren bundesweit gegen AfD-Regierung",
-      "text": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten protestierten am Samstag in über 40 Städten laut Organisatoren über 130.000 Menschen. Die Polizei zählte in Hamburg über 20.000, in Berlin rund 8000. Gefordert wurde auch, ein AfD-Verbot prüfen zu lassen.",
+      "headline": "Zehntausende protestieren bundesweit gegen AfD-Regierung",
+      "text": "Gegen die AfD-Landesregierung von Ulrich Siegmund demonstrierten am Samstag nach Angaben der Organisatoren über 130.000 Menschen in über 40 Städten. Die Polizei zählte in Hamburg über 20.000, in Berlin etwa 8000. Gefordert wurde auch, ein AfD-Verbot prüfen zu lassen.",
       "quellen": [
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html"
         },
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3450867/"
+          "name": "web.de/AFP",
+          "url": "https://web.de/magazine/politik/inland/afd-wahl-sachsen-anhalt-formiert-bundesweiter-widerstand-43045812"
         }
       ]
     },
     {
-      "headline": "SPD nominiert Schwesig nach Klingbeils Rückzug für Vorsitz",
-      "text": "Präsidium und Vorstand der SPD nominierten Manuela Schwesig einstimmig als Parteichefin. Sie darf den Partner für die angestrebte Doppelspitze vorschlagen. Lars Klingbeil tritt nicht wieder an, bleibt aber Finanzminister. Gewählt wird im Januar in Bremen.",
+      "headline": "Oberbürgermeister werben für Jung als SPD-Co-Chef",
+      "text": "Mehrere SPD-Oberbürgermeister wollen Leipzigs Rathauschef Burkhard Jung neben Manuela Schwesig an der Parteispitze sehen. Das Präsidium stützt Schwesig, Ex-Arbeitsminister Hubertus Heil will ebenfalls kandidieren. Klingbeil kandidiert nicht erneut. Gewählt wird Mitte Januar.",
+      "quellen": [
+        {
+          "name": "Westdeutsche Zeitung/dpa",
+          "url": "https://www.wz.de/nrw/mehrere-spd-obs-wollen-burkhard-jung-als-spd-co-vorsitzenden_aid-159949081"
+        }
+      ]
+    },
+    {
+      "headline": "Ein Toter bei Flixbus-Unfall auf verschneiter A24",
+      "text": "Auf der A24 bei Hagenow ist am Sonntagmorgen ein Flixbus von Berlin nach Hamburg auf schneebedeckter Fahrbahn umgekippt. Ein Mensch starb, von den mehr als 20 Insassen wurden laut Polizei mehrere schwer oder leicht verletzt. Die A24 wurde in beide Richtungen gesperrt.",
+      "quellen": [
+        {
+          "name": "Bote der Urschweiz/dpa",
+          "url": "https://www.bote.ch/nachrichten/schweizundwelt/reisebus-unfall-auf-a24-ein-toter-und-mehrere-verletzte-art-1736930"
+        },
+        {
+          "name": "web.de/dpa",
+          "url": "https://web.de/magazine/panorama/unfaelle-ungluecke/flixbus-kippt-toter-massenanfall-verletzten-43046586"
+        }
+      ]
+    },
+    {
+      "headline": "Bundestag beschließt erste Stufe der Pflegereform",
+      "text": "Der Bundestag hat das Spargesetz von Minister Linnemann gebilligt, das die Finanzlücke der Pflegeversicherung weitgehend schließen und den allgemeinen Beitragssatz stabil halten soll. Kinderlose zahlen 4,5 statt 4,2 Prozent, Gutverdiener mehr. Weitere Reformen sollen folgen.",
       "quellen": [
         {
           "name": "Berliner Zeitung",
-          "url": "https://www.berliner-zeitung.de/article/einstimmig-nominiert-schwesig-soll-die-spd-fuehren-doch-mit-wem-10694377"
+          "url": "https://www.berliner-zeitung.de/article/bundestag-beschliesst-pflegereform-10691239"
         },
         {
-          "name": "dpa-AFX",
-          "url": "https://www.finanzen.net/nachricht/aktien/roundup-2-klingbeil-tritt-nicht-fuer-spd-vorsitz-an-parteitag-des-aufbruchs-16114611"
-        }
-      ]
-    },
-    {
-      "headline": "Bundestag beschließt umstrittene Pflegereform",
-      "text": "Der Bundestag billigte die Pflegereform von Minister Linnemann (CDU). Sie soll Milliardenlücken der Pflegeversicherung schließen und den Beitrag stabil halten. Kinderlose und Gutverdiener zahlen mehr, neue Fälle werden strenger eingestuft. Am 18. Dezember folgt der Bundesrat.",
-      "quellen": [
-        {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/versorgung-bundestag-beschliesst-erste-hilfe-fuer-die-pflege/100276936.html"
-        },
-        {
-          "name": "Bundesgesundheitsministerium",
-          "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-pflegeneuordnungsgesetz"
-        }
-      ]
-    },
-    {
-      "headline": "Iraker nach Hinweis auf Anschlagsplan in Köln in Gewahrsam",
-      "text": "Kölns Polizei nahm einen 38-jährigen Iraker in Gewahrsam, ein Hinweis kam aus Sicherheitskreisen. Er soll IS-Kontakte haben und als Koordinator eines Fahrzeuganschlags auf einen Weihnachtsmarkt vorgesehen gewesen sein. Laut Polizei könnte er auch falsch beschuldigt worden sein.",
-      "quellen": [
-        {
-          "name": "t-online",
-          "url": "https://koeln.t-online.de/region/koeln/id_101573254/koelner-weihnachtsmarkt-polizei-nimmt-mann-wegen-anschlagsverdacht-fest.html"
+          "name": "AFP",
+          "url": "https://de.nachrichten.yahoo.com/linnemann-pflegereform-hilft-sicherung-versorgung-091456637.html"
         }
       ]
     }
