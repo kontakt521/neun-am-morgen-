@@ -1,24 +1,24 @@
 {
-  "datum": "2026-12-12",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-13",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
       "headline": "Elf Tote und über 1700 Verletzte nach Explosion bei Belgrad",
-      "text": "Bei Explosionen im Sprengstoffwerk Prva Iskra in Baric bei Belgrad sind am Samstag mindestens elf Menschen gestorben, darunter ein Feuerwehrmann. Laut Übergangspremier Macut werden mindestens 1772 Verletzte behandelt. Die Ursache ist unklar. Es folgen drei Tage Staatstrauer.",
+      "text": "Bei Explosionen im Sprengstoffwerk Prva Iskra in Baric bei Belgrad starben am Samstag mindestens elf Menschen, darunter ein Feuerwehrmann. Laut Übergangspremier Macut suchten 1772 Menschen medizinische Hilfe. Die Ursache ist unklar. Am Sonntag tagt der Nationale Sicherheitsrat.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
         },
         {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/"
+          "name": "bne IntelliNews",
+          "url": "https://www.intellinews.com/death-toll-from-blasts-at-serbias-prva-iskra-explosives-plant-rises-to-11-more-than-1700-seek-treatment/"
         }
       ]
     },
     {
       "headline": "Kiew und Moskau bereiten Feuerpausen und Gefangenentausch vor",
-      "text": "Nach Telefonaten Trumps mit Putin und Selenskyj sind laut Kiew Waffenruhen vom 24. bis 26. Dezember, 31. Dezember bis 2. Januar und 6. bis 8. Januar im Gespräch. Laut Trump werden 3404 Gefangene getauscht, 1702 je Seite. Laut Belarus ist der Tausch nächste Woche dort geplant.",
+      "text": "Nach Gesprächen Trumps mit Putin und Selenskyj sind laut Selenskyj Waffenruhen vom 24. bis 26. Dezember, 31. Dezember bis 2. Januar und 6. bis 8. Januar im Gespräch. Laut Trump werden 3404 Gefangene getauscht, 1702 je Seite. Laut Belarus ist der Tausch nächste Woche dort geplant.",
       "quellen": [
         {
           "name": "Kyiv Post",
@@ -80,17 +80,17 @@
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html"
         },
         {
           "name": "ORF",
-          "url": "https://orf.at/stories/3450867"
+          "url": "https://orf.at/stories/3450867/"
         }
       ]
     },
     {
       "headline": "SPD nominiert Schwesig nach Klingbeils Rückzug für Vorsitz",
-      "text": "Präsidium und Vorstand der SPD nominierten Manuela Schwesig einstimmig als Parteichefin. Sie darf den Partner für die angestrebte Doppelspitze vorschlagen. Lars Klingbeil hatte am Freitag seinen Verzicht erklärt, bleibt aber Finanzminister. Gewählt wird im Januar in Bremen.",
+      "text": "Präsidium und Vorstand der SPD nominierten Manuela Schwesig einstimmig als Parteichefin. Sie darf den Partner für die angestrebte Doppelspitze vorschlagen. Lars Klingbeil tritt nicht wieder an, bleibt aber Finanzminister. Gewählt wird im Januar in Bremen.",
       "quellen": [
         {
           "name": "Berliner Zeitung",
@@ -104,7 +104,7 @@
     },
     {
       "headline": "Bundestag beschließt umstrittene Pflegereform",
-      "text": "Der Bundestag billigte die Pflegereform von Minister Linnemann (CDU). Sie soll Milliardenlücken der Pflegeversicherung schließen und den Beitrag stabil halten. Kinderlose und Gutverdiener zahlen mehr, neue Fälle strenger eingestuft. Am 18. Dezember folgt der Bundesrat.",
+      "text": "Der Bundestag billigte die Pflegereform von Minister Linnemann (CDU). Sie soll Milliardenlücken der Pflegeversicherung schließen und den Beitrag stabil halten. Kinderlose und Gutverdiener zahlen mehr, neue Fälle werden strenger eingestuft. Am 18. Dezember folgt der Bundesrat.",
       "quellen": [
         {
           "name": "Handelsblatt",
