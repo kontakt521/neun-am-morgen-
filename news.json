@@ -1,39 +1,43 @@
 {
   "datum": "2026-12-13",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Serbien verstärkt Schutz von Rüstungsbetrieben nach Explosionen",
-      "text": "Nach den Explosionen im Sprengstoffwerk Prva Iskra in Barič mit 13 Toten und über 1700 Verletzten hat Serbien laut Interimspräsident Aleksandar Čupić die Sicherheit an Militär- und Rüstungsstandorten erhöht. Die Ursache wird untersucht, Sabotage wird nicht ausgeschlossen.",
+      "headline": "Putin soll per Video an Trumps G20-Gipfel teilnehmen",
+      "text": "Der G20-Gipfel in Trumps Golfresort Doral beginnt am Montag. Putin soll laut Trump per Video teilnehmen, Außenminister Lawrow reist an. Selenskyj kritisierte, dass Russland empfangen und die Ukraine ausgeschlossen werde. Am Dienstag trifft Trump Chinas Präsidenten Xi.",
       "quellen": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/"
         }
       ]
     },
     {
-      "headline": "Selenskyj kritisiert Trump vor G20-Gipfel in Doral",
-      "text": "Vor dem G20-Gipfel am 14. und 15. Dezember in Trumps Golfresort in Doral hat Selenskyj den US-Präsidenten kritisiert, weil er Russland empfängt und die Ukraine ausschließt. Putin nimmt per Video teil, Außenminister Lawrow führt die russische Delegation.",
+      "headline": "Zahl der Toten nach Explosionen in Serbien steigt auf 14",
+      "text": "Nach den Explosionen im Sprengstoffwerk Prva Iskra in Barič bei Belgrad ist die Zahl der Toten laut Behörden auf 14 gestiegen, über 1700 Menschen wurden verletzt. Mehr als 6000 Anwohner können nicht nach Hause. Sabotage ist laut dem Verteidigungsminister nicht ausgeschlossen.",
       "quellen": [
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/"
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cm4gn5dd5w29o"
         },
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
         }
       ]
     },
     {
       "headline": "Eisenkot will Staatskommission zum 7. Oktober einsetzen",
-      "text": "Israels Premier Eisenkot will am Montag im Kabinett eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 beschließen. Die Mitglieder ernennt der Präsident des Obersten Gerichts. Ex-Premier Netanjahu steht wegen mutmaßlicher Versäumnisse in der Kritik.",
+      "text": "Israels neuer Premier Gadi Eisenkot will am Montag im Kabinett eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 beschließen. Ihre Mitglieder bestimmt der Präsident des Obersten Gerichts. Vorgänger Netanjahu lehnte eine unabhängige Untersuchung ab.",
       "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"
+        },
         {
           "name": "Euronews",
           "url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks"
@@ -42,7 +46,7 @@
     },
     {
       "headline": "Belgiens Premier De Wever nach Haushaltsstreit zurückgetreten",
-      "text": "König Philippe hat am Samstag den Rücktritt von Belgiens Premier Bart De Wever angenommen. Dessen Fünf-Parteien-Koalition hatte sich monatelang nicht auf einen Haushalt einigen können. De Wever bleibt kommissarisch im Amt, möglich sind eine neue Koalition oder Neuwahlen.",
+      "text": "König Philippe nahm den Rücktritt von Belgiens Premier Bart De Wever an. Seine Fünf-Parteien-Koalition stritt monatelang über den Haushalt, die Sozialisten von Vooruit lehnten Kürzungen ab. De Wever bleibt kommissarisch im Amt, möglich sind eine neue Koalition oder Neuwahlen.",
       "quellen": [
         {
           "name": "BBC News",
@@ -52,7 +56,7 @@
     },
     {
       "headline": "Kanada und Indien einigen sich auf Abbau fast aller Zölle",
-      "text": "Kanada und Indien haben ein Handelsabkommen ausgehandelt. Laut Premier Mark Carney sollen Zölle auf 95 Prozent des Handels sinken oder wegfallen. Unterzeichnet ist es noch nicht. Modi ist erstmals seit 2015 offiziell in Kanada, die Beziehungen waren belastet.",
+      "text": "Kanada und Indien haben Verhandlungen über ein Wirtschaftsabkommen abgeschlossen. Laut Premier Carney sollen Zölle auf 95 Prozent der gehandelten Waren und Dienstleistungen sinken oder entfallen. Unterzeichnet ist es noch nicht. Modi ist erstmals seit 2015 offiziell in Kanada.",
       "quellen": [
         {
           "name": "BBC News",
@@ -63,32 +67,40 @@
   ],
   "national": [
     {
-      "headline": "Woidke stellt Treffen der Ost-Regierungschefs infrage",
-      "text": "Seit AfD-Politiker Ulrich Siegmund Sachsen-Anhalt regiert, zweifelt Brandenburgs Ministerpräsident Dietmar Woidke am Fortbestand der Ost-Ministerpräsidentenkonferenz. Sachsen und Thüringen wollen weitermachen. Siegmund lud beide Länder zu einer eigenen mitteldeutschen Runde ein.",
+      "headline": "Streit um Ost-Ministerpräsidentenrunde nach Siegmund-Wahl",
+      "text": "Seit AfD-Mann Ulrich Siegmund Sachsen-Anhalt regiert, zweifelt Brandenburgs Regierungschef Woidke am Fortbestand der MPK-Ost. Sachsen und Thüringen wollen weitermachen, Siegmund schlug ihnen eine mitteldeutsche Runde vor. Sein Finanzminister verhängte eine Haushaltssperre.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html"
+        },
+        {
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/international/beamte-in-sachsen-anhalt-ruesten-sich-fuer-eine-zeit-zwischen-gehorsam-und-pflicht-zum-widerstand-ihr-werkzeug-stammt-aus-den-lehren-der-nazizeit-ld.10088778"
         }
       ]
     },
     {
-      "headline": "Oberbürgermeister wollen Burkhard Jung an der SPD-Spitze",
-      "text": "Mehrere Oberbürgermeister unterstützen Leipzigs Rathauschef Burkhard Jung als SPD-Co-Vorsitzenden neben Manuela Schwesig, die das Vorschlagsrecht hat. Jung schweigt bisher. Offiziell kandidiert Ex-Arbeitsminister Hubertus Heil. Am Mittwoch könnte die Parteispitze entscheiden.",
+      "headline": "NRW-SPD hat Vorbehalte gegen Heil als Co-Vorsitzenden",
+      "text": "Im Ringen um die SPD-Spitze neben Manuela Schwesig hat die NRW-SPD Vorbehalte gegen Ex-Arbeitsminister Hubertus Heil und bringt Karl Lauterbach oder Leipzigs OB Burkhard Jung ins Spiel. Der Arbeitnehmerflügel stützt Heil. Bis Mittwoch soll das Personaltableau stehen.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-burkhard-jung-leipzig-oberbuergermeister-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/spd-arbeitnehmerfluegel-stellt-sich-hinter-kandidatur-von-hubertus-heil-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html"
         }
       ]
     },
     {
       "headline": "Zwei Tote bei Flixbus-Unfall auf verschneiter A24",
-      "text": "Auf der A24 bei Hagenow ist am Morgen ein Flixbus auf glatter Fahrbahn umgekippt. Zwei Menschen starben, laut Polizei wurden 20 verletzt, eine Schwangere schwer. Der Bus war von Vilnius nach Paris unterwegs. Schnee und Glätte führten im Norden zu Dutzenden Unfällen.",
+      "text": "Bei Hagenow ist am Sonntagmorgen ein Flixbus von Vilnius nach Paris auf verschneiter A24 umgekippt. Ein 43-jähriger Ablösefahrer und ein 28-jähriger Fahrgast aus Polen starben, laut Polizei gab es 27 Verletzte. Ermittelt wird gegen den Busfahrer, auch wegen fahrlässiger Tötung.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/panorama/gesellschaft/a24-bei-schwerin-zwei-tote-und-27-verletzte-bei-flixbus-unfall-a-a19bc0b5-f20c-4391-88f4-d0f7d26eecbb"
         },
         {
           "name": "ZDFheute",
