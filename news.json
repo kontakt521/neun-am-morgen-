@@ -1,24 +1,34 @@
 {
   "datum": "2026-12-14",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "G20-Gipfel in Trumps Golfresort beginnt ohne die Ukraine",
-      "text": "In Doral bei Miami beginnt am Montag der zweitägige G20-Gipfel. Putin soll per Video sprechen, Außenminister Lawrow nimmt persönlich teil, die Ukraine ist nicht eingeladen. Großbritanniens Premier Burnham will im Raum bleiben und eine sofortige Waffenruhe fordern.",
+      "headline": "G20-Gipfel in Miami mit Putin per Video und ohne Ukraine",
+      "text": "In Trumps Resort Doral bei Miami hat der zweitägige G20-Gipfel begonnen. Putin wird laut Kreml per Video zugeschaltet, Außenminister Lawrow ist angereist, die Ukraine ist nicht eingeladen. Premier Burnham will im Raum bleiben und Russlands Invasion offen anprangern.",
       "quellen": [
-        {
-          "name": "RFE/RL",
-          "url": "https://www.rferl.org/a/trump-xi-putin-g20-miami-doral-ukraine-russia/33919251.html"
-        },
         {
           "name": "BBC News",
           "url": "https://www.bbc.com/news/articles/cmwy0zje01glo"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
         }
       ]
     },
     {
-      "headline": "Zahl der Toten nach Erdbeben in China steigt auf 61",
-      "text": "Bei einem Erdbeben im Kreis Huining in der Provinz Gansu sind laut Staatsmedien mindestens 61 Menschen gestorben, zwei davon in Ningxia, 116 wurden verletzt. Mehr als 6300 Häuser sind beschädigt oder zerstört. Schnee, Frost und blockierte Straßen erschweren die Hilfe.",
+      "headline": "Russland sagt drei Feuerpausen über die Feiertage zu",
+      "text": "Laut Russlands Verteidigungsministerium ruhen die Waffen im Krieg gegen die Ukraine je 48 Stunden am 24. und 25. Dezember, am 31. Dezember und 1. Januar sowie am 6. und 7. Januar. Kiew hatte dem Vorschlag aus einem Telefonat zwischen Trump und Putin bereits zugestimmt.",
+      "quellen": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/ckq6e3jy6gv5o"
+        }
+      ]
+    },
+    {
+      "headline": "Mindestens 61 Tote bei Erdbeben im Nordwesten Chinas",
+      "text": "Das Beben der Stärke 5,8 traf laut Staatsmedien den Kreis Huining in der Provinz Gansu, 116 Menschen wurden verletzt. Weitere sind in eingestürzten Gebäuden eingeschlossen, über 6300 Häuser wurden beschädigt oder zerstört. Schnee, Frost und blockierte Straßen behindern die Hilfe.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -27,94 +37,80 @@
       ]
     },
     {
-      "headline": "Israels Kabinett beschließt Kommission zum 7. Oktober",
-      "text": "Israels Kabinett unter Premier Gadi Eisenkot hat einstimmig eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 beschlossen. Laut Eisenkot prüft sie etwa zehn Jahre vor dem Angriff, auch seine Zeit als Generalstabschef. Der Likud nennt sie parteiisch.",
+      "headline": "Israel setzt Staatskommission zum 7. Oktober ein",
+      "text": "Israels Regierung unter Gadi Eisenkot hat eine staatliche Kommission zu Versäumnissen vor dem Hamas-Angriff 2023 beschlossen. Laut Entwurf prüft sie rund zehn Jahre ab Ende des Gaza-Kriegs 2014, also auch Eisenkots Zeit als Generalstabschef. Der Likud nennt sie voreingenommen.",
       "quellen": [
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/world/israel/israel-government-official-inquiry-security-failures-october-7-attack-rcna614469"
-        }
-      ]
-    },
-    {
-      "headline": "London macht Russland für Cyberangriff verantwortlich",
-      "text": "Laut Premier Andy Burnham ist London fast sicher, dass Russlands Geheimdienst FSB im Juni einen Cyberangriff auf den britischen Energiesektor verübt hat. Die Folgen waren laut Regierung begrenzt. London sanktioniert die FSB-Einheit Centre 16. Der Kreml nennt die Vorwürfe haltlos.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://uk.news.yahoo.com/uk-almost-certain-russia-behind-070345036.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/"
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/hksv00fsexe"
         }
       ]
     },
     {
-      "headline": "Dutzende Bergleute in indischer Kohlegrube eingeschlossen",
-      "text": "Nach der Explosion in der Grube Chinakuri bei Asansol sind laut Westbengalens Regierungschef Adhikari 57 Arbeiter eingeschlossen, der Betreiber ECL hatte am Morgen 48 genannt. Kohlenmonoxid und eine beschädigte Belüftung bremsen die Retter. Laut Polizei gab es zwei Festnahmen.",
+      "headline": "Retter kämpfen um 58 eingeschlossene Bergleute in Indien",
+      "text": "Nach einer Explosion in einer Kohlegrube in Westbengalen sind laut Regierungschef Adhikari 58 Arbeiter eingeschlossen, mindestens einer starb. Giftige Gase bremsen die Retter. Angehörige protestierten gegen Verzögerungen, die Polizei griff mit Schlagstöcken ein.",
       "quellen": [
         {
-          "name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/india-news/nearly-50-still-trapped-after-explosion-at-west-bengal-coal-mine-death-toll-ndrf-teams-battle-toxic-gas-to-reach-trapped-workers-101797214100116.html"
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c32l5875vrpqo"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Rückhalt für Heil im Rennen um SPD-Vorsitz wächst",
-      "text": "Neben dem Arbeitnehmerflügel AfA stützen auch Südwest-SPD-Chefin Cademartori und Fraktionsvize Zorn Ex-Minister Hubertus Heil als Co-Chef neben Manuela Schwesig. Mehrere SPD-Oberbürgermeister werben für Leipzigs OB Jung. Die Personalfragen sollen bis Mittwoch geklärt sein.",
+      "headline": "Rückhalt für Duo Schwesig und Heil an der SPD-Spitze wächst",
+      "text": "Nach dem Arbeitnehmerflügel AfA stützen auch Baden-Württembergs Landeschefin Cademartori und Fraktionsvize Zorn Hubertus Heil als Co-Chef neben Manuela Schwesig. Aus der NRW-SPD kommt laut Medienberichten Widerstand. Die Personalfragen sollen bis Mittwoch geklärt sein.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/unterstuetzung-in-der-spd-fuer-kuenftiges-duo-schwesig-heil-waechst-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-heil-doppelspitze-100.html"
         }
       ]
     },
     {
-      "headline": "Mietrechtskommission will Schutz vor Wuchermieten stärken",
-      "text": "Eine Kommission hat Justizministerin Hubig rund 30 Empfehlungen zum Mietrecht vorgelegt. Mietwucher soll leichter nachweisbar sein, als überhöht soll eine Miete aber erst ab 30 statt 20 Prozent über der Vergleichsmiete gelten. Eigenbedarfskündigungen sollen eingeschränkt werden.",
+      "headline": "Kommission empfiehlt neue Regeln gegen Mietwucher",
+      "text": "Eine vom Justizministerium eingesetzte Expertengruppe empfiehlt rund 30 Mietrechtsänderungen. Bußgelder sollen ohne Nachweis einer ausgenutzten Notlage drohen, aber erst ab 30 statt 20 Prozent über der Vergleichsmiete. Eigenbedarf und Untermiete sollen strenger geregelt werden.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/mietrecht-experten-kommission-vorschlaege-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/ueberhoehte-mieten-eigenbedarfskuendigungen-untermiete-die-vorschlaege-der-expertenkommission-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Ifo-Institut korrigiert Konjunkturprognose nach unten",
+      "text": "Die Münchner Forscher rechnen 2026 nur mit 1,2 statt bisher 1,4 Prozent Wachstum, für 2027 mit 1,1 und für 2028 mit 0,7 Prozent. Energiepreise belasten den Konsum, die Teuerung soll 2027 auf 3,3 Prozent klettern. Konjunkturchef Wollmershäuser hält die Erholung dennoch für intakt.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/mieten-kosten-eigenbedarf-rechtslage-kommission-100.html"
+          "url": "https://www.zdfheute.de/wirtschaft/konjunktur-inflation-prognose-ifo-institut-100.html"
         },
         {
-          "name": "LTO",
-          "url": "https://www.lto.de/recht/nachrichten/n/mietrecht-kommission-abschlussbericht-mietwucher-mietpreisbremse-mietwucher-eigenbedarf-kuendigung"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html"
         }
       ]
     },
     {
-      "headline": "Elf Krankenkassen wollen ihre Beiträge senken",
-      "text": "Laut einer DFSI-Auswertung für die Bild planen elf gesetzliche Kassen zum 1. Januar niedrigere Beiträge, sie haben rund 4,6 Millionen Mitglieder. Am stärksten senkt die Knappschaft, ihr Beitragssatz fällt von 18,9 Prozent auf 18,1 Prozent. Die Aufsicht muss das noch genehmigen.",
+      "headline": "Zwölf Krankenkassen wollen Zusatzbeitrag senken",
+      "text": "Laut einer Auswertung des Deutschen Finanz-Service Instituts wollen zwölf gesetzliche Kassen ihren Zusatzbeitrag ab Januar verringern. Bei der Knappschaft soll er mit 0,8 Punkten am stärksten sinken, auf 3,5 Prozent. Das Institut sieht den Grund im Sparpaket der Bundesregierung.",
       "quellen": [
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/soziales/krankenkassen-4-6-millionen-versicherte-duerfen-sich-auf-niedrigere-beitraege-freuen-a-8382cd79-fe15-4723-a504-4a2137e84c60"
-        },
-        {
-          "name": "Berliner Zeitung",
-          "url": "https://www.berliner-zeitung.de/article/krankenkasse-2027-diese-kassen-senken-den-zusatzbeitrag-bis-zu-08-punkte-weniger-10683589"
-        }
-      ]
-    },
-    {
-      "headline": "BGH bestätigt Haftstrafe für früheren Krah-Mitarbeiter",
-      "text": "Das Urteil gegen Jian G., einen früheren Assistenten des AfD-Politikers Maximilian Krah im EU-Parlament, ist rechtskräftig. Der BGH fand keine Rechtsfehler. Das OLG Dresden hatte ihn 2025 wegen Spionage für China verurteilt, die Strafe beträgt vier Jahre und neun Monate.",
-      "quellen": [
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/panorama/justiz/maximilian-krah-freiheitsstrafe-fuer-ex-mitarbeiter-von-afd-politiker-rechtskraeftig-a-dbf37d69-b9c2-41b5-8af9-30ebc02e3ec9"
-        },
-        {
-          "name": "AFP",
-          "url": "https://de.nachrichten.yahoo.com/haftstrafe-f%C3%BCr-fr%C3%BCheren-mitarbeiter-afd-095725511.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/zwoelf-krankenkassen-senken-zum-jahreswechsel-ihre-zusatzbeitraege-100.html"
         }
       ]
     }
