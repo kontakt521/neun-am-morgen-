@@ -1,10 +1,10 @@
 {
   "datum": "2026-12-14",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "G20-Gipfel in Trumps Golfresort beginnt mit Putin per Video",
-      "text": "In Doral bei Miami beginnt am Montag der zweitägige G20-Gipfel. Putin soll per Video zugeschaltet werden, Außenminister Lawrow nimmt persönlich teil. Die Ukraine ist nicht eingeladen. Großbritanniens Premier Burnham will im Raum bleiben und Russlands Invasion offen verurteilen.",
+      "headline": "G20-Gipfel in Trumps Golfresort beginnt ohne die Ukraine",
+      "text": "In Doral bei Miami beginnt am Montag der zweitägige G20-Gipfel. Putin soll per Video sprechen, Außenminister Lawrow nimmt persönlich teil, die Ukraine ist nicht eingeladen. Großbritanniens Premier Burnham will im Raum bleiben und eine sofortige Waffenruhe fordern.",
       "quellen": [
         {
           "name": "RFE/RL",
@@ -18,12 +18,8 @@
     },
     {
       "headline": "Zahl der Toten nach Erdbeben in China steigt auf 61",
-      "text": "Ein Erdbeben hat am Montagmorgen die Provinz Gansu getroffen. Laut dem Staatssender CGTN stieg die Zahl der Toten auf 61, zwei davon in Ningxia. China gab die Stärke mit 5,8 an, die US-Erdbebenwarte mit 5,4. Schnee und blockierte Straßen behindern laut Staatsmedien die Rettung.",
+      "text": "Bei einem Erdbeben im Kreis Huining in der Provinz Gansu sind laut Staatsmedien mindestens 61 Menschen gestorben, zwei davon in Ningxia, 116 wurden verletzt. Mehr als 6300 Häuser sind beschädigt oder zerstört. Schnee, Frost und blockierte Straßen erschweren die Hilfe.",
       "quellen": [
-        {
-          "name": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-14/Death-toll-rises-to-61-in-M5-8-quake-in-northwest-China-1SRFmqnIRna/p.html"
-        },
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
@@ -31,90 +27,94 @@
       ]
     },
     {
-      "headline": "Serbien verschärft Schutz von Militäranlagen nach Explosionen",
-      "text": "Nach den Explosionen im Sprengstoffwerk Prva Iskra in Barič bei Belgrad mit 14 Toten hat Serbien die Sicherheit an allen Militär- und Rüstungsanlagen erhöht. Über 6000 Anwohner können nicht zurück. Seit Sonntag gilt eine dreitägige Staatstrauer. Die Ursache ist weiter unklar.",
+      "headline": "Israels Kabinett beschließt Kommission zum 7. Oktober",
+      "text": "Israels Kabinett unter Premier Gadi Eisenkot hat einstimmig eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 beschlossen. Laut Eisenkot prüft sie etwa zehn Jahre vor dem Angriff, auch seine Zeit als Generalstabschef. Der Likud nennt sie parteiisch.",
       "quellen": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/cm4gn5dd5w29o"
-        },
-        {
-          "name": "RFE/RL",
-          "url": "https://www.rferl.org/a/three-days-of-mourning-after-deadly-serbian-explosives-factory-blasts/33918812.html"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/israel/israel-government-official-inquiry-security-failures-october-7-attack-rcna614469"
         }
       ]
     },
     {
-      "headline": "Israels Regierung soll Kommission zum 7. Oktober beschließen",
-      "text": "Israels neuer Premier Gadi Eisenkot will am Montag im Kabinett eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 beschließen lassen. Ihre Mitglieder wählt das Oberste Gericht aus. Kommende Woche soll ihn Trump laut BBC in Florida empfangen.",
+      "headline": "London macht Russland für Cyberangriff verantwortlich",
+      "text": "Laut Premier Andy Burnham ist London fast sicher, dass Russlands Geheimdienst FSB im Juni einen Cyberangriff auf den britischen Energiesektor verübt hat. Die Folgen waren laut Regierung begrenzt. London sanktioniert die FSB-Einheit Centre 16. Der Kreml nennt die Vorwürfe haltlos.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"
+          "name": "Reuters",
+          "url": "https://uk.news.yahoo.com/uk-almost-certain-russia-behind-070345036.html"
         },
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/cqn7046m1k77o"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/"
         }
       ]
     },
     {
-      "headline": "48 Bergleute nach Explosion in indischer Kohlegrube eingeschlossen",
-      "text": "Nach einer Explosion in der Kohlegrube Chinakuri bei Asansol in Westbengalen sind laut dem Betreiber ECL noch 48 Arbeiter unter Tage eingeschlossen. Von fünf Geretteten starben zwei. Hohe Kohlenmonoxidwerte behindern die Retter. Ein Minister vermutet eine Methanexplosion.",
+      "headline": "Dutzende Bergleute in indischer Kohlegrube eingeschlossen",
+      "text": "Nach der Explosion in der Grube Chinakuri bei Asansol sind laut Westbengalens Regierungschef Adhikari 57 Arbeiter eingeschlossen, der Betreiber ECL hatte am Morgen 48 genannt. Kohlenmonoxid und eine beschädigte Belüftung bremsen die Retter. Laut Polizei gab es zwei Festnahmen.",
       "quellen": [
         {
           "name": "Hindustan Times",
           "url": "https://www.hindustantimes.com/india-news/nearly-50-still-trapped-after-explosion-at-west-bengal-coal-mine-death-toll-ndrf-teams-battle-toxic-gas-to-reach-trapped-workers-101797214100116.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Arbeitnehmerflügel stützt Heil im Rennen um SPD-Vorsitz",
-      "text": "Der Bundesvorstand des SPD-Arbeitnehmerflügels AfA stellte sich einstimmig hinter Ex-Arbeitsminister Hubertus Heil als Co-Chef neben Manuela Schwesig. Aus der NRW-SPD gibt es laut Medien Widerstand. Bis Mittwoch sollen die Personalien stehen, gewählt wird Mitte Januar in Bremen.",
+      "headline": "Rückhalt für Heil im Rennen um SPD-Vorsitz wächst",
+      "text": "Neben dem Arbeitnehmerflügel AfA stützen auch Südwest-SPD-Chefin Cademartori und Fraktionsvize Zorn Ex-Minister Hubertus Heil als Co-Chef neben Manuela Schwesig. Mehrere SPD-Oberbürgermeister werben für Leipzigs OB Jung. Die Personalfragen sollen bis Mittwoch geklärt sein.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-schwesig-suche-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Merz will Mohring nach Wechsel in AfD-Regierung ausschließen",
-      "text": "Der frühere Thüringer CDU-Chef Mike Mohring wird Staatssekretär im Finanzministerium von Siegmunds AfD-Regierung in Sachsen-Anhalt. CDU-Chef Merz kündigte seinen Parteiausschluss an, ein Parteigericht wird sich damit befassen. Mohring will laut NZZ in der CDU bleiben.",
-      "quellen": [
-        {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/politik/cdu-bundesvorstand-will-mike-mohring-aus-der-partei-ausschliessen-ld.10089689"
-        }
-      ]
-    },
-    {
-      "headline": "Mehrere Krankenkassen senken im neuen Jahr ihre Beiträge",
-      "text": "Die Knappschaft will ihren Beitragssatz um 0,8 Punkte auf 18,1 Prozent senken, auch BKK24, Bahn BKK und SBK planen Senkungen. Das Institut DFSI sieht darin eine Folge des Sparpakets der Bundesregierung. Für Gutverdiener steigt die Bemessungsgrenze auf 6375 Euro im Monat.",
-      "quellen": [
-        {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/bild-elf-krankenkassen-senken-zum-jahreswechsel-ihre-beitragssaetze-100.html"
+          "url": "https://www.deutschlandfunk.de/unterstuetzung-in-der-spd-fuer-kuenftiges-duo-schwesig-heil-waechst-100.html"
         }
       ]
     },
     {
-      "headline": "Siegmund scheitert mit Rettung des Müller-Werks in Rogätz",
-      "text": "Sachsen-Anhalts Regierungschef Ulrich Siegmund (AfD) konnte Unternehmer Theo Müller nicht umstimmen. Das Homann-Saucenwerk in Rogätz mit rund 160 Beschäftigten soll laut Staatskanzlei Ende September 2027 planmäßig schließen. Der Konzern will Investoren für das Werk suchen.",
+      "headline": "Mietrechtskommission will Schutz vor Wuchermieten stärken",
+      "text": "Eine Kommission hat Justizministerin Hubig rund 30 Empfehlungen zum Mietrecht vorgelegt. Mietwucher soll leichter nachweisbar sein, als überhöht soll eine Miete aber erst ab 30 statt 20 Prozent über der Vergleichsmiete gelten. Eigenbedarfskündigungen sollen eingeschränkt werden.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/mieten-kosten-eigenbedarf-rechtslage-kommission-100.html"
+        },
+        {
+          "name": "LTO",
+          "url": "https://www.lto.de/recht/nachrichten/n/mietrecht-kommission-abschlussbericht-mietwucher-mietpreisbremse-mietwucher-eigenbedarf-kuendigung"
+        }
+      ]
+    },
+    {
+      "headline": "Elf Krankenkassen wollen ihre Beiträge senken",
+      "text": "Laut einer DFSI-Auswertung für die Bild planen elf gesetzliche Kassen zum 1. Januar niedrigere Beiträge, sie haben rund 4,6 Millionen Mitglieder. Am stärksten senkt die Knappschaft, ihr Beitragssatz fällt von 18,9 Prozent auf 18,1 Prozent. Die Aufsicht muss das noch genehmigen.",
       "quellen": [
         {
           "name": "Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/theo-mueller-und-die-afd-ulrich-siegmund-scheitert-mit-rettungsversuch-fuer-saucenwerk-a-d8761e86-5445-409a-b7d3-da5b9934f72c"
+          "url": "https://www.spiegel.de/wirtschaft/soziales/krankenkassen-4-6-millionen-versicherte-duerfen-sich-auf-niedrigere-beitraege-freuen-a-8382cd79-fe15-4723-a504-4a2137e84c60"
+        },
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/krankenkasse-2027-diese-kassen-senken-den-zusatzbeitrag-bis-zu-08-punkte-weniger-10683589"
+        }
+      ]
+    },
+    {
+      "headline": "BGH bestätigt Haftstrafe für früheren Krah-Mitarbeiter",
+      "text": "Das Urteil gegen Jian G., einen früheren Assistenten des AfD-Politikers Maximilian Krah im EU-Parlament, ist rechtskräftig. Der BGH fand keine Rechtsfehler. Das OLG Dresden hatte ihn 2025 wegen Spionage für China verurteilt, die Strafe beträgt vier Jahre und neun Monate.",
+      "quellen": [
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/panorama/justiz/maximilian-krah-freiheitsstrafe-fuer-ex-mitarbeiter-von-afd-politiker-rechtskraeftig-a-dbf37d69-b9c2-41b5-8af9-30ebc02e3ec9"
+        },
+        {
+          "name": "AFP",
+          "url": "https://de.nachrichten.yahoo.com/haftstrafe-f%C3%BCr-fr%C3%BCheren-mitarbeiter-afd-095725511.html"
         }
       ]
     }
