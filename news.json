@@ -1,14 +1,14 @@
 {
   "datum": "2026-12-14",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "G20-Gipfel in Miami mit Putin per Video und ohne Ukraine",
-      "text": "In Trumps Resort Doral bei Miami hat der zweitägige G20-Gipfel begonnen. Putin wird laut Kreml per Video zugeschaltet, Außenminister Lawrow ist angereist, die Ukraine ist nicht eingeladen. Premier Burnham will im Raum bleiben und Russlands Invasion offen anprangern.",
+      "headline": "Putin bestreitet vor der G20 eine Invasion der Ukraine",
+      "text": "Per Video zugeschaltet, sagte Russlands Präsident beim Gipfel in Trumps Resort Doral bei Miami, Russlands Vorgehen in der Ukraine sei keine Invasion. Kurz zuvor hatte Großbritanniens Premier Burnham ihn aufgefordert, das Töten zu beenden. Selenskyj ist nicht eingeladen.",
       "quellen": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/cmwy0zje01glo"
+          "url": "https://www.bbc.com/news/articles/cwe9kepe14mdo"
         },
         {
           "name": "CBS News",
@@ -17,18 +17,22 @@
       ]
     },
     {
-      "headline": "Russland sagt drei Feuerpausen über die Feiertage zu",
-      "text": "Laut Russlands Verteidigungsministerium ruhen die Waffen im Krieg gegen die Ukraine je 48 Stunden am 24. und 25. Dezember, am 31. Dezember und 1. Januar sowie am 6. und 7. Januar. Kiew hatte dem Vorschlag aus einem Telefonat zwischen Trump und Putin bereits zugestimmt.",
+      "headline": "Russland bestätigt drei Feuerpausen über die Feiertage",
+      "text": "Laut Russlands Verteidigungsministerium ruhen die Angriffe auf die Ukraine zum westlichen und zum orthodoxen Weihnachtsfest und zu Neujahr je zwei Tage, sofern Kiew ebenso handelt. Die Ukraine stimmte zu. Selenskyj beklagt verzögerte US-Lieferungen von Abfangraketen.",
       "quellen": [
         {
           "name": "BBC News",
           "url": "https://www.bbc.com/news/articles/ckq6e3jy6gv5o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
         }
       ]
     },
     {
-      "headline": "Mindestens 61 Tote bei Erdbeben im Nordwesten Chinas",
-      "text": "Das Beben der Stärke 5,8 traf laut Staatsmedien den Kreis Huining in der Provinz Gansu, 116 Menschen wurden verletzt. Weitere sind in eingestürzten Gebäuden eingeschlossen, über 6300 Häuser wurden beschädigt oder zerstört. Schnee, Frost und blockierte Straßen behindern die Hilfe.",
+      "headline": "Zahl der Erdbebentoten im Nordwesten Chinas steigt auf 62",
+      "text": "Das Beben der Stärke 5,8 tötete laut Staatsmedien 60 Menschen in der Provinz Gansu und zwei im benachbarten Ningxia. Weitere sind unter Trümmern eingeschlossen, über 6300 Häuser sind beschädigt oder zerstört. Schnee, Frost und blockierte Straßen erschweren die Hilfe.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -37,8 +41,8 @@
       ]
     },
     {
-      "headline": "Israel setzt Staatskommission zum 7. Oktober ein",
-      "text": "Israels Regierung unter Gadi Eisenkot hat eine staatliche Kommission zu Versäumnissen vor dem Hamas-Angriff 2023 beschlossen. Laut Entwurf prüft sie rund zehn Jahre ab Ende des Gaza-Kriegs 2014, also auch Eisenkots Zeit als Generalstabschef. Der Likud nennt sie voreingenommen.",
+      "headline": "Israel beschließt Staatskommission zum 7. Oktober",
+      "text": "Die Regierung von Premier Eisenkot billigte eine staatliche Untersuchung der Versäumnisse vor dem Hamas-Angriff 2023. Laut Entwurf reicht sie bis zum Ende des Gaza-Kriegs 2014 zurück, also auch in Eisenkots Zeit als Generalstabschef. Der Likud nennt sie voreingenommen.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -51,8 +55,8 @@
       ]
     },
     {
-      "headline": "Retter kämpfen um 58 eingeschlossene Bergleute in Indien",
-      "text": "Nach einer Explosion in einer Kohlegrube in Westbengalen sind laut Regierungschef Adhikari 58 Arbeiter eingeschlossen, mindestens einer starb. Giftige Gase bremsen die Retter. Angehörige protestierten gegen Verzögerungen, die Polizei griff mit Schlagstöcken ein.",
+      "headline": "58 Bergleute in indischer Kohlegrube weiter eingeschlossen",
+      "text": "Nach einer Grubenexplosion in Westbengalen sind laut Regierungschef Suvendu Adhikari 58 Arbeiter unter Tage gefangen, mindestens einer starb. Giftige Gase behindern die Retter, vermutet wird angesammeltes Methan. Angehörige protestierten, die Polizei setzte Schlagstöcke ein.",
       "quellen": [
         {
           "name": "BBC News",
@@ -63,30 +67,44 @@
   ],
   "national": [
     {
-      "headline": "Rückhalt für Duo Schwesig und Heil an der SPD-Spitze wächst",
-      "text": "Nach dem Arbeitnehmerflügel AfA stützen auch Baden-Württembergs Landeschefin Cademartori und Fraktionsvize Zorn Hubertus Heil als Co-Chef neben Manuela Schwesig. Aus der NRW-SPD kommt laut Medienberichten Widerstand. Die Personalfragen sollen bis Mittwoch geklärt sein.",
+      "headline": "Rückhalt für Heil als SPD-Co-Chef neben Schwesig wächst",
+      "text": "Nach dem Arbeitnehmerflügel AfA werben auch Baden-Württembergs Landeschefin Cademartori und Fraktionsvize Zorn für Hubertus Heil neben Manuela Schwesig. Thüringens Landeschefin Schenk hält Leipzigs Rathauschef Jung für geeignet. Bis Mittwoch soll die Personalfrage geklärt sein.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-heil-doppelspitze-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/unterstuetzung-in-der-spd-fuer-kuenftiges-duo-schwesig-heil-waechst-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "BSW will AfD-Antrag zu Medienstaatsverträgen stützen",
+      "text": "Sachsen-Anhalts BSW-Fraktion will einen AfD-Antrag unterstützen, der die Kündigung der Rundfunkverträge fordert. Laut ORF ist damit eine Mehrheit nahezu sicher. Fraktionschef Schulze will die öffentlich-rechtlichen Sender nicht zerschlagen, aber grundlegend reformieren.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451032/"
         }
       ]
     },
     {
       "headline": "Kommission empfiehlt neue Regeln gegen Mietwucher",
-      "text": "Eine vom Justizministerium eingesetzte Expertengruppe empfiehlt rund 30 Mietrechtsänderungen. Bußgelder sollen ohne Nachweis einer ausgenutzten Notlage drohen, aber erst ab 30 statt 20 Prozent über der Vergleichsmiete. Eigenbedarf und Untermiete sollen strenger geregelt werden.",
+      "text": "Eine Expertengruppe des Justizministeriums rät zu rund 30 Mietrechtsänderungen. Bußgelder bei Mietwucher sollen ohne Nachweis einer ausgenutzten Notlage drohen, aber erst ab 30 statt 20 Prozent über der Vergleichsmiete. Eigenbedarf und Untermiete sollen schärfer geregelt werden.",
       "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/mietrecht-experten-kommission-vorschlaege-100.html"
-        },
         {
           "name": "Deutschlandfunk",
           "url": "https://www.deutschlandfunk.de/ueberhoehte-mieten-eigenbedarfskuendigungen-untermiete-die-vorschlaege-der-expertenkommission-100.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/mieten-kosten-eigenbedarf-rechtslage-kommission-100.html"
         }
       ]
     },
@@ -101,16 +119,6 @@
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Zwölf Krankenkassen wollen Zusatzbeitrag senken",
-      "text": "Laut einer Auswertung des Deutschen Finanz-Service Instituts wollen zwölf gesetzliche Kassen ihren Zusatzbeitrag ab Januar verringern. Bei der Knappschaft soll er mit 0,8 Punkten am stärksten sinken, auf 3,5 Prozent. Das Institut sieht den Grund im Sparpaket der Bundesregierung.",
-      "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/zwoelf-krankenkassen-senken-zum-jahreswechsel-ihre-zusatzbeitraege-100.html"
         }
       ]
     }
