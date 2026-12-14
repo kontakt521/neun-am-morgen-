@@ -1,124 +1,120 @@
 {
-  "datum": "2026-12-13",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-14",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Putin soll per Video an Trumps G20-Gipfel teilnehmen",
-      "text": "Der G20-Gipfel in Trumps Golfresort Doral beginnt am Montag. Putin soll laut Trump per Video teilnehmen, Außenminister Lawrow reist an. Selenskyj kritisierte, dass Russland empfangen und die Ukraine ausgeschlossen werde. Am Dienstag trifft Trump Chinas Präsidenten Xi.",
+      "headline": "G20-Gipfel in Trumps Golfresort beginnt mit Putin per Video",
+      "text": "In Doral bei Miami beginnt am Montag der zweitägige G20-Gipfel. Putin soll per Video zugeschaltet werden, Außenminister Lawrow nimmt persönlich teil. Die Ukraine ist nicht eingeladen. Großbritanniens Premier Burnham will im Raum bleiben und Russlands Invasion offen verurteilen.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/trump-xi-putin-g20-miami-doral-ukraine-russia/33919251.html"
         },
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/"
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cmwy0zje01glo"
         }
       ]
     },
     {
-      "headline": "Zahl der Toten nach Explosionen in Serbien steigt auf 14",
-      "text": "Nach den Explosionen im Sprengstoffwerk Prva Iskra in Barič bei Belgrad ist die Zahl der Toten laut Behörden auf 14 gestiegen, über 1700 Menschen wurden verletzt. Mehr als 6000 Anwohner können nicht nach Hause. Sabotage ist laut dem Verteidigungsminister nicht ausgeschlossen.",
+      "headline": "Zahl der Toten nach Erdbeben in China steigt auf 61",
+      "text": "Ein Erdbeben hat am Montagmorgen die Provinz Gansu getroffen. Laut dem Staatssender CGTN stieg die Zahl der Toten auf 61, zwei davon in Ningxia. China gab die Stärke mit 5,8 an, die US-Erdbebenwarte mit 5,4. Schnee und blockierte Straßen behindern laut Staatsmedien die Rettung.",
+      "quellen": [
+        {
+          "name": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-14/Death-toll-rises-to-61-in-M5-8-quake-in-northwest-China-1SRFmqnIRna/p.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+        }
+      ]
+    },
+    {
+      "headline": "Serbien verschärft Schutz von Militäranlagen nach Explosionen",
+      "text": "Nach den Explosionen im Sprengstoffwerk Prva Iskra in Barič bei Belgrad mit 14 Toten hat Serbien die Sicherheit an allen Militär- und Rüstungsanlagen erhöht. Über 6000 Anwohner können nicht zurück. Seit Sonntag gilt eine dreitägige Staatstrauer. Die Ursache ist weiter unklar.",
       "quellen": [
         {
           "name": "BBC News",
           "url": "https://www.bbc.com/news/articles/cm4gn5dd5w29o"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/three-days-of-mourning-after-deadly-serbian-explosives-factory-blasts/33918812.html"
         }
       ]
     },
     {
-      "headline": "Eisenkot will Staatskommission zum 7. Oktober einsetzen",
-      "text": "Israels neuer Premier Gadi Eisenkot will am Montag im Kabinett eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 beschließen. Ihre Mitglieder bestimmt der Präsident des Obersten Gerichts. Vorgänger Netanjahu lehnte eine unabhängige Untersuchung ab.",
+      "headline": "Israels Regierung soll Kommission zum 7. Oktober beschließen",
+      "text": "Israels neuer Premier Gadi Eisenkot will am Montag im Kabinett eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 beschließen lassen. Ihre Mitglieder wählt das Oberste Gericht aus. Kommende Woche soll ihn Trump laut BBC in Florida empfangen.",
       "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"
         },
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks"
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cqn7046m1k77o"
         }
       ]
     },
     {
-      "headline": "Belgiens Premier De Wever nach Haushaltsstreit zurückgetreten",
-      "text": "König Philippe nahm den Rücktritt von Belgiens Premier Bart De Wever an. Seine Fünf-Parteien-Koalition stritt monatelang über den Haushalt, die Sozialisten von Vooruit lehnten Kürzungen ab. De Wever bleibt kommissarisch im Amt, möglich sind eine neue Koalition oder Neuwahlen.",
+      "headline": "48 Bergleute nach Explosion in indischer Kohlegrube eingeschlossen",
+      "text": "Nach einer Explosion in der Kohlegrube Chinakuri bei Asansol in Westbengalen sind laut dem Betreiber ECL noch 48 Arbeiter unter Tage eingeschlossen. Von fünf Geretteten starben zwei. Hohe Kohlenmonoxidwerte behindern die Retter. Ein Minister vermutet eine Methanexplosion.",
       "quellen": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/c9772g3v4ng6o"
-        }
-      ]
-    },
-    {
-      "headline": "Kanada und Indien einigen sich auf Abbau fast aller Zölle",
-      "text": "Kanada und Indien haben Verhandlungen über ein Wirtschaftsabkommen abgeschlossen. Laut Premier Carney sollen Zölle auf 95 Prozent der gehandelten Waren und Dienstleistungen sinken oder entfallen. Unterzeichnet ist es noch nicht. Modi ist erstmals seit 2015 offiziell in Kanada.",
-      "quellen": [
+          "name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/india-news/nearly-50-still-trapped-after-explosion-at-west-bengal-coal-mine-death-toll-ndrf-teams-battle-toxic-gas-to-reach-trapped-workers-101797214100116.html"
+        },
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/cqp9deerlrgdo"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Streit um Ost-Ministerpräsidentenrunde nach Siegmund-Wahl",
-      "text": "Seit AfD-Mann Ulrich Siegmund Sachsen-Anhalt regiert, zweifelt Brandenburgs Regierungschef Woidke am Fortbestand der MPK-Ost. Sachsen und Thüringen wollen weitermachen, Siegmund schlug ihnen eine mitteldeutsche Runde vor. Sein Finanzminister verhängte eine Haushaltssperre.",
+      "headline": "Arbeitnehmerflügel stützt Heil im Rennen um SPD-Vorsitz",
+      "text": "Der Bundesvorstand des SPD-Arbeitnehmerflügels AfA stellte sich einstimmig hinter Ex-Arbeitsminister Hubertus Heil als Co-Chef neben Manuela Schwesig. Aus der NRW-SPD gibt es laut Medien Widerstand. Bis Mittwoch sollen die Personalien stehen, gewählt wird Mitte Januar in Bremen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html"
-        },
-        {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/international/beamte-in-sachsen-anhalt-ruesten-sich-fuer-eine-zeit-zwischen-gehorsam-und-pflicht-zum-widerstand-ihr-werkzeug-stammt-aus-den-lehren-der-nazizeit-ld.10088778"
-        }
-      ]
-    },
-    {
-      "headline": "NRW-SPD hat Vorbehalte gegen Heil als Co-Vorsitzenden",
-      "text": "Im Ringen um die SPD-Spitze neben Manuela Schwesig hat die NRW-SPD Vorbehalte gegen Ex-Arbeitsminister Hubertus Heil und bringt Karl Lauterbach oder Leipzigs OB Burkhard Jung ins Spiel. Der Arbeitnehmerflügel stützt Heil. Bis Mittwoch soll das Personaltableau stehen.",
-      "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/spd-arbeitnehmerfluegel-stellt-sich-hinter-kandidatur-von-hubertus-heil-100.html"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Zwei Tote bei Flixbus-Unfall auf verschneiter A24",
-      "text": "Bei Hagenow ist am Sonntagmorgen ein Flixbus von Vilnius nach Paris auf verschneiter A24 umgekippt. Ein 43-jähriger Ablösefahrer und ein 28-jähriger Fahrgast aus Polen starben, laut Polizei gab es 27 Verletzte. Ermittelt wird gegen den Busfahrer, auch wegen fahrlässiger Tötung.",
-      "quellen": [
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/panorama/gesellschaft/a24-bei-schwerin-zwei-tote-und-27-verletzte-bei-flixbus-unfall-a-a19bc0b5-f20c-4391-88f4-d0f7d26eecbb"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html"
         },
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/panorama/unfall-bus-a24-mecklenburg-vorpommern-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-schwesig-suche-100.html"
         }
       ]
     },
     {
-      "headline": "Fahrplanwechsel bringt neue ICE-Sprinter ohne Preiserhöhung",
-      "text": "Seit dem Fahrplanwechsel am 13. Dezember fahren neue ICE-Sprinter zwischen Hamburg und München in 5 Stunden 20 Minuten. Die Fernverkehrspreise steigen nicht. FlixTrain-Tickets sind nun auch bei der Bahn buchbar. Die Sanierung zwischen Hannover und Berlin verlängert Fahrzeiten.",
+      "headline": "Merz will Mohring nach Wechsel in AfD-Regierung ausschließen",
+      "text": "Der frühere Thüringer CDU-Chef Mike Mohring wird Staatssekretär im Finanzministerium von Siegmunds AfD-Regierung in Sachsen-Anhalt. CDU-Chef Merz kündigte seinen Parteiausschluss an, ein Parteigericht wird sich damit befassen. Mohring will laut NZZ in der CDU bleiben.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html"
-        },
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/deutschland/politik/cdu-bundesvorstand-will-mike-mohring-aus-der-partei-ausschliessen-ld.10089689"
+        }
+      ]
+    },
+    {
+      "headline": "Mehrere Krankenkassen senken im neuen Jahr ihre Beiträge",
+      "text": "Die Knappschaft will ihren Beitragssatz um 0,8 Punkte auf 18,1 Prozent senken, auch BKK24, Bahn BKK und SBK planen Senkungen. Das Institut DFSI sieht darin eine Folge des Sparpakets der Bundesregierung. Für Gutverdiener steigt die Bemessungsgrenze auf 6375 Euro im Monat.",
+      "quellen": [
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/neuer-fahrplan-der-deutschen-bahn-das-aendert-sich-im-fern-und-regionalverkehr-100.html"
+          "url": "https://www.deutschlandfunk.de/bild-elf-krankenkassen-senken-zum-jahreswechsel-ihre-beitragssaetze-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Siegmund scheitert mit Rettung des Müller-Werks in Rogätz",
+      "text": "Sachsen-Anhalts Regierungschef Ulrich Siegmund (AfD) konnte Unternehmer Theo Müller nicht umstimmen. Das Homann-Saucenwerk in Rogätz mit rund 160 Beschäftigten soll laut Staatskanzlei Ende September 2027 planmäßig schließen. Der Konzern will Investoren für das Werk suchen.",
+      "quellen": [
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/theo-mueller-und-die-afd-ulrich-siegmund-scheitert-mit-rettungsversuch-fuer-saucenwerk-a-d8761e86-5445-409a-b7d3-da5b9934f72c"
         }
       ]
     }
