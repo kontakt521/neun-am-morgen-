@@ -1,112 +1,124 @@
 {
   "datum": "2026-12-15",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Ukraine-Krieg prägt ersten Tag des G20-Gipfels",
-      "text": "Putin bestritt per Video eine russische Invasion in der Ukraine. Merz fragte Außenminister Lawrow, wie viele Soldaten Russland noch opfern wolle. Trump sagte, auch Selenskyj müsse an einem Kriegsende arbeiten. Am Dienstagabend empfängt Trump Chinas Präsidenten Xi zum Essen.",
+      "headline": "Trump wirbt am Schlusstag des G20-Gipfels für mehr Energie",
+      "text": "Am letzten Gipfeltag nahe Miami ruft Trump laut AP die großen Volkswirtschaften auf, mehr Energie zu erzeugen. Ob es eine gemeinsame Erklärung gibt, ist offen. Am Ende will er Chinas Präsidenten Xi zum Essen empfangen. Der Handelsfrieden beider Länder endet am 10. Januar.",
       "quellen": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/c5y4jzjxy7wko"
+          "name": "AP",
+          "url": "https://www.atlantanewsfirst.com/2026/12/15/trump-will-press-g20-leaders-more-energy-production-make-brighter-pitch-ai/"
         },
         {
-          "name": "Kuwait Times (AFP)",
-          "url": "https://kuwaittimes.com/article/55448/world/us-plays-down-expectations-for-trump-xi-dinner-after-g20-summit/"
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c6y80zv435k3o"
         }
       ]
     },
     {
-      "headline": "Russland bestätigt Feuerpausen über die Feiertage",
-      "text": "Laut dem russischen Verteidigungsministerium gelten drei Feuerpausen von je 48 Stunden, am 24. und 25. Dezember, am 31. Dezember und 1. Januar sowie am 6. und 7. Januar. Kiew hatte zugestimmt. Trump kündigte zudem einen Austausch von 3404 Gefangenen an, je 1702 pro Land.",
+      "headline": "Russland und Ukraine beginnen größten Gefangenenaustausch",
+      "text": "In Belarus wurden am Dienstag je Seite 500 Menschen ausgetauscht, am Mittwoch sollen weitere folgen, insgesamt 3000. Laut Selenskyj sind schwer Kranke und schwer Verwundete darunter. Russland hatte am Montag drei zweitägige Feuerpausen über Weihnachten und Neujahr bestätigt.",
       "quellen": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/ckq6e3jy6gv5o"
+          "url": "https://www.bbc.com/news/articles/cm4gn138dl9wo"
+        }
+      ]
+    },
+    {
+      "headline": "Katarischer Gastanker in der Straße von Hormus getroffen",
+      "text": "Die Al Kharsaah wurde laut der katarischen Reederei Nakilat am Montag in der Meerenge von einem unbekannten Objekt getroffen und beschädigt. Die Besatzung blieb unverletzt, mögliche Umweltschäden werden geprüft. Knapp eine Woche zuvor war der Tanker Umm Slal getroffen worden.",
+      "quellen": [
+        {
+          "name": "Nakilat",
+          "url": "https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/"
         },
         {
           "name": "Khaleej Times",
-          "url": "https://www.khaleejtimes.com/trump-putin-holiday-ceasefire-russia-ukraine-prisoner-exchange"
+          "url": "https://khaleejtimes.com/world/mena/qatari-lng-tanker-al-kharsaah-hit-december-14-2026"
         }
       ]
     },
     {
-      "headline": "Israel greift erstmals unter Eisenkot im Libanon an",
-      "text": "Die Armee griff nach eigenen Angaben unterirdische Hisbollah-Anlagen in der Bekaa-Ebene an, darunter einen früheren Ort der Raketenproduktion. Laut der Zeitung Maariv billigten Premier Eisenkot und Verteidigungsminister Lieberman den Angriff. Opfer wurden zunächst nicht gemeldet.",
+      "headline": "Mindestens 50 Bergleute in Indien weiter eingeschlossen",
+      "text": "36 Stunden nach der Explosion in der Grube Chinakuri haben Retter keinen Kontakt zu den Arbeitern. Laut einem Landesminister wurden fünf herausgeholt, zwei starben. Trümmer, giftige Gase und Hitze bremsen die Bergung. Auslöser war laut dem Staatskonzern ECL wohl Methan.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+          "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
         }
       ]
     },
     {
-      "headline": "Rettung von Bergleuten in Indien kommt nur langsam voran",
-      "text": "In der Grube Chinakuri-III in Westbengalen sind laut Regierungschef Adhikari 58 Arbeiter eingeschlossen, einer starb. Giftige Gase und schlechte Sicht erschweren die Bergung. Die Polizei ermittelt wegen Fahrlässigkeit gegen den Betreiber, zwei Verantwortliche wurden festgenommen.",
+      "headline": "Venezuela begnadigt mehr als 1000 Menschen",
+      "text": "Übergangspräsidentin Delcy Rodríguez sprach von der größten Begnadigung in der Geschichte des Landes. Mehr als 300 der Betroffenen saßen in Haft, die übrigen etwa im Hausarrest. Rund 141 kamen in den Stunden danach frei. US-Außenminister Rubio begrüßte den Schritt.",
       "quellen": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/cm2klej1zw49o"
-        }
-      ]
-    },
-    {
-      "headline": "Kolumbien bricht Beziehungen zu Kuba und Nicaragua ab",
-      "text": "Präsident De la Espriella gab den Diplomaten beider Länder 24 Stunden zur Ausreise. In einer Fernsehansprache verwies er auf mutmaßliche Menschenrechtsverletzungen und löste damit ein Wahlversprechen ein. Kuba und Nicaragua reagierten zunächst nicht offiziell.",
-      "quellen": [
+          "url": "https://www.bbc.com/news/articles/cq5y1nxd2jkxo"
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+          "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Siegmund kündigt in Regierungserklärung Einsparungen an",
-      "text": "Sachsen-Anhalts AfD-Ministerpräsident nannte die Finanzlage dramatischer als vermutet. Er will die Förderung von NGOs beenden, Migranten über eine eigene Stelle zur freiwilligen Ausreise bewegen und Asylbewerber zur Arbeit verpflichten. Die Fraktionen lädt er zu Gesprächen ein.",
-      "quellen": [
-        {
-          "name": "MDR",
-          "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "BSW will AfD-Vorstoß gegen Rundfunkverträge mittragen",
-      "text": "In Sachsen-Anhalt will die BSW-Fraktion am Mittwoch dem Antrag zustimmen, die Medienstaatsverträge zu kündigen. Eine Mehrheit gilt damit als so gut wie sicher. Die Kündigung selbst ist erst nächstes Jahr möglich. Fraktionschef Schulze lehnt eine Zerschlagung der Sender ab.",
+      "headline": "Siegmund kündigt in Regierungserklärung Sparkurs an",
+      "text": "Sachsen-Anhalts AfD-Ministerpräsident nannte die Finanzlage dramatischer als erwartet, ein ausgeglichener Etat sei nur mühsam möglich. Behörden sollen nicht mehr gendern, Lehrpläne sollen überprüft werden. Den anderen Fraktionen bot er Gespräche an, die Linke lehnte ab.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/bsw-afd-kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451087/"
         }
       ]
     },
     {
-      "headline": "Krankenkassen droht bis 2040 Lücke von 81 Milliarden Euro",
-      "text": "Laut dem zweiten Bericht der Finanzkommission Gesundheit könnte das Kassendefizit ohne weitere Reformen von etwa 4 Milliarden Euro 2029 bis 2040 auf rund 81 Milliarden wachsen. Der Zusatzbeitrag müsste dann 5,6 Prozent betragen. Das Gremium schlägt 76 Maßnahmen vor.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/krankenversicherung-luecke-finanzkommission-gesundheit-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Großeinsatz der Polizei an der Rigaer Straße 94",
-      "text": "In dem teilbesetzten Haus in Berlin-Friedrichshain sollen Wohnungen von neun Menschen geräumt werden, die der Eigentümer verklagt hat. Laut Polizei protestieren 500 bis 1000 Menschen, 34 wurden festgenommen. Bis in die Nacht sollen über 2000 Polizisten eingesetzt werden.",
+      "headline": "Kommission legt 76 Vorschläge für Gesundheitsreform vor",
+      "text": "Das von der Regierung eingesetzte Gremium rät etwa zu einem Vorrang für Hausärzte, ab 2028 zu 20 bis 50 Euro Gebühr für Notaufnahmen ohne vorherige Abklärung und zu einem Verbot, nachts Alkohol zum Mitnehmen zu verkaufen. Minister Linnemann erwartet keine Umsetzung aller Punkte.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-rigaer-strasse-94-raeumung-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html"
         },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/gesundheitssystem-krankenkassen-finanz-kommission-linnemann-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Acht Polizisten bei Räumung in der Rigaer Straße verletzt",
+      "text": "Bei der Räumung im teilbesetzten Haus in Berlin wurden Polizisten laut Polizei mit Feuerwerk und Fäkalien beworfen und mit Löschpulver besprüht. 34 Menschen wurden vorübergehend festgenommen. Betroffen sind laut Gericht neun Menschen, die der Eigentümer verklagt hatte.",
+      "quellen": [
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/raeumungseinsatz-in-der-rigaer-strasse-94-polizei-meldet-mehr-als-30-festnahmen-100.html"
+          "url": "https://www.deutschlandfunk.de/acht-verletzte-polizisten-bei-raeumungseinsatz-in-rigaer-strasse-100.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/rigaer-strasse-94-raeumung-berlin-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "ARD, ZDF und Deutschlandradio warnen Sachsen-Anhalt",
+      "text": "Die Intendanten nennen die geplante Kündigung der Medienstaatsverträge einen Angriff auf die ganze Medienordnung und wollen im Land präsent bleiben. Der Landtag stimmt am Mittwoch über den AfD-Antrag ab. Laut ORF scheint eine Mehrheit sicher, weil das BSW zustimmen will.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/intendanten-medien-sachsen-anhalt-staatsvertrag-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451087/"
         }
       ]
     }
