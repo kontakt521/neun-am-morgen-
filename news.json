@@ -1,74 +1,82 @@
 {
-  "datum": "2026-12-14",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-15",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Putin bestreitet vor der G20 eine Invasion der Ukraine",
-      "text": "Per Video zugeschaltet, sagte Russlands Präsident beim Gipfel in Trumps Resort Doral bei Miami, Russlands Vorgehen in der Ukraine sei keine Invasion. Kurz zuvor hatte Großbritanniens Premier Burnham ihn aufgefordert, das Töten zu beenden. Selenskyj ist nicht eingeladen.",
+      "headline": "Scharfe Kritik an Putin beim G20-Gipfel in Miami",
+      "text": "Putin bestritt per Video, dass Russlands Vorgehen in der Ukraine eine Invasion sei. Meloni, Burnham und Carney widersprachen, Merz fragte Außenminister Lawrow, wie viele Soldaten Moskau noch opfern wolle. Trump sagte, zum Kriegsende gehörten zwei, auch Selenskyj sei gefordert.",
       "quellen": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/cwe9kepe14mdo"
+          "url": "https://www.bbc.com/news/articles/c5y4jzjxy7wko"
         },
         {
           "name": "CBS News",
-          "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+          "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
         }
       ]
     },
     {
-      "headline": "Russland bestätigt drei Feuerpausen über die Feiertage",
-      "text": "Laut Russlands Verteidigungsministerium ruhen die Angriffe auf die Ukraine zum westlichen und zum orthodoxen Weihnachtsfest und zu Neujahr je zwei Tage, sofern Kiew ebenso handelt. Die Ukraine stimmte zu. Selenskyj beklagt verzögerte US-Lieferungen von Abfangraketen.",
+      "headline": "Mindestens 62 Tote bei Erdbeben im Nordwesten Chinas",
+      "text": "Laut Staatsmedien starben im Kreis Huining in Gansu 60 Menschen und im benachbarten Ningxia zwei, mehr als 100 wurden verletzt. In einigen besonders betroffenen Gebieten wurden 73 Menschen gerettet, die Suche ist laut Behörden weitgehend beendet. Es herrschen Schnee und Frost.",
       "quellen": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/ckq6e3jy6gv5o"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+        },
+        {
+          "name": "Time",
+          "url": "https://time.com/article/2026/12/14/earthquake-china-magnitude-death-toll-how-to-help/"
+        }
+      ]
+    },
+    {
+      "headline": "Israels Kabinett beschließt Untersuchung zum 7. Oktober",
+      "text": "Die Regierung von Premier Eisenkot billigte einstimmig eine unabhängige Staatskommission. Fünf Mitglieder sollen die Versäumnisse vor dem Hamas-Angriff 2023 und den Gaza-Krieg prüfen und binnen zwei Jahren berichten. Netanjahus Likud nennt die Kommission voreingenommen.",
+      "quellen": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+          "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission"
         }
       ]
     },
     {
-      "headline": "Zahl der Erdbebentoten im Nordwesten Chinas steigt auf 62",
-      "text": "Das Beben der Stärke 5,8 tötete laut Staatsmedien 60 Menschen in der Provinz Gansu und zwei im benachbarten Ningxia. Weitere sind unter Trümmern eingeschlossen, über 6300 Häuser sind beschädigt oder zerstört. Schnee, Frost und blockierte Straßen erschweren die Hilfe.",
+      "headline": "Giftgase bremsen Rettung von Bergleuten in Indien",
+      "text": "In der Grube Chinakuri in Westbengalen sind laut Regierungschef Adhikari noch 58 Arbeiter eingeschlossen. Giftige Gase und eine beschädigte Belüftung behindern die Retter, laut Kohleminister Reddy wurde eine Leiche geborgen. Einige Angehörige beklagen Verzögerungen.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
-        }
-      ]
-    },
-    {
-      "headline": "Israel beschließt Staatskommission zum 7. Oktober",
-      "text": "Die Regierung von Premier Eisenkot billigte eine staatliche Untersuchung der Versäumnisse vor dem Hamas-Angriff 2023. Laut Entwurf reicht sie bis zum Ende des Gaza-Kriegs 2014 zurück, also auch in Eisenkots Zeit als Generalstabschef. Der Likud nennt sie voreingenommen.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
+          "name": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/world/asia/india-coal-mine-blast-rescuers-struggling-to-reach-58-trapped-workers"
         },
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/hksv00fsexe"
-        }
-      ]
-    },
-    {
-      "headline": "58 Bergleute in indischer Kohlegrube weiter eingeschlossen",
-      "text": "Nach einer Grubenexplosion in Westbengalen sind laut Regierungschef Suvendu Adhikari 58 Arbeiter unter Tage gefangen, mindestens einer starb. Giftige Gase behindern die Retter, vermutet wird angesammeltes Methan. Angehörige protestierten, die Polizei setzte Schlagstöcke ein.",
-      "quellen": [
         {
           "name": "BBC News",
           "url": "https://www.bbc.com/news/articles/c32l5875vrpqo"
+        }
+      ]
+    },
+    {
+      "headline": "Ursache der tödlichen Explosion in Serbien weiter unklar",
+      "text": "Nach der Explosion in der Sprengstofffabrik Prva Iskra bei Belgrad zählt die BBC 14 Tote, laut AP gibt es über 1700 Verletzte. Behörden schließen auch Sabotage nicht aus. Übergangspräsident Čupić sagte, der Sicherheitsrat habe eine mögliche Vorwarnung an Geheimdienste erörtert.",
+      "quellen": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cm702ly4n49eo"
+        },
+        {
+          "name": "1News (AP)",
+          "url": "https://www.1news.co.nz/2026/12/13/blasts-at-serbian-explosives-factory-kill-at-least-11-injure-1700/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Rückhalt für Heil als SPD-Co-Chef neben Schwesig wächst",
-      "text": "Nach dem Arbeitnehmerflügel AfA werben auch Baden-Württembergs Landeschefin Cademartori und Fraktionsvize Zorn für Hubertus Heil neben Manuela Schwesig. Thüringens Landeschefin Schenk hält Leipzigs Rathauschef Jung für geeignet. Bis Mittwoch soll die Personalfrage geklärt sein.",
+      "headline": "Rückhalt für Heil als SPD-Co-Chef wächst",
+      "text": "Nach dem Arbeitnehmerflügel AfA werben auch Landeschefin Cademartori und Fraktionsvize Zorn für Hubertus Heil als Co-Chef neben Manuela Schwesig. Mehrere Oberbürgermeister setzen auf Leipzigs Rathauschef Jung. Die SPD will die Personalien bis Mittwoch klären.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -81,8 +89,8 @@
       ]
     },
     {
-      "headline": "BSW will AfD-Antrag zu Medienstaatsverträgen stützen",
-      "text": "Sachsen-Anhalts BSW-Fraktion will einen AfD-Antrag unterstützen, der die Kündigung der Rundfunkverträge fordert. Laut ORF ist damit eine Mehrheit nahezu sicher. Fraktionschef Schulze will die öffentlich-rechtlichen Sender nicht zerschlagen, aber grundlegend reformieren.",
+      "headline": "BSW will AfD-Antrag zu Rundfunkverträgen unterstützen",
+      "text": "In Sachsen-Anhalt will die BSW-Fraktion den AfD-Antrag mittragen, der die Kündigung der Medienstaatsverträge zum Ende 2029 fordert. Laut ORF ist die Mehrheit damit fast sicher. Fraktionschef Schulze lehnt eine Zerschlagung der Sender ab, verlangt aber eine grundlegende Reform.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -95,12 +103,12 @@
       ]
     },
     {
-      "headline": "Kommission empfiehlt neue Regeln gegen Mietwucher",
-      "text": "Eine Expertengruppe des Justizministeriums rät zu rund 30 Mietrechtsänderungen. Bußgelder bei Mietwucher sollen ohne Nachweis einer ausgenutzten Notlage drohen, aber erst ab 30 statt 20 Prozent über der Vergleichsmiete. Eigenbedarf und Untermiete sollen schärfer geregelt werden.",
+      "headline": "Kommission empfiehlt schärfere Regeln gegen Mietwucher",
+      "text": "Die Expertenkommission Mietrecht legte rund 30 Empfehlungen vor. Bußgelder wegen Mietwuchers sollen ohne Nachweis einer ausgenutzten Marktlage drohen, aber erst ab 30 statt 20 Prozent über der Vergleichsmiete. Eigenbedarf soll nur noch für den Lebensmittelpunkt gelten.",
       "quellen": [
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/ueberhoehte-mieten-eigenbedarfskuendigungen-untermiete-die-vorschlaege-der-expertenkommission-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html"
         },
         {
           "name": "ZDFheute",
@@ -109,16 +117,12 @@
       ]
     },
     {
-      "headline": "Ifo-Institut korrigiert Konjunkturprognose nach unten",
-      "text": "Die Münchner Forscher rechnen 2026 nur mit 1,2 statt bisher 1,4 Prozent Wachstum, für 2027 mit 1,1 und für 2028 mit 0,7 Prozent. Energiepreise belasten den Konsum, die Teuerung soll 2027 auf 3,3 Prozent klettern. Konjunkturchef Wollmershäuser hält die Erholung dennoch für intakt.",
+      "headline": "Ifo senkt Wachstumsprognose für Deutschland",
+      "text": "Die Münchner Forscher erwarten für 2026 nur noch 1,2 Prozent Wachstum, für 2027 dann 1,1 und für 2028 0,7 Prozent. Hohe Energiepreise schwächen den Konsum, die Inflation soll 2027 auf 3,3 Prozent steigen. Konjunkturchef Wollmershäuser hält die Erholung dennoch für intakt.",
       "quellen": [
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/wirtschaft/konjunktur-inflation-prognose-ifo-institut-100.html"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html"
         }
       ]
     }
