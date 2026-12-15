@@ -1,25 +1,29 @@
 {
   "datum": "2026-12-15",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Trump wirbt am Schlusstag des G20-Gipfels für mehr Energie",
-      "text": "Am letzten Gipfeltag nahe Miami ruft Trump laut AP die großen Volkswirtschaften auf, mehr Energie zu erzeugen. Ob es eine gemeinsame Erklärung gibt, ist offen. Am Ende will er Chinas Präsidenten Xi zum Essen empfangen. Der Handelsfrieden beider Länder endet am 10. Januar.",
+      "headline": "G20-Gipfel in Florida endet mit gemeinsamer Erklärung",
+      "text": "Zum Abschluss des Treffens haben die G20 laut Weißem Haus eine Erklärung angenommen. Sie setzt auf Wachstum, weniger Regulierung und mehr Energie und fordert freie Schifffahrt etwa durch die Straße von Hormus. Am Abend will Trump Chinas Präsidenten Xi zum Essen empfangen.",
       "quellen": [
         {
-          "name": "AP",
-          "url": "https://www.atlantanewsfirst.com/2026/12/15/trump-will-press-g20-leaders-more-energy-production-make-brighter-pitch-ai/"
+          "name": "Weißes Haus",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
         },
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/c6y80zv435k3o"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
         }
       ]
     },
     {
-      "headline": "Russland und Ukraine beginnen größten Gefangenenaustausch",
-      "text": "In Belarus wurden am Dienstag je Seite 500 Menschen ausgetauscht, am Mittwoch sollen weitere folgen, insgesamt 3000. Laut Selenskyj sind schwer Kranke und schwer Verwundete darunter. Russland hatte am Montag drei zweitägige Feuerpausen über Weihnachten und Neujahr bestätigt.",
+      "headline": "Russland und Ukraine tauschen je 500 Gefangene aus",
+      "text": "Beim bislang größten Austausch des Krieges kamen am Dienstag in Belarus auf jeder Seite 500 Menschen frei, am Mittwoch soll es weitergehen. Laut Trump sollen insgesamt 3404 Gefangene heimkehren. Vermittelt haben die USA und die Vereinigten Arabischen Emirate.",
       "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+        },
         {
           "name": "BBC News",
           "url": "https://www.bbc.com/news/articles/cm4gn138dl9wo"
@@ -28,39 +32,35 @@
     },
     {
       "headline": "Katarischer Gastanker in der Straße von Hormus getroffen",
-      "text": "Die Al Kharsaah wurde laut der katarischen Reederei Nakilat am Montag in der Meerenge von einem unbekannten Objekt getroffen und beschädigt. Die Besatzung blieb unverletzt, mögliche Umweltschäden werden geprüft. Knapp eine Woche zuvor war der Tanker Umm Slal getroffen worden.",
+      "text": "Die Al Kharsaah wurde laut der Reederei Nakilat am Montag bei der Fahrt durch die Meerenge von einem unbekannten Objekt getroffen und beschädigt. Die Besatzung blieb unverletzt, mögliche Umweltschäden werden geprüft. Laut Al Jazeera ist es der dritte Vorfall dieser Art in Wochen.",
       "quellen": [
         {
           "name": "Nakilat",
           "url": "https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/"
         },
         {
-          "name": "Khaleej Times",
-          "url": "https://khaleejtimes.com/world/mena/qatari-lng-tanker-al-kharsaah-hit-december-14-2026"
-        }
-      ]
-    },
-    {
-      "headline": "Mindestens 50 Bergleute in Indien weiter eingeschlossen",
-      "text": "36 Stunden nach der Explosion in der Grube Chinakuri haben Retter keinen Kontakt zu den Arbeitern. Laut einem Landesminister wurden fünf herausgeholt, zwei starben. Trümmer, giftige Gase und Hitze bremsen die Bergung. Auslöser war laut dem Staatskonzern ECL wohl Methan.",
-      "quellen": [
-        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+          "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
         }
       ]
     },
     {
-      "headline": "Venezuela begnadigt mehr als 1000 Menschen",
-      "text": "Übergangspräsidentin Delcy Rodríguez sprach von der größten Begnadigung in der Geschichte des Landes. Mehr als 300 der Betroffenen saßen in Haft, die übrigen etwa im Hausarrest. Rund 141 kamen in den Stunden danach frei. US-Außenminister Rubio begrüßte den Schritt.",
+      "headline": "Venezuela begnadigt rund 1000 Menschen",
+      "text": "Übergangspräsidentin Delcy Rodríguez hat etwa 1000 Menschen begnadigt, denen Gewalt und politische Destabilisierung vorgeworfen wurde. Mehr als 300 von ihnen saßen in Haft. In den Stunden danach kamen rund 141 frei. US-Außenminister Rubio begrüßte den Schritt.",
       "quellen": [
         {
           "name": "BBC News",
           "url": "https://www.bbc.com/news/articles/cq5y1nxd2jkxo"
-        },
+        }
+      ]
+    },
+    {
+      "headline": "Kolumbien bricht mit Kuba und Nicaragua",
+      "text": "Präsident Abelardo de la Espriella hat die diplomatischen Beziehungen zu beiden Ländern abgebrochen und deren Diplomaten 24 Stunden zur Ausreise gegeben. Er begründete das mit Menschenrechtsverletzungen. Kuba und Nicaragua reagierten zunächst nicht offiziell.",
+      "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon"
+          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
         }
       ]
     }
@@ -68,7 +68,7 @@
   "national": [
     {
       "headline": "Siegmund kündigt in Regierungserklärung Sparkurs an",
-      "text": "Sachsen-Anhalts AfD-Ministerpräsident nannte die Finanzlage dramatischer als erwartet, ein ausgeglichener Etat sei nur mühsam möglich. Behörden sollen nicht mehr gendern, Lehrpläne sollen überprüft werden. Den anderen Fraktionen bot er Gespräche an, die Linke lehnte ab.",
+      "text": "Sachsen-Anhalts AfD-Ministerpräsident nannte die Finanzlage dramatischer als vermutet. In der Staatskanzlei soll eine Stelle für Remigration entstehen, Behörden sollen nicht mehr gendern. Sein Gesprächsangebot wies die Linken-Politikerin Eva von Angern zurück.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -82,29 +82,15 @@
     },
     {
       "headline": "Kommission legt 76 Vorschläge für Gesundheitsreform vor",
-      "text": "Das von der Regierung eingesetzte Gremium rät etwa zu einem Vorrang für Hausärzte, ab 2028 zu 20 bis 50 Euro Gebühr für Notaufnahmen ohne vorherige Abklärung und zu einem Verbot, nachts Alkohol zum Mitnehmen zu verkaufen. Minister Linnemann erwartet keine Umsetzung aller Punkte.",
+      "text": "Das Gremium rät, Fachärzte in der Regel nur noch mit Überweisung vom Hausarzt aufzusuchen und ab 2028 für Notaufnahmen ohne vorherige Ersteinschätzung 20 bis 50 Euro zu verlangen. Ohne Reformen droht den Kassen laut Kommission bis 2040 ein Defizit von bis zu 81 Milliarden Euro.",
       "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html"
-        },
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/gesundheitssystem-krankenkassen-finanz-kommission-linnemann-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Acht Polizisten bei Räumung in der Rigaer Straße verletzt",
-      "text": "Bei der Räumung im teilbesetzten Haus in Berlin wurden Polizisten laut Polizei mit Feuerwerk und Fäkalien beworfen und mit Löschpulver besprüht. 34 Menschen wurden vorübergehend festgenommen. Betroffen sind laut Gericht neun Menschen, die der Eigentümer verklagt hatte.",
-      "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/acht-verletzte-polizisten-bei-raeumungseinsatz-in-rigaer-strasse-100.html"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/rigaer-strasse-94-raeumung-berlin-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/experten-schlagen-grundlegende-reformen-zur-stabilisierung-der-krankenkassen-vor-schwerpunkt-auf-pra-100.html"
         }
       ]
     },
@@ -119,6 +105,20 @@
         {
           "name": "ORF",
           "url": "https://orf.at/stories/3451087/"
+        }
+      ]
+    },
+    {
+      "headline": "BGH gibt Bund im Maskenstreit teilweise recht",
+      "text": "Der Bund durfte laut BGH grundsätzlich von Verträgen zurücktreten, wenn Händler zum Stichtag 30. April 2020 nicht wie vereinbart lieferten oder die Masken Mängel hatten. Eine Nachfrist war nicht nötig. Nun prüft das OLG Köln weiter. Es geht um über zwei Milliarden Euro.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/corona-maskenbeschaffung-bgh-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/etappensieg-fuer-bund-bgh-hebt-urteile-zu-corona-schutzmasken-auf-100.html"
         }
       ]
     }
