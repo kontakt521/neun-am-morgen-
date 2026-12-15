@@ -1,128 +1,112 @@
 {
   "datum": "2026-12-15",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Scharfe Kritik an Putin beim G20-Gipfel in Miami",
-      "text": "Putin bestritt per Video, dass Russlands Vorgehen in der Ukraine eine Invasion sei. Meloni, Burnham und Carney widersprachen, Merz fragte Außenminister Lawrow, wie viele Soldaten Moskau noch opfern wolle. Trump sagte, zum Kriegsende gehörten zwei, auch Selenskyj sei gefordert.",
+      "headline": "Ukraine-Krieg prägt ersten Tag des G20-Gipfels",
+      "text": "Putin bestritt per Video eine russische Invasion in der Ukraine. Merz fragte Außenminister Lawrow, wie viele Soldaten Russland noch opfern wolle. Trump sagte, auch Selenskyj müsse an einem Kriegsende arbeiten. Am Dienstagabend empfängt Trump Chinas Präsidenten Xi zum Essen.",
       "quellen": [
         {
           "name": "BBC News",
           "url": "https://www.bbc.com/news/articles/c5y4jzjxy7wko"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
+          "name": "Kuwait Times (AFP)",
+          "url": "https://kuwaittimes.com/article/55448/world/us-plays-down-expectations-for-trump-xi-dinner-after-g20-summit/"
         }
       ]
     },
     {
-      "headline": "Mindestens 62 Tote bei Erdbeben im Nordwesten Chinas",
-      "text": "Laut Staatsmedien starben im Kreis Huining in Gansu 60 Menschen und im benachbarten Ningxia zwei, mehr als 100 wurden verletzt. In einigen besonders betroffenen Gebieten wurden 73 Menschen gerettet, die Suche ist laut Behörden weitgehend beendet. Es herrschen Schnee und Frost.",
+      "headline": "Russland bestätigt Feuerpausen über die Feiertage",
+      "text": "Laut dem russischen Verteidigungsministerium gelten drei Feuerpausen von je 48 Stunden, am 24. und 25. Dezember, am 31. Dezember und 1. Januar sowie am 6. und 7. Januar. Kiew hatte zugestimmt. Trump kündigte zudem einen Austausch von 3404 Gefangenen an, je 1702 pro Land.",
       "quellen": [
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/ckq6e3jy6gv5o"
         },
-        {
-          "name": "Time",
-          "url": "https://time.com/article/2026/12/14/earthquake-china-magnitude-death-toll-how-to-help/"
-        }
-      ]
-    },
-    {
-      "headline": "Israels Kabinett beschließt Untersuchung zum 7. Oktober",
-      "text": "Die Regierung von Premier Eisenkot billigte einstimmig eine unabhängige Staatskommission. Fünf Mitglieder sollen die Versäumnisse vor dem Hamas-Angriff 2023 und den Gaza-Krieg prüfen und binnen zwei Jahren berichten. Netanjahus Likud nennt die Kommission voreingenommen.",
-      "quellen": [
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission"
-        }
-      ]
-    },
-    {
-      "headline": "Giftgase bremsen Rettung von Bergleuten in Indien",
-      "text": "In der Grube Chinakuri in Westbengalen sind laut Regierungschef Adhikari noch 58 Arbeiter eingeschlossen. Giftige Gase und eine beschädigte Belüftung behindern die Retter, laut Kohleminister Reddy wurde eine Leiche geborgen. Einige Angehörige beklagen Verzögerungen.",
-      "quellen": [
         {
           "name": "Khaleej Times",
-          "url": "https://www.khaleejtimes.com/world/asia/india-coal-mine-blast-rescuers-struggling-to-reach-58-trapped-workers"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/c32l5875vrpqo"
+          "url": "https://www.khaleejtimes.com/trump-putin-holiday-ceasefire-russia-ukraine-prisoner-exchange"
         }
       ]
     },
     {
-      "headline": "Ursache der tödlichen Explosion in Serbien weiter unklar",
-      "text": "Nach der Explosion in der Sprengstofffabrik Prva Iskra bei Belgrad zählt die BBC 14 Tote, laut AP gibt es über 1700 Verletzte. Behörden schließen auch Sabotage nicht aus. Übergangspräsident Čupić sagte, der Sicherheitsrat habe eine mögliche Vorwarnung an Geheimdienste erörtert.",
+      "headline": "Israel greift erstmals unter Eisenkot im Libanon an",
+      "text": "Die Armee griff nach eigenen Angaben unterirdische Hisbollah-Anlagen in der Bekaa-Ebene an, darunter einen früheren Ort der Raketenproduktion. Laut der Zeitung Maariv billigten Premier Eisenkot und Verteidigungsminister Lieberman den Angriff. Opfer wurden zunächst nicht gemeldet.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+        }
+      ]
+    },
+    {
+      "headline": "Rettung von Bergleuten in Indien kommt nur langsam voran",
+      "text": "In der Grube Chinakuri-III in Westbengalen sind laut Regierungschef Adhikari 58 Arbeiter eingeschlossen, einer starb. Giftige Gase und schlechte Sicht erschweren die Bergung. Die Polizei ermittelt wegen Fahrlässigkeit gegen den Betreiber, zwei Verantwortliche wurden festgenommen.",
       "quellen": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/cm702ly4n49eo"
-        },
+          "url": "https://www.bbc.com/news/articles/cm2klej1zw49o"
+        }
+      ]
+    },
+    {
+      "headline": "Kolumbien bricht Beziehungen zu Kuba und Nicaragua ab",
+      "text": "Präsident De la Espriella gab den Diplomaten beider Länder 24 Stunden zur Ausreise. In einer Fernsehansprache verwies er auf mutmaßliche Menschenrechtsverletzungen und löste damit ein Wahlversprechen ein. Kuba und Nicaragua reagierten zunächst nicht offiziell.",
+      "quellen": [
         {
-          "name": "1News (AP)",
-          "url": "https://www.1news.co.nz/2026/12/13/blasts-at-serbian-explosives-factory-kill-at-least-11-injure-1700/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Rückhalt für Heil als SPD-Co-Chef wächst",
-      "text": "Nach dem Arbeitnehmerflügel AfA werben auch Landeschefin Cademartori und Fraktionsvize Zorn für Hubertus Heil als Co-Chef neben Manuela Schwesig. Mehrere Oberbürgermeister setzen auf Leipzigs Rathauschef Jung. Die SPD will die Personalien bis Mittwoch klären.",
+      "headline": "Siegmund kündigt in Regierungserklärung Einsparungen an",
+      "text": "Sachsen-Anhalts AfD-Ministerpräsident nannte die Finanzlage dramatischer als vermutet. Er will die Förderung von NGOs beenden, Migranten über eine eigene Stelle zur freiwilligen Ausreise bewegen und Asylbewerber zur Arbeit verpflichten. Die Fraktionen lädt er zu Gesprächen ein.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/unterstuetzung-in-der-spd-fuer-kuenftiges-duo-schwesig-heil-waechst-100.html"
+          "name": "MDR",
+          "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html"
         }
       ]
     },
     {
-      "headline": "BSW will AfD-Antrag zu Rundfunkverträgen unterstützen",
-      "text": "In Sachsen-Anhalt will die BSW-Fraktion den AfD-Antrag mittragen, der die Kündigung der Medienstaatsverträge zum Ende 2029 fordert. Laut ORF ist die Mehrheit damit fast sicher. Fraktionschef Schulze lehnt eine Zerschlagung der Sender ab, verlangt aber eine grundlegende Reform.",
+      "headline": "BSW will AfD-Vorstoß gegen Rundfunkverträge mittragen",
+      "text": "In Sachsen-Anhalt will die BSW-Fraktion am Mittwoch dem Antrag zustimmen, die Medienstaatsverträge zu kündigen. Eine Mehrheit gilt damit als so gut wie sicher. Die Kündigung selbst ist erst nächstes Jahr möglich. Fraktionschef Schulze lehnt eine Zerschlagung der Sender ab.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html"
         },
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3451032/"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/bsw-afd-kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html"
         }
       ]
     },
     {
-      "headline": "Kommission empfiehlt schärfere Regeln gegen Mietwucher",
-      "text": "Die Expertenkommission Mietrecht legte rund 30 Empfehlungen vor. Bußgelder wegen Mietwuchers sollen ohne Nachweis einer ausgenutzten Marktlage drohen, aber erst ab 30 statt 20 Prozent über der Vergleichsmiete. Eigenbedarf soll nur noch für den Lebensmittelpunkt gelten.",
+      "headline": "Krankenkassen droht bis 2040 Lücke von 81 Milliarden Euro",
+      "text": "Laut dem zweiten Bericht der Finanzkommission Gesundheit könnte das Kassendefizit ohne weitere Reformen von etwa 4 Milliarden Euro 2029 bis 2040 auf rund 81 Milliarden wachsen. Der Zusatzbeitrag müsste dann 5,6 Prozent betragen. Das Gremium schlägt 76 Maßnahmen vor.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/krankenversicherung-luecke-finanzkommission-gesundheit-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Großeinsatz der Polizei an der Rigaer Straße 94",
+      "text": "In dem teilbesetzten Haus in Berlin-Friedrichshain sollen Wohnungen von neun Menschen geräumt werden, die der Eigentümer verklagt hat. Laut Polizei protestieren 500 bis 1000 Menschen, 34 wurden festgenommen. Bis in die Nacht sollen über 2000 Polizisten eingesetzt werden.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html"
+          "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-rigaer-strasse-94-raeumung-100.html"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/mieten-kosten-eigenbedarf-rechtslage-kommission-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Ifo senkt Wachstumsprognose für Deutschland",
-      "text": "Die Münchner Forscher erwarten für 2026 nur noch 1,2 Prozent Wachstum, für 2027 dann 1,1 und für 2028 0,7 Prozent. Hohe Energiepreise schwächen den Konsum, die Inflation soll 2027 auf 3,3 Prozent steigen. Konjunkturchef Wollmershäuser hält die Erholung dennoch für intakt.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/wirtschaft/konjunktur-inflation-prognose-ifo-institut-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/raeumungseinsatz-in-der-rigaer-strasse-94-polizei-meldet-mehr-als-30-festnahmen-100.html"
         }
       ]
     }
