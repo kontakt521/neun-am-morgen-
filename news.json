@@ -1,120 +1,128 @@
 {
   "datum": "2026-12-16",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Trump sieht Friedenswillen bei Putin, nicht bei Selenskyj",
-      "text": "Zum G20-Abschluss in Miami sagte Trump, er glaube, dass Putin eine Einigung wolle, Selenskyj nicht. Er forderte Wahlen in der Ukraine, die USA hätten auch im Krieg gewählt. Selenskyj bot in einem Reuters-Interview an, nicht mehr anzutreten, wenn das den Krieg beende.",
+      "headline": "Größter Gefangenenaustausch trotz Angriffen auf Kiew",
+      "text": "Russland und die Ukraine tauschten am zweiten Tag je 502 Gefangene aus, insgesamt 2004. Die US-Gesandten Witkoff und Kushner waren dabei. Zuvor töteten russische Raketen in Kiew laut Behörden mindestens sieben Menschen. Laut Kiew sollen bis Jahresende rund 700 weitere folgen.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqkgr5yeze9po"
+          "url": "https://www.bbc.com/news/articles/cwdr18prkzj2o"
         },
-        {
-          "name": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
-        }
-      ]
-    },
-    {
-      "headline": "Russischer Angriff auf Kiew während des Gefangenenaustauschs",
-      "text": "Bei russischen Raketenangriffen auf Kiew sind laut Behörden mindestens sieben Menschen getötet und 20 verletzt worden, darunter vier Kinder. Auch anderswo gab es Tote. Zugleich läuft der wohl größte Gefangenenaustausch des Kriegs, laut den USA sollen 3404 Gefangene freikommen.",
-      "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
-        },
-        {
-          "name": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
         }
       ]
     },
     {
-      "headline": "Iran droht US-Kriegsschiffen und Startpunkten von Angriffen",
-      "text": "Irans Sicherheitsratssekretär Rezaei sagte, der erste Befehl zum Brechen der US-Seeblockade sei erteilt. Kämen US-Schiffe zu nah, würden sie angegriffen, ebenso Orte, von denen Angriffe auf Iran ausgingen. Trump sagte, Iran wolle unbedingt verhandeln, er zweifle aber daran.",
+      "headline": "Trump sieht zum G20-Ende Einigungswillen bei Putin",
+      "text": "Zum Ende des G20-Gipfels in Miami sagte Trump, er glaube, dass Putin eine Einigung wolle, Selenskyj nicht. Er forderte Wahlen in der Ukraine. Frankreichs Präsident Macron bedauerte, dass die Abschlusserklärung die Ukraine nicht erwähnt. 2027 ist Großbritannien Gastgeber.",
       "quellen": [
         {
-          "name": "Saudi Gazette",
-          "url": "https://saudigazette.com.sa/article/666999/world/iran-moves-to-break-us-naval-blockade-as-orders-go-out-to-armed-forces"
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqkgr5yeze9po"
         }
       ]
     },
     {
-      "headline": "EU und Indien wollen Freihandelsabkommen unterzeichnen",
-      "text": "Indiens Premier Modi ist zu einem zweitägigen Besuch in Brüssel eingetroffen, wo das Abkommen unterzeichnet werden soll. Es soll Zölle auf 99 Prozent der indischen Exporte in die EU und auf über 97 Prozent der EU-Exporte nach Indien senken. Verkündet worden war es im Januar.",
+      "headline": "Iran will US-Seeblockade brechen und droht US-Schiffen",
+      "text": "Irans Sicherheitsratssekretär Rezaei sagte, die Streitkräfte hätten Befehl, die US-Seeblockade zu brechen. Ein Armeevertreter drohte mit Präventivschlägen gegen US-Schiffe. Präsident Peseschkian will reden, sich aber nicht beugen. Im Irak trafen Drohnen laut Behörden zwei Tanker.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal"
+          "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
         },
         {
-          "name": "DT Next (PTI)",
-          "url": "https://www.dtnext.in/news/world/pm-modi-lands-in-brussels-for-signing-of-india-eu-free-trade-pact"
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
         }
       ]
     },
     {
-      "headline": "Mordanklage gegen US-Beamten im Fall Alex Pretti",
-      "text": "Die Justiz in Minnesota klagt den Einwanderungsbeamten Jesus Ochoa an, Alex Pretti im Januar in Minneapolis ermordet zu haben. Laut Staatsanwältin Moriarty ist er in Texas, dessen Gouverneur die Auslieferung billigen müsste. Das US-Justizministerium sieht den Bund zuständig.",
+      "headline": "EU und Indien unterzeichnen Freihandelsabkommen",
+      "text": "In Brüssel haben die EU und Indien im Beisein von Premier Modi, Ratspräsident Costa und Kommissionschefin von der Leyen ihr Freihandelsabkommen unterzeichnet. Die EU soll Zölle auf rund 93 Prozent der indischen Exporte streichen, Indien Zölle etwa auf Autos und Wein senken.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/live/cm5ynpw6k33yt"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
+        }
+      ]
+    },
+    {
+      "headline": "Israelische Granate trifft UN-Einrichtung in Syrien",
+      "text": "Eine israelische Granate hat in Südsyrien eine UN-Einrichtung getroffen. Laut Syrien starben mindestens zwei Menschen, etwa zehn wurden verletzt. Israelische Medien meldeten zwei getötete Blauhelme aus Nepal. Israel sprach von einem Versehen und bedauerte den Vorfall.",
+      "quellen": [
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/16/israeli-military-says-artillery-shell-accidentally-hits-un-facility-in-southern-syria/"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/two-un-soldiers-killed-several-injured-in-israeli-strike-on-un-post-in-syria-1.500786341"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Landtag in Magdeburg entscheidet über Medienstaatsverträge",
-      "text": "Nach dem AfD-Antrag soll die Landesregierung alle sieben Medienstaatsverträge des Landes bis Ende 2029 kündigen. Da das BSW Zustimmung angekündigt hat, gilt eine Mehrheit als wahrscheinlich. Laut BSW-Fraktionsvize Wittig geht es nicht um Zerschlagung, sondern um mehr Transparenz.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/bsw-politikerin-wittig-verteidigt-moegliche-kuendigung-der-rundfunkstaatsvertraege-in-sachsen-anhalt-102.html"
-        }
-      ]
-    },
-    {
-      "headline": "Schwesig will Heil als Co-Vorsitzenden der SPD",
-      "text": "Ministerpräsidentin Schwesig will laut Berichten mehrerer Medien dem SPD-Vorstand am Abend Hubertus Heil als Co-Chef vorschlagen. Gegen den früheren Arbeitsminister gab es Widerstand aus der NRW-SPD. Gewählt wird die neue Spitze im Januar auf einem Parteitag in Bremen.",
-      "quellen": [
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen-a-a71aa8f4-5978-4b4c-b561-9215a4212b0a"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/medienberichte-schwesig-will-heil-als-spd-co-vorsitzenden-vorschlagen-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Breite Kritik an Siegmunds Plänen für Sachsen-Anhalt",
-      "text": "Nach Siegmunds erster Regierungserklärung kritisieren Parteien, Verbände und Bundesregierung vor allem seine Migrationspläne, darunter eine Koordinierungsstelle für Remigration. Auch die Diakonie widersprach. Der AfD-Ministerpräsident kündigte zudem harte Sparmaßnahmen an.",
+      "headline": "Sachsen-Anhalts Landtag will Medienstaatsverträge kündigen",
+      "text": "Mit der Mehrheit aus AfD und BSW forderte der Landtag die Regierung auf, die Medien- und Rundfunkstaatsverträge mit Wirkung zum Ende 2029 zu kündigen, 43 von 82 anwesenden Abgeordneten stimmten zu. Ob es noch einen eigenen Zustimmungsbeschluss braucht, ist juristisch umstritten.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
         },
         {
           "name": "SRF",
-          "url": "https://www.srf.ch/news/international/erste-regierungserklaerung-afd-ministerpraesident-kuendigt-kurswechsel-und-sparmassnahmen-an"
+          "url": "https://www.srf.ch/news/international/oeffentlich-rechtliche-medien-sachsen-anhalts-landtag-will-rundfunkstaatsvertraege-kuendigen"
         }
       ]
     },
     {
-      "headline": "Koalition vertagt Steuer- und Arbeitsmarktreform",
-      "text": "Die Einkommensteuerreform kommt laut Union wahrscheinlich erst im neuen Jahr, auch die Arbeitsrechtsreform ist vertagt. Die Union trägt eine höhere Reichensteuer nur mit, wenn der Arbeitsmarkt zugleich gelockert wird. Merz bot einen Teilbeschluss zur Entlastung von Familien an.",
+      "headline": "Schwesig will mit Hubertus Heil die SPD führen",
+      "text": "Manuela Schwesig will laut ARD und Reuters die SPD mit Hubertus Heil führen und ihn am Abend den Parteigremien als Co-Vorsitzenden vorschlagen. Gegen den früheren Arbeitsminister gab es Widerstand aus der NRW-SPD-Führung. Gewählt wird im Januar auf einem Parteitag in Bremen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html"
+        },
+        {
+          "name": "Die Presse",
+          "url": "https://www.diepresse.com/41555629/neue-spd-doppelspitze-steht-schwesig-will-heil-als-co-chef"
+        }
+      ]
+    },
+    {
+      "headline": "Kabinett will Vergesellschaftung von Wohnungen erschweren",
+      "text": "Das Kabinett hat Eckpunkte beschlossen, wonach nur marktbeherrschende Wohnungsunternehmen vergesellschaftet werden könnten, bei erheblichem Wohnraummangel und mit Entschädigung nach Verkehrswert. Anlass sind Pläne in Berlin. Linken-Chefin Schwerdtner droht mit Verfassungsklage.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/vergesellschaftung-wohnungen-gesetz-kabinett-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bundesregierung-will-vergesellschaftung-von-wohnungsbestaenden-erschweren-kabinett-beschliesst-eckpu-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Reiche sichert Gasversorgung bei niedrigen Speicherständen ab",
+      "text": "Das Wirtschaftsministerium hat weitere Optionen auf Gaslieferungen in der zweiten Januarhälfte ausgeschrieben, die Speicher sind zu etwa 45 Prozent gefüllt. Reiche sieht die Versorgung unter Kontrolle. SPD-Fraktionsvize Zorn fordert mehr Vorsorge.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/niedrige-fuellstaende-der-gasspeicher-spd-politiker-zorn-fordert-wirtschaftsministerin-zum-handeln-a-100.html"
         }
       ]
     }
