@@ -1,128 +1,120 @@
 {
   "datum": "2026-12-16",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Selenskyj bietet Rückzug für ein Kriegsende an",
-      "text": "Ukraines Präsident ist laut einem Reuters-Interview bereit, abzutreten und nicht mehr zu kandidieren, falls das den Krieg beendet. Putins Zweifel an seiner Legitimität nannte er einen Vorwand. Eine von Trump gewünschte Reise nach Moskau lehnte er ab. Trump sagte, er solle es tun.",
+      "headline": "Trump sieht Friedenswillen bei Putin, nicht bei Selenskyj",
+      "text": "Zum G20-Abschluss in Miami sagte Trump, er glaube, dass Putin eine Einigung wolle, Selenskyj nicht. Er forderte Wahlen in der Ukraine, die USA hätten auch im Krieg gewählt. Selenskyj bot in einem Reuters-Interview an, nicht mehr anzutreten, wenn das den Krieg beende.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://www.yahoo.com/news/articles/exclusive-zelenskiy-says-ready-step-203718896.html"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqkgr5yeze9po"
         },
         {
-          "name": "ABC News (Australien)",
-          "url": "https://abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300"
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
         }
       ]
     },
     {
-      "headline": "G20-Erklärung erwähnt weder Klimawandel noch Ukraine",
-      "text": "Zum Ende des Gipfels in Miami haben die G20 die Doral-Erklärung angenommen, Brasilien unterzeichnete nicht. Laut Russlands Außenminister Lawrow lehnten die USA einen Vorstoß der Europäer ab, den Ukraine-Krieg zu nennen. Freie Schifffahrt durch Hormus nennt sie essenziell.",
+      "headline": "Russischer Angriff auf Kiew während des Gefangenenaustauschs",
+      "text": "Bei russischen Raketenangriffen auf Kiew sind laut Behörden mindestens sieben Menschen getötet und 20 verletzt worden, darunter vier Kinder. Auch anderswo gab es Tote. Zugleich läuft der wohl größte Gefangenenaustausch des Kriegs, laut den USA sollen 3404 Gefangene freikommen.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+        },
+        {
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
         }
       ]
     },
     {
-      "headline": "Russland und Ukraine beginnen größten Gefangenenaustausch",
-      "text": "In Belarus tauschten beide Seiten je 500 Gefangene aus, laut der Staatsagentur Belta geht es am Mittwoch weiter. Insgesamt sollen laut Trump 3404 Menschen heimkehren. Vermittelt haben die USA und die Vereinigten Arabischen Emirate, vereinbart wurde er im November in Abu Dhabi.",
+      "headline": "Iran droht US-Kriegsschiffen und Startpunkten von Angriffen",
+      "text": "Irans Sicherheitsratssekretär Rezaei sagte, der erste Befehl zum Brechen der US-Seeblockade sei erteilt. Kämen US-Schiffe zu nah, würden sie angegriffen, ebenso Orte, von denen Angriffe auf Iran ausgingen. Trump sagte, Iran wolle unbedingt verhandeln, er zweifle aber daran.",
+      "quellen": [
+        {
+          "name": "Saudi Gazette",
+          "url": "https://saudigazette.com.sa/article/666999/world/iran-moves-to-break-us-naval-blockade-as-orders-go-out-to-armed-forces"
+        }
+      ]
+    },
+    {
+      "headline": "EU und Indien wollen Freihandelsabkommen unterzeichnen",
+      "text": "Indiens Premier Modi ist zu einem zweitägigen Besuch in Brüssel eingetroffen, wo das Abkommen unterzeichnet werden soll. Es soll Zölle auf 99 Prozent der indischen Exporte in die EU und auf über 97 Prozent der EU-Exporte nach Indien senken. Verkündet worden war es im Januar.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal"
         },
         {
-          "name": "CBC News",
-          "url": "https://cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961"
+          "name": "DT Next (PTI)",
+          "url": "https://www.dtnext.in/news/world/pm-modi-lands-in-brussels-for-signing-of-india-eu-free-trade-pact"
         }
       ]
     },
     {
-      "headline": "Iran will die Seeblockade der USA brechen",
-      "text": "Irans Militär hat laut Sicherheitsratssekretär Mohsen Rezaei den ersten Befehl zum Brechen der Blockade erhalten, weitere Phasen sollen folgen. Nähern sich US-Kriegsschiffe zu sehr, sollen sie angegriffen werden. Durch die Blockade sind Irans sichtbare Ölexporte nahe null.",
+      "headline": "Mordanklage gegen US-Beamten im Fall Alex Pretti",
+      "text": "Die Justiz in Minnesota klagt den Einwanderungsbeamten Jesus Ochoa an, Alex Pretti im Januar in Minneapolis ermordet zu haben. Laut Staatsanwältin Moriarty ist er in Texas, dessen Gouverneur die Auslieferung billigen müsste. Das US-Justizministerium sieht den Bund zuständig.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://whtc.com/2026/12/14/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/"
-        },
-        {
-          "name": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-taking-concrete-steps-break-us-blockade-top-security-official-says"
-        }
-      ]
-    },
-    {
-      "headline": "Grenzschützer im Fall Alex Pretti wegen Mordes angeklagt",
-      "text": "Die Staatsanwaltschaft in Minnesota wirft dem Grenzschutzbeamten Jesus Ochoa Mord zweiten Grades vor. Er soll im Januar in Minneapolis achtmal auf den bereits entwaffneten Pretti geschossen haben. Ein landesweiter Haftbefehl ist erlassen. Ein zweiter Schütze ist nicht angeklagt.",
-      "quellen": [
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056"
-        },
-        {
-          "name": "KSTP",
-          "url": "https://kstp.com/kstp-news/top-news/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti/"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/live/cm5ynpw6k33yt"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Landtag in Magdeburg stimmt über Medienstaatsverträge ab",
-      "text": "Nach dem AfD-Antrag soll die Landesregierung alle sieben Medienstaatsverträge des Landes zum Jahresende 2029 aufkündigen. Da das BSW zustimmen will, gilt eine Mehrheit als wahrscheinlich. Kündigen muss die Regierung selbst. Die Beitragspflicht bleibt mindestens bis zum Fristende.",
+      "headline": "Landtag in Magdeburg entscheidet über Medienstaatsverträge",
+      "text": "Nach dem AfD-Antrag soll die Landesregierung alle sieben Medienstaatsverträge des Landes bis Ende 2029 kündigen. Da das BSW Zustimmung angekündigt hat, gilt eine Mehrheit als wahrscheinlich. Laut BSW-Fraktionsvize Wittig geht es nicht um Zerschlagung, sondern um mehr Transparenz.",
       "quellen": [
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bsw-politikerin-wittig-verteidigt-moegliche-kuendigung-der-rundfunkstaatsvertraege-in-sachsen-anhalt-102.html"
         }
       ]
     },
     {
-      "headline": "Einkommensteuerreform kommt wohl erst im neuen Jahr",
-      "text": "Laut Union wird die Reform höchstwahrscheinlich nicht vor Jahresende verabschiedet, weil sie nicht wie geplant gemeinsam mit einer Arbeitsmarktreform kommt. Die Union peilt Januar an, die SPD wollte einen Beschluss 2026. Laut CSU wäre eine rückwirkende Entlastung möglich.",
+      "headline": "Schwesig will Heil als Co-Vorsitzenden der SPD",
+      "text": "Ministerpräsidentin Schwesig will laut Berichten mehrerer Medien dem SPD-Vorstand am Abend Hubertus Heil als Co-Chef vorschlagen. Gegen den früheren Arbeitsminister gab es Widerstand aus der NRW-SPD. Gewählt wird die neue Spitze im Januar auf einem Parteitag in Bremen.",
       "quellen": [
         {
-          "name": "Börsen-Zeitung",
-          "url": "https://www.boersen-zeitung.de/konjunktur-politik/union-beschluss-zur-einkommensteuerreform-nicht-mehr-in-diesem-jahr"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen-a-a71aa8f4-5978-4b4c-b561-9215a4212b0a"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.onvista.de/news/2026/12-15-union-rechnet-nicht-mehr-mit-beschluss-zur-einkommensteuerreform-in-diesem-jahr-0-20-26592370"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/medienberichte-schwesig-will-heil-als-spd-co-vorsitzenden-vorschlagen-100.html"
         }
       ]
     },
     {
-      "headline": "Siegmunds Regierungserklärung stößt auf breite Kritik",
-      "text": "Nach der ersten Regierungserklärung des AfD-Ministerpräsidenten kritisieren Parteien, Sozialverbände und Bundesregierung vor allem seine Pläne zur Migration. Siegmund kündigte zudem Sparmaßnahmen an. Die Linken-Politikerin Eva von Angern wies sein Gesprächsangebot zurück.",
+      "headline": "Breite Kritik an Siegmunds Plänen für Sachsen-Anhalt",
+      "text": "Nach Siegmunds erster Regierungserklärung kritisieren Parteien, Verbände und Bundesregierung vor allem seine Migrationspläne, darunter eine Koordinierungsstelle für Remigration. Auch die Diakonie widersprach. Der AfD-Ministerpräsident kündigte zudem harte Sparmaßnahmen an.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html"
         },
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3451087/"
+          "name": "SRF",
+          "url": "https://www.srf.ch/news/international/erste-regierungserklaerung-afd-ministerpraesident-kuendigt-kurswechsel-und-sparmassnahmen-an"
         }
       ]
     },
     {
-      "headline": "VdK und DGB kritisieren Vorschläge zur Gesundheitsreform",
-      "text": "Der DGB sieht den Sparkurs einseitig zulasten Kranker, auch der VdK warnt. Die Kassen stimmen grundsätzlich zu. Die Kommission empfiehlt 76 Maßnahmen, etwa Gebühren beim Facharzt ohne Überweisung. Ohne Reformen droht den Kassen bis 2040 ein Defizit von etwa 81 Milliarden Euro.",
+      "headline": "Koalition vertagt Steuer- und Arbeitsmarktreform",
+      "text": "Die Einkommensteuerreform kommt laut Union wahrscheinlich erst im neuen Jahr, auch die Arbeitsrechtsreform ist vertagt. Die Union trägt eine höhere Reichensteuer nur mit, wenn der Arbeitsmarkt zugleich gelockert wird. Merz bot einen Teilbeschluss zur Entlastung von Familien an.",
       "quellen": [
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/kritik-von-patientenvertretern-und-dgb-an-experten-empfehlungen-zu-gesundheitswesen-110.html"
-        },
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/krankenversicherung-luecke-finanzkommission-gesundheit-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html"
         }
       ]
     }
