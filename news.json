@@ -1,78 +1,110 @@
 {
-  "datum": "2026-12-15",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-16",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "G20-Gipfel in Florida endet mit gemeinsamer Erklärung",
-      "text": "Zum Abschluss des Treffens haben die G20 laut Weißem Haus eine Erklärung angenommen. Sie setzt auf Wachstum, weniger Regulierung und mehr Energie und fordert freie Schifffahrt etwa durch die Straße von Hormus. Am Abend will Trump Chinas Präsidenten Xi zum Essen empfangen.",
+      "headline": "Selenskyj bietet Rückzug für ein Kriegsende an",
+      "text": "Ukraines Präsident ist laut einem Reuters-Interview bereit, abzutreten und nicht mehr zu kandidieren, falls das den Krieg beendet. Putins Zweifel an seiner Legitimität nannte er einen Vorwand. Eine von Trump gewünschte Reise nach Moskau lehnte er ab. Trump sagte, er solle es tun.",
       "quellen": [
         {
-          "name": "Weißes Haus",
-          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+          "name": "Reuters",
+          "url": "https://www.yahoo.com/news/articles/exclusive-zelenskiy-says-ready-step-203718896.html"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+          "name": "ABC News (Australien)",
+          "url": "https://abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300"
         }
       ]
     },
     {
-      "headline": "Russland und Ukraine tauschen je 500 Gefangene aus",
-      "text": "Beim bislang größten Austausch des Krieges kamen am Dienstag in Belarus auf jeder Seite 500 Menschen frei, am Mittwoch soll es weitergehen. Laut Trump sollen insgesamt 3404 Gefangene heimkehren. Vermittelt haben die USA und die Vereinigten Arabischen Emirate.",
+      "headline": "G20-Erklärung erwähnt weder Klimawandel noch Ukraine",
+      "text": "Zum Ende des Gipfels in Miami haben die G20 die Doral-Erklärung angenommen, Brasilien unterzeichnete nicht. Laut Russlands Außenminister Lawrow lehnten die USA einen Vorstoß der Europäer ab, den Ukraine-Krieg zu nennen. Freie Schifffahrt durch Hormus nennt sie essenziell.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+        }
+      ]
+    },
+    {
+      "headline": "Russland und Ukraine beginnen größten Gefangenenaustausch",
+      "text": "In Belarus tauschten beide Seiten je 500 Gefangene aus, laut der Staatsagentur Belta geht es am Mittwoch weiter. Insgesamt sollen laut Trump 3404 Menschen heimkehren. Vermittelt haben die USA und die Vereinigten Arabischen Emirate, vereinbart wurde er im November in Abu Dhabi.",
       "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
         },
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/cm4gn138dl9wo"
+          "name": "CBC News",
+          "url": "https://cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961"
         }
       ]
     },
     {
-      "headline": "Katarischer Gastanker in der Straße von Hormus getroffen",
-      "text": "Die Al Kharsaah wurde laut der Reederei Nakilat am Montag bei der Fahrt durch die Meerenge von einem unbekannten Objekt getroffen und beschädigt. Die Besatzung blieb unverletzt, mögliche Umweltschäden werden geprüft. Laut Al Jazeera ist es der dritte Vorfall dieser Art in Wochen.",
+      "headline": "Iran will die Seeblockade der USA brechen",
+      "text": "Irans Militär hat laut Sicherheitsratssekretär Mohsen Rezaei den ersten Befehl zum Brechen der Blockade erhalten, weitere Phasen sollen folgen. Nähern sich US-Kriegsschiffe zu sehr, sollen sie angegriffen werden. Durch die Blockade sind Irans sichtbare Ölexporte nahe null.",
       "quellen": [
         {
-          "name": "Nakilat",
-          "url": "https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/"
+          "name": "Reuters",
+          "url": "https://whtc.com/2026/12/14/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+          "name": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-taking-concrete-steps-break-us-blockade-top-security-official-says"
         }
       ]
     },
     {
-      "headline": "Venezuela begnadigt rund 1000 Menschen",
-      "text": "Übergangspräsidentin Delcy Rodríguez hat etwa 1000 Menschen begnadigt, denen Gewalt und politische Destabilisierung vorgeworfen wurde. Mehr als 300 von ihnen saßen in Haft. In den Stunden danach kamen rund 141 frei. US-Außenminister Rubio begrüßte den Schritt.",
+      "headline": "Grenzschützer im Fall Alex Pretti wegen Mordes angeklagt",
+      "text": "Die Staatsanwaltschaft in Minnesota wirft dem Grenzschutzbeamten Jesus Ochoa Mord zweiten Grades vor. Er soll im Januar in Minneapolis achtmal auf den bereits entwaffneten Pretti geschossen haben. Ein landesweiter Haftbefehl ist erlassen. Ein zweiter Schütze ist nicht angeklagt.",
       "quellen": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.com/news/articles/cq5y1nxd2jkxo"
-        }
-      ]
-    },
-    {
-      "headline": "Kolumbien bricht mit Kuba und Nicaragua",
-      "text": "Präsident Abelardo de la Espriella hat die diplomatischen Beziehungen zu beiden Ländern abgebrochen und deren Diplomaten 24 Stunden zur Ausreise gegeben. Er begründete das mit Menschenrechtsverletzungen. Kuba und Nicaragua reagierten zunächst nicht offiziell.",
-      "quellen": [
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056"
+        },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+          "name": "KSTP",
+          "url": "https://kstp.com/kstp-news/top-news/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Siegmund kündigt in Regierungserklärung Sparkurs an",
-      "text": "Sachsen-Anhalts AfD-Ministerpräsident nannte die Finanzlage dramatischer als vermutet. In der Staatskanzlei soll eine Stelle für Remigration entstehen, Behörden sollen nicht mehr gendern. Sein Gesprächsangebot wies die Linken-Politikerin Eva von Angern zurück.",
+      "headline": "Landtag in Magdeburg stimmt über Medienstaatsverträge ab",
+      "text": "Nach dem AfD-Antrag soll die Landesregierung alle sieben Medienstaatsverträge des Landes zum Jahresende 2029 aufkündigen. Da das BSW zustimmen will, gilt eine Mehrheit als wahrscheinlich. Kündigen muss die Regierung selbst. Die Beitragspflicht bleibt mindestens bis zum Fristende.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Einkommensteuerreform kommt wohl erst im neuen Jahr",
+      "text": "Laut Union wird die Reform höchstwahrscheinlich nicht vor Jahresende verabschiedet, weil sie nicht wie geplant gemeinsam mit einer Arbeitsmarktreform kommt. Die Union peilt Januar an, die SPD wollte einen Beschluss 2026. Laut CSU wäre eine rückwirkende Entlastung möglich.",
+      "quellen": [
+        {
+          "name": "Börsen-Zeitung",
+          "url": "https://www.boersen-zeitung.de/konjunktur-politik/union-beschluss-zur-einkommensteuerreform-nicht-mehr-in-diesem-jahr"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.onvista.de/news/2026/12-15-union-rechnet-nicht-mehr-mit-beschluss-zur-einkommensteuerreform-in-diesem-jahr-0-20-26592370"
+        }
+      ]
+    },
+    {
+      "headline": "Siegmunds Regierungserklärung stößt auf breite Kritik",
+      "text": "Nach der ersten Regierungserklärung des AfD-Ministerpräsidenten kritisieren Parteien, Sozialverbände und Bundesregierung vor allem seine Pläne zur Migration. Siegmund kündigte zudem Sparmaßnahmen an. Die Linken-Politikerin Eva von Angern wies sein Gesprächsangebot zurück.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html"
         },
         {
           "name": "ORF",
@@ -81,44 +113,16 @@
       ]
     },
     {
-      "headline": "Kommission legt 76 Vorschläge für Gesundheitsreform vor",
-      "text": "Das Gremium rät, Fachärzte in der Regel nur noch mit Überweisung vom Hausarzt aufzusuchen und ab 2028 für Notaufnahmen ohne vorherige Ersteinschätzung 20 bis 50 Euro zu verlangen. Ohne Reformen droht den Kassen laut Kommission bis 2040 ein Defizit von bis zu 81 Milliarden Euro.",
+      "headline": "VdK und DGB kritisieren Vorschläge zur Gesundheitsreform",
+      "text": "Der DGB sieht den Sparkurs einseitig zulasten Kranker, auch der VdK warnt. Die Kassen stimmen grundsätzlich zu. Die Kommission empfiehlt 76 Maßnahmen, etwa Gebühren beim Facharzt ohne Überweisung. Ohne Reformen droht den Kassen bis 2040 ein Defizit von etwa 81 Milliarden Euro.",
       "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/gesundheitssystem-krankenkassen-finanz-kommission-linnemann-100.html"
-        },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/experten-schlagen-grundlegende-reformen-zur-stabilisierung-der-krankenkassen-vor-schwerpunkt-auf-pra-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "ARD, ZDF und Deutschlandradio warnen Sachsen-Anhalt",
-      "text": "Die Intendanten nennen die geplante Kündigung der Medienstaatsverträge einen Angriff auf die ganze Medienordnung und wollen im Land präsent bleiben. Der Landtag stimmt am Mittwoch über den AfD-Antrag ab. Laut ORF scheint eine Mehrheit sicher, weil das BSW zustimmen will.",
-      "quellen": [
+          "url": "https://www.deutschlandfunk.de/kritik-von-patientenvertretern-und-dgb-an-experten-empfehlungen-zu-gesundheitswesen-110.html"
+        },
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/intendanten-medien-sachsen-anhalt-staatsvertrag-100.html"
-        },
-        {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3451087/"
-        }
-      ]
-    },
-    {
-      "headline": "BGH gibt Bund im Maskenstreit teilweise recht",
-      "text": "Der Bund durfte laut BGH grundsätzlich von Verträgen zurücktreten, wenn Händler zum Stichtag 30. April 2020 nicht wie vereinbart lieferten oder die Masken Mängel hatten. Eine Nachfrist war nicht nötig. Nun prüft das OLG Köln weiter. Es geht um über zwei Milliarden Euro.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/corona-maskenbeschaffung-bgh-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/etappensieg-fuer-bund-bgh-hebt-urteile-zu-corona-schutzmasken-auf-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/krankenversicherung-luecke-finanzkommission-gesundheit-100.html"
         }
       ]
     }
