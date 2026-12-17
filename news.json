@@ -1,98 +1,88 @@
 {
   "datum": "2026-12-17",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Selenskyj wirft Trump Parteinahme für Russland vor",
-      "text": "Trumps Aussage beim G20-Gipfel, Putin wolle eine Einigung, er selbst aber nicht, nannte der ukrainische Präsident Unsinn. Trump stelle sich damit auf Russlands Seite, das seien gefährliche Signale. Selenskyj schlug Dreiergespräche mit Putin und den Europäern vor.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckj0552m0816o"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/these-are-dangerous-signals-zelensky-slams-trump-for-saying-kyiv-doesnt-want-peace/"
-        }
-      ]
-    },
-    {
-      "headline": "Tanker sinkt nach Angriff vor Dschibuti",
-      "text": "Laut der Seesicherheitsbehörde UKMTO traf ein unbekanntes Geschoss 33 Seemeilen nordöstlich von Dschibuti einen Tanker, der daraufhin sank. Von 23 Seeleuten wurden 19 gerettet, vier werden vermisst. Ein Sicherheitsunternehmen hält die Huthi für die wahrscheinlichen Angreifer.",
-      "quellen": [
-        {
-          "name": "AFP via Free Malaysia Today",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/tanker-sinks-off-djibouti-in-likely-houthi-attack"
-        }
-      ]
-    },
-    {
-      "headline": "Trump legt Veto gegen Gesetz zu Epstein-Akten ein",
-      "text": "20 Minuten vor Fristablauf stoppte Trump ein Gesetz, mit dem Opfer, Kongressmitglieder und Staatsanwälte der Bundesstaaten das Justizministerium wegen zurückgehaltener Epstein-Akten hätten verklagen können. Gründe nannte er zunächst nicht. Der Kongress kann das Veto überstimmen.",
+      "headline": "Repräsentantenhaus stimmt über Trumps Epstein-Veto ab",
+      "text": "Trump hat kurz vor Fristablauf ein Gesetz gestoppt, das Opfern, Kongressmitgliedern und Staatsanwälten der Bundesstaaten Klagen wegen zurückgehaltener Epstein-Akten erlaubt hätte. Er nennt es verfassungswidrig. Das Repräsentantenhaus stimmt am Donnerstag über die Aufhebung ab.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/c6x2wvzz2ez1o"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/article71825957.ece"
+        }
+      ]
+    },
+    {
+      "headline": "Philippinischer Senat verurteilt Vizepräsidentin Duterte",
+      "text": "Mit 15 von 20 Stimmen hat der Senat Sara Duterte wegen ungeklärten Vermögens schuldig gesprochen. Sie verliert ihr Amt und darf kein öffentliches Amt mehr bekleiden, eine Präsidentschaftskandidatur 2028 ist damit verbaut. Laut Reuters respektiert ihr Anwalt das Urteil.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/live/cq4gny03l7xxt"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/philippines-sara-duterte-convicted-senate-barred-holding-public-office-life-1635911"
+        }
+      ]
+    },
+    {
+      "headline": "Indien und EU unterzeichnen Freihandelsabkommen",
+      "text": "Nach fast zwei Jahrzehnten Verhandlungen haben Indien und die EU in Brüssel ihr Handelsabkommen unterzeichnet. Es umfasst einen Markt von fast zwei Milliarden Menschen und erleichtert den Handel für über 96 Prozent der EU-Exporte nach Indien. Das EU-Parlament muss noch zustimmen.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c61wrrqwve1do"
         }
       ]
     },
     {
       "headline": "Vier UN-Blauhelme durch israelischen Beschuss getötet",
-      "text": "Eine israelische Artilleriegranate traf am Mittwoch einen UN-Posten am Berg Hermon in Südsyrien. Laut den UN starben vier Blauhelme aus Nepal, zwölf wurden verletzt. Israels Armee spricht von einem unbeabsichtigten Treffer, Premier Eisenkot ordnete eine Untersuchung an.",
+      "text": "Eine israelische Artilleriegranate traf am Mittwoch einen UN-Posten nahe Dschabal al-Scheich in Südsyrien. Laut UN starben vier Blauhelme, zwölf wurden verletzt. Israels Armee spricht von einem Versehen, Premier Eisenkot ordnete eine Untersuchung an.",
       "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6j9mkke711no"
         }
       ]
     },
     {
-      "headline": "Frankreichs oberstes Gericht weist Le Pens Einwände ab",
-      "text": "Der Kassationshof legt Verfassungsfragen der Verteidigung im Fall um veruntreute EU-Gelder nicht dem Verfassungsrat vor. Über Le Pens Rechtsmittel verhandelt er am 4. März, das Urteil wird etwa einen Monat später erwartet, vor der ersten Runde der Präsidentenwahl am 18. April.",
+      "headline": "Ukraine holt in zwei Tagen 1002 Kriegsgefangene zurück",
+      "text": "Im größten Gefangenenaustausch seit Beginn der russischen Vollinvasion 2022 kamen am Mittwoch 502 Ukrainer frei, am Vortag 500. Russland erhielt 502 Menschen zurück. Selenskyj kündigte weitere Phasen an, die US-Gesandten Witkoff und Kushner waren an der Grenze zu Belarus.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "BAMF will auch Schutz syrischer Frauen und Familien prüfen",
-      "text": "Das BAMF will künftig auch bei allein reisenden syrischen Frauen und Familien prüfen, ob ihr Schutzstatus entfällt, vorrangig bei Beziehern von Sozialhilfe. Beginnen soll das nach den Fällen der Männer. Jeder Fall werde einzeln geprüft, betont das Amt.",
+      "headline": "Scheuer erhält Bewährungsstrafe wegen Falschaussage",
+      "text": "Nach Überzeugung des Berliner Landgerichts log der frühere CSU-Verkehrsminister vor dem Maut-Untersuchungsausschuss des Bundestags. Er erhielt sechs Monate auf Bewährung, ebenso Ex-Staatssekretär Schulz. Scheuers Anwalt kündigte Revision an, rechtskräftig ist das Urteil nicht.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451288/"
         }
       ]
     },
     {
-      "headline": "Kritik an Sachsen-Anhalts Kündigungsplan für Medienverträge",
-      "text": "Gegen den Landtagsbeschluss von AfD und BSW, sieben Medienstaatsverträge zum Jahresende 2029 zu kündigen, wenden sich Kirchen, Journalistenverbände und NRW-Medienminister Liminski. Ob damit die nötige Zustimmung des Landtags vorliegt, wird juristisch unterschiedlich bewertet.",
+      "headline": "Schwesig stellt sich hinter schwarz-rote Koalition",
+      "text": "Die designierte SPD-Chefin nannte es absurd, ihre Treue zur Bundesregierung anzuzweifeln, sie habe den Koalitionsvertrag mitverhandelt. Unionsfraktionschef Frei fordert von ihr und Heil Kompromissbereitschaft. Gewählt wird das Duo im Januar in Bremen.",
       "quellen": [
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/breite-kritik-an-geplanter-kuendigung-der-medienstaatsvertraege-108.html"
-        },
-        {
-          "name": "SRF",
-          "url": "https://www.srf.ch/news/international/oeffentlich-rechtliche-medien-sachsen-anhalts-landtag-will-rundfunkstaatsvertraege-kuendigen"
-        }
-      ]
-    },
-    {
-      "headline": "Schwesig und Heil treten gemeinsam für SPD-Vorsitz an",
-      "text": "SPD-Präsidium und Vorstand haben Hubertus Heil einstimmig als Co-Vorsitzenden neben Manuela Schwesig nominiert. Gegen den früheren Arbeitsminister gab es Vorbehalte, vor allem aus der Führung der NRW-SPD. Gewählt wird auf dem Parteitag im Januar in Bremen.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
+          "url": "https://www.deutschlandfunk.de/schwesig-bekennt-sich-zur-schwarz-roten-koalition-102.html"
         },
         {
           "name": "ZDFheute",
@@ -101,12 +91,30 @@
       ]
     },
     {
-      "headline": "Reiche sichert Gasversorgung für den Januar zusätzlich ab",
-      "text": "Bei Gasspeichern mit rund 45 Prozent Füllstand hat das Ministerium weitere Lieferoptionen für die zweite Januarhälfte ausgeschrieben, mit 21.300 Megawatt Leistung. Wirtschaftsministerin Reiche sieht keinen Anlass zur Sorge. SPD und BDEW hatten mehr Vorsorge gefordert.",
+      "headline": "Sachsen-Anhalt will Medienstaatsverträge kündigen",
+      "text": "Mit 43 zu 39 Stimmen forderte der Landtag auf AfD-Antrag und mit dem BSW die Landesregierung auf, sieben Medienstaatsverträge zum Ende 2029 zu kündigen. Der Kündigung muss das Parlament später noch zustimmen. ZDF-Intendant Himmler sieht einen Angriff auf das freie Mediensystem.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/medien-staatsvertraege-sachsen-anhalt-landtag-afd-kuendigung-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "BAMF will auch Schutz syrischer Frauen und Familien prüfen",
+      "text": "Nach den alleinstehenden Männern will das BAMF auch bei syrischen Frauen und Familien prüfen, ob ihr Schutzstatus entfällt, vorrangig bei Sozialhilfebeziehern. Seit dieser Woche schreibt das Amt junge, ledige Syrer an. Jeder Fall werde einzeln geprüft, betont die Behörde.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html"
+          "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bamf-ueberprueft-verstaerkt-schutzstatus-von-sozialleistungen-beziehenden-syrern-100.html"
         }
       ]
     }
