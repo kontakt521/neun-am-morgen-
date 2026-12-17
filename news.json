@@ -1,38 +1,52 @@
 {
   "datum": "2026-12-17",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Repräsentantenhaus überstimmt Trumps Epstein-Veto",
-      "text": "Mit 415 zu 5 Stimmen hob das US-Repräsentantenhaus am Donnerstag Trumps Veto gegen ein Gesetz auf, das Klagen wegen zurückgehaltener Epstein-Akten ermöglicht. Alle Gegenstimmen kamen von Republikanern. Nun muss der Senat folgen, Trump hält das Gesetz für verfassungswidrig.",
+      "headline": "US-Kongress überstimmt Trumps Epstein-Veto",
+      "text": "Nach dem Repräsentantenhaus mit 415 zu 5 Stimmen hob am Donnerstag auch der Senat mit 98 zu 1 Stimmen Trumps Veto auf. Damit wird das Gesetz geltendes Recht, das Klagen gegen das Justizministerium wegen zurückgehaltener Epstein-Akten erlaubt. Trump hält es für verfassungswidrig.",
       "quellen": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+        },
         {
           "name": "CBS News",
           "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+        }
+      ]
+    },
+    {
+      "headline": "EZB erhöht Leitzinsen zum dritten Mal in diesem Jahr",
+      "text": "Die EZB hob ihre Leitzinsen am Donnerstag um 0,25 Prozentpunkte an, der Einlagensatz steigt auf 2,75 Prozent. Sie verweist auf den hartnäckigen Energiepreisschock und erwartet ihr Inflationsziel von 2 Prozent erst 2029. Es war Lagardes letzte Sitzung als Präsidentin.",
+      "quellen": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next"
+          "name": "Morningstar",
+          "url": "https://global.morningstar.com/en-gb/economy/ecb-raises-rates-boosted-inflation-forecast-strengthens-case-further-hikes"
         }
       ]
     },
     {
       "headline": "Burnham will britisches Oberhaus abschaffen",
-      "text": "Das House of Lords soll laut Premier Andy Burnham ab der nächsten Parlamentswahl nicht mehr bestehen. An seine Stelle soll ein kleinerer Senat der Nationen und Regionen treten. Burnham stellte das am Donnerstag in seinem Zehnjahresplan vor, das Gesetz ist für 2027 geplant.",
+      "text": "Premier Burnham will das House of Lords durch einen deutlich kleineren Senat der Nationen und Regionen ersetzen, dessen Sitze sich aus der nächsten Parlamentswahl ergeben. Er stellte das am Donnerstag in seinem Zehnjahresplan vor. Der Königspalast ließ laut PA Bedenken erkennen.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cry866qv85q1o"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate"
         }
       ]
     },
     {
       "headline": "Philippinischer Senat enthebt Sara Duterte des Amtes",
-      "text": "15 der 20 anwesenden Senatoren sprachen die Vizepräsidentin am Donnerstag schuldig, ihr Vermögen unvollständig angegeben zu haben. Duterte verliert ihr Amt und darf laut BBC kein öffentliches Amt mehr ausüben. Ihre Präsidentschaftspläne für 2028 sind damit schwer getroffen.",
+      "text": "15 der 20 anwesenden Senatoren sprachen die Vizepräsidentin am Donnerstag schuldig, ihr Vermögen unvollständig angegeben zu haben. Sie verliert ihr Amt und darf laut BBC kein öffentliches Amt mehr bekleiden. Berufung ist nicht möglich, ihre Pläne für 2028 sind schwer getroffen.",
       "quellen": [
         {
           "name": "BBC",
@@ -45,26 +59,16 @@
       ]
     },
     {
-      "headline": "EU-Kommission verhängt 1,9-Milliarden-Strafe gegen TikTok",
-      "text": "Wegen suchtfördernder Funktionen muss TikTok 1,91 Milliarden Euro zahlen, die bislang höchste Strafe der Kommission nach ihren Digitalgesetzen. Endloses Scrollen soll wegfallen, bis Mai 2027 muss ein Aktionsplan vorliegen. TikTok weist das zurück und will Berufung einlegen.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqe8770kw60go"
-        }
-      ]
-    },
-    {
-      "headline": "Tote bei russischen Angriffen, EU beschließt neue Sanktionen",
-      "text": "In den Regionen Charkiw und Saporischschja starben laut Behörden mindestens acht Menschen, darunter ein Kind. In Charkiw steht zudem eine getroffene Naftogaz-Gasanlage still. Die EU beschloss am Donnerstag ihr 22. Sanktionspaket samt Visaverbot für russische Soldaten.",
+      "headline": "EU verhängt Rekordstrafe von 1,91 Milliarden Euro gegen TikTok",
+      "text": "Wegen suchtfördernder Funktionen muss TikTok 1,91 Milliarden Euro zahlen, die höchste Strafe bisher nach dem EU-Digitalgesetz DSA. Endloses Scrollen soll wegfallen, bis Mai 2027 muss ein Aktionsplan vorliegen. TikTok weist die Entscheidung zurück und will Berufung einlegen.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
+          "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design"
         },
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-strike-forces-naftogaz-to-suspend-operations-at-gas-production-facility-in-kharkiv-oblast/"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqe8770kw60go"
         }
       ]
     }
@@ -72,7 +76,7 @@
   "national": [
     {
       "headline": "Scheuer wegen Falschaussage zu Bewährungsstrafe verurteilt",
-      "text": "Das Landgericht Berlin verurteilte Ex-Verkehrsminister Scheuer und Ex-Staatssekretär Schulz zu je sechs Monaten auf Bewährung. Beide hätten im Maut-Untersuchungsausschuss wissentlich falsch ausgesagt. Die Anklage wollte nur Geldstrafen, die Verteidigung will das Urteil anfechten.",
+      "text": "Das Landgericht Berlin verurteilte Ex-Verkehrsminister Scheuer und Ex-Staatssekretär Schulz zu je sechs Monaten auf Bewährung. Beide logen laut Urteil im Maut-Untersuchungsausschuss. Die Anklage wollte nur Geldstrafen, die Verteidiger kündigten Rechtsmittel an.",
       "quellen": [
         {
           "name": "ZDFheute",
@@ -86,7 +90,7 @@
     },
     {
       "headline": "Bundestag beschließt strengeres Mietrecht",
-      "text": "Bei Indexmieten in angespannten Märkten zählt Teuerung über drei Prozent nur noch zur Hälfte. Kurzzeitmieten dürfen in der Regel höchstens sechs Monate laufen, Möbelzuschläge müssen ausgewiesen werden. Sie gilt für neue Verträge, großteils ab Frühjahr 2027.",
+      "text": "In angespannten Märkten soll bei Indexmieten Teuerung über drei Prozent nur noch zur Hälfte zählen. Kurzzeitverträge sind in der Regel auf sechs Monate begrenzt, Möbelzuschläge müssen ausgewiesen werden. Die Regeln betreffen neue Verträge und gelten großteils ab Frühjahr 2027.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -99,22 +103,22 @@
       ]
     },
     {
-      "headline": "Sachsen-Anhalt strebt Kündigung der Medienstaatsverträge an",
-      "text": "Getragen von AfD und BSW forderte der Landtag mit 43 zu 39 Stimmen die Regierung auf, die Rundfunk- und Medienstaatsverträge zum Ende 2029 zu kündigen. Das Parlament muss später erneut zustimmen. ZDF-Intendant Himmler will mindestens im bisherigen Umfang aus dem Land berichten.",
+      "headline": "Deutschland kauft israelische Raketen für Milliarden",
+      "text": "Deutschland und Israel unterzeichneten am Donnerstag Verträge über Präzisionsraketen mit bis zu 150 Kilometern Reichweite für das Heer. Laut Israel geht es um rund 4,3 Mrd. Euro. Zunächst liefert Israel, später sollen Elbit und Diehl die Raketen in Deutschland fertigen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/himmler-sollte-in-sachsen-anhalt-die-demokratie-infrage-gestellt-werden-berichtet-das-zdf-noch-mehr-100.html"
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/business/article/bypjwuwbml"
         }
       ]
     },
     {
       "headline": "BAMF will auch Schutz syrischer Frauen und Familien prüfen",
-      "text": "Nach jungen, ledigen Männern will das BAMF auch bei syrischen Frauen und Familien prüfen, ob der Schutz entfällt, vorrangig bei Sozialhilfebeziehern. Seit Dezember 2025 wurden laut WDR bis September sieben Syrer abgeschoben, bis Ende Oktober kehrten 5468 freiwillig zurück.",
+      "text": "Nach jungen, ledigen Männern will das BAMF auch allein reisende Syrerinnen und Familien überprüfen, vorrangig Sozialhilfebezieher. Seit Dezember 2025 wurden laut WDR bis September sieben Syrer abgeschoben, bis Ende Oktober kehrten 5468 freiwillig zurück.",
       "quellen": [
         {
           "name": "ZDFheute",
