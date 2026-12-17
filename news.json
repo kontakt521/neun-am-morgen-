@@ -1,120 +1,128 @@
 {
   "datum": "2026-12-17",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Repräsentantenhaus stimmt über Trumps Epstein-Veto ab",
-      "text": "Trump hat kurz vor Fristablauf ein Gesetz gestoppt, das Opfern, Kongressmitgliedern und Staatsanwälten der Bundesstaaten Klagen wegen zurückgehaltener Epstein-Akten erlaubt hätte. Er nennt es verfassungswidrig. Das Repräsentantenhaus stimmt am Donnerstag über die Aufhebung ab.",
+      "headline": "Repräsentantenhaus überstimmt Trumps Epstein-Veto",
+      "text": "Mit 415 zu 5 Stimmen hob das US-Repräsentantenhaus am Donnerstag Trumps Veto gegen ein Gesetz auf, das Klagen wegen zurückgehaltener Epstein-Akten ermöglicht. Alle Gegenstimmen kamen von Republikanern. Nun muss der Senat folgen, Trump hält das Gesetz für verfassungswidrig.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6x2wvzz2ez1o"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
         },
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/article71825957.ece"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next"
         }
       ]
     },
     {
-      "headline": "Philippinischer Senat verurteilt Vizepräsidentin Duterte",
-      "text": "Mit 15 von 20 Stimmen hat der Senat Sara Duterte wegen ungeklärten Vermögens schuldig gesprochen. Sie verliert ihr Amt und darf kein öffentliches Amt mehr bekleiden, eine Präsidentschaftskandidatur 2028 ist damit verbaut. Laut Reuters respektiert ihr Anwalt das Urteil.",
+      "headline": "Burnham will britisches Oberhaus abschaffen",
+      "text": "Das House of Lords soll laut Premier Andy Burnham ab der nächsten Parlamentswahl nicht mehr bestehen. An seine Stelle soll ein kleinerer Senat der Nationen und Regionen treten. Burnham stellte das am Donnerstag in seinem Zehnjahresplan vor, das Gesetz ist für 2027 geplant.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/live/cq4gny03l7xxt"
+          "url": "https://www.bbc.com/news/articles/cry866qv85q1o"
         },
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/philippines-sara-duterte-convicted-senate-barred-holding-public-office-life-1635911"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
         }
       ]
     },
     {
-      "headline": "Indien und EU unterzeichnen Freihandelsabkommen",
-      "text": "Nach fast zwei Jahrzehnten Verhandlungen haben Indien und die EU in Brüssel ihr Handelsabkommen unterzeichnet. Es umfasst einen Markt von fast zwei Milliarden Menschen und erleichtert den Handel für über 96 Prozent der EU-Exporte nach Indien. Das EU-Parlament muss noch zustimmen.",
+      "headline": "Philippinischer Senat enthebt Sara Duterte des Amtes",
+      "text": "15 der 20 anwesenden Senatoren sprachen die Vizepräsidentin am Donnerstag schuldig, ihr Vermögen unvollständig angegeben zu haben. Duterte verliert ihr Amt und darf laut BBC kein öffentliches Amt mehr ausüben. Ihre Präsidentschaftspläne für 2028 sind damit schwer getroffen.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c61wrrqwve1do"
+          "url": "https://www.bbc.com/news/articles/ck9d77qdlw15o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
         }
       ]
     },
     {
-      "headline": "Vier UN-Blauhelme durch israelischen Beschuss getötet",
-      "text": "Eine israelische Artilleriegranate traf am Mittwoch einen UN-Posten nahe Dschabal al-Scheich in Südsyrien. Laut UN starben vier Blauhelme, zwölf wurden verletzt. Israels Armee spricht von einem Versehen, Premier Eisenkot ordnete eine Untersuchung an.",
+      "headline": "EU-Kommission verhängt 1,9-Milliarden-Strafe gegen TikTok",
+      "text": "Wegen suchtfördernder Funktionen muss TikTok 1,91 Milliarden Euro zahlen, die bislang höchste Strafe der Kommission nach ihren Digitalgesetzen. Endloses Scrollen soll wegfallen, bis Mai 2027 muss ein Aktionsplan vorliegen. TikTok weist das zurück und will Berufung einlegen.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqe8770kw60go"
+        }
+      ]
+    },
+    {
+      "headline": "Tote bei russischen Angriffen, EU beschließt neue Sanktionen",
+      "text": "In den Regionen Charkiw und Saporischschja starben laut Behörden mindestens acht Menschen, darunter ein Kind. In Charkiw steht zudem eine getroffene Naftogaz-Gasanlage still. Die EU beschloss am Donnerstag ihr 22. Sanktionspaket samt Visaverbot für russische Soldaten.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
-        }
-      ]
-    },
-    {
-      "headline": "Ukraine holt in zwei Tagen 1002 Kriegsgefangene zurück",
-      "text": "Im größten Gefangenenaustausch seit Beginn der russischen Vollinvasion 2022 kamen am Mittwoch 502 Ukrainer frei, am Vortag 500. Russland erhielt 502 Menschen zurück. Selenskyj kündigte weitere Phasen an, die US-Gesandten Witkoff und Kushner waren an der Grenze zu Belarus.",
-      "quellen": [
+          "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
+        },
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/"
+          "url": "https://kyivindependent.com/russian-strike-forces-naftogaz-to-suspend-operations-at-gas-production-facility-in-kharkiv-oblast/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Scheuer erhält Bewährungsstrafe wegen Falschaussage",
-      "text": "Nach Überzeugung des Berliner Landgerichts log der frühere CSU-Verkehrsminister vor dem Maut-Untersuchungsausschuss des Bundestags. Er erhielt sechs Monate auf Bewährung, ebenso Ex-Staatssekretär Schulz. Scheuers Anwalt kündigte Revision an, rechtskräftig ist das Urteil nicht.",
+      "headline": "Scheuer wegen Falschaussage zu Bewährungsstrafe verurteilt",
+      "text": "Das Landgericht Berlin verurteilte Ex-Verkehrsminister Scheuer und Ex-Staatssekretär Schulz zu je sechs Monaten auf Bewährung. Beide hätten im Maut-Untersuchungsausschuss wissentlich falsch ausgesagt. Die Anklage wollte nur Geldstrafen, die Verteidigung will das Urteil anfechten.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html"
+        },
+        {
+          "name": "SRF",
+          "url": "https://www.srf.ch/news/international/maut-untersuchungsausschuss-bewaehrungsstrafe-fuer-deutschen-ex-verkehrsminister-scheuer"
+        }
+      ]
+    },
+    {
+      "headline": "Bundestag beschließt strengeres Mietrecht",
+      "text": "Bei Indexmieten in angespannten Märkten zählt Teuerung über drei Prozent nur noch zur Hälfte. Kurzzeitmieten dürfen in der Regel höchstens sechs Monate laufen, Möbelzuschläge müssen ausgewiesen werden. Sie gilt für neue Verträge, großteils ab Frühjahr 2027.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html"
         },
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3451288/"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/mieten-bundesregierung-aenderungen-100.html"
         }
       ]
     },
     {
-      "headline": "Schwesig stellt sich hinter schwarz-rote Koalition",
-      "text": "Die designierte SPD-Chefin nannte es absurd, ihre Treue zur Bundesregierung anzuzweifeln, sie habe den Koalitionsvertrag mitverhandelt. Unionsfraktionschef Frei fordert von ihr und Heil Kompromissbereitschaft. Gewählt wird das Duo im Januar in Bremen.",
+      "headline": "Sachsen-Anhalt strebt Kündigung der Medienstaatsverträge an",
+      "text": "Getragen von AfD und BSW forderte der Landtag mit 43 zu 39 Stimmen die Regierung auf, die Rundfunk- und Medienstaatsverträge zum Ende 2029 zu kündigen. Das Parlament muss später erneut zustimmen. ZDF-Intendant Himmler will mindestens im bisherigen Umfang aus dem Land berichten.",
       "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/schwesig-bekennt-sich-zur-schwarz-roten-koalition-102.html"
-        },
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/schwesig-heil-kandidatur-spd-vorsitz-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Sachsen-Anhalt will Medienstaatsverträge kündigen",
-      "text": "Mit 43 zu 39 Stimmen forderte der Landtag auf AfD-Antrag und mit dem BSW die Landesregierung auf, sieben Medienstaatsverträge zum Ende 2029 zu kündigen. Der Kündigung muss das Parlament später noch zustimmen. ZDF-Intendant Himmler sieht einen Angriff auf das freie Mediensystem.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/medien-staatsvertraege-sachsen-anhalt-landtag-afd-kuendigung-100.html"
-        },
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/himmler-sollte-in-sachsen-anhalt-die-demokratie-infrage-gestellt-werden-berichtet-das-zdf-noch-mehr-100.html"
         }
       ]
     },
     {
       "headline": "BAMF will auch Schutz syrischer Frauen und Familien prüfen",
-      "text": "Nach den alleinstehenden Männern will das BAMF auch bei syrischen Frauen und Familien prüfen, ob ihr Schutzstatus entfällt, vorrangig bei Sozialhilfebeziehern. Seit dieser Woche schreibt das Amt junge, ledige Syrer an. Jeder Fall werde einzeln geprüft, betont die Behörde.",
+      "text": "Nach jungen, ledigen Männern will das BAMF auch bei syrischen Frauen und Familien prüfen, ob der Schutz entfällt, vorrangig bei Sozialhilfebeziehern. Seit Dezember 2025 wurden laut WDR bis September sieben Syrer abgeschoben, bis Ende Oktober kehrten 5468 freiwillig zurück.",
       "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/bamf-syrer-schutzstatus-pruefung-100.html"
+        },
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/bamf-ueberprueft-verstaerkt-schutzstatus-von-sozialleistungen-beziehenden-syrern-100.html"
         }
       ]
     }
