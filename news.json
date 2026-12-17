@@ -1,96 +1,84 @@
 {
-  "datum": "2026-12-16",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-17",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Russland und die Ukraine tauschen erneut je 502 Gefangene aus",
-      "text": "Am zweiten Tag des bislang größten Austauschs kamen je 502 Kriegsgefangene frei, insgesamt 2004. Die US-Gesandten Witkoff und Kushner trafen an der belarussisch-ukrainischen Grenze Unterhändler beider Seiten. Laut der russischen Agentur Tass folgen bis Jahresende 700 weitere.",
-      "quellen": [
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cwdr18prkzj2o"
-        }
-      ]
-    },
-    {
-      "headline": "Trump sieht nach G20-Gipfel Einigungswillen nur bei Putin",
-      "text": "Zum Abschluss des G20-Gipfels in Miami sagte Trump, Putin wolle ein Abkommen, Selenskyj nicht, und forderte Wahlen in der Ukraine. Die Doral-Erklärung erwähnt den Krieg in der Ukraine nicht, Brasilien unterschrieb sie nicht. 2027 ist Großbritannien Gastgeber des Gipfels.",
-      "quellen": [
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
-        }
-      ]
-    },
-    {
-      "headline": "Iran droht US-Marine, vier Tanker in Hormus getroffen",
-      "text": "Irans Sicherheitsratssekretär Rezaei sagte, die Streitkräfte hätten Befehl, die US-Seeblockade zu brechen. Laut den Revolutionsgarden trafen am Mittwoch Explosionen vier Öltanker in der Straße von Hormus. Präsident Peseschkian ist gesprächsbereit, will sich aber nicht beugen.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
-        },
-        {
-          "name": "Gulf News",
-          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
-        }
-      ]
-    },
-    {
-      "headline": "Israelischer Beschuss tötet UN-Blauhelme in Syrien",
-      "text": "Eine israelische Artilleriegranate traf am Mittwoch einen UN-Posten am Berg Hermon in Südsyrien. Laut Nepal starben drei nepalesische Blauhelme, zwölf wurden verletzt, Israel nennt vier Tote. Israels Armee sprach von einem unbeabsichtigten Treffer und will ihn untersuchen.",
+      "headline": "Selenskyj wirft Trump Parteinahme für Russland vor",
+      "text": "Trumps Aussage beim G20-Gipfel, Putin wolle eine Einigung, er selbst aber nicht, nannte der ukrainische Präsident Unsinn. Trump stelle sich damit auf Russlands Seite, das seien gefährliche Signale. Selenskyj schlug Dreiergespräche mit Putin und den Europäern vor.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6j9mkke711no"
+          "url": "https://www.bbc.com/news/articles/ckj0552m0816o"
         },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/these-are-dangerous-signals-zelensky-slams-trump-for-saying-kyiv-doesnt-want-peace/"
+        }
+      ]
+    },
+    {
+      "headline": "Tanker sinkt nach Angriff vor Dschibuti",
+      "text": "Laut der Seesicherheitsbehörde UKMTO traf ein unbekanntes Geschoss 33 Seemeilen nordöstlich von Dschibuti einen Tanker, der daraufhin sank. Von 23 Seeleuten wurden 19 gerettet, vier werden vermisst. Ein Sicherheitsunternehmen hält die Huthi für die wahrscheinlichen Angreifer.",
+      "quellen": [
+        {
+          "name": "AFP via Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/tanker-sinks-off-djibouti-in-likely-houthi-attack"
+        }
+      ]
+    },
+    {
+      "headline": "Trump legt Veto gegen Gesetz zu Epstein-Akten ein",
+      "text": "20 Minuten vor Fristablauf stoppte Trump ein Gesetz, mit dem Opfer, Kongressmitglieder und Staatsanwälte der Bundesstaaten das Justizministerium wegen zurückgehaltener Epstein-Akten hätten verklagen können. Gründe nannte er zunächst nicht. Der Kongress kann das Veto überstimmen.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6x2wvzz2ez1o"
+        }
+      ]
+    },
+    {
+      "headline": "Vier UN-Blauhelme durch israelischen Beschuss getötet",
+      "text": "Eine israelische Artilleriegranate traf am Mittwoch einen UN-Posten am Berg Hermon in Südsyrien. Laut den UN starben vier Blauhelme aus Nepal, zwölf wurden verletzt. Israels Armee spricht von einem unbeabsichtigten Treffer, Premier Eisenkot ordnete eine Untersuchung an.",
+      "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6j9mkke711no"
         }
       ]
     },
     {
-      "headline": "EU und Indien unterzeichnen Freihandelsabkommen",
-      "text": "In Brüssel haben die EU und Indien im Beisein von Premier Modi, Ratspräsident Costa und Kommissionschefin von der Leyen ihr Freihandelsabkommen unterzeichnet. Die EU soll Zölle auf rund 93 Prozent der indischen Exporte streichen, Indien Zölle etwa auf Autos und Wein senken.",
+      "headline": "Frankreichs oberstes Gericht weist Le Pens Einwände ab",
+      "text": "Der Kassationshof legt Verfassungsfragen der Verteidigung im Fall um veruntreute EU-Gelder nicht dem Verfassungsrat vor. Über Le Pens Rechtsmittel verhandelt er am 4. März, das Urteil wird etwa einen Monat später erwartet, vor der ersten Runde der Präsidentenwahl am 18. April.",
       "quellen": [
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "SPD-Gremien nominieren Heil als Co-Vorsitzenden neben Schwesig",
-      "text": "Präsidium und Vorstand der SPD haben am Mittwochabend Hubertus Heil für die künftige Doppelspitze nominiert und damit Schwesigs Vorschlag übernommen. Gegen den früheren Arbeitsminister gab es Widerstand aus der NRW-SPD-Führung. Gewählt wird Mitte Januar in Bremen.",
+      "headline": "BAMF will auch Schutz syrischer Frauen und Familien prüfen",
+      "text": "Das BAMF will künftig auch bei allein reisenden syrischen Frauen und Familien prüfen, ob ihr Schutzstatus entfällt, vorrangig bei Beziehern von Sozialhilfe. Beginnen soll das nach den Fällen der Männer. Jeder Fall werde einzeln geprüft, betont das Amt.",
       "quellen": [
         {
-          "name": "vorwärts",
-          "url": "https://vorwaerts.de/parteileben/schwesig-und-heil-sollen-spd-vorsitzende-werden"
-        },
-        {
-          "name": "Die Presse",
-          "url": "https://www.diepresse.com/41555629/neue-spd-doppelspitze-steht-schwesig-will-heil-als-co-chef"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
         }
       ]
     },
     {
-      "headline": "Sachsen-Anhalts Landtag will Medienstaatsverträge kündigen",
-      "text": "Mit Stimmen von AfD und BSW forderte der Landtag die Regierung auf, mehrere Medienstaatsverträge zum Ende 2029 zu kündigen, 43 von 82 anwesenden Abgeordneten stimmten zu. Offene Fragen soll eine Kommission klären. Ob dafür ein weiterer Beschluss nötig ist, ist umstritten.",
+      "headline": "Kritik an Sachsen-Anhalts Kündigungsplan für Medienverträge",
+      "text": "Gegen den Landtagsbeschluss von AfD und BSW, sieben Medienstaatsverträge zum Jahresende 2029 zu kündigen, wenden sich Kirchen, Journalistenverbände und NRW-Medienminister Liminski. Ob damit die nötige Zustimmung des Landtags vorliegt, wird juristisch unterschiedlich bewertet.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/medien-staatsvertraege-sachsen-anhalt-landtag-afd-kuendigung-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/breite-kritik-an-geplanter-kuendigung-der-medienstaatsvertraege-108.html"
         },
         {
           "name": "SRF",
@@ -99,22 +87,22 @@
       ]
     },
     {
-      "headline": "Kabinett will Vergesellschaftung von Wohnungen erschweren",
-      "text": "Nach Plänen des Kabinetts kämen nur marktbeherrschende Wohnungsunternehmen für eine Vergesellschaftung in Frage, bei erheblichem Wohnraummangel und mit Entschädigung nach Verkehrswert. Anlass sind Pläne in Berlin. Die Immobilienbranche lobt das, die Linke will notfalls klagen.",
+      "headline": "Schwesig und Heil treten gemeinsam für SPD-Vorsitz an",
+      "text": "SPD-Präsidium und Vorstand haben Hubertus Heil einstimmig als Co-Vorsitzenden neben Manuela Schwesig nominiert. Gegen den früheren Arbeitsminister gab es Vorbehalte, vor allem aus der Führung der NRW-SPD. Gewählt wird auf dem Parteitag im Januar in Bremen.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/vergesellschaftung-wohnungen-gesetz-kabinett-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/schwesig-heil-kandidatur-spd-vorsitz-100.html"
         }
       ]
     },
     {
-      "headline": "Reiche sichert Gasversorgung bei niedrigen Speicherständen ab",
-      "text": "Das Wirtschaftsministerium hat für die zweite Januarhälfte weitere Gaslieferoptionen ausgeschrieben, die Speicher sind zu rund 45 Prozent gefüllt. Ministerin Reiche sieht die Versorgung unter Kontrolle. SPD und Energieverband BDEW hatten mehr Vorsorge verlangt.",
+      "headline": "Reiche sichert Gasversorgung für den Januar zusätzlich ab",
+      "text": "Bei Gasspeichern mit rund 45 Prozent Füllstand hat das Ministerium weitere Lieferoptionen für die zweite Januarhälfte ausgeschrieben, mit 21.300 Megawatt Leistung. Wirtschaftsministerin Reiche sieht keinen Anlass zur Sorge. SPD und BDEW hatten mehr Vorsorge gefordert.",
       "quellen": [
         {
           "name": "tagesschau",
