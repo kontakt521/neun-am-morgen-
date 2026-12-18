@@ -1,24 +1,10 @@
 {
   "datum": "2026-12-18",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Erste Klagen nach Inkrafttreten des Epstein-Gesetzes",
-      "text": "Nachdem der Kongress Trumps Veto mit 415 zu 5 und 98 zu 1 Stimmen aufgehoben hatte, verklagten Epstein-Opfer binnen Stunden das Justizministerium. Trump erklärte, er habe nichts zu verbergen. Justizminister Blanche will Teile des Gesetzes vor Gericht anfechten.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next"
-        }
-      ]
-    },
-    {
-      "headline": "Katar setzt Vermittlung nach Iran-Angriffen auf Tanker fort",
-      "text": "Laut Sicherheitskreisen traf Iran binnen 24 Stunden mindestens acht Tanker in Nahost, so viele wie an keinem Tag seit Kriegsbeginn im Februar. Laut Reuters reagiert Teheran so auf die US-Ölblockade. Katars Regierungschef will weiter zwischen den USA und Iran vermitteln.",
+      "headline": "Iran trifft laut Sicherheitskreisen Rekordzahl an Tankern",
+      "text": "Laut Sicherheitskreisen traf Iran binnen 24 Stunden mindestens acht Tanker in Nahost, so viele wie an keinem Tag seit Kriegsbeginn im Februar. Laut Reuters reagiert Iran damit auf die US-Ölblockade. Katars Regierungschef rief alle Seiten zu größter Zurückhaltung auf.",
       "quellen": [
         {
           "name": "Reuters",
@@ -31,8 +17,18 @@
       ]
     },
     {
-      "headline": "Krim-Brücke laut Moskau erneut von Ukraine angegriffen",
-      "text": "Laut dem von Moskau eingesetzten Krim-Chef Aksjonow wurde die Brücke in der Nacht erneut getroffen, der Verkehr ist vorerst eingestellt. Verletzte gab es nach russischen Angaben nicht. Kiew äußerte sich zunächst nicht. Mitte November war ein Teil der Straßenbrücke eingestürzt.",
+      "headline": "Epstein-Gesetz tritt trotz Trumps Veto in Kraft",
+      "text": "Der Kongress hob Trumps Veto mit 415 zu 5 und 98 zu 1 Stimmen auf. Opfer, Kongressmitglieder und Bundesstaaten können nun auf Herausgabe zurückgehaltener Akten klagen, erste Klagen folgten binnen Stunden. Justizminister Blanche will Teile vor Gericht anfechten.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
+        }
+      ]
+    },
+    {
+      "headline": "Ukraine greift laut Moskau erneut die Krim-Brücke an",
+      "text": "Laut dem von Moskau eingesetzten Krim-Chef Aksjonow wurde die Brücke nachts erneut getroffen, der Zugverkehr ruhte mindestens fünf Stunden. Laut Russland gab es weder Verletzte noch kritische Schäden. Kiew schwieg. Am 17. November war ein Teil der Straßenbrücke eingestürzt.",
       "quellen": [
         {
           "name": "Kyiv Independent",
@@ -59,28 +55,28 @@
       ]
     },
     {
-      "headline": "Sara Duterte akzeptiert ihre Amtsenthebung",
-      "text": "Die abgesetzte philippinische Vizepräsidentin sagte, sie habe den Schuldspruch des Senats wegen unerklärten Vermögens akzeptiert. Er schließt sie lebenslang von öffentlichen Ämtern aus. Zu 2028 schwieg sie. Laut ihrem Sprecher bleibt eine Anfechtung vor Gericht möglich.",
+      "headline": "Mindestens 15 Migranten sterben vor Lampedusa",
+      "text": "Das laut Überlebenden in Libyen gestartete Boot prallte nachts vor der italienischen Insel gegen Felsen. Unter den Toten sind acht Frauen und sieben Kinder, 32 wurden gerettet, zwei werden vermisst. Laut IOM starben oder verschwanden auf der Route 2026 über 1200 Menschen.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6e9kkejj9gzo"
+          "url": "https://www.bbc.com/news/articles/c9gklllyxd5xo"
         },
         {
-          "name": "Philstar",
-          "url": "https://www.philstar.com/headlines/2026/12/18/2577592/vp-camp-accepts-verdict"
+          "name": "Al Jazeera",
+          "url": "https://www.yahoo.com/news/world/articles/shipwreck-off-italy-lampedusa-kills-145545315.html"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Bundesrat stimmt über Prüfung eines AfD-Verbots ab",
-      "text": "Zehn der 16 Länder wollen eine Bund-Länder-Arbeitsgruppe, die bis Ende 2027 prüft, ob die Voraussetzungen für ein AfD-Verbotsverfahren vorliegen. Innenminister Dobrindt lehnt das ab und schlägt ein Gremium aus sechs Richtern vor. Aus SPD und Grünen kommt teils scharfe Kritik.",
+      "headline": "Bundesrat will Prüfung eines AfD-Verbots",
+      "text": "Zwölf der 16 Länder stimmten für eine Bund-Länder-Arbeitsgruppe, die bis 1. November 2027 rechtliche Schritte gegen die AfD prüfen soll, etwa ein Verbot. Bayern und Sachsen-Anhalt votierten mit Nein. Innenminister Dobrindt hatte ein Gremium aus sechs Richtern vorgeschlagen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html"
         },
         {
           "name": "NZZ",
@@ -89,12 +85,26 @@
       ]
     },
     {
-      "headline": "Bundesrat billigt Spritpreisdeckel ab Januar",
-      "text": "Ab 6. Januar soll der Deckel gelten. Die Länder stimmten zu, nachdem die Bundesregierung ihnen Zusagen gemacht hatte. Zum Jahresende entfällt zudem die Vorgabe, dass Tankstellen Preise nur um 12 Uhr anheben dürfen. Der Tankrabatt von knapp 17 Cent je Liter endet im Dezember.",
+      "headline": "Bundesrat macht Weg für Spritpreisdeckel frei",
+      "text": "Die Länder riefen nach Zugeständnissen des Bundes nicht den Vermittlungsausschuss an, der Deckel soll ab 6. Januar gelten. Laut RWI dürfte er vor allem Preisspitzen verhindern. Der Tankrabatt von knapp 17 Cent je Liter endet zum Jahreswechsel, ebenso die 12-Uhr-Regel.",
       "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html"
+        },
         {
           "name": "Spiegel",
           "url": "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966"
+        }
+      ]
+    },
+    {
+      "headline": "IP-Adressen sollen drei Monate gespeichert werden",
+      "text": "Union und SPD beschlossen im Bundestag, dass Internetanbieter vergebene IP-Adressen ohne Anlass drei Monate speichern müssen. Zugriff ist nur bei Anfangsverdacht auf eine bestimmte Straftat erlaubt. Der Bundesdatenschutzbeauftragte hält das Gesetz für unverhältnismäßig.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html"
         }
       ]
     },
@@ -109,20 +119,6 @@
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Scheuer wegen Falschaussage zu Bewährungsstrafe verurteilt",
-      "text": "Das Landgericht Berlin verurteilte Ex-Verkehrsminister Scheuer und Ex-Staatssekretär Schulz wegen Falschaussage vor dem Maut-Ausschuss zu je sechs Monaten auf Bewährung. Die Anklage hatte für Scheuer eine Geldstrafe gefordert. Die Verteidigung will das Urteil anfechten.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
         }
       ]
     }
