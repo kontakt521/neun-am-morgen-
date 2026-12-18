@@ -1,24 +1,52 @@
 {
-  "datum": "2026-12-17",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-18",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "US-Kongress überstimmt Trumps Epstein-Veto",
-      "text": "Nach dem Repräsentantenhaus mit 415 zu 5 Stimmen hob am Donnerstag auch der Senat mit 98 zu 1 Stimmen Trumps Veto auf. Damit wird das Gesetz geltendes Recht, das Klagen gegen das Justizministerium wegen zurückgehaltener Epstein-Akten erlaubt. Trump hält es für verfassungswidrig.",
+      "headline": "Epstein-Gesetz tritt nach Aufhebung von Trumps Veto in Kraft",
+      "text": "Das Repräsentantenhaus mit 415 zu 5 und der Senat mit 98 zu 1 Stimmen hoben Trumps Veto auf, erstmals in seiner zweiten Amtszeit. Opfer, Abgeordnete und Bundesstaaten können nun wegen zurückgehaltener Epstein-Akten klagen. Justizminister Blanche deutete rechtliche Schritte an.",
       "quellen": [
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files"
+        }
+      ]
+    },
+    {
+      "headline": "Iran trifft laut Sicherheitskreisen Rekordzahl an Tankern",
+      "text": "Binnen 24 Stunden traf Iran laut Sicherheitskreisen mindestens acht Öltanker in Nahost, so viele wie an keinem Tag seit Kriegsbeginn im Februar. Sechs davon hatten Rohöl geladen. Nach Reuters-Informationen zielt Teheran auf Golföl-Transporte, als Antwort auf die US-Ölblockade.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+        }
+      ]
+    },
+    {
+      "headline": "Lutnick weist Schuld an Nvidia-Chipschmuggel zurück",
+      "text": "In einer Anhörung im Bankenausschuss des US-Senats wies Handelsminister Lutnick die Schuld am Schmuggel von Nvidia-Chips nach China von sich und verwies auf Bessent und Greer. Senatoren beider Parteien kritisierten ihn scharf, der Demokrat Andy Kim forderte seinen Rücktritt.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c5dj11rl8jz9o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal"
         }
       ]
     },
     {
       "headline": "EZB erhöht Leitzinsen zum dritten Mal in diesem Jahr",
-      "text": "Die EZB hob ihre Leitzinsen am Donnerstag um 0,25 Prozentpunkte an, der Einlagensatz steigt auf 2,75 Prozent. Sie verweist auf den hartnäckigen Energiepreisschock und erwartet ihr Inflationsziel von 2 Prozent erst 2029. Es war Lagardes letzte Sitzung als Präsidentin.",
+      "text": "Die EZB hob ihre drei Leitzinsen am Donnerstag um 0,25 Prozentpunkte an, der Einlagensatz steigt auf 2,75 Prozent. Sie verweist auf den hartnäckigen Energiepreisschock und erwartet ihr Inflationsziel von 2 Prozent erst 2029. Es war Lagardes letzte Sitzung als Präsidentin.",
       "quellen": [
         {
           "name": "Euronews",
@@ -31,22 +59,8 @@
       ]
     },
     {
-      "headline": "Burnham will britisches Oberhaus abschaffen",
-      "text": "Premier Burnham will das House of Lords durch einen deutlich kleineren Senat der Nationen und Regionen ersetzen, dessen Sitze sich aus der nächsten Parlamentswahl ergeben. Er stellte das am Donnerstag in seinem Zehnjahresplan vor. Der Königspalast ließ laut PA Bedenken erkennen.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cry866qv85q1o"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate"
-        }
-      ]
-    },
-    {
       "headline": "Philippinischer Senat enthebt Sara Duterte des Amtes",
-      "text": "15 der 20 anwesenden Senatoren sprachen die Vizepräsidentin am Donnerstag schuldig, ihr Vermögen unvollständig angegeben zu haben. Sie verliert ihr Amt und darf laut BBC kein öffentliches Amt mehr bekleiden. Berufung ist nicht möglich, ihre Pläne für 2028 sind schwer getroffen.",
+      "text": "15 der 20 anwesenden Senatoren sprachen die Vizepräsidentin schuldig, ihr Vermögen unvollständig angegeben zu haben. Sie verliert ihr Amt und darf kein öffentliches Amt mehr bekleiden. Berufung ist nicht möglich, ihre Präsidentschaftspläne für 2028 sind schwer getroffen.",
       "quellen": [
         {
           "name": "BBC",
@@ -57,30 +71,44 @@
           "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
         }
       ]
-    },
-    {
-      "headline": "EU verhängt Rekordstrafe von 1,91 Milliarden Euro gegen TikTok",
-      "text": "Wegen suchtfördernder Funktionen muss TikTok 1,91 Milliarden Euro zahlen, die höchste Strafe bisher nach dem EU-Digitalgesetz DSA. Endloses Scrollen soll wegfallen, bis Mai 2027 muss ein Aktionsplan vorliegen. TikTok weist die Entscheidung zurück und will Berufung einlegen.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqe8770kw60go"
-        }
-      ]
     }
   ],
   "national": [
     {
-      "headline": "Scheuer wegen Falschaussage zu Bewährungsstrafe verurteilt",
-      "text": "Das Landgericht Berlin verurteilte Ex-Verkehrsminister Scheuer und Ex-Staatssekretär Schulz zu je sechs Monaten auf Bewährung. Beide logen laut Urteil im Maut-Untersuchungsausschuss. Die Anklage wollte nur Geldstrafen, die Verteidiger kündigten Rechtsmittel an.",
+      "headline": "Bundesrat entscheidet über Prüfung eines AfD-Verbots",
+      "text": "Zehn Länder fordern eine Bund-Länder-Arbeitsgruppe, die rechtliche Schritte gegen die AfD bis hin zu einem Verbot prüft und spätestens am 1. November 2027 berichtet. Eine Mehrheit gilt als wahrscheinlich. Innenminister Dobrindt schlägt ein Gremium aus sechs Richtern vor.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-bundesrat-bundeslaender-initiative-verbotsverfahren-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Bundestag macht Wehrübungen für Reservisten zur Pflicht",
+      "text": "Reservisten können künftig ohne ihre Zustimmung und die des Arbeitgebers zu Übungen herangezogen werden, je nach früherer Dienstzeit drei bis zwölf Wochen im Jahr. Dafür steigt der finanzielle Ausgleich. Bis 2033 soll die Reserve auf mindestens 200.000 Personen anwachsen.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/reserve-bundeswehr-gesetz-uebungen-verstaerkung-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Scheuer wegen Falschaussage zu Bewährungsstrafe verurteilt",
+      "text": "Das Landgericht Berlin verurteilte Ex-Verkehrsminister Scheuer und Ex-Staatssekretär Schulz zu je sechs Monaten auf Bewährung. Beide logen laut Urteil im Maut-Untersuchungsausschuss. Die Anklage wollte nur Geldstrafen, Scheuers Anwalt kündigte Revision an.",
+      "quellen": [
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt-a-3857cba0-378d-46ba-b7fb-a94bc3535d3a"
         },
         {
           "name": "SRF",
@@ -90,7 +118,7 @@
     },
     {
       "headline": "Bundestag beschließt strengeres Mietrecht",
-      "text": "In angespannten Märkten soll bei Indexmieten Teuerung über drei Prozent nur noch zur Hälfte zählen. Kurzzeitverträge sind in der Regel auf sechs Monate begrenzt, Möbelzuschläge müssen ausgewiesen werden. Die Regeln betreffen neue Verträge und gelten großteils ab Frühjahr 2027.",
+      "text": "In angespannten Märkten soll bei Indexmieten Teuerung über drei Prozent nur noch zur Hälfte zählen. Kurzzeitverträge werden in der Regel auf sechs Monate begrenzt, Möbelzuschläge müssen ausgewiesen werden. Die Regeln betreffen neue Verträge und gelten großteils ab Frühjahr 2027.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -99,34 +127,6 @@
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/mieten-bundesregierung-aenderungen-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Deutschland kauft israelische Raketen für Milliarden",
-      "text": "Deutschland und Israel unterzeichneten am Donnerstag Verträge über Präzisionsraketen mit bis zu 150 Kilometern Reichweite für das Heer. Laut Israel geht es um rund 4,3 Mrd. Euro. Zunächst liefert Israel, später sollen Elbit und Diehl die Raketen in Deutschland fertigen.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html"
-        },
-        {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/business/article/bypjwuwbml"
-        }
-      ]
-    },
-    {
-      "headline": "BAMF will auch Schutz syrischer Frauen und Familien prüfen",
-      "text": "Nach jungen, ledigen Männern will das BAMF auch allein reisende Syrerinnen und Familien überprüfen, vorrangig Sozialhilfebezieher. Seit Dezember 2025 wurden laut WDR bis September sieben Syrer abgeschoben, bis Ende Oktober kehrten 5468 freiwillig zurück.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/bamf-syrer-schutzstatus-pruefung-100.html"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
         }
       ]
     }
