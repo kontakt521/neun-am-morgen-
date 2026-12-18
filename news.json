@@ -1,10 +1,10 @@
 {
   "datum": "2026-12-18",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
       "headline": "Iran trifft laut Sicherheitskreisen Rekordzahl an Tankern",
-      "text": "Laut Sicherheitskreisen traf Iran binnen 24 Stunden mindestens acht Tanker in Nahost, so viele wie an keinem Tag seit Kriegsbeginn im Februar. Laut Reuters reagiert Iran damit auf die US-Ölblockade. Katars Regierungschef rief alle Seiten zu größter Zurückhaltung auf.",
+      "text": "Laut Sicherheitskreisen traf Iran binnen 24 Stunden mindestens acht Tanker in Nahost, so viele wie an keinem Tag seit Kriegsbeginn im Februar. Laut Reuters-Quellen reagiert Iran damit auf die US-Ölblockade. Katars Regierungschef rief alle Seiten zu größter Zurückhaltung auf.",
       "quellen": [
         {
           "name": "Reuters",
@@ -18,7 +18,7 @@
     },
     {
       "headline": "Epstein-Gesetz tritt trotz Trumps Veto in Kraft",
-      "text": "Der Kongress hob Trumps Veto mit 415 zu 5 und 98 zu 1 Stimmen auf. Opfer, Kongressmitglieder und Bundesstaaten können nun auf Herausgabe zurückgehaltener Akten klagen, erste Klagen folgten binnen Stunden. Justizminister Blanche will Teile vor Gericht anfechten.",
+      "text": "Mit 415 zu 5 und 98 zu 1 Stimmen kippte der Kongress Trumps Veto. Opfer, Parlamentarier und Bundesstaaten können auf Herausgabe zurückgehaltener Akten klagen, erste Klagen kamen binnen Stunden. Trump sagt, er habe nichts zu verbergen. Justizminister Blanche will Teile anfechten.",
       "quellen": [
         {
           "name": "BBC",
@@ -28,7 +28,7 @@
     },
     {
       "headline": "Ukraine greift laut Moskau erneut die Krim-Brücke an",
-      "text": "Laut dem von Moskau eingesetzten Krim-Chef Aksjonow wurde die Brücke nachts erneut getroffen, der Zugverkehr ruhte mindestens fünf Stunden. Laut Russland gab es weder Verletzte noch kritische Schäden. Kiew schwieg. Am 17. November war ein Teil der Straßenbrücke eingestürzt.",
+      "text": "Laut dem von Moskau eingesetzten Krim-Chef Aksjonow wurde die Brücke nachts erneut getroffen, der Zugverkehr ruhte mindestens fünf Stunden. Laut Russland gab es weder Verletzte noch kritische Schäden. Kiew schwieg. In einer Woche sollen drei kurze Feiertagswaffenruhen beginnen.",
       "quellen": [
         {
           "name": "Kyiv Independent",
@@ -64,19 +64,19 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.yahoo.com/news/world/articles/shipwreck-off-italy-lampedusa-kills-145545315.html"
+          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Bundesrat will Prüfung eines AfD-Verbots",
-      "text": "Zwölf der 16 Länder stimmten für eine Bund-Länder-Arbeitsgruppe, die bis 1. November 2027 rechtliche Schritte gegen die AfD prüfen soll, etwa ein Verbot. Bayern und Sachsen-Anhalt votierten mit Nein. Innenminister Dobrindt hatte ein Gremium aus sechs Richtern vorgeschlagen.",
+      "headline": "Dobrindt will AfD-Arbeitsgruppe laut Bericht nicht einberufen",
+      "text": "Im Bundesrat hatten zwölf Länder eine Bund-Länder-Gruppe gefordert, die bis 1. November 2027 Schritte gegen die AfD prüft. Laut Bild will Innenminister Dobrindt sie nicht einsetzen, da das AfD-geführte Sachsen-Anhalt beteiligt wäre. Justizministerin Hubig will zügig prüfen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
         },
         {
           "name": "NZZ",
@@ -99,26 +99,22 @@
       ]
     },
     {
+      "headline": "Bund übernimmt die Hälfte des Panzerbauers KNDS",
+      "text": "Die KfW unterzeichnete am Freitag im Auftrag der Regierung den Vertrag zum Kauf von 50 Prozent am Hersteller des Leopard 2. Der Anteil gehörte bisher der Eigentümerfamilie von Krauss-Maffei Wegmann, die andere Hälfte hält weiter Frankreich. KNDS hat gut 11.000 Beschäftigte.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
+        }
+      ]
+    },
+    {
       "headline": "IP-Adressen sollen drei Monate gespeichert werden",
       "text": "Union und SPD beschlossen im Bundestag, dass Internetanbieter vergebene IP-Adressen ohne Anlass drei Monate speichern müssen. Zugriff ist nur bei Anfangsverdacht auf eine bestimmte Straftat erlaubt. Der Bundesdatenschutzbeauftragte hält das Gesetz für unverhältnismäßig.",
       "quellen": [
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Bundestag macht Wehrübungen für Reservisten zur Pflicht",
-      "text": "Reservisten können künftig ohne ihre Zustimmung und die des Arbeitgebers zu Übungen herangezogen werden, je nach früherer Dienstzeit drei bis zwölf Wochen im Jahr. Dafür steigt der finanzielle Ausgleich. Bis 2033 soll die Reserve auf mindestens 200.000 Personen anwachsen.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/reserve-bundeswehr-gesetz-uebungen-verstaerkung-100.html"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html"
         }
       ]
     }
