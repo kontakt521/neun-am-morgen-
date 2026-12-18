@@ -1,24 +1,24 @@
 {
   "datum": "2026-12-18",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Epstein-Gesetz tritt nach Aufhebung von Trumps Veto in Kraft",
-      "text": "Das Repräsentantenhaus mit 415 zu 5 und der Senat mit 98 zu 1 Stimmen hoben Trumps Veto auf, erstmals in seiner zweiten Amtszeit. Opfer, Abgeordnete und Bundesstaaten können nun wegen zurückgehaltener Epstein-Akten klagen. Justizminister Blanche deutete rechtliche Schritte an.",
+      "headline": "Erste Klagen nach Inkrafttreten des Epstein-Gesetzes",
+      "text": "Nachdem der Kongress Trumps Veto mit 415 zu 5 und 98 zu 1 Stimmen aufgehoben hatte, verklagten Epstein-Opfer binnen Stunden das Justizministerium. Trump erklärte, er habe nichts zu verbergen. Justizminister Blanche will Teile des Gesetzes vor Gericht anfechten.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
         },
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next"
         }
       ]
     },
     {
-      "headline": "Iran trifft laut Sicherheitskreisen Rekordzahl an Tankern",
-      "text": "Binnen 24 Stunden traf Iran laut Sicherheitskreisen mindestens acht Öltanker in Nahost, so viele wie an keinem Tag seit Kriegsbeginn im Februar. Sechs davon hatten Rohöl geladen. Nach Reuters-Informationen zielt Teheran auf Golföl-Transporte, als Antwort auf die US-Ölblockade.",
+      "headline": "Katar setzt Vermittlung nach Iran-Angriffen auf Tanker fort",
+      "text": "Laut Sicherheitskreisen traf Iran binnen 24 Stunden mindestens acht Tanker in Nahost, so viele wie an keinem Tag seit Kriegsbeginn im Februar. Laut Reuters reagiert Teheran so auf die US-Ölblockade. Katars Regierungschef will weiter zwischen den USA und Iran vermitteln.",
       "quellen": [
         {
           "name": "Reuters",
@@ -26,65 +26,75 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+          "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
         }
       ]
     },
     {
-      "headline": "Lutnick weist Schuld an Nvidia-Chipschmuggel zurück",
-      "text": "In einer Anhörung im Bankenausschuss des US-Senats wies Handelsminister Lutnick die Schuld am Schmuggel von Nvidia-Chips nach China von sich und verwies auf Bessent und Greer. Senatoren beider Parteien kritisierten ihn scharf, der Demokrat Andy Kim forderte seinen Rücktritt.",
+      "headline": "Krim-Brücke laut Moskau erneut von Ukraine angegriffen",
+      "text": "Laut dem von Moskau eingesetzten Krim-Chef Aksjonow wurde die Brücke in der Nacht erneut getroffen, der Verkehr ist vorerst eingestellt. Verletzte gab es nach russischen Angaben nicht. Kiew äußerte sich zunächst nicht. Mitte November war ein Teil der Straßenbrücke eingestürzt.",
+      "quellen": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cvglrr7804rro"
+        }
+      ]
+    },
+    {
+      "headline": "Japans Notenbank hebt Leitzins auf höchsten Stand seit 1995",
+      "text": "Die Bank of Japan erhöhte ihren Leitzins am Freitag mit sieben zu zwei Stimmen von 1,25 auf 1,5 Prozent. Es ist die dritte Anhebung in diesem Jahr, so oft erstmals seit 1989. Die Kerninflation lag im November bei 2,6 Prozent und damit über dem Ziel von 2 Prozent.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+        },
+        {
+          "name": "Jiji Press (nippon.com)",
+          "url": "https://www.nippon.com/en/articles/-/59168"
+        }
+      ]
+    },
+    {
+      "headline": "Sara Duterte akzeptiert ihre Amtsenthebung",
+      "text": "Die abgesetzte philippinische Vizepräsidentin sagte, sie habe den Schuldspruch des Senats wegen unerklärten Vermögens akzeptiert. Er schließt sie lebenslang von öffentlichen Ämtern aus. Zu 2028 schwieg sie. Laut ihrem Sprecher bleibt eine Anfechtung vor Gericht möglich.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c5dj11rl8jz9o"
+          "url": "https://www.bbc.com/news/articles/c6e9kkejj9gzo"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal"
-        }
-      ]
-    },
-    {
-      "headline": "EZB erhöht Leitzinsen zum dritten Mal in diesem Jahr",
-      "text": "Die EZB hob ihre drei Leitzinsen am Donnerstag um 0,25 Prozentpunkte an, der Einlagensatz steigt auf 2,75 Prozent. Sie verweist auf den hartnäckigen Energiepreisschock und erwartet ihr Inflationsziel von 2 Prozent erst 2029. Es war Lagardes letzte Sitzung als Präsidentin.",
-      "quellen": [
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"
-        },
-        {
-          "name": "Morningstar",
-          "url": "https://global.morningstar.com/en-gb/economy/ecb-raises-rates-boosted-inflation-forecast-strengthens-case-further-hikes"
-        }
-      ]
-    },
-    {
-      "headline": "Philippinischer Senat enthebt Sara Duterte des Amtes",
-      "text": "15 der 20 anwesenden Senatoren sprachen die Vizepräsidentin schuldig, ihr Vermögen unvollständig angegeben zu haben. Sie verliert ihr Amt und darf kein öffentliches Amt mehr bekleiden. Berufung ist nicht möglich, ihre Präsidentschaftspläne für 2028 sind schwer getroffen.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck9d77qdlw15o"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+          "name": "Philstar",
+          "url": "https://www.philstar.com/headlines/2026/12/18/2577592/vp-camp-accepts-verdict"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Bundesrat entscheidet über Prüfung eines AfD-Verbots",
-      "text": "Zehn Länder fordern eine Bund-Länder-Arbeitsgruppe, die rechtliche Schritte gegen die AfD bis hin zu einem Verbot prüft und spätestens am 1. November 2027 berichtet. Eine Mehrheit gilt als wahrscheinlich. Innenminister Dobrindt schlägt ein Gremium aus sechs Richtern vor.",
+      "headline": "Bundesrat stimmt über Prüfung eines AfD-Verbots ab",
+      "text": "Zehn der 16 Länder wollen eine Bund-Länder-Arbeitsgruppe, die bis Ende 2027 prüft, ob die Voraussetzungen für ein AfD-Verbotsverfahren vorliegen. Innenminister Dobrindt lehnt das ab und schlägt ein Gremium aus sechs Richtern vor. Aus SPD und Grünen kommt teils scharfe Kritik.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-bundesrat-bundeslaender-initiative-verbotsverfahren-100.html"
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/international/der-deutsche-bundesrat-stimmt-ueber-arbeitsgruppe-zu-pruefung-von-afd-verbotsverfahren-ab-ld.10096413"
+        }
+      ]
+    },
+    {
+      "headline": "Bundesrat billigt Spritpreisdeckel ab Januar",
+      "text": "Ab 6. Januar soll der Deckel gelten. Die Länder stimmten zu, nachdem die Bundesregierung ihnen Zusagen gemacht hatte. Zum Jahresende entfällt zudem die Vorgabe, dass Tankstellen Preise nur um 12 Uhr anheben dürfen. Der Tankrabatt von knapp 17 Cent je Liter endet im Dezember.",
+      "quellen": [
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966"
         }
       ]
     },
@@ -104,29 +114,15 @@
     },
     {
       "headline": "Scheuer wegen Falschaussage zu Bewährungsstrafe verurteilt",
-      "text": "Das Landgericht Berlin verurteilte Ex-Verkehrsminister Scheuer und Ex-Staatssekretär Schulz zu je sechs Monaten auf Bewährung. Beide logen laut Urteil im Maut-Untersuchungsausschuss. Die Anklage wollte nur Geldstrafen, Scheuers Anwalt kündigte Revision an.",
+      "text": "Das Landgericht Berlin verurteilte Ex-Verkehrsminister Scheuer und Ex-Staatssekretär Schulz wegen Falschaussage vor dem Maut-Ausschuss zu je sechs Monaten auf Bewährung. Die Anklage hatte für Scheuer eine Geldstrafe gefordert. Die Verteidigung will das Urteil anfechten.",
       "quellen": [
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt-a-3857cba0-378d-46ba-b7fb-a94bc3535d3a"
-        },
-        {
-          "name": "SRF",
-          "url": "https://www.srf.ch/news/international/maut-untersuchungsausschuss-bewaehrungsstrafe-fuer-deutschen-ex-verkehrsminister-scheuer"
-        }
-      ]
-    },
-    {
-      "headline": "Bundestag beschließt strengeres Mietrecht",
-      "text": "In angespannten Märkten soll bei Indexmieten Teuerung über drei Prozent nur noch zur Hälfte zählen. Kurzzeitverträge werden in der Regel auf sechs Monate begrenzt, Möbelzuschläge müssen ausgewiesen werden. Die Regeln betreffen neue Verträge und gelten großteils ab Frühjahr 2027.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html"
-        },
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/mieten-bundesregierung-aenderungen-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
         }
       ]
     }
