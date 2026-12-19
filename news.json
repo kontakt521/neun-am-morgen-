@@ -1,44 +1,52 @@
 {
   "datum": "2026-12-19",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Iranische Angriffe auf Schiffe im Golf erreichen Höchststand",
-      "text": "Iran greift laut Orbital Risk Intelligence so oft an wie nie seit Kriegsbeginn und traf vom 13. bis 16. Dezember 14 Schiffe im Golf. Laut Reuters-Quellen traf Iran binnen 24 Stunden mindestens acht Tanker. Der Hormus-Verkehr liegt laut UKMTO rund 80 Prozent unter Vorkriegsniveau.",
+      "headline": "Iran verschärft Angriffe auf Tanker rund um Hormus",
+      "text": "Die Revolutionsgarden melden acht an einem Tag getroffene Tanker in der Meerenge. UKMTO zählte seit Sonntag zehn Angriffe in der Region. Teheran will die US-Blockade nach eigenen Angaben brechen. Versicherungsprämien stiegen laut einem Makler auf rund 7 Prozent des Schiffswerts.",
       "quellen": [
         {
-          "name": "gCaptain",
-          "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
         },
         {
-          "name": "Reuters",
-          "url": "https://gcaptain.com/eight-nations-discuss-shipping-security-in-berlin/"
+          "name": "gCaptain (Bloomberg)",
+          "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/"
         }
       ]
     },
     {
-      "headline": "Freigabe weiterer Epstein-Akten droht sich hinzuziehen",
-      "text": "Trotz des gegen Trumps Veto durchgesetzten Gesetzes dürfte die Freigabe neuer Epstein-Akten laut Rechtsexperten dauern. Justizminister Blanche will Teile davon vor Gericht anfechten, Trump nennt es verfassungswidrig. Opfer, Kongressmitglieder und Bundesstaaten dürfen nun klagen.",
+      "headline": "Trump droht Südkorea mit Abzug der US-Truppen",
+      "text": "Beim Treffen mit Präsident Lee in Mar-a-Lago nannte Trump ein Handelsdefizit von 90 Milliarden Dollar und drohte ohne Einigung über Handel und Militärkosten mit dem Truppenabzug. Lee verwies auf steigende Verteidigungsausgaben. Kim Jong Un will Trump im kommenden Jahr treffen.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+        },
+        {
+          "name": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261219000655315?section=national/politics"
+        }
+      ]
+    },
+    {
+      "headline": "Drohnen treffen drei Schiffe vor Rumäniens Küste",
+      "text": "Am 18. Dezember trafen Drohnen drei Handelsschiffe vor Rumäniens Schwarzmeerküste. Bukarest sprach von unverantwortlicher Eskalation durch Russland, Kampfjets stiegen auf. Die Herkunft der Drohnen nannten die Behörden nicht. Moskau bestreitet Angriffe auf zivile Ziele.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cwx2e25pp62vo"
-        }
-      ]
-    },
-    {
-      "headline": "Selenskyj will Feiertagswaffenruhen mit Russland verlängern",
-      "text": "Präsident Selenskyj schlägt vor, die vereinbarten Feuerpausen über die Feiertage über den 8. Januar hinaus zu verlängern. Er habe das am 11. Dezember mit Trump am Telefon angesprochen. Ob Moskau zustimmt, ist offen. Russland lehnte eine volle Waffenruhe bisher mehrfach ab.",
-      "quellen": [
+          "url": "https://www.bbc.com/news/articles/cvglrr7804rro"
+        },
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+          "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
         }
       ]
     },
     {
-      "headline": "Sicherheitsrat findet keinen neuen UN-Generalsekretär",
-      "text": "Nach elf gescheiterten Abstimmungen seit Juli will der UN-Sicherheitsrat laut Diplomaten eine Übergangsleitung bestimmen. Im Gespräch ist die Guyanerin Catherine Pollard. Der Rat berät am Montag, dann entscheidet die Generalversammlung. Guterres' Amtszeit endet am 31. Dezember.",
+      "headline": "Sicherheitsrat will Übergangsleitung für die UN",
+      "text": "Nach elf gescheiterten Abstimmungen seit Juli soll laut Diplomaten vorerst eine Übergangsleitung die UN führen. Im Gespräch ist die Guyanerin Catherine Pollard. Der Sicherheitsrat berät am Montag, dann entscheidet die Generalversammlung. Guterres' Amtszeit endet am 31. Dezember.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -52,61 +60,65 @@
     },
     {
       "headline": "Mangione muss mehr als 35 Jahre ins Gefängnis",
-      "text": "Ein US-Bundesgericht verurteilte Luigi Mangione für die Tötung des UnitedHealthcare-Chefs Brian Thompson zu 35 Jahren und vier Monaten Haft. Die Anklage wollte lebenslang, die Verteidigung höchstens 25 Jahre. Im Februar soll zudem ein Mordprozess im Staat New York beginnen.",
+      "text": "Ein US-Bundesgericht verurteilte Luigi Mangione wegen der Tötung des UnitedHealthcare-Managers Brian Thompson zu mehr als 35 Jahren Haft. Die Anklage hatte lebenslang gefordert, die Verteidigung 25 Jahre. Ein weiterer Prozess, unter anderem wegen Mordes, soll im Februar beginnen.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/ck1l00re22gyo"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Tschentscher sieht Bundesratsvotum als Signal an Dobrindt",
-      "text": "Hamburgs Regierungschef Tschentscher sieht im Bundesratsvotum für eine Bund-Länder-Gruppe zu einem möglichen AfD-Verbot einen Auftrag an die Regierung. Innenminister Dobrindt verweist auf den Schutz von Geheimdienstwissen und will ein unabhängiges Gremium aus sechs Juristen.",
+      "headline": "Dobrindt lehnt AfD-Prüfgruppe der Länder laut Bericht ab",
+      "text": "Innenminister Dobrindt will die vom Bundesrat verlangte Gruppe zum möglichen AfD-Verbot laut Bild nicht einsetzen. Er wolle kein Geheimdienstwissen in einer Runde teilen, in der auch Sachsen-Anhalt mit AfD-Regierung sitzen könnte. Die Regierung will mit den Ländern beraten.",
       "quellen": [
         {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/politik/der-deutsche-bundesrat-stimmt-ueber-arbeitsgruppe-zu-pruefung-von-afd-verbotsverfahren-ab-ld.10096413"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/afd-verbotsverfahren-arbeitsgruppe-dobrindt-dagegen-100.html"
         },
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+        }
+      ]
+    },
+    {
+      "headline": "Schwesig und Heil stellen sich hinter Schwarz-Rot",
+      "text": "Die für die SPD-Spitze nominierten Schwesig und Heil wollen der Regierung zum Erfolg verhelfen. Rede von einem Koalitionsbruch nannte Schwesig absurd. Klingbeil kandidiert nicht mehr, bleibt aber Vizekanzler und Finanzminister. Gewählt wird Mitte Januar in Bremen.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-heil-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/heil-schwesig-koalition-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Berlin gedenkt der Opfer vom Breitscheidplatz",
+      "text": "Zum zehnten Jahrestag des islamistischen Anschlags auf den Berliner Weihnachtsmarkt sind eine Andacht und ein Gedenken am Mahnmal geplant, Steinmeier wird erwartet. 2016 fuhr Anis Amri mit einem Lastwagen in die Menge, 13 Menschen starben. Hinterbliebene fühlen sich übergangen.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-anschlag-weihnachtsmarkt-berlin-terror-100.html"
+        },
+        {
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/deutschland/politik/der-anschlag-der-deutschland-veraenderte-ld.10093085"
         }
       ]
     },
     {
       "headline": "Parteispitzen schlagen Aigner als Bundespräsidentin vor",
-      "text": "Merz, Söder, Klingbeil und die Grünen-Chefs schlugen Bayerns Landtagspräsidentin Ilse Aigner in einem Brief an Klöckner als Nachfolgerin von Steinmeier vor. Ihre Wahl durch die Bundesversammlung am 30. Januar ist so gut wie sicher. Linke und AfD stellen eigene Kandidaten auf.",
+      "text": "Merz, Söder, Klingbeil und die Grünen-Chefs schlugen Bayerns Landtagspräsidentin Ilse Aigner per Brief an Klöckner für die Nachfolge Steinmeiers vor. Ihre Parteien stellen die klare Mehrheit der Bundesversammlung, die am 30. Januar wählt. Linke und AfD haben eigene Bewerber.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Spritpreisdeckel kommt am 6. Januar",
-      "text": "Der Bundesrat stimmte dem Deckel nach Zugeständnissen des Bundes zu, ein Vermittlungsverfahren bleibt aus. Laut RWI dürfte er vor allem Preisspitzen kappen. Zum Jahresende entfallen der Tankrabatt von knapp 17 Cent je Liter und die 12-Uhr-Regel für Preiserhöhungen.",
-      "quellen": [
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966"
-        }
-      ]
-    },
-    {
-      "headline": "Bund sichert sich die Hälfte des Panzerbauers KNDS",
-      "text": "Für die Regierung unterschrieb die KfW am 18. Dezember den Vertrag über 50 Prozent am Hersteller des Leopard 2. Bisher gehörte KNDS je zur Hälfte Frankreich und der Eigentümerfamilie von Krauss-Maffei Wegmann. Frankreich behält seinen Anteil. KNDS hat gut 11.000 Beschäftigte.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
         }
       ]
     }
