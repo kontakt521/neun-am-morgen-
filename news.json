@@ -1,10 +1,10 @@
 {
   "datum": "2026-12-19",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Iran nimmt Öl-Umladungen bei Hormus ins Visier",
-      "text": "Die Revolutionsgarden wollen Tanker, die Öl ohne Erlaubnis auf See umladen, schärfer überwachen. Am Samstag meldeten sie zwei weitere Tanker, die nach ihren Angaben auf Minen liefen. Laut Reuters trafen Irans Angriffe zuvor binnen 24 Stunden mindestens acht Öltanker.",
+      "headline": "Iran meldet zwei weitere Tanker-Explosionen bei Hormus",
+      "text": "Laut den Revolutionsgarden explodierten am Samstag zwei weitere Tanker nach Minentreffern im Bereich von Hormus. Tanker, die Öl ohne Erlaubnis auf See umladen, wollen sie schärfer überwachen. Laut Reuters trafen Irans Angriffe zuvor binnen 24 Stunden mindestens acht Öltanker.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -45,6 +45,16 @@
       ]
     },
     {
+      "headline": "Hunderte Festnahmen bei Protesten in Frankreich",
+      "text": "Bei landesweiten Protesten gegen hohe Lebenshaltungskosten nahm die Polizei laut Innenministerium bis zum Nachmittag 370 Menschen fest, 44 davon in Paris. Rund 70.000 Polizisten und Gendarmen sollten im Einsatz sein. Mit etwa 73.000 Teilnehmern kamen weit weniger als im Herbst.",
+      "quellen": [
+        {
+          "name": "CNN",
+          "url": "https://uk.news.yahoo.com/retailers-fear-shopping-disruption-france-130854178.html"
+        }
+      ]
+    },
+    {
       "headline": "Sicherheitsrat will Übergangsleitung für die UN",
       "text": "Nach elf gescheiterten Wahlgängen seit Juli soll laut Diplomaten vorerst eine Übergangsleitung die UN führen. Im Gespräch ist die Guyanerin Catherine Pollard. Der Sicherheitsrat berät am Montag, dann entscheidet die Generalversammlung. Guterres' Amtszeit endet am 31. Dezember.",
       "quellen": [
@@ -57,22 +67,12 @@
           "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/"
         }
       ]
-    },
-    {
-      "headline": "Mangione muss mehr als 35 Jahre ins Gefängnis",
-      "text": "Ein US-Bundesgericht verurteilte Luigi Mangione wegen der Tötung des UnitedHealthcare-Managers Brian Thompson zu mehr als 35 Jahren Haft. Die Anklage hatte lebenslang gefordert, die Verteidigung 25 Jahre. Ein weiterer Prozess, unter anderem wegen Mordes, soll im Februar beginnen.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck1l00re22gyo"
-        }
-      ]
     }
   ],
   "national": [
     {
       "headline": "Berliner Polizei nimmt islamistischen Gefährder fest",
-      "text": "Am Jahrestag des Breitscheidplatz-Anschlags nahm die Berliner Polizei einen 23-jährigen Islamisten vorsorglich fest. Laut Berichten besuchte er trotz Verbots Weihnachtsmärkte. Sein Handy soll zeigen, ob er einen Anschlag plante. 2016 steuerte Anis Amri einen Lkw in den Markt.",
+      "text": "Am Jahrestag des Breitscheidplatz-Anschlags nahm die Berliner Polizei vorsorglich einen 23-jährigen Islamisten fest. Laut Berichten besuchte er trotz Verbots Weihnachtsmärkte. Sein Handy soll zeigen, ob er einen Anschlag plante. 2016 steuerte Anis Amri einen Lkw in den Markt.",
       "quellen": [
         {
           "name": "ZDFheute",
