@@ -1,97 +1,99 @@
 {
-  "datum": "2026-12-18",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-19",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Iran trifft laut Sicherheitskreisen Rekordzahl an Tankern",
-      "text": "Laut Sicherheitskreisen traf Iran binnen 24 Stunden mindestens acht Tanker in Nahost, so viele wie an keinem Tag seit Kriegsbeginn im Februar. Laut Reuters-Quellen reagiert Iran damit auf die US-Ölblockade. Katars Regierungschef rief alle Seiten zu größter Zurückhaltung auf.",
+      "headline": "Iranische Angriffe auf Schiffe im Golf erreichen Höchststand",
+      "text": "Iran greift laut Orbital Risk Intelligence so oft an wie nie seit Kriegsbeginn und traf vom 13. bis 16. Dezember 14 Schiffe im Golf. Laut Reuters-Quellen traf Iran binnen 24 Stunden mindestens acht Tanker. Der Hormus-Verkehr liegt laut UKMTO rund 80 Prozent unter Vorkriegsniveau.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+          "name": "gCaptain",
+          "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
+          "name": "Reuters",
+          "url": "https://gcaptain.com/eight-nations-discuss-shipping-security-in-berlin/"
         }
       ]
     },
     {
-      "headline": "Epstein-Gesetz tritt trotz Trumps Veto in Kraft",
-      "text": "Mit 415 zu 5 und 98 zu 1 Stimmen kippte der Kongress Trumps Veto. Opfer, Parlamentarier und Bundesstaaten können auf Herausgabe zurückgehaltener Akten klagen, erste Klagen kamen binnen Stunden. Trump sagt, er habe nichts zu verbergen. Justizminister Blanche will Teile anfechten.",
+      "headline": "Freigabe weiterer Epstein-Akten droht sich hinzuziehen",
+      "text": "Trotz des gegen Trumps Veto durchgesetzten Gesetzes dürfte die Freigabe neuer Epstein-Akten laut Rechtsexperten dauern. Justizminister Blanche will Teile davon vor Gericht anfechten, Trump nennt es verfassungswidrig. Opfer, Kongressmitglieder und Bundesstaaten dürfen nun klagen.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
+          "url": "https://www.bbc.com/news/articles/cwx2e25pp62vo"
         }
       ]
     },
     {
-      "headline": "Ukraine greift laut Moskau erneut die Krim-Brücke an",
-      "text": "Laut dem von Moskau eingesetzten Krim-Chef Aksjonow wurde die Brücke nachts erneut getroffen, der Zugverkehr ruhte mindestens fünf Stunden. Laut Russland gab es weder Verletzte noch kritische Schäden. Kiew schwieg. In einer Woche sollen drei kurze Feiertagswaffenruhen beginnen.",
+      "headline": "Selenskyj will Feiertagswaffenruhen mit Russland verlängern",
+      "text": "Präsident Selenskyj schlägt vor, die vereinbarten Feuerpausen über die Feiertage über den 8. Januar hinaus zu verlängern. Er habe das am 11. Dezember mit Trump am Telefon angesprochen. Ob Moskau zustimmt, ist offen. Russland lehnte eine volle Waffenruhe bisher mehrfach ab.",
       "quellen": [
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cvglrr7804rro"
+          "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
         }
       ]
     },
     {
-      "headline": "Japans Notenbank hebt Leitzins auf höchsten Stand seit 1995",
-      "text": "Die Bank of Japan erhöhte ihren Leitzins am Freitag mit sieben zu zwei Stimmen von 1,25 auf 1,5 Prozent. Es ist die dritte Anhebung in diesem Jahr, so oft erstmals seit 1989. Die Kerninflation lag im November bei 2,6 Prozent und damit über dem Ziel von 2 Prozent.",
+      "headline": "Sicherheitsrat findet keinen neuen UN-Generalsekretär",
+      "text": "Nach elf gescheiterten Abstimmungen seit Juli will der UN-Sicherheitsrat laut Diplomaten eine Übergangsleitung bestimmen. Im Gespräch ist die Guyanerin Catherine Pollard. Der Rat berät am Montag, dann entscheidet die Generalversammlung. Guterres' Amtszeit endet am 31. Dezember.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
         },
         {
-          "name": "Jiji Press (nippon.com)",
-          "url": "https://www.nippon.com/en/articles/-/59168"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/"
         }
       ]
     },
     {
-      "headline": "Mindestens 15 Migranten sterben vor Lampedusa",
-      "text": "Das laut Überlebenden in Libyen gestartete Boot prallte nachts vor der italienischen Insel gegen Felsen. Unter den Toten sind acht Frauen und sieben Kinder, 32 wurden gerettet, zwei werden vermisst. Laut IOM starben oder verschwanden auf der Route 2026 über 1200 Menschen.",
+      "headline": "Mangione muss mehr als 35 Jahre ins Gefängnis",
+      "text": "Ein US-Bundesgericht verurteilte Luigi Mangione für die Tötung des UnitedHealthcare-Chefs Brian Thompson zu 35 Jahren und vier Monaten Haft. Die Anklage wollte lebenslang, die Verteidigung höchstens 25 Jahre. Im Februar soll zudem ein Mordprozess im Staat New York beginnen.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c9gklllyxd5xo"
+          "url": "https://www.bbc.com/news/articles/ck1l00re22gyo"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants"
+          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Dobrindt will AfD-Arbeitsgruppe laut Bericht nicht einberufen",
-      "text": "Im Bundesrat hatten zwölf Länder eine Bund-Länder-Gruppe gefordert, die bis 1. November 2027 Schritte gegen die AfD prüft. Laut Bild will Innenminister Dobrindt sie nicht einsetzen, da das AfD-geführte Sachsen-Anhalt beteiligt wäre. Justizministerin Hubig will zügig prüfen.",
+      "headline": "Tschentscher sieht Bundesratsvotum als Signal an Dobrindt",
+      "text": "Hamburgs Regierungschef Tschentscher sieht im Bundesratsvotum für eine Bund-Länder-Gruppe zu einem möglichen AfD-Verbot einen Auftrag an die Regierung. Innenminister Dobrindt verweist auf den Schutz von Geheimdienstwissen und will ein unabhängiges Gremium aus sechs Juristen.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/deutschland/politik/der-deutsche-bundesrat-stimmt-ueber-arbeitsgruppe-zu-pruefung-von-afd-verbotsverfahren-ab-ld.10096413"
         },
         {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/international/der-deutsche-bundesrat-stimmt-ueber-arbeitsgruppe-zu-pruefung-von-afd-verbotsverfahren-ab-ld.10096413"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
         }
       ]
     },
     {
-      "headline": "Bundesrat macht Weg für Spritpreisdeckel frei",
-      "text": "Die Länder riefen nach Zugeständnissen des Bundes nicht den Vermittlungsausschuss an, der Deckel soll ab 6. Januar gelten. Laut RWI dürfte er vor allem Preisspitzen verhindern. Der Tankrabatt von knapp 17 Cent je Liter endet zum Jahreswechsel, ebenso die 12-Uhr-Regel.",
+      "headline": "Parteispitzen schlagen Aigner als Bundespräsidentin vor",
+      "text": "Merz, Söder, Klingbeil und die Grünen-Chefs schlugen Bayerns Landtagspräsidentin Ilse Aigner in einem Brief an Klöckner als Nachfolgerin von Steinmeier vor. Ihre Wahl durch die Bundesversammlung am 30. Januar ist so gut wie sicher. Linke und AfD stellen eigene Kandidaten auf.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html"
-        },
+          "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Spritpreisdeckel kommt am 6. Januar",
+      "text": "Der Bundesrat stimmte dem Deckel nach Zugeständnissen des Bundes zu, ein Vermittlungsverfahren bleibt aus. Laut RWI dürfte er vor allem Preisspitzen kappen. Zum Jahresende entfallen der Tankrabatt von knapp 17 Cent je Liter und die 12-Uhr-Regel für Preiserhöhungen.",
+      "quellen": [
         {
           "name": "Spiegel",
           "url": "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966"
@@ -99,22 +101,12 @@
       ]
     },
     {
-      "headline": "Bund übernimmt die Hälfte des Panzerbauers KNDS",
-      "text": "Die KfW unterzeichnete am Freitag im Auftrag der Regierung den Vertrag zum Kauf von 50 Prozent am Hersteller des Leopard 2. Der Anteil gehörte bisher der Eigentümerfamilie von Krauss-Maffei Wegmann, die andere Hälfte hält weiter Frankreich. KNDS hat gut 11.000 Beschäftigte.",
+      "headline": "Bund sichert sich die Hälfte des Panzerbauers KNDS",
+      "text": "Für die Regierung unterschrieb die KfW am 18. Dezember den Vertrag über 50 Prozent am Hersteller des Leopard 2. Bisher gehörte KNDS je zur Hälfte Frankreich und der Eigentümerfamilie von Krauss-Maffei Wegmann. Frankreich behält seinen Anteil. KNDS hat gut 11.000 Beschäftigte.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "IP-Adressen sollen drei Monate gespeichert werden",
-      "text": "Union und SPD beschlossen im Bundestag, dass Internetanbieter vergebene IP-Adressen ohne Anlass drei Monate speichern müssen. Zugriff ist nur bei Anfangsverdacht auf eine bestimmte Straftat erlaubt. Der Bundesdatenschutzbeauftragte hält das Gesetz für unverhältnismäßig.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html"
         }
       ]
     }
