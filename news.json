@@ -1,10 +1,10 @@
 {
   "datum": "2026-12-20",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Dutzende Polizisten bei Protest gegen Eisenkot verletzt",
-      "text": "Bei der bisher größten Kundgebung gegen Israels Regierungschef Gadi Eisenkot in Tel Aviv wurden laut Polizei 43 Beamte verletzt und 45 Menschen festgenommen. Ex-Premier Netanyahu unterstützt die Proteste. Eisenkot sagte seinem Kabinett, man werde der Gewalt nicht nachgeben.",
+      "headline": "Eisenkot will nach Krawallen in Tel Aviv nicht nachgeben",
+      "text": "Bei der bislang größten Kundgebung gegen Israels Regierungschef Gadi Eisenkot in Tel Aviv wurden laut Polizei 43 Beamte verletzt und 45 Menschen festgenommen. Ex-Premier Netanyahu unterstützt die Proteste. Eisenkot sagte seinem Kabinett, man werde der Gewalt nicht nachgeben.",
       "quellen": [
         {
           "name": "BBC",
@@ -17,22 +17,22 @@
       ]
     },
     {
-      "headline": "Rumänien gibt Russland Schuld an Angriffen auf Frachter",
-      "text": "Präsident Nicușor Dan sieht keinen Zweifel, dass die Drohnen gegen drei Frachtschiffe vor Rumäniens Küste am Freitag von der Krim starteten. Ein Kapitän wird vermisst. Seit Oktober wurden in der Region 18 Schiffe getroffen. Russland bestreitet, Nachbarn der Ukraine anzugreifen.",
+      "headline": "Ukraine greift die Krim-Brücke erneut an",
+      "text": "Laut ukrainischem Generalstab ist der Bahnverkehr über die Krim-Brücke nach neuen Angriffen völlig gestoppt. Der von Russland eingesetzte Krim-Chef sprach von mehr als 200 Drohnen und Raketen. Russische Angriffe töteten laut Behörden binnen eines Tages sieben Menschen.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo"
+          "url": "https://www.bbc.com/news/articles/cxnvvyqjeldzo"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.thestar.com.my/news/world/2026/12/19/three-black-sea-ships-struck-by-drones-romania-says"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/"
         }
       ]
     },
     {
       "headline": "Serbien bittet um internationale Hilfe bei Ermittlungen",
-      "text": "Nach der Explosion in der Sprengstofffabrik Prva Iskra bei Belgrad mit 16 Toten und mehr als 1700 Verletzten will Serbien internationale Experten hinzuziehen. Laut New York Times vermuten US-Geheimdienste den russischen Militärgeheimdienst GRU dahinter. Moskau weist das zurück.",
+      "text": "Eine Woche nach der Explosion in der Fabrik Prva Iskra bei Belgrad mit 16 Toten und über 1700 Verletzten will Serbien internationale Experten hinzuziehen. Laut New York Times vermuten US-Geheimdienste den russischen Militärgeheimdienst GRU dahinter. Moskau weist das zurück.",
       "quellen": [
         {
           "name": "BBC",
@@ -52,11 +52,11 @@
     },
     {
       "headline": "Kubas Präsident warnt die USA vor einem Angriff",
-      "text": "Präsident Díaz-Canel sagte vor dem Parlament, Kuba wolle keinen Krieg mit den USA, werde sich bei einem Angriff aber wehren, und bot Dialog an. Trump hatte laut AFP gesagt, in Kuba werde binnen zwei Jahren etwas sehr Dramatisches und Positives geschehen, womöglich schneller.",
+      "text": "Präsident Díaz-Canel sagte vor dem Parlament, er wolle keine militärische Konfrontation mit den USA, Kuba sei auf einen Angriff aber vorbereitet. Er bot Dialog an. Trump hatte laut AFP gesagt, in Kuba werde binnen zwei Jahren etwas sehr Dramatisches und Positives geschehen.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
+          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"
         },
         {
           "name": "AFP (Jamaica Observer)",
@@ -67,8 +67,8 @@
   ],
   "national": [
     {
-      "headline": "Özdemir fordert Kompromiss im Streit um AfD-Verbotsprüfung",
-      "text": "Der Bundesrat will, dass Bund und Länder gemeinsam die Chancen eines AfD-Verbots prüfen. Baden-Württembergs Regierungschef Özdemir mahnt Kompromisse an. Innenminister Dobrindt will eine solche Arbeitsgruppe laut Bild nicht einsetzen. SPD, Grüne und Linke kritisieren ihn.",
+      "headline": "Bund und Länder streiten über Prüfung eines AfD-Verbots",
+      "text": "Zwölf Länder stimmten im Bundesrat für eine Bund-Länder-Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Innenminister Dobrindt bremst und will ein Gremium aus sechs Richtern. Die Regierungschefs Özdemir und Wüst mahnen einen Kompromiss an, Grüne und Linke kritisieren Dobrindt.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -91,22 +91,22 @@
       ]
     },
     {
+      "headline": "Islamistischer Gefährder in Berlin vorsorglich festgenommen",
+      "text": "Zehn Jahre nach dem Anschlag an der Gedächtniskirche nahm die Polizei in Berlin vorsorglich einen 23-jährigen islamistischen Gefährder fest. Laut Zeit soll er trotz Verbots Weihnachtsmärkte in Dortmund und Spandau besucht haben. Ein Richter sollte Gewahrsam bestätigen.",
+      "quellen": [
+        {
+          "name": "NZZ (dpa)",
+          "url": "https://www.nzz.ch/deutschland/deutschland-die-neuesten-meldungen-ld.10096403"
+        }
+      ]
+    },
+    {
       "headline": "Bund übernimmt die Hälfte des Panzerbauers KNDS",
       "text": "Die KfW hat für die Bundesregierung einen Vertrag über den Kauf von 50 Prozent des deutsch-französischen Rüstungskonzerns KNDS unterzeichnet. Die andere Hälfte hält weiter Frankreich. KNDS baut unter anderem den Leopard 2 und hat gut 11.000 Beschäftigte.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Berliner Polizei nimmt islamistischen Gefährder fest",
-      "text": "Ein Jahrzehnt nach dem Anschlag an der Berliner Gedächtniskirche nahm die Berliner Polizei einen 23-jährigen islamistischen Gefährder vorsorglich fest. Laut Zeit soll er trotz Verbots Weihnachtsmärkte in Dortmund und Spandau besucht haben. Ein Richter sollte Gewahrsam bestätigen.",
-      "quellen": [
-        {
-          "name": "NZZ (dpa)",
-          "url": "https://www.nzz.ch/deutschland/deutschland-die-neuesten-meldungen-ld.10096403"
         }
       ]
     }
