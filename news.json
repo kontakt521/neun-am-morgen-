@@ -1,20 +1,10 @@
 {
   "datum": "2026-12-20",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Iran meldet vier Tanker-Explosionen an einem Tag bei Hormus",
-      "text": "Laut den Revolutionsgarden explodierten am Samstag binnen Stunden vier Öltanker rund um die Straße von Hormus, zwei nach Minentreffern, zwei beim Umladen von Rohöl auf See. Unabhängig bestätigt ist das nicht. Das US-Zentralkommando hatte ähnliche Angaben zuvor zurückgewiesen.",
-      "quellen": [
-        {
-          "name": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"
-        }
-      ]
-    },
-    {
-      "headline": "Tausende protestieren in Tel Aviv gegen Regierung Eisenkot",
-      "text": "Bei der bisher größten Kundgebung gegen Israels neuen Regierungschef Gadi Eisenkot wurden laut Polizei 29 Beamte verletzt und mindestens 20 Menschen festgenommen. Demonstranten blockierten eine Autobahn und warfen Steine. Netanyahu hatte zu den Protesten aufgerufen.",
+      "headline": "Dutzende Polizisten bei Protest gegen Eisenkot verletzt",
+      "text": "Bei der bisher größten Kundgebung gegen Israels Regierungschef Gadi Eisenkot in Tel Aviv wurden laut Polizei 43 Beamte verletzt und 45 Menschen festgenommen. Ex-Premier Netanyahu unterstützt die Proteste. Eisenkot sagte seinem Kabinett, man werde der Gewalt nicht nachgeben.",
       "quellen": [
         {
           "name": "BBC",
@@ -27,90 +17,96 @@
       ]
     },
     {
-      "headline": "US-Geheimdienste vermuten Russland hinter Explosion in Serbien",
-      "text": "Laut US-Geheimdiensten steckt der russische Militärgeheimdienst GRU hinter der Explosion in der Sprengstofffabrik Prva Iskra bei Belgrad, berichtet die New York Times. Moskau bestreitet das. Serbien bittet um internationale Hilfe. Mehr als 1700 Menschen wurden verletzt.",
+      "headline": "Rumänien gibt Russland Schuld an Angriffen auf Frachter",
+      "text": "Präsident Nicușor Dan sieht keinen Zweifel, dass die Drohnen gegen drei Frachtschiffe vor Rumäniens Küste am Freitag von der Krim starteten. Ein Kapitän wird vermisst. Seit Oktober wurden in der Region 18 Schiffe getroffen. Russland bestreitet, Nachbarn der Ukraine anzugreifen.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.thestar.com.my/news/world/2026/12/19/three-black-sea-ships-struck-by-drones-romania-says"
+        }
+      ]
+    },
+    {
+      "headline": "Serbien bittet um internationale Hilfe bei Ermittlungen",
+      "text": "Nach der Explosion in der Sprengstofffabrik Prva Iskra bei Belgrad mit 16 Toten und mehr als 1700 Verletzten will Serbien internationale Experten hinzuziehen. Laut New York Times vermuten US-Geheimdienste den russischen Militärgeheimdienst GRU dahinter. Moskau weist das zurück.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/c8r4g4v691xgo"
-        },
+        }
+      ]
+    },
+    {
+      "headline": "Huthi-Drohne trifft laut Koalition Gasanlage in Dschidda",
+      "text": "Laut der saudisch geführten Koalition griffen die Huthis am Sonntag eine Flüssiggasanlage der Firma Khazeen in Dschidda mit einer Drohne an. Die Koalition kündigte eine entschlossene Antwort an. Die Huthis hatten zuvor Angriffe auf saudische Häfen am Roten Meer angedroht.",
+      "quellen": [
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
         }
       ]
     },
     {
       "headline": "Kubas Präsident warnt die USA vor einem Angriff",
-      "text": "Präsident Díaz-Canel sagte vor dem Parlament, Kuba wolle keinen Krieg mit den USA, werde sich bei einem Angriff aber wehren, und bot Dialog an. Laut US-Medien ist die Gefahr einer US-Invasion zuletzt gestiegen. Die Regierung erwartet 2026 ein Minus von zwölf Prozent beim BIP.",
+      "text": "Präsident Díaz-Canel sagte vor dem Parlament, Kuba wolle keinen Krieg mit den USA, werde sich bei einem Angriff aber wehren, und bot Dialog an. Trump hatte laut AFP gesagt, in Kuba werde binnen zwei Jahren etwas sehr Dramatisches und Positives geschehen, womöglich schneller.",
       "quellen": [
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
-        }
-      ]
-    },
-    {
-      "headline": "Huthis greifen erneut Kraftwerke in Saudi-Arabien an",
-      "text": "Die Huthis melden Treffer auf drei Kraftwerke in der saudischen Region Dschasan und fordern die Räumung aller saudischen Häfen am Roten Meer. Ihre Agentur Saba wirft Saudi-Arabien Angriffe in Sanaa mit sieben Toten vor. Die Kämpfe nahmen seit dem 10. Dezember zu.",
-      "quellen": [
+        },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+          "name": "AFP (Jamaica Observer)",
+          "url": "https://www.jamaicaobserver.com/2026/12/18/trump-predicts-dramatic-events-cuba/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Özdemir dringt auf Einigung über AfD-Arbeitsgruppe",
-      "text": "Baden-Württembergs Regierungschef Özdemir ruft Bund und Länder auf, sich auf eine gemeinsame Prüfung eines AfD-Verbots zu verständigen. Innenminister Dobrindt will die vom Bundesrat verlangte Arbeitsgruppe laut Bild nicht einsetzen und wirbt für ein Gremium aus sechs Richtern.",
+      "headline": "Özdemir fordert Kompromiss im Streit um AfD-Verbotsprüfung",
+      "text": "Der Bundesrat will, dass Bund und Länder gemeinsam die Chancen eines AfD-Verbots prüfen. Baden-Württembergs Regierungschef Özdemir mahnt Kompromisse an. Innenminister Dobrindt will eine solche Arbeitsgruppe laut Bild nicht einsetzen. SPD, Grüne und Linke kritisieren ihn.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
         },
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/afd-verbotsverfahren-cem-oezdemir-draengt-auf-bund-laender-kooperation-a-3d5e97e7-8b75-4245-8555-a4d10b79f7d1"
-        }
-      ]
-    },
-    {
-      "headline": "Festgenommener Islamist bleibt bis Weihnachten in Gewahrsam",
-      "text": "Ein Richter ordnete an, den in Berlin festgenommenen 23-jährigen islamistischen Gefährder bis zum 25. Dezember in Gewahrsam zu behalten. Er soll trotz Verbots Weihnachtsmärkte besucht haben. Die Polizei durchsuchte seine Wohnung wegen eines möglichen Anschlagsplans.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
-        },
-        {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/deutschland-die-neuesten-meldungen-ld.10096403"
-        }
-      ]
-    },
-    {
-      "headline": "Zwei Tote bei Zusammenstoß von ICE und Auto in Brandenburg",
-      "text": "Zwischen Potsdam und Werder erfasste ein ICE an einem Bahnübergang ein Auto, beide Insassen starben. Rund 120 Reisende blieben unverletzt. Ob die Schranke geschlossen war, ist offen. Laut DB InfraGO drohen im Fernverkehr voraussichtlich bis 23. Dezember Einschränkungen.",
-      "quellen": [
-        {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/panorama/ice-unfall-brandenburg-tote-100.html"
-        },
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/panorama/weiter-verzoegerungen-im-zugverkehr-nach-toedlichem-ice-unfall-a-4e69b29b-7f2c-4226-b064-12ce83326c6f"
+          "url": "https://www.zdfheute.de/politik/deutschland/dobrindt-kritik-afd-verbot-pruefung-100.html"
         }
       ]
     },
     {
-      "headline": "Parteispitzen schlagen Aigner als Bundespräsidentin vor",
-      "text": "Merz, Söder, Klingbeil und die Grünen-Chefs schlugen Ilse Aigner per Brief an Klöckner als Nachfolgerin Steinmeiers vor. Ihre Parteien haben in der Bundesversammlung, die am 30. Januar wählt, eine große Mehrheit. Linke und AfD schicken eigene Bewerber ins Rennen.",
+      "headline": "SPD-Präsidium legt Personalpaket für neue Führung vor",
+      "text": "Das SPD-Präsidium hat ein Personaltableau für die künftige Führung um Manuela Schwesig und Hubertus Heil beschlossen. Es soll sechs Stellvertreter geben, darunter NRW-Landeschefin Sarah Philipp und Bremens Bürgermeister Bovenschulte. Gewählt wird im Januar auf dem Parteitag.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Bund übernimmt die Hälfte des Panzerbauers KNDS",
+      "text": "Die KfW hat für die Bundesregierung einen Vertrag über den Kauf von 50 Prozent des deutsch-französischen Rüstungskonzerns KNDS unterzeichnet. Die andere Hälfte hält weiter Frankreich. KNDS baut unter anderem den Leopard 2 und hat gut 11.000 Beschäftigte.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Berliner Polizei nimmt islamistischen Gefährder fest",
+      "text": "Ein Jahrzehnt nach dem Anschlag an der Berliner Gedächtniskirche nahm die Berliner Polizei einen 23-jährigen islamistischen Gefährder vorsorglich fest. Laut Zeit soll er trotz Verbots Weihnachtsmärkte in Dortmund und Spandau besucht haben. Ein Richter sollte Gewahrsam bestätigen.",
+      "quellen": [
+        {
+          "name": "NZZ (dpa)",
+          "url": "https://www.nzz.ch/deutschland/deutschland-die-neuesten-meldungen-ld.10096403"
         }
       ]
     }
