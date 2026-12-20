@@ -1,114 +1,106 @@
 {
-  "datum": "2026-12-19",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-20",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Iran meldet zwei weitere Tanker-Explosionen bei Hormus",
-      "text": "Laut den Revolutionsgarden explodierten am Samstag zwei weitere Tanker nach Minentreffern im Bereich von Hormus. Tanker, die Öl ohne Erlaubnis auf See umladen, wollen sie schärfer überwachen. Laut Reuters trafen Irans Angriffe zuvor binnen 24 Stunden mindestens acht Öltanker.",
+      "headline": "Iran meldet vier Tanker-Explosionen an einem Tag bei Hormus",
+      "text": "Laut den Revolutionsgarden explodierten am Samstag binnen Stunden vier Öltanker rund um die Straße von Hormus, zwei nach Minentreffern, zwei beim Umladen von Rohöl auf See. Unabhängig bestätigt ist das nicht. Das US-Zentralkommando hatte ähnliche Angaben zuvor zurückgewiesen.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"
         }
       ]
     },
     {
-      "headline": "Rumänien beschuldigt Russland nach Angriff auf Frachter",
-      "text": "Die Drohnen, die am Freitag drei Frachter vor Rumäniens Küste trafen, kamen laut Präsident Nicușor Dan nach ihren Flugbahnen von der Krim. Russland bestreitet Angriffe auf Handelsschiffe in der Region. Am Samstag schoss eine rumänische F-16 eine Drohne über dem Schwarzen Meer ab.",
+      "headline": "Tausende protestieren in Tel Aviv gegen Regierung Eisenkot",
+      "text": "Bei der bisher größten Kundgebung gegen Israels neuen Regierungschef Gadi Eisenkot wurden laut Polizei 29 Beamte verletzt und mindestens 20 Menschen festgenommen. Demonstranten blockierten eine Autobahn und warfen Steine. Netanyahu hatte zu den Protesten aufgerufen.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo"
+          "url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+        }
+      ]
+    },
+    {
+      "headline": "US-Geheimdienste vermuten Russland hinter Explosion in Serbien",
+      "text": "Laut US-Geheimdiensten steckt der russische Militärgeheimdienst GRU hinter der Explosion in der Sprengstofffabrik Prva Iskra bei Belgrad, berichtet die New York Times. Moskau bestreitet das. Serbien bittet um internationale Hilfe. Mehr als 1700 Menschen wurden verletzt.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c8r4g4v691xgo"
         },
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
+          "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
         }
       ]
     },
     {
-      "headline": "Trump droht Südkorea mit Abzug der US-Truppen",
-      "text": "Beim Treffen mit Lee in Mar-a-Lago nannte Trump ein Handelsdefizit von 90 Milliarden Dollar und drohte ohne Einigung über Handel und Militärkosten mit dem Truppenabzug. Lee will die Wehrausgaben langfristig auf 3,5 Prozent des BIP heben. Trump will 2027 Kim Jong Un treffen.",
+      "headline": "Kubas Präsident warnt die USA vor einem Angriff",
+      "text": "Präsident Díaz-Canel sagte vor dem Parlament, Kuba wolle keinen Krieg mit den USA, werde sich bei einem Angriff aber wehren, und bot Dialog an. Laut US-Medien ist die Gefahr einer US-Invasion zuletzt gestiegen. Die Regierung erwartet 2026 ein Minus von zwölf Prozent beim BIP.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
-        },
-        {
-          "name": "Yonhap",
-          "url": "https://en.yna.co.kr/view/AEN20261219000655315?section=national/politics"
+          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
         }
       ]
     },
     {
-      "headline": "Hunderte Festnahmen bei Protesten in Frankreich",
-      "text": "Bei landesweiten Protesten gegen hohe Lebenshaltungskosten nahm die Polizei laut Innenministerium bis zum Nachmittag 370 Menschen fest, 44 davon in Paris. Rund 70.000 Polizisten und Gendarmen sollten im Einsatz sein. Mit etwa 73.000 Teilnehmern kamen weit weniger als im Herbst.",
-      "quellen": [
-        {
-          "name": "CNN",
-          "url": "https://uk.news.yahoo.com/retailers-fear-shopping-disruption-france-130854178.html"
-        }
-      ]
-    },
-    {
-      "headline": "Sicherheitsrat will Übergangsleitung für die UN",
-      "text": "Nach elf gescheiterten Wahlgängen seit Juli soll laut Diplomaten vorerst eine Übergangsleitung die UN führen. Im Gespräch ist die Guyanerin Catherine Pollard. Der Sicherheitsrat berät am Montag, dann entscheidet die Generalversammlung. Guterres' Amtszeit endet am 31. Dezember.",
+      "headline": "Huthis greifen erneut Kraftwerke in Saudi-Arabien an",
+      "text": "Die Huthis melden Treffer auf drei Kraftwerke in der saudischen Region Dschasan und fordern die Räumung aller saudischen Häfen am Roten Meer. Ihre Agentur Saba wirft Saudi-Arabien Angriffe in Sanaa mit sieben Toten vor. Die Kämpfe nahmen seit dem 10. Dezember zu.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/"
+          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Berliner Polizei nimmt islamistischen Gefährder fest",
-      "text": "Am Jahrestag des Breitscheidplatz-Anschlags nahm die Berliner Polizei vorsorglich einen 23-jährigen Islamisten fest. Laut Berichten besuchte er trotz Verbots Weihnachtsmärkte. Sein Handy soll zeigen, ob er einen Anschlag plante. 2016 steuerte Anis Amri einen Lkw in den Markt.",
+      "headline": "Özdemir dringt auf Einigung über AfD-Arbeitsgruppe",
+      "text": "Baden-Württembergs Regierungschef Özdemir ruft Bund und Länder auf, sich auf eine gemeinsame Prüfung eines AfD-Verbots zu verständigen. Innenminister Dobrindt will die vom Bundesrat verlangte Arbeitsgruppe laut Bild nicht einsetzen und wirbt für ein Gremium aus sechs Richtern.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/festnahme-islamist-anschlag-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
+        },
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/afd-verbotsverfahren-cem-oezdemir-draengt-auf-bund-laender-kooperation-a-3d5e97e7-8b75-4245-8555-a4d10b79f7d1"
+        }
+      ]
+    },
+    {
+      "headline": "Festgenommener Islamist bleibt bis Weihnachten in Gewahrsam",
+      "text": "Ein Richter ordnete an, den in Berlin festgenommenen 23-jährigen islamistischen Gefährder bis zum 25. Dezember in Gewahrsam zu behalten. Er soll trotz Verbots Weihnachtsmärkte besucht haben. Die Polizei durchsuchte seine Wohnung wegen eines möglichen Anschlagsplans.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
         },
         {
           "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/politik/der-anschlag-der-deutschland-veraenderte-ld.10093085"
+          "url": "https://www.nzz.ch/deutschland/deutschland-die-neuesten-meldungen-ld.10096403"
         }
       ]
     },
     {
-      "headline": "SPD-Präsidium legt Personalpaket für neue Spitze vor",
-      "text": "Das SPD-Präsidium hat die Vorschläge für die Führung um Schwesig und Heil beschlossen. Ein neuer sechster Vizeposten soll an die Europaabgeordnete Delara Burkard gehen. Klingbeil tritt nicht mehr an, will aber Vizekanzler bleiben. Gewählt wird Mitte Januar in Bremen.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html"
-        },
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-heil-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Dobrindt will AfD-Arbeitsgruppe laut Bericht nicht einsetzen",
-      "text": "Innenminister Dobrindt will die vom Bundesrat verlangte Arbeitsgruppe zu einem AfD-Verbot laut Bild nicht einberufen, weil daran auch Sachsen-Anhalt mit seiner AfD-Regierung beteiligt wäre. Zwölf der 16 Länder waren dafür. Justizministerin Hubig warb für eine zügige Prüfung.",
+      "headline": "Zwei Tote bei Zusammenstoß von ICE und Auto in Brandenburg",
+      "text": "Zwischen Potsdam und Werder erfasste ein ICE an einem Bahnübergang ein Auto, beide Insassen starben. Rund 120 Reisende blieben unverletzt. Ob die Schranke geschlossen war, ist offen. Laut DB InfraGO drohen im Fernverkehr voraussichtlich bis 23. Dezember Einschränkungen.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/afd-verbotsverfahren-arbeitsgruppe-dobrindt-dagegen-100.html"
+          "url": "https://www.zdfheute.de/panorama/ice-unfall-brandenburg-tote-100.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/panorama/weiter-verzoegerungen-im-zugverkehr-nach-toedlichem-ice-unfall-a-4e69b29b-7f2c-4226-b064-12ce83326c6f"
         }
       ]
     },
