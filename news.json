@@ -1,10 +1,24 @@
 {
   "datum": "2026-12-20",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
+      "headline": "Hisbollah-Großdemo in Beirut endet mit Schüssen",
+      "text": "Zehntausende Anhänger der Hisbollah protestierten im Zentrum Beiruts gegen die Regierung, die die Miliz entwaffnen will. Als die Menge abzog, fielen Schüsse, laut BBC starb mindestens ein Mensch. Hisbollah-Chef Naim Kassem forderte, den US-Botschafter auszuweisen.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cq3dd9xlz8x9o"
+        },
+        {
+          "name": "Naharnet",
+          "url": "https://www.naharnet.com/stories/en/324572-gunfire-and-clashes-in-beirut-as-hezbollah-supporters-leave-downtown-rally"
+        }
+      ]
+    },
+    {
       "headline": "Eisenkot will nach Krawallen in Tel Aviv nicht nachgeben",
-      "text": "Bei der bislang größten Kundgebung gegen Israels Regierungschef Gadi Eisenkot in Tel Aviv wurden laut Polizei 43 Beamte verletzt und 45 Menschen festgenommen. Ex-Premier Netanyahu unterstützt die Proteste. Eisenkot sagte seinem Kabinett, man werde der Gewalt nicht nachgeben.",
+      "text": "Bei der bislang größten Kundgebung gegen Regierungschef Gadi Eisenkot in Tel Aviv wurden laut Polizei 43 Beamte verletzt und 45 Menschen festgenommen. Netanyahu ruft zu landesweiten Protesten auf, um die Regierung zu stürzen. Eisenkot sagte, man werde der Gewalt nicht nachgeben.",
       "quellen": [
         {
           "name": "BBC",
@@ -17,8 +31,8 @@
       ]
     },
     {
-      "headline": "Ukraine greift die Krim-Brücke erneut an",
-      "text": "Laut ukrainischem Generalstab ist der Bahnverkehr über die Krim-Brücke nach neuen Angriffen völlig gestoppt. Der von Russland eingesetzte Krim-Chef sprach von mehr als 200 Drohnen und Raketen. Russische Angriffe töteten laut Behörden binnen eines Tages sieben Menschen.",
+      "headline": "Ukraine legt Bahnverkehr über die Krim-Brücke lahm",
+      "text": "Laut ukrainischem Generalstab trafen Raketen und Drohnen den Bahnteil der Krim-Brücke über 20-mal, die Verbindung zur Krim sei unterbrochen. Der von Russland eingesetzte Krim-Chef Aksjonow sprach von über 200 Drohnen und Raketen. Später fiel auf der Krim überall der Strom aus.",
       "quellen": [
         {
           "name": "BBC",
@@ -26,17 +40,7 @@
         },
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/"
-        }
-      ]
-    },
-    {
-      "headline": "Serbien bittet um internationale Hilfe bei Ermittlungen",
-      "text": "Eine Woche nach der Explosion in der Fabrik Prva Iskra bei Belgrad mit 16 Toten und über 1700 Verletzten will Serbien internationale Experten hinzuziehen. Laut New York Times vermuten US-Geheimdienste den russischen Militärgeheimdienst GRU dahinter. Moskau weist das zurück.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c8r4g4v691xgo"
+          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/"
         }
       ]
     },
@@ -51,16 +55,12 @@
       ]
     },
     {
-      "headline": "Kubas Präsident warnt die USA vor einem Angriff",
-      "text": "Präsident Díaz-Canel sagte vor dem Parlament, er wolle keine militärische Konfrontation mit den USA, Kuba sei auf einen Angriff aber vorbereitet. Er bot Dialog an. Trump hatte laut AFP gesagt, in Kuba werde binnen zwei Jahren etwas sehr Dramatisches und Positives geschehen.",
+      "headline": "Kuba bietet den USA erneut Dialog an",
+      "text": "Kubas UN-Botschafter Ernesto Soberón sagte, sein Land wolle keine militärische Konfrontation mit den USA und sei zu einem Dialog auf Augenhöhe bereit. Präsident Díaz-Canel nannte Kuba bereit zur Verteidigung. US-Außenminister Rubio will den Wandel in Kuba beschleunigen.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"
-        },
-        {
-          "name": "AFP (Jamaica Observer)",
-          "url": "https://www.jamaicaobserver.com/2026/12/18/trump-predicts-dramatic-events-cuba/"
+          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
         }
       ]
     }
@@ -68,15 +68,15 @@
   "national": [
     {
       "headline": "Bund und Länder streiten über Prüfung eines AfD-Verbots",
-      "text": "Zwölf Länder stimmten im Bundesrat für eine Bund-Länder-Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Innenminister Dobrindt bremst und will ein Gremium aus sechs Richtern. Die Regierungschefs Özdemir und Wüst mahnen einen Kompromiss an, Grüne und Linke kritisieren Dobrindt.",
+      "text": "Zwölf Länder hatten im Bundesrat ein Gremium von Bund und Ländern verlangt, das ein AfD-Verbot prüfen soll. Mehrere Länderchefs drängen auf Einigung. Innenminister Dobrindt will die Kommission nicht einsetzen, weil auch Sachsen-Anhalt mit seiner AfD-Regierung beteiligt wäre.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/dobrindt-kritik-afd-verbot-pruefung-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/mehrere-ministerpraesidenten-draengen-auf-bund-laender-kompromiss-100.html"
         }
       ]
     },
@@ -91,9 +91,13 @@
       ]
     },
     {
-      "headline": "Islamistischer Gefährder in Berlin vorsorglich festgenommen",
-      "text": "Zehn Jahre nach dem Anschlag an der Gedächtniskirche nahm die Polizei in Berlin vorsorglich einen 23-jährigen islamistischen Gefährder fest. Laut Zeit soll er trotz Verbots Weihnachtsmärkte in Dortmund und Spandau besucht haben. Ein Richter sollte Gewahrsam bestätigen.",
+      "headline": "Islamistischer Gefährder bis 25. Dezember in Gewahrsam",
+      "text": "Ein Jahrzehnt nach dem Anschlag am Breitscheidplatz nahm die Berliner Polizei einen 23-jährigen islamistischen Gefährder vorsorglich fest. Er soll trotz Verbots Weihnachtsmärkte in Berlin und Dortmund besucht haben. Bis einschließlich 25. Dezember bleibt er in Gewahrsam.",
       "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
+        },
         {
           "name": "NZZ (dpa)",
           "url": "https://www.nzz.ch/deutschland/deutschland-die-neuesten-meldungen-ld.10096403"
@@ -102,11 +106,11 @@
     },
     {
       "headline": "Bund übernimmt die Hälfte des Panzerbauers KNDS",
-      "text": "Die KfW hat für die Bundesregierung einen Vertrag über den Kauf von 50 Prozent des deutsch-französischen Rüstungskonzerns KNDS unterzeichnet. Die andere Hälfte hält weiter Frankreich. KNDS baut unter anderem den Leopard 2 und hat gut 11.000 Beschäftigte.",
+      "text": "Die KfW hat für die Bundesregierung einen Vertrag über den Kauf von 50 Prozent des deutsch-französischen Panzerbauers KNDS unterzeichnet. Die andere Hälfte hält weiter Frankreich. KNDS baut unter anderem den Leopard 2 und hat gut 11.000 Beschäftigte.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
+          "name": "Stuttgarter Zeitung (dpa)",
+          "url": "https://www.stuttgarter-zeitung.de/wirtschaft/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein-79875652.html"
         }
       ]
     }
