@@ -1,10 +1,10 @@
 {
-  "datum": "2026-12-20",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-21",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Hisbollah-Großdemo in Beirut endet mit Schüssen",
-      "text": "Zehntausende Anhänger der Hisbollah protestierten im Zentrum Beiruts gegen die Regierung, die die Miliz entwaffnen will. Als die Menge abzog, fielen Schüsse, laut BBC starb mindestens ein Mensch. Hisbollah-Chef Naim Kassem forderte, den US-Botschafter auszuweisen.",
+      "headline": "Tödliche Schüsse nach Hisbollah-Großdemo in Beirut",
+      "text": "Laut AFP demonstrierten mehr als 150.000 Hisbollah-Anhänger in Beirut gegen die Regierung, die die Miliz entwaffnen will. Beim Abzug fielen Schüsse, laut Medienberichten starben ein Mann und eine Frau. Hisbollah-Chef Kassem forderte, den US-Botschafter auszuweisen.",
       "quellen": [
         {
           "name": "BBC",
@@ -18,21 +18,31 @@
     },
     {
       "headline": "Eisenkot will nach Krawallen in Tel Aviv nicht nachgeben",
-      "text": "Bei der bislang größten Kundgebung gegen Regierungschef Gadi Eisenkot in Tel Aviv wurden laut Polizei 43 Beamte verletzt und 45 Menschen festgenommen. Netanyahu ruft zu landesweiten Protesten auf, um die Regierung zu stürzen. Eisenkot sagte, man werde der Gewalt nicht nachgeben.",
+      "text": "Bei der bisher größten Demo gegen Regierungschef Eisenkot in Tel Aviv wurden laut Polizei 43 Beamte verletzt und 45 Menschen festgenommen. Minister Golan macht Netanyahu, der zum Protest aufgerufen hatte, für die Gewalt verantwortlich. Eisenkot will der Gewalt nicht nachgeben.",
       "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o"
-        },
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+        },
+        {
+          "name": "Naharnet",
+          "url": "https://www.naharnet.com/stories/en/324564-eisenkot-vows-no-surrender-after-violent-anti-government-protests"
+        }
+      ]
+    },
+    {
+      "headline": "Eurojust soll Serbien bei Aufklärung der Explosion helfen",
+      "text": "Ein Team der EU-Agentur Eurojust soll ab Montag helfen, die Ursache der Explosion in einer serbischen Munitionsfabrik mit 16 Toten zu klären. Laut New York Times vermuten US-Geheimdienste Russlands Militärgeheimdienst dahinter. Moskau bestreitet jede Beteiligung.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cvrllr2w18n0o"
         }
       ]
     },
     {
       "headline": "Ukraine legt Bahnverkehr über die Krim-Brücke lahm",
-      "text": "Laut ukrainischem Generalstab trafen Raketen und Drohnen den Bahnteil der Krim-Brücke über 20-mal, die Verbindung zur Krim sei unterbrochen. Der von Russland eingesetzte Krim-Chef Aksjonow sprach von über 200 Drohnen und Raketen. Später fiel auf der Krim überall der Strom aus.",
+      "text": "Laut ukrainischem Generalstab trafen Raketen und Drohnen den Bahnteil der Krim-Brücke über 20-mal, die Verbindung zur Krim sei unterbrochen. Der von Russland eingesetzte Krim-Chef sprach von über 200 Drohnen und Raketen. Später fiel auf der gesamten besetzten Krim der Strom aus.",
       "quellen": [
         {
           "name": "BBC",
@@ -45,30 +55,24 @@
       ]
     },
     {
-      "headline": "Huthi-Drohne trifft laut Koalition Gasanlage in Dschidda",
-      "text": "Laut der saudisch geführten Koalition griffen die Huthis am Sonntag eine Flüssiggasanlage der Firma Khazeen in Dschidda mit einer Drohne an. Die Koalition kündigte eine entschlossene Antwort an. Die Huthis hatten zuvor Angriffe auf saudische Häfen am Roten Meer angedroht.",
+      "headline": "Malaysias Premier Anwar verliert wichtigen Koalitionspartner",
+      "text": "Das Bündnis Barisan Nasional verlässt Malaysias Einheitsregierung, seine Minister treten zurück. Bündnischef und Vizepremier Ahmad Zahid Hamidi nannte als Grund verlorenes Vertrauen in Premier Anwar Ibrahim. Laut CNA stützen Anwar voraussichtlich weiter 126 der 222 Abgeordneten.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
-        }
-      ]
-    },
-    {
-      "headline": "Kuba bietet den USA erneut Dialog an",
-      "text": "Kubas UN-Botschafter Ernesto Soberón sagte, sein Land wolle keine militärische Konfrontation mit den USA und sei zu einem Dialog auf Augenhöhe bereit. Präsident Díaz-Canel nannte Kuba bereit zur Verteidigung. US-Außenminister Rubio will den Wandel in Kuba beschleunigen.",
-      "quellen": [
+          "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+        },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-barisan-nasional-umno-quits-pm-anwar-unity-government-6728701"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Bund und Länder streiten über Prüfung eines AfD-Verbots",
-      "text": "Zwölf Länder hatten im Bundesrat ein Gremium von Bund und Ländern verlangt, das ein AfD-Verbot prüfen soll. Mehrere Länderchefs drängen auf Einigung. Innenminister Dobrindt will die Kommission nicht einsetzen, weil auch Sachsen-Anhalt mit seiner AfD-Regierung beteiligt wäre.",
+      "headline": "Rhein und Wüst stützen Dobrindt im Streit um AfD-Prüfung",
+      "text": "Hessens Regierungschef Rhein befürwortet Innenminister Dobrindts Plan, ein Gremium unabhängiger Richter die Verfassungstreue der AfD prüfen zu lassen. NRW-Ministerpräsident Wüst sieht darin eine mögliche Brücke. Zwölf Länder wollen eine Bund-Länder-Arbeitsgruppe.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -76,41 +80,45 @@
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/mehrere-ministerpraesidenten-draengen-auf-bund-laender-kompromiss-100.html"
+          "url": "https://www.deutschlandfunk.de/dobrindt-bekommt-unterstuetzung-von-rhein-und-wuest-100.html"
         }
       ]
     },
     {
-      "headline": "SPD-Präsidium legt Personalpaket für neue Führung vor",
-      "text": "Das SPD-Präsidium hat ein Personaltableau für die künftige Führung um Manuela Schwesig und Hubertus Heil beschlossen. Es soll sechs Stellvertreter geben, darunter NRW-Landeschefin Sarah Philipp und Bremens Bürgermeister Bovenschulte. Gewählt wird im Januar auf dem Parteitag.",
+      "headline": "Weidels China-Kontakt womöglich Teil einer Geheimdienstaktion",
+      "text": "Laut BR wollte AfD-Chefin Weidel 2016 und 2017 nach China reisen, organisiert von einem Mitarbeiter der Außenhandelskammer in Peking. Womöglich war es eine Aktion von Chinas Geheimdienst. China sagte ab. Laut ihrem Sprecher war keine geheimdienstliche Einflussnahme erkennbar.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html"
+          "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
         }
       ]
     },
     {
-      "headline": "Islamistischer Gefährder bis 25. Dezember in Gewahrsam",
-      "text": "Ein Jahrzehnt nach dem Anschlag am Breitscheidplatz nahm die Berliner Polizei einen 23-jährigen islamistischen Gefährder vorsorglich fest. Er soll trotz Verbots Weihnachtsmärkte in Berlin und Dortmund besucht haben. Bis einschließlich 25. Dezember bleibt er in Gewahrsam.",
+      "headline": "Koalition verschiebt Einkommensteuerreform ins neue Jahr",
+      "text": "Union und SPD haben die Reform nicht rechtzeitig zum Jahresbeginn beschlossen. Die Union stimmt der höheren Reichensteuer nur bei gleichzeitigen Arbeitsmarktreformen zu, SPD-Finanzexpertin Heiligenstadt kritisiert das. Bei einer Einigung soll sie rückwirkend gelten.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
         },
+        {
+          "name": "Börsen-Zeitung (Reuters/dpa-AFX)",
+          "url": "https://www.boersen-zeitung.de/konjunktur-politik/union-beschluss-zur-einkommensteuerreform-nicht-mehr-in-diesem-jahr"
+        }
+      ]
+    },
+    {
+      "headline": "Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags",
+      "text": "Hinterbliebene, Helfer und Politiker haben in Magdeburg am zweiten Jahrestag des Anschlags auf den Weihnachtsmarkt der sechs Todesopfer gedacht. Abends bildeten viele Menschen eine Lichterkette, zur Tatzeit um 19.02 Uhr läuteten die Glocken. Der Täter hat Revision eingelegt.",
+      "quellen": [
         {
           "name": "NZZ (dpa)",
           "url": "https://www.nzz.ch/deutschland/deutschland-die-neuesten-meldungen-ld.10096403"
-        }
-      ]
-    },
-    {
-      "headline": "Bund übernimmt die Hälfte des Panzerbauers KNDS",
-      "text": "Die KfW hat für die Bundesregierung einen Vertrag über den Kauf von 50 Prozent des deutsch-französischen Panzerbauers KNDS unterzeichnet. Die andere Hälfte hält weiter Frankreich. KNDS baut unter anderem den Leopard 2 und hat gut 11.000 Beschäftigte.",
-      "quellen": [
+        },
         {
-          "name": "Stuttgarter Zeitung (dpa)",
-          "url": "https://www.stuttgarter-zeitung.de/wirtschaft/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein-79875652.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/gedenken-an-opfer-des-weihnachtsmarkt-anschlags-100.html"
         }
       ]
     }
