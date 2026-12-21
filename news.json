@@ -1,14 +1,14 @@
 {
   "datum": "2026-12-21",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Wochenrekord bei Angriffen auf Schiffe um Hormus",
-      "text": "Zwischen dem 14. und 20. Dezember wurden laut einer BBC-Auswertung von UKMTO-Daten mindestens 13 Schiffe in und um die Straße von Hormus angegriffen, so viele wie in keiner Woche seit Kriegsbeginn im Februar. Am Sonntag fingen ein Tanker und ein Frachter nach Treffern Feuer.",
+      "headline": "Weitere Schiffe in und bei der Straße von Hormus getroffen",
+      "text": "Die britische Behörde UKMTO meldet seit Sonntagabend drei Angriffe auf Schiffe in der Straße von Hormus und im Golf von Oman. Ein Tanker und ein Massengutfrachter gerieten in Brand. Irans Außenminister Araghchi sagt, sein Land werde sich dem Druck der USA nicht beugen.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmn002vzxyg9o"
+          "name": "ABC News",
+          "url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128440.html"
         },
         {
           "name": "Al Jazeera",
@@ -17,112 +17,116 @@
       ]
     },
     {
-      "headline": "Russland bringt Bahnreisende per Fähre auf die Krim",
-      "text": "Nach Angriffen der Ukraine auf den Bahnteil der Krim-Brücke sollen Reisende zwischen der Region Krasnodar und der Krim laut dem Büro von Russlands Vizepremier Nikitin per Fähre übersetzen. Voller Zugverkehr sei erst nach Reparatur möglich. Kiews Armee meldete über 20 Treffer.",
+      "headline": "Nahverkehr auf der Krim-Brücke rollt laut Behörden wieder",
+      "text": "Einen Tag nach ukrainischen Angriffen fahren laut dem von Russland eingesetzten Krim-Chef Aksjonow wieder Nahverkehrszüge über die Krim-Brücke. Fernreisende werden per Fähre befördert. Voller Zugverkehr ist laut dem Büro von Vizepremier Nikitin erst nach der Reparatur möglich.",
       "quellen": [
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/"
+          "name": "AP",
+          "url": "https://www.clickorlando.com/news/world/2026/12/21/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says/"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again"
+          "name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/21/train-traffic-on-crimean-bridge-resumes-after-being-halted-by-ukrainian-strike"
         }
       ]
     },
     {
-      "headline": "EU-Ermittler helfen bei Aufklärung der Explosion in Serbien",
-      "text": "Ein Team der EU-Behörde Eurojust sollte am Montag in Serbien eintreffen, um die Explosionen in der Sprengstofffabrik in Baric mit mindestens 16 Toten zu untersuchen. Laut New York Times vermuten US-Geheimdienste Russlands GRU dahinter. Moskau weist das zurück.",
+      "headline": "Haftbefehl gegen Libanons Ex-Premier Diab wegen Explosion",
+      "text": "Zur Explosion im Hafen von Beirut mit rund 220 Toten hat Richter Bitar laut einer Justizquelle Haftbefehle gegen Ex-Premier Diab und Ex-Armeechef Kahwaji erlassen. Kahwaji ist in Haft. Das Parlament soll klären, ob Ex-Präsident Aoun vor ein Sondergericht kommt.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe"
+          "name": "Asharq Al-Awsat (AFP)",
+          "url": "https://english.aawsat.com/arab-world/5355116-lebanon-begins-legal-action-against-ex-president-over-2020-port-blast"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.jpost.com/international/article-918892"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cvlyy8xxzl5po"
         }
       ]
     },
     {
-      "headline": "Netanjahu wirft Eisenkot Stopp eines Iran-Angriffs vor",
-      "text": "Oppositionsführer Netanjahu behauptet, Premier Eisenkots Regierung habe die von ihm am 9. Dezember angeordnete Vorbereitung eines großen Angriffs auf Iran gestoppt. Eisenkots Partei Jaschar nennt das Lüge. Netanjahu fordert einen Angriff notfalls ohne die USA.",
+      "headline": "US-Kongress will Export von KI-Chips strenger regeln",
+      "text": "Das Repräsentantenhaus sollte am Montag über ein Gesetz abstimmen, das der Senat einstimmig beschlossen hat. Es untersagt Exportlizenzen für moderne KI-Chips wie Nvidias Blackwell an Firmen in China und verlangt eine Nachverfolgung exportierter Chips. Peking droht mit Maßnahmen.",
       "quellen": [
         {
-          "name": "Ynetnews",
-          "url": "https://www.ynetnews.com/article/b1mllo8zxe"
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
         },
-        {
-          "name": "Jerusalem Post",
-          "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
-        }
-      ]
-    },
-    {
-      "headline": "China droht wegen US-Gesetzen zu KI-Chips mit Maßnahmen",
-      "text": "Der US-Senat hat einstimmig Gesetze für strengere Exportkontrollen bei KI-Chips beschlossen, am Montag sollte das Repräsentantenhaus abstimmen. China kündigt entschlossene Maßnahmen an. Hintergrund ist der Skandal um Nvidia und die Sorge, dass Chips illegal nach China gelangen.",
-      "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cqp88nw0nxyyo"
+        }
+      ]
+    },
+    {
+      "headline": "Russland weist Vorwürfe zur Explosion in Serbien zurück",
+      "text": "Moskau bestreitet, hinter der Explosion in der Sprengstofffabrik in Baric mit mindestens 16 Toten zu stecken, und will an Ermittlungen beteiligt werden. Laut New York Times sehen US-Geheimdienste den Dienst GRU als Urheber. Ein Eurojust-Team sollte am Montag eintreffen.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://www.jpost.com/international/article-918892"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "SPD wirbt im Streit um AfD-Prüfung für Kompromiss",
-      "text": "Die designierte SPD-Chefin Schwesig will Innenminister Dobrindts Idee eines Gremiums aus sechs Richtern in der vom Bundesrat geforderten Bund-Länder-Arbeitsgruppe beraten lassen. Hessens Regierungschef Rhein unterstützt Dobrindt. Die Regierung will zeitnah mit den Ländern reden.",
+      "headline": "Regierung will Streit um AfD-Prüfung mit Ländern klären",
+      "text": "Die Regierung will erst intern und dann mit den Ländern über die Prüfung eines AfD-Verbots reden. Innenminister Dobrindt lehnt die vom Bundesrat geforderte Arbeitsgruppe ab und schlägt ein Richtergremium vor. Hessen unterstützt ihn, SPD-geführte Länder pochen auf den Beschluss.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/weiter-keine-einigung-ueber-gremium-zur-pruefung-eines-afd-verbotsverfahrens-108.html"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefung-verfahren-vorschlaege-union-100.html"
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/afd-verbot-richter-gremium-laender-10725082"
         }
       ]
     },
     {
-      "headline": "IG Metall kündigt Warnstreiks bei Volkswagen an",
-      "text": "Die IG-Metall-Tarifkommission hat einstimmig beschlossen, ab Anfang Januar zu Warnstreiks bei VW aufzurufen. Sie verlangt für gut 120.000 Beschäftigte fünf Prozent mehr Lohn, VW will unter anderem Nullrunden 2027 und 2028. Der Konzern hält Warnstreiks für unangemessen.",
+      "headline": "VW hält angekündigte Warnstreiks für unangemessen",
+      "text": "Volkswagen kritisiert die ab Anfang Januar geplanten Warnstreiks der IG Metall und warnt vor teuren Produktionsausfällen. Die Gewerkschaft fordert fünf Prozent mehr Gehalt, der Konzern unter anderem Nullrunden 2027 und 2028. Am 7. Januar wird weiterverhandelt.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
+          "name": "SRF",
+          "url": "https://www.srf.ch/news/wirtschaft/tarifstreit-vw-drohen-ab-januar-neue-streiks"
         },
         {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/wirtschaft/umbruch-bei-vw-was-in-den-kommenden-tagen-zu-erwarten-ist-ld.10020783"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451692/"
         }
       ]
     },
     {
-      "headline": "Einkommensteuerreform kommt nicht mehr zum Jahresbeginn",
-      "text": "Union und SPD haben die Reform nicht rechtzeitig beschlossen und geben sich gegenseitig die Schuld. Die Union trägt die höhere Reichensteuer nur bei gleichzeitigen Arbeitsmarktreformen mit. Kommt eine Einigung, soll die Reform rückwirkend zum 1. Januar gelten.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
-        },
-        {
-          "name": "Börsen-Zeitung (Reuters/dpa-AFX)",
-          "url": "https://www.boersen-zeitung.de/konjunktur-politik/union-beschluss-zur-einkommensteuerreform-nicht-mehr-in-diesem-jahr"
-        }
-      ]
-    },
-    {
-      "headline": "Eigenanteil im Pflegeheim steigt auf 3.361 Euro im Monat",
-      "text": "Heimbewohner zahlen 2026 im ersten Jahr im Mittel 3.361 Euro monatlich selbst, ein Plus von knapp 16 Prozent gegenüber 2024. Das zeigt eine IW-Studie zu 10.800 Heimen. Teuerstes Land ist Baden-Württemberg, günstigstes Sachsen-Anhalt. Hauptgrund sind gestiegene Personalkosten.",
+      "headline": "Durchsuchung bei Zeit-Journalistin war rechtswidrig",
+      "text": "Ermittler hätten Interviews für einen Podcast der Zeit zum Fall Block nicht sicherstellen dürfen. Das entschied das Hanseatische Oberlandesgericht. Die Aufnahmen müssen gelöscht werden, der Quellenschutz gelte umfassend. Das Landgericht Hamburg hatte die Durchsuchung angeordnet.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/wirtschaft/pflege-steigende-kosten-pflegeheim-pflegeversicherung-100.html"
+          "url": "https://www.zdfheute.de/panorama/block-prozess-durchsuchungsanordnung-zeit-rechtswidrig-100.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/kosten-fuer-unterbringung-im-pflegeheim-ziehen-deutlich-an-100.html"
+          "url": "https://www.deutschlandfunk.de/oberlandesgericht-durchsuchungen-bei-zeit-journalistin-waren-rechtswidrig-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Verdi fordert Deckel für Eigenanteil im Pflegeheim",
+      "text": "Die Gewerkschaft Verdi verlangt eine sofortige Obergrenze für den Eigenanteil von Heimbewohnern. Er liegt laut einer IW-Studie im ersten Jahr bei mittleren 3.361 Euro monatlich und damit knapp 16 Prozent über dem Stand von 2024. Teurer wurde vor allem die Pflege selbst.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/verdi-fordert-deckelung-des-eigenanteils-fuer-pflegeheimbewohner-102.html"
         }
       ]
     }
