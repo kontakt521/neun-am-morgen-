@@ -1,110 +1,106 @@
 {
   "datum": "2026-12-21",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Zwei weitere Schiffe in der Straße von Hormus getroffen",
-      "text": "Ein Tanker und ein Frachter fingen laut der Behörde UKMTO nach Treffern in der Straße von Hormus Feuer, Opfer meldete sie nicht. Iran greift Schiffe abseits seiner Routen an, um die US-Blockade zu kontern. Experten und AFP sehen Drohnen und Raketen als Ursache, keine Minen.",
+      "headline": "Wochenrekord bei Angriffen auf Schiffe um Hormus",
+      "text": "Zwischen dem 14. und 20. Dezember wurden laut einer BBC-Auswertung von UKMTO-Daten mindestens 13 Schiffe in und um die Straße von Hormus angegriffen, so viele wie in keiner Woche seit Kriegsbeginn im Februar. Am Sonntag fingen ein Tanker und ein Frachter nach Treffern Feuer.",
       "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmn002vzxyg9o"
+        },
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
-        },
-        {
-          "name": "Naharnet (AFP)",
-          "url": "https://www.naharnet.com/stories/en/324561-ships-in-hormuz-hit-by-strikes-not-mines"
         }
       ]
     },
     {
-      "headline": "Salam ruft nach Todesschüssen in Beirut zur Einheit auf",
-      "text": "Nach der Großkundgebung der Hisbollah in Beirut fielen in sunnitisch geprägten Vierteln Schüsse, mindestens ein Mensch starb. Die Armee nahm nach eigener Angabe den Schützen fest. Premier Salam rief zur Einheit auf, jeder Schütze müsse bestraft werden.",
+      "headline": "Russland bringt Bahnreisende per Fähre auf die Krim",
+      "text": "Nach Angriffen der Ukraine auf den Bahnteil der Krim-Brücke sollen Reisende zwischen der Region Krasnodar und der Krim laut dem Büro von Russlands Vizepremier Nikitin per Fähre übersetzen. Voller Zugverkehr sei erst nach Reparatur möglich. Kiews Armee meldete über 20 Treffer.",
       "quellen": [
-        {
-          "name": "Naharnet",
-          "url": "https://www.naharnet.com/stories/en/324572-salam-calls-for-unity-after-shots-fired-at-hezbollah-supporters-kill-at-least-one"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cq3dd9xlz8x9o"
-        }
-      ]
-    },
-    {
-      "headline": "Fernzüge meiden nach Angriffen weiter die Krim-Brücke",
-      "text": "Nach ukrainischen Angriffen auf den Bahnteil der Krim-Brücke fahren laut dem von Russland eingesetzten Krim-Chef Aksjonow wieder Züge auf kurzen Strecken darüber. Fernzüge halten vor der Brücke, Reisende setzen per Fähre über. Kiews Generalstab hatte über 20 Treffer gemeldet.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cxnvvyqjeldzo"
-        },
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/"
+          "url": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again"
         }
       ]
     },
     {
-      "headline": "Eisenkot will nach Krawallen in Tel Aviv nicht nachgeben",
-      "text": "Bei der bisher größten Demo gegen Israels Premier Eisenkot in Tel Aviv wurden laut Polizei 43 Beamte verletzt und 45 Menschen festgenommen. Minister Golan macht Netanjahu, der zu dem Protest aufgerufen hatte, für die Gewalt verantwortlich. Eisenkot will der Gewalt nicht weichen.",
+      "headline": "EU-Ermittler helfen bei Aufklärung der Explosion in Serbien",
+      "text": "Ein Team der EU-Behörde Eurojust sollte am Montag in Serbien eintreffen, um die Explosionen in der Sprengstofffabrik in Baric mit mindestens 16 Toten zu untersuchen. Laut New York Times vermuten US-Geheimdienste Russlands GRU dahinter. Moskau weist das zurück.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+          "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe"
         },
         {
-          "name": "Naharnet",
-          "url": "https://www.naharnet.com/stories/en/324564-eisenkot-vows-no-surrender-after-violent-anti-government-protests"
+          "name": "Reuters",
+          "url": "https://www.jpost.com/international/article-918892"
         }
       ]
     },
     {
-      "headline": "Anwar bildet nach Bruch mit Barisan Nasional Kabinett um",
-      "text": "Malaysias Premier Anwar will nach dem Rückzug des Bündnisses Barisan Nasional bis zum Ende der Wahlperiode weiterregieren. Neuer Vizepremier wird Khaled Nordin anstelle von Ahmad Zahid Hamidi. Sieben weitere Minister des Bündnisses bleiben laut Anwar im Amt.",
+      "headline": "Netanjahu wirft Eisenkot Stopp eines Iran-Angriffs vor",
+      "text": "Oppositionsführer Netanjahu behauptet, Premier Eisenkots Regierung habe die von ihm am 9. Dezember angeordnete Vorbereitung eines großen Angriffs auf Iran gestoppt. Eisenkots Partei Jaschar nennt das Lüge. Netanjahu fordert einen Angriff notfalls ohne die USA.",
       "quellen": [
         {
-          "name": "CNA",
-          "url": "https://www.channelnewsasia.com/asia/malaysia-barisan-nasional-umno-quits-pm-anwar-unity-government-6728701"
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/b1mllo8zxe"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
+        }
+      ]
+    },
+    {
+      "headline": "China droht wegen US-Gesetzen zu KI-Chips mit Maßnahmen",
+      "text": "Der US-Senat hat einstimmig Gesetze für strengere Exportkontrollen bei KI-Chips beschlossen, am Montag sollte das Repräsentantenhaus abstimmen. China kündigt entschlossene Maßnahmen an. Hintergrund ist der Skandal um Nvidia und die Sorge, dass Chips illegal nach China gelangen.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqp88nw0nxyyo"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Länder ringen mit Dobrindt um den Weg zur AfD-Prüfung",
-      "text": "Im Streit um die Prüfung eines AfD-Verbotsverfahrens dringen vor allem SPD-geführte Länder auf die vom Bundesrat beschlossene Bund-Länder-Arbeitsgruppe. Innenminister Dobrindt will stattdessen ein Gremium aus sechs Richtern. Rückhalt erhält er von Rhein, Wüst und Söder.",
+      "headline": "SPD wirbt im Streit um AfD-Prüfung für Kompromiss",
+      "text": "Die designierte SPD-Chefin Schwesig will Innenminister Dobrindts Idee eines Gremiums aus sechs Richtern in der vom Bundesrat geforderten Bund-Länder-Arbeitsgruppe beraten lassen. Hessens Regierungschef Rhein unterstützt Dobrindt. Die Regierung will zeitnah mit den Ländern reden.",
       "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/mehrere-laender-draengen-auf-kompromiss-unterstuetzung-fuer-dobrindt-aus-der-union-100.html"
-        },
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Eigenanteil im Pflegeheim steigt auf 3361 Euro im Monat",
-      "text": "Wer ins Pflegeheim zieht, zahlt im ersten Jahr im Mittel 3361 Euro monatlich selbst, fast 16 Prozent mehr als vor zwei Jahren. Das ergab eine IW-Studie. Am meisten zahlen Heimbewohner in Baden-Württemberg, am wenigsten in Sachsen-Anhalt, am teuersten ist Düsseldorf.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/wirtschaft/pflege-steigende-kosten-pflegeheim-pflegeversicherung-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/kosten-fuer-unterbringung-im-pflegeheim-ziehen-deutlich-an-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefung-verfahren-vorschlaege-union-100.html"
         }
       ]
     },
     {
-      "headline": "Koalition verschiebt Einkommensteuerreform ins neue Jahr",
-      "text": "Union und SPD haben die Reform nicht rechtzeitig zum Jahresbeginn beschlossen. Die Union stimmt der höheren Reichensteuer nur bei gleichzeitigen Arbeitsmarktreformen zu, SPD-Finanzexpertin Heiligenstadt kritisiert das. Bei einer Einigung soll die Reform rückwirkend gelten.",
+      "headline": "IG Metall kündigt Warnstreiks bei Volkswagen an",
+      "text": "Die IG-Metall-Tarifkommission hat einstimmig beschlossen, ab Anfang Januar zu Warnstreiks bei VW aufzurufen. Sie verlangt für gut 120.000 Beschäftigte fünf Prozent mehr Lohn, VW will unter anderem Nullrunden 2027 und 2028. Der Konzern hält Warnstreiks für unangemessen.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
+        },
+        {
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/wirtschaft/umbruch-bei-vw-was-in-den-kommenden-tagen-zu-erwarten-ist-ld.10020783"
+        }
+      ]
+    },
+    {
+      "headline": "Einkommensteuerreform kommt nicht mehr zum Jahresbeginn",
+      "text": "Union und SPD haben die Reform nicht rechtzeitig beschlossen und geben sich gegenseitig die Schuld. Die Union trägt die höhere Reichensteuer nur bei gleichzeitigen Arbeitsmarktreformen mit. Kommt eine Einigung, soll die Reform rückwirkend zum 1. Januar gelten.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -117,12 +113,16 @@
       ]
     },
     {
-      "headline": "Weidels China-Kontakt womöglich Teil einer Geheimdienstaktion",
-      "text": "Laut BR plante ein Mitarbeiter der Auslandshandelskammer in Peking 2016 und 2017 China-Reisen der heutigen AfD-Chefin Weidel, womöglich im Zuge einer Aktion von Chinas Geheimdienst. China sagte jeweils ab. Laut Weidels Sprecher war keine geheimdienstliche Einflussnahme erkennbar.",
+      "headline": "Eigenanteil im Pflegeheim steigt auf 3.361 Euro im Monat",
+      "text": "Heimbewohner zahlen 2026 im ersten Jahr im Mittel 3.361 Euro monatlich selbst, ein Plus von knapp 16 Prozent gegenüber 2024. Das zeigt eine IW-Studie zu 10.800 Heimen. Teuerstes Land ist Baden-Württemberg, günstigstes Sachsen-Anhalt. Hauptgrund sind gestiegene Personalkosten.",
       "quellen": [
         {
-          "name": "tagesschau (BR)",
-          "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/pflege-steigende-kosten-pflegeheim-pflegeversicherung-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/kosten-fuer-unterbringung-im-pflegeheim-ziehen-deutlich-an-100.html"
         }
       ]
     }
