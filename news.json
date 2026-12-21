@@ -1,48 +1,38 @@
 {
   "datum": "2026-12-21",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Tödliche Schüsse nach Hisbollah-Großdemo in Beirut",
-      "text": "Laut AFP demonstrierten mehr als 150.000 Hisbollah-Anhänger in Beirut gegen die Regierung, die die Miliz entwaffnen will. Beim Abzug fielen Schüsse, laut Medienberichten starben ein Mann und eine Frau. Hisbollah-Chef Kassem forderte, den US-Botschafter auszuweisen.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cq3dd9xlz8x9o"
-        },
-        {
-          "name": "Naharnet",
-          "url": "https://www.naharnet.com/stories/en/324572-gunfire-and-clashes-in-beirut-as-hezbollah-supporters-leave-downtown-rally"
-        }
-      ]
-    },
-    {
-      "headline": "Eisenkot will nach Krawallen in Tel Aviv nicht nachgeben",
-      "text": "Bei der bisher größten Demo gegen Regierungschef Eisenkot in Tel Aviv wurden laut Polizei 43 Beamte verletzt und 45 Menschen festgenommen. Minister Golan macht Netanyahu, der zum Protest aufgerufen hatte, für die Gewalt verantwortlich. Eisenkot will der Gewalt nicht nachgeben.",
+      "headline": "Zwei weitere Schiffe in der Straße von Hormus getroffen",
+      "text": "Ein Tanker und ein Frachter fingen laut der Behörde UKMTO nach Treffern in der Straße von Hormus Feuer, Opfer meldete sie nicht. Iran greift Schiffe abseits seiner Routen an, um die US-Blockade zu kontern. Experten und AFP sehen Drohnen und Raketen als Ursache, keine Minen.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
         },
         {
-          "name": "Naharnet",
-          "url": "https://www.naharnet.com/stories/en/324564-eisenkot-vows-no-surrender-after-violent-anti-government-protests"
+          "name": "Naharnet (AFP)",
+          "url": "https://www.naharnet.com/stories/en/324561-ships-in-hormuz-hit-by-strikes-not-mines"
         }
       ]
     },
     {
-      "headline": "Eurojust soll Serbien bei Aufklärung der Explosion helfen",
-      "text": "Ein Team der EU-Agentur Eurojust soll ab Montag helfen, die Ursache der Explosion in einer serbischen Munitionsfabrik mit 16 Toten zu klären. Laut New York Times vermuten US-Geheimdienste Russlands Militärgeheimdienst dahinter. Moskau bestreitet jede Beteiligung.",
+      "headline": "Salam ruft nach Todesschüssen in Beirut zur Einheit auf",
+      "text": "Nach der Großkundgebung der Hisbollah in Beirut fielen in sunnitisch geprägten Vierteln Schüsse, mindestens ein Mensch starb. Die Armee nahm nach eigener Angabe den Schützen fest. Premier Salam rief zur Einheit auf, jeder Schütze müsse bestraft werden.",
       "quellen": [
         {
+          "name": "Naharnet",
+          "url": "https://www.naharnet.com/stories/en/324572-salam-calls-for-unity-after-shots-fired-at-hezbollah-supporters-kill-at-least-one"
+        },
+        {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cvrllr2w18n0o"
+          "url": "https://www.bbc.com/news/articles/cq3dd9xlz8x9o"
         }
       ]
     },
     {
-      "headline": "Ukraine legt Bahnverkehr über die Krim-Brücke lahm",
-      "text": "Laut ukrainischem Generalstab trafen Raketen und Drohnen den Bahnteil der Krim-Brücke über 20-mal, die Verbindung zur Krim sei unterbrochen. Der von Russland eingesetzte Krim-Chef sprach von über 200 Drohnen und Raketen. Später fiel auf der gesamten besetzten Krim der Strom aus.",
+      "headline": "Fernzüge meiden nach Angriffen weiter die Krim-Brücke",
+      "text": "Nach ukrainischen Angriffen auf den Bahnteil der Krim-Brücke fahren laut dem von Russland eingesetzten Krim-Chef Aksjonow wieder Züge auf kurzen Strecken darüber. Fernzüge halten vor der Brücke, Reisende setzen per Fähre über. Kiews Generalstab hatte über 20 Treffer gemeldet.",
       "quellen": [
         {
           "name": "BBC",
@@ -55,48 +45,66 @@
       ]
     },
     {
-      "headline": "Malaysias Premier Anwar verliert wichtigen Koalitionspartner",
-      "text": "Das Bündnis Barisan Nasional verlässt Malaysias Einheitsregierung, seine Minister treten zurück. Bündnischef und Vizepremier Ahmad Zahid Hamidi nannte als Grund verlorenes Vertrauen in Premier Anwar Ibrahim. Laut CNA stützen Anwar voraussichtlich weiter 126 der 222 Abgeordneten.",
+      "headline": "Eisenkot will nach Krawallen in Tel Aviv nicht nachgeben",
+      "text": "Bei der bisher größten Demo gegen Israels Premier Eisenkot in Tel Aviv wurden laut Polizei 43 Beamte verletzt und 45 Menschen festgenommen. Minister Golan macht Netanjahu, der zu dem Protest aufgerufen hatte, für die Gewalt verantwortlich. Eisenkot will der Gewalt nicht weichen.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
         },
+        {
+          "name": "Naharnet",
+          "url": "https://www.naharnet.com/stories/en/324564-eisenkot-vows-no-surrender-after-violent-anti-government-protests"
+        }
+      ]
+    },
+    {
+      "headline": "Anwar bildet nach Bruch mit Barisan Nasional Kabinett um",
+      "text": "Malaysias Premier Anwar will nach dem Rückzug des Bündnisses Barisan Nasional bis zum Ende der Wahlperiode weiterregieren. Neuer Vizepremier wird Khaled Nordin anstelle von Ahmad Zahid Hamidi. Sieben weitere Minister des Bündnisses bleiben laut Anwar im Amt.",
+      "quellen": [
         {
           "name": "CNA",
           "url": "https://www.channelnewsasia.com/asia/malaysia-barisan-nasional-umno-quits-pm-anwar-unity-government-6728701"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Rhein und Wüst stützen Dobrindt im Streit um AfD-Prüfung",
-      "text": "Hessens Regierungschef Rhein befürwortet Innenminister Dobrindts Plan, ein Gremium unabhängiger Richter die Verfassungstreue der AfD prüfen zu lassen. NRW-Ministerpräsident Wüst sieht darin eine mögliche Brücke. Zwölf Länder wollen eine Bund-Länder-Arbeitsgruppe.",
+      "headline": "Länder ringen mit Dobrindt um den Weg zur AfD-Prüfung",
+      "text": "Im Streit um die Prüfung eines AfD-Verbotsverfahrens dringen vor allem SPD-geführte Länder auf die vom Bundesrat beschlossene Bund-Länder-Arbeitsgruppe. Innenminister Dobrindt will stattdessen ein Gremium aus sechs Richtern. Rückhalt erhält er von Rhein, Wüst und Söder.",
       "quellen": [
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/mehrere-laender-draengen-auf-kompromiss-unterstuetzung-fuer-dobrindt-aus-der-union-100.html"
+        },
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/dobrindt-bekommt-unterstuetzung-von-rhein-und-wuest-100.html"
         }
       ]
     },
     {
-      "headline": "Weidels China-Kontakt womöglich Teil einer Geheimdienstaktion",
-      "text": "Laut BR wollte AfD-Chefin Weidel 2016 und 2017 nach China reisen, organisiert von einem Mitarbeiter der Außenhandelskammer in Peking. Womöglich war es eine Aktion von Chinas Geheimdienst. China sagte ab. Laut ihrem Sprecher war keine geheimdienstliche Einflussnahme erkennbar.",
+      "headline": "Eigenanteil im Pflegeheim steigt auf 3361 Euro im Monat",
+      "text": "Wer ins Pflegeheim zieht, zahlt im ersten Jahr im Mittel 3361 Euro monatlich selbst, fast 16 Prozent mehr als vor zwei Jahren. Das ergab eine IW-Studie. Am meisten zahlen Heimbewohner in Baden-Württemberg, am wenigsten in Sachsen-Anhalt, am teuersten ist Düsseldorf.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/pflege-steigende-kosten-pflegeheim-pflegeversicherung-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/kosten-fuer-unterbringung-im-pflegeheim-ziehen-deutlich-an-100.html"
         }
       ]
     },
     {
       "headline": "Koalition verschiebt Einkommensteuerreform ins neue Jahr",
-      "text": "Union und SPD haben die Reform nicht rechtzeitig zum Jahresbeginn beschlossen. Die Union stimmt der höheren Reichensteuer nur bei gleichzeitigen Arbeitsmarktreformen zu, SPD-Finanzexpertin Heiligenstadt kritisiert das. Bei einer Einigung soll sie rückwirkend gelten.",
+      "text": "Union und SPD haben die Reform nicht rechtzeitig zum Jahresbeginn beschlossen. Die Union stimmt der höheren Reichensteuer nur bei gleichzeitigen Arbeitsmarktreformen zu, SPD-Finanzexpertin Heiligenstadt kritisiert das. Bei einer Einigung soll die Reform rückwirkend gelten.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -109,16 +117,12 @@
       ]
     },
     {
-      "headline": "Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags",
-      "text": "Hinterbliebene, Helfer und Politiker haben in Magdeburg am zweiten Jahrestag des Anschlags auf den Weihnachtsmarkt der sechs Todesopfer gedacht. Abends bildeten viele Menschen eine Lichterkette, zur Tatzeit um 19.02 Uhr läuteten die Glocken. Der Täter hat Revision eingelegt.",
+      "headline": "Weidels China-Kontakt womöglich Teil einer Geheimdienstaktion",
+      "text": "Laut BR plante ein Mitarbeiter der Auslandshandelskammer in Peking 2016 und 2017 China-Reisen der heutigen AfD-Chefin Weidel, womöglich im Zuge einer Aktion von Chinas Geheimdienst. China sagte jeweils ab. Laut Weidels Sprecher war keine geheimdienstliche Einflussnahme erkennbar.",
       "quellen": [
         {
-          "name": "NZZ (dpa)",
-          "url": "https://www.nzz.ch/deutschland/deutschland-die-neuesten-meldungen-ld.10096403"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/gedenken-an-opfer-des-weihnachtsmarkt-anschlags-100.html"
+          "name": "tagesschau (BR)",
+          "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
         }
       ]
     }
