@@ -1,10 +1,10 @@
 {
   "datum": "2026-12-22",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "US-Kongress beschließt strengere Exportregeln für KI-Chips",
-      "text": "Mit 331 zu 0 Stimmen hat das Repräsentantenhaus am Montag ein Gesetz gebilligt, das Firmen zum Nachverfolgen ihrer Chips verpflichtet. Verbündete sollen weniger Chipmaschinen an China verkaufen. Die EU übt Kritik, China droht mit Gegenmaßnahmen. Trumps Unterschrift steht aus.",
+      "headline": "China und EU kritisieren neue US-Regeln für KI-Chips",
+      "text": "Der US-Kongress hat strengere Exportregeln für Chips und Chipmaschinen gebilligt. China kündigt Gegenmaßnahmen an, die EU notwendige Schritte zum eigenen Schutz. Das Repräsentantenhaus stimmte am Montag mit 331 zu 0 zu. Ob Präsident Trump das Gesetz unterschreibt, ist offen.",
       "quellen": [
         {
           "name": "Reuters",
@@ -17,108 +17,108 @@
       ]
     },
     {
-      "headline": "Kuwait verurteilt iranische Angriffe auf sein Gebiet",
-      "text": "Irans Revolutionsgarden beschossen nach eigenen Angaben am Dienstag ein Patriot-System der USA auf dem Stützpunkt Ali Al Salem in Kuwait. Sie begründen das mit einer angeblichen Verletzung des iranischen Luftraums durch die USA. Zu Schäden machte Kuwaits Armee keine Angaben.",
+      "headline": "Iran droht nach dem Tod dreier Landsleute im Irak",
+      "text": "Bei einem Drohnenangriff starben am Montag im Südirak drei Iraner, laut Beamten aus der Region Kommandeure der Revolutionsgarden. Der Iran beschuldigt die USA, laut Axios bestätigte das ein US-Vertreter. Am Dienstag griff der Iran den US-Stützpunkt Ali Al Salem in Kuwait an.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
-        }
-      ]
-    },
-    {
-      "headline": "Sicherheitsrat schlägt Pollard als UN-Übergangschefin vor",
-      "text": "Catherine Pollard aus Guyana soll die Vereinten Nationen vom 1. Januar bis Ende Februar leiten. Der Sicherheitsrat fand in elf Probeabstimmungen keinen Nachfolger für Generalsekretär Guterres. Stimmt die Generalversammlung zu, führt erstmals eine Frau die UN.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://www.jpost.com/international/article-918938"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
-        }
-      ]
-    },
-    {
-      "headline": "Selenskyj warnt vor neuen russischen Raketenangriffen",
-      "text": "Russland plant laut Selenskyj Raketenangriffe vor der Waffenruhe an Weihnachten. In Saporischschja und Umgebung starben laut Behörden zuletzt sechs Menschen durch Angriffe. Auf einer Brücke zur Krim ruht laut Besatzungsverwaltung nach einem ukrainischen Angriff der Verkehr.",
-      "quellen": [
-        {
-          "name": "The Independent",
-          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-zelensky-052502018.html"
+          "url": "https://uk.news.yahoo.com/iran-condemns-us-attack-iraq-100725503.html"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas"
+          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
         }
       ]
     },
     {
-      "headline": "Eisenkot und Trump treffen sich erstmals persönlich",
-      "text": "Israels Ministerpräsident Eisenkot trifft am Dienstag in Mar-a-Lago US-Präsident Trump. Es geht um den Iran, Gaza, Syrien und den Libanon. Trump will laut einem Vertreter des Weißen Hauses ausloten, ob Israels neue Regierung seinen Friedensplan für Gaza annimmt.",
+      "headline": "Eisenkot vor dem ersten Treffen mit Trump in Florida",
+      "text": "Israels neuer Ministerpräsident ist am Dienstag in Florida gelandet. Das Gespräch in Mar-a-Lago soll um 17 Uhr Ortszeit beginnen. Im Mittelpunkt steht voraussichtlich der Iran, auch Gaza, Syrien und der Libanon sind Themen. Eisenkot ist seit dem 10. Dezember im Amt.",
       "quellen": [
         {
           "name": "AP",
           "url": "https://www.clickondetroit.com/news/world/2026/12/22/trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
         },
         {
-          "name": "JTA",
-          "url": "https://www.jta.org/2026/12/21/israel/eisenkot-heads-to-mar-a-lago-for-first-meeting-with-trump-with-iran-topping-a-crowded-agenda"
+          "name": "ynet",
+          "url": "https://www.ynetnews.com/article/hkwj7zuzme"
+        }
+      ]
+    },
+    {
+      "headline": "Angriffe auf Brücken vor der Waffenruhe in der Ukraine",
+      "text": "Vor der Waffenruhe ab dem 24. Dezember greifen Russland und die Ukraine verstärkt Brücken an. Laut dem Bürgermeister wurde eine Brücke in Krementschuk gesperrt, laut Moskaus Statthalter auch eine Verbindung zur Krim. Selenskyj sprach mit Trump und erwartet bald Abfangraketen.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cre33wvjq8qno"
+        },
+        {
+          "name": "AFP",
+          "url": "https://brecorder.com/news/40454828/ukraines-zelensky-says-spoke-with-trump-ahead-of-holiday-truces"
+        }
+      ]
+    },
+    {
+      "headline": "Zahl der Toten nach Explosion in Serbien steigt auf 20",
+      "text": "Nach den Explosionen in einer Sprengstofffabrik bei Belgrad am 12. Dezember meldet der geschäftsführende Innenminister vier weitere Todesopfer. Sabotage ist nicht ausgeschlossen. Einen Bericht über eine Verwicklung des russischen Militärgeheimdienstes GRU weist der Kreml zurück.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm5yy961lk41o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Merz lehnt Arbeitsgruppe zu einem AfD-Verbot ab",
-      "text": "Der Kanzler weist die Forderung des Bundesrats zurück, Bund und Länder sollten gemeinsam die Aussichten eines Verbotsverfahrens prüfen. Zwölf der 16 Länder hatten am Freitag dafür gestimmt, darunter fünf mit CDU-Regierungschefs. Laut Merz kann die Länderkammer allein handeln.",
-      "quellen": [
-        {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3451721/"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Zwei Festnahmen wegen Anschlagsverdachts in Südbaden",
-      "text": "Zwei Männer sollen einen Brandanschlag auf eine Rüstungsfirma vorbereitet haben. Sie wurden am Sonntag gefasst und sitzen in Untersuchungshaft. Russische Auftraggeber schließt das Landeskriminalamt nicht aus. Ziel war laut Spiegel mutmaßlich eine Tochter von Northrop Grumman.",
-      "quellen": [
-        {
-          "name": "dpa (Landtag Baden-Württemberg)",
-          "url": "https://www.landtag-bw.de/de/aktuelles/dpa-nachrichten/anschlag-auf-ruestungsfirma-vereitelt-zwei-festnahmen-673064"
-        },
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen-a-cca84088-21cf-44da-b4db-db32701014ce"
-        }
-      ]
-    },
-    {
-      "headline": "Karlsruhe bestätigt Einkommensgrenze beim Elternunterhalt",
-      "text": "Kinder müssen für Sozialhilfekosten pflegebedürftiger Eltern weiter erst ab einem Bruttoeinkommen von 100.000 Euro im Jahr aufkommen. Sieben Kommunen aus Nordrhein-Westfalen scheiterten mit einer Beschwerde beim Bundesverfassungsgericht. Der Städtetag verlangt einen Ausgleich.",
+      "headline": "Schwesig kündigt Gespräche über AfD-Verbotsprüfung an",
+      "text": "Kanzler Merz und die Ministerpräsidenten sollen laut Mecklenburg-Vorpommerns Regierungschefin 2027 darüber beraten. Merz lehnt die Arbeitsgruppe ab, die zwölf Länder im Bundesrat gefordert hatten. Kritik an ihm kommt aus der SPD, von den Grünen und von der Linken.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/elternunterhalt-pflege-bundesverfassungsgericht-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"
         },
         {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Zwei Letten nach mutmaßlichen Anschlagsplänen in Haft",
+      "text": "Zwei Männer sollen in Südbaden Material für einen Brandanschlag auf einen Hersteller von Drohnenteilen für die Ukraine deponiert haben. Das Landeskriminalamt schließt Hintermänner in Russland nicht aus. Der zunächst kursierende Name eines US-Rüstungskonzerns war laut LKA falsch.",
+      "quellen": [
+        {
           "name": "Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze-a-ac81480f-e66d-48c9-a9ca-76cdbb346ba7"
+          "url": "https://www.spiegel.de/politik/deutschland/suedbaden-breisgau-hochschwarzwald-tatverdaechtige-sollen-molotowcocktails-vorbereitet-haben-a-ee046e36-d494-4dc5-a29c-8f8aaf5f9494"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451766/"
+        }
+      ]
+    },
+    {
+      "headline": "Sachsen-Anhalt leitet Kündigung der Medienverträge ein",
+      "text": "Ministerpräsident Siegmund (AfD) hat am Dienstag den Auftrag unterschrieben, die Kündigung der Verträge zum öffentlich-rechtlichen Rundfunk einzuleiten. Der Landtag soll voraussichtlich im Januar ein Zustimmungsgesetz erhalten. Die Kündigung selbst verzögert sich dadurch.",
+      "quellen": [
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/landtag-soll-im-januar-zustimmen-afd-regierung-in-sachsen-anhalt-bringt-kundigung-von-medienstaatsvertragen-auf-weg-16445299.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html"
         }
       ]
     },
     {
       "headline": "Vier Vorstände der Commerzbank bieten ihren Rückzug an",
-      "text": "Vorstandschefin Orlopp und drei Kollegen haben die Auflösung ihrer Verträge angeboten, sollen aber bis zum Antritt ihrer Nachfolger bleiben. Großaktionär Unicredit verzichtet auf eine Abstimmung über den Vertrauensentzug. Am 4. Februar sollen neun Aufsichtsräte wechseln.",
+      "text": "Vorstandschefin Orlopp und drei Kollegen wollen ihre Verträge auflösen, sollen aber bis zum Antritt der Nachfolger bleiben. Großaktionär Unicredit zog dafür den Antrag auf Vertrauensentzug zurück. Unicredit-Chef Orcel soll Aufsichtsratschef werden, gewählt wird am 4. Februar.",
       "quellen": [
         {
           "name": "Handelsblatt",
