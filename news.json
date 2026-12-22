@@ -1,10 +1,10 @@
 {
   "datum": "2026-12-22",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
       "headline": "US-Kongress beschließt strengere Exportregeln für KI-Chips",
-      "text": "Das Repräsentantenhaus hat das Gesetz mit 331 zu 0 Stimmen gebilligt, nun liegt es bei Präsident Trump. Firmen müssten ihre Chips nachverfolgen, Verbündete den Verkauf von Chipmaschinen an China stärker beschränken. Die EU kritisiert das Gesetz, China kündigt Maßnahmen an.",
+      "text": "Mit 331 zu 0 Stimmen hat das Repräsentantenhaus am Montag ein Gesetz gebilligt, das Firmen zum Nachverfolgen ihrer Chips verpflichtet. Verbündete sollen weniger Chipmaschinen an China verkaufen. Die EU übt Kritik, China droht mit Gegenmaßnahmen. Trumps Unterschrift steht aus.",
       "quellen": [
         {
           "name": "Reuters",
@@ -17,40 +17,40 @@
       ]
     },
     {
-      "headline": "Iran meldet Angriff auf US-Abwehrsystem in Kuwait",
-      "text": "Irans Revolutionsgarden haben nach eigenen Angaben ein Patriot-System der USA in Kuwait beschossen. Kuwaits Armee äußerte sich nicht zu Schäden. Im Irak starben am Montag vier Menschen durch eine Drohne, laut Irans Konsul darunter drei Iraner. Laut Axios griffen die USA an.",
+      "headline": "Kuwait verurteilt iranische Angriffe auf sein Gebiet",
+      "text": "Irans Revolutionsgarden beschossen nach eigenen Angaben am Dienstag ein Patriot-System der USA auf dem Stützpunkt Ali Al Salem in Kuwait. Sie begründen das mit einer angeblichen Verletzung des iranischen Luftraums durch die USA. Zu Schäden machte Kuwaits Armee keine Angaben.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-says-they-struck-us-patriot-system-at-kuwait-airbase"
+          "url": "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+          "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
         }
       ]
     },
     {
-      "headline": "Catherine Pollard soll die UN vorübergehend führen",
-      "text": "Der UN-Sicherheitsrat empfiehlt Catherine Pollard aus Guyana als Übergangschefin bis Ende Februar. Auf einen Nachfolger für Generalsekretär Guterres, dessen Amtszeit am 31. Dezember endet, konnte er sich nicht einigen. Die Generalversammlung muss noch zustimmen.",
+      "headline": "Sicherheitsrat schlägt Pollard als UN-Übergangschefin vor",
+      "text": "Catherine Pollard aus Guyana soll die Vereinten Nationen vom 1. Januar bis Ende Februar leiten. Der Sicherheitsrat fand in elf Probeabstimmungen keinen Nachfolger für Generalsekretär Guterres. Stimmt die Generalversammlung zu, führt erstmals eine Frau die UN.",
       "quellen": [
         {
           "name": "Reuters",
           "url": "https://www.jpost.com/international/article-918938"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
         }
       ]
     },
     {
-      "headline": "Russland greift Saporischschja stärker an",
-      "text": "Bei russischen Angriffen auf Saporischschja starben laut Behörden am Montag zwei Menschen, am Sonntag vier. Präsident Selenskyj will die Flugabwehr der Stadt ausbauen. Angriffe auf das Energienetz lösten in mehreren Regionen der Ukraine Stromausfälle aus.",
+      "headline": "Selenskyj warnt vor neuen russischen Raketenangriffen",
+      "text": "Russland plant laut Selenskyj Raketenangriffe vor der Waffenruhe an Weihnachten. In Saporischschja und Umgebung starben laut Behörden zuletzt sechs Menschen durch Angriffe. Auf einer Brücke zur Krim ruht laut Besatzungsverwaltung nach einem ukrainischen Angriff der Verkehr.",
       "quellen": [
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/zelensky-pledges-to-bolster-air-defenses-in-zaporizhzhia-amid-intensifying-russian-strikes/"
+          "name": "The Independent",
+          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-zelensky-052502018.html"
         },
         {
           "name": "The Guardian",
@@ -59,12 +59,12 @@
       ]
     },
     {
-      "headline": "Eisenkot trifft Trump zum ersten Mal persönlich",
-      "text": "Israels neuer Ministerpräsident Eisenkot kommt am Dienstag in Mar-a-Lago mit US-Präsident Trump zusammen. Themen sind laut einem Vertreter des Weißen Hauses unter anderem der Iran und Trumps Friedensplan für Gaza. Eisenkot will eine iranische Atombewaffnung verhindern.",
+      "headline": "Eisenkot und Trump treffen sich erstmals persönlich",
+      "text": "Israels Ministerpräsident Eisenkot trifft am Dienstag in Mar-a-Lago US-Präsident Trump. Es geht um den Iran, Gaza, Syrien und den Libanon. Trump will laut einem Vertreter des Weißen Hauses ausloten, ob Israels neue Regierung seinen Friedensplan für Gaza annimmt.",
       "quellen": [
         {
           "name": "AP",
-          "url": "https://www.wftv.com/news/world/trump-israels/NXZM63XVWE75TEC5KSQVQIV5EE/"
+          "url": "https://www.clickondetroit.com/news/world/2026/12/22/trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
         },
         {
           "name": "JTA",
@@ -76,57 +76,57 @@
   "national": [
     {
       "headline": "Merz lehnt Arbeitsgruppe zu einem AfD-Verbot ab",
-      "text": "Bund und Länder werden laut Kanzler Merz nicht gemeinsam prüfen, ob ein AfD-Verbot Erfolg hätte. Er verweist darauf, dass der Bundesrat selbst einen Antrag stellen kann. Zwölf Länder hatten die Arbeitsgruppe am Freitag verlangt, auch fünf CDU-Ministerpräsidenten stimmten dafür.",
+      "text": "Der Kanzler weist die Forderung des Bundesrats zurück, Bund und Länder sollten gemeinsam die Aussichten eines Verbotsverfahrens prüfen. Zwölf der 16 Länder hatten am Freitag dafür gestimmt, darunter fünf mit CDU-Regierungschefs. Laut Merz kann die Länderkammer allein handeln.",
       "quellen": [
         {
           "name": "ORF",
           "url": "https://orf.at/stories/3451721/"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
         }
       ]
     },
     {
-      "headline": "Commerzbank-Chefin Orlopp bietet ihren Rückzug an",
-      "text": "Orlopp und drei Vorstandskollegen haben laut Commerzbank verbindlich angeboten, ihre Verträge aufzulösen. Großaktionär Unicredit verzichtet dafür auf eine Abstimmung über den Vertrauensentzug. Die Italiener wollen die Bank übernehmen und kontrollieren knapp 50 Prozent.",
+      "headline": "Zwei Festnahmen wegen Anschlagsverdachts in Südbaden",
+      "text": "Zwei Männer sollen einen Brandanschlag auf eine Rüstungsfirma vorbereitet haben. Sie wurden am Sonntag gefasst und sitzen in Untersuchungshaft. Russische Auftraggeber schließt das Landeskriminalamt nicht aus. Ziel war laut Spiegel mutmaßlich eine Tochter von Northrop Grumman.",
+      "quellen": [
+        {
+          "name": "dpa (Landtag Baden-Württemberg)",
+          "url": "https://www.landtag-bw.de/de/aktuelles/dpa-nachrichten/anschlag-auf-ruestungsfirma-vereitelt-zwei-festnahmen-673064"
+        },
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen-a-cca84088-21cf-44da-b4db-db32701014ce"
+        }
+      ]
+    },
+    {
+      "headline": "Karlsruhe bestätigt Einkommensgrenze beim Elternunterhalt",
+      "text": "Kinder müssen für Sozialhilfekosten pflegebedürftiger Eltern weiter erst ab einem Bruttoeinkommen von 100.000 Euro im Jahr aufkommen. Sieben Kommunen aus Nordrhein-Westfalen scheiterten mit einer Beschwerde beim Bundesverfassungsgericht. Der Städtetag verlangt einen Ausgleich.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/elternunterhalt-pflege-bundesverfassungsgericht-100.html"
+        },
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze-a-ac81480f-e66d-48c9-a9ca-76cdbb346ba7"
+        }
+      ]
+    },
+    {
+      "headline": "Vier Vorstände der Commerzbank bieten ihren Rückzug an",
+      "text": "Vorstandschefin Orlopp und drei Kollegen haben die Auflösung ihrer Verträge angeboten, sollen aber bis zum Antritt ihrer Nachfolger bleiben. Großaktionär Unicredit verzichtet auf eine Abstimmung über den Vertrauensentzug. Am 4. Februar sollen neun Aufsichtsräte wechseln.",
       "quellen": [
         {
           "name": "Handelsblatt",
           "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/commerzbank-chefin-orlopp-und-drei-vorstandsmitglieder-bieten-rueckzug-an-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Gewerkschaften kündigen Sozialproteste für Januar an",
-      "text": "DGB und Verdi rufen für den 23. Januar zu Kundgebungen in München, Dortmund und Berlin auf. Sie wenden sich gegen die Sozial- und Arbeitsrechtsreformen der Bundesregierung. An den Protesten Ende September nahmen nach Gewerkschaftsangaben 175.000 Menschen teil.",
-      "quellen": [
-        {
-          "name": "Volksstimme (dpa)",
-          "url": "https://www.volksstimme.de/panorama/gewerkschaften-rufen-zu-sozialprotesten-im-januar-auf-4378040"
-        },
-        {
-          "name": "DGB",
-          "url": "https://www.dgb.de/mitmachen/kampagnen/aktionstag-sozialstaat/"
-        }
-      ]
-    },
-    {
-      "headline": "27 Festnahmen nahe der Rigaer Straße 94 in Berlin",
-      "text": "Nahe dem linksextremen Szeneobjekt bemerkte die Polizei am Montagabend rund 50 Vermummte, von denen einige Pyrotechnik zündeten. Nach ihren Angaben wurden vier Einsatzkräfte verletzt. In dem Haus hatte eine Gerichtsvollzieherin vorige Woche vier Wohnungen geräumt.",
-      "quellen": [
-        {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/inland/polizei-in-berlin-nimmt-dutzende-vermummte-an-rigaer-94-fest-201797568.html"
-        },
-        {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-polizei-nimmt-dutzende-vermummte-an-rigaer-strasse-94-fest-102.html"
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html"
         }
       ]
     }
