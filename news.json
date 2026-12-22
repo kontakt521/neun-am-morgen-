@@ -1,132 +1,132 @@
 {
-  "datum": "2026-12-21",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-22",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Weitere Schiffe in und bei der Straße von Hormus getroffen",
-      "text": "Die britische Behörde UKMTO meldet seit Sonntagabend drei Angriffe auf Schiffe in der Straße von Hormus und im Golf von Oman. Ein Tanker und ein Massengutfrachter gerieten in Brand. Irans Außenminister Araghchi sagt, sein Land werde sich dem Druck der USA nicht beugen.",
-      "quellen": [
-        {
-          "name": "ABC News",
-          "url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128440.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
-        }
-      ]
-    },
-    {
-      "headline": "Nahverkehr auf der Krim-Brücke rollt laut Behörden wieder",
-      "text": "Einen Tag nach ukrainischen Angriffen fahren laut dem von Russland eingesetzten Krim-Chef Aksjonow wieder Nahverkehrszüge über die Krim-Brücke. Fernreisende werden per Fähre befördert. Voller Zugverkehr ist laut dem Büro von Vizepremier Nikitin erst nach der Reparatur möglich.",
-      "quellen": [
-        {
-          "name": "AP",
-          "url": "https://www.clickorlando.com/news/world/2026/12/21/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says/"
-        },
-        {
-          "name": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/21/train-traffic-on-crimean-bridge-resumes-after-being-halted-by-ukrainian-strike"
-        }
-      ]
-    },
-    {
-      "headline": "Haftbefehl gegen Libanons Ex-Premier Diab wegen Explosion",
-      "text": "Zur Explosion im Hafen von Beirut mit rund 220 Toten hat Richter Bitar laut einer Justizquelle Haftbefehle gegen Ex-Premier Diab und Ex-Armeechef Kahwaji erlassen. Kahwaji ist in Haft. Das Parlament soll klären, ob Ex-Präsident Aoun vor ein Sondergericht kommt.",
-      "quellen": [
-        {
-          "name": "Asharq Al-Awsat (AFP)",
-          "url": "https://english.aawsat.com/arab-world/5355116-lebanon-begins-legal-action-against-ex-president-over-2020-port-blast"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cvlyy8xxzl5po"
-        }
-      ]
-    },
-    {
-      "headline": "US-Kongress will Export von KI-Chips strenger regeln",
-      "text": "Das Repräsentantenhaus sollte am Montag über ein Gesetz abstimmen, das der Senat einstimmig beschlossen hat. Es untersagt Exportlizenzen für moderne KI-Chips wie Nvidias Blackwell an Firmen in China und verlangt eine Nachverfolgung exportierter Chips. Peking droht mit Maßnahmen.",
-      "quellen": [
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqp88nw0nxyyo"
-        }
-      ]
-    },
-    {
-      "headline": "Russland weist Vorwürfe zur Explosion in Serbien zurück",
-      "text": "Moskau bestreitet, hinter der Explosion in der Sprengstofffabrik in Baric mit mindestens 16 Toten zu stecken, und will an Ermittlungen beteiligt werden. Laut New York Times sehen US-Geheimdienste den Dienst GRU als Urheber. Ein Eurojust-Team sollte am Montag eintreffen.",
+      "headline": "US-Kongress beschließt strengere Exportregeln für KI-Chips",
+      "text": "Das Repräsentantenhaus hat das Gesetz mit 331 zu 0 Stimmen gebilligt, nun liegt es bei Präsident Trump. Firmen müssten ihre Chips nachverfolgen, Verbündete den Verkauf von Chipmaschinen an China stärker beschränken. Die EU kritisiert das Gesetz, China kündigt Maßnahmen an.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://www.jpost.com/international/article-918892"
+          "url": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/ckq66r34m9z0o"
+        }
+      ]
+    },
+    {
+      "headline": "Iran meldet Angriff auf US-Abwehrsystem in Kuwait",
+      "text": "Irans Revolutionsgarden haben nach eigenen Angaben ein Patriot-System der USA in Kuwait beschossen. Kuwaits Armee äußerte sich nicht zu Schäden. Im Irak starben am Montag vier Menschen durch eine Drohne, laut Irans Konsul darunter drei Iraner. Laut Axios griffen die USA an.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-says-they-struck-us-patriot-system-at-kuwait-airbase"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe"
+          "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+        }
+      ]
+    },
+    {
+      "headline": "Catherine Pollard soll die UN vorübergehend führen",
+      "text": "Der UN-Sicherheitsrat empfiehlt Catherine Pollard aus Guyana als Übergangschefin bis Ende Februar. Auf einen Nachfolger für Generalsekretär Guterres, dessen Amtszeit am 31. Dezember endet, konnte er sich nicht einigen. Die Generalversammlung muss noch zustimmen.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://www.jpost.com/international/article-918938"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+        }
+      ]
+    },
+    {
+      "headline": "Russland greift Saporischschja stärker an",
+      "text": "Bei russischen Angriffen auf Saporischschja starben laut Behörden am Montag zwei Menschen, am Sonntag vier. Präsident Selenskyj will die Flugabwehr der Stadt ausbauen. Angriffe auf das Energienetz lösten in mehreren Regionen der Ukraine Stromausfälle aus.",
+      "quellen": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/zelensky-pledges-to-bolster-air-defenses-in-zaporizhzhia-amid-intensifying-russian-strikes/"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas"
+        }
+      ]
+    },
+    {
+      "headline": "Eisenkot trifft Trump zum ersten Mal persönlich",
+      "text": "Israels neuer Ministerpräsident Eisenkot kommt am Dienstag in Mar-a-Lago mit US-Präsident Trump zusammen. Themen sind laut einem Vertreter des Weißen Hauses unter anderem der Iran und Trumps Friedensplan für Gaza. Eisenkot will eine iranische Atombewaffnung verhindern.",
+      "quellen": [
+        {
+          "name": "AP",
+          "url": "https://www.wftv.com/news/world/trump-israels/NXZM63XVWE75TEC5KSQVQIV5EE/"
+        },
+        {
+          "name": "JTA",
+          "url": "https://www.jta.org/2026/12/21/israel/eisenkot-heads-to-mar-a-lago-for-first-meeting-with-trump-with-iran-topping-a-crowded-agenda"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Regierung will Streit um AfD-Prüfung mit Ländern klären",
-      "text": "Die Regierung will erst intern und dann mit den Ländern über die Prüfung eines AfD-Verbots reden. Innenminister Dobrindt lehnt die vom Bundesrat geforderte Arbeitsgruppe ab und schlägt ein Richtergremium vor. Hessen unterstützt ihn, SPD-geführte Länder pochen auf den Beschluss.",
+      "headline": "Merz lehnt Arbeitsgruppe zu einem AfD-Verbot ab",
+      "text": "Bund und Länder werden laut Kanzler Merz nicht gemeinsam prüfen, ob ein AfD-Verbot Erfolg hätte. Er verweist darauf, dass der Bundesrat selbst einen Antrag stellen kann. Zwölf Länder hatten die Arbeitsgruppe am Freitag verlangt, auch fünf CDU-Ministerpräsidenten stimmten dafür.",
       "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/weiter-keine-einigung-ueber-gremium-zur-pruefung-eines-afd-verbotsverfahrens-108.html"
-        },
-        {
-          "name": "Berliner Zeitung",
-          "url": "https://www.berliner-zeitung.de/article/afd-verbot-richter-gremium-laender-10725082"
-        }
-      ]
-    },
-    {
-      "headline": "VW hält angekündigte Warnstreiks für unangemessen",
-      "text": "Volkswagen kritisiert die ab Anfang Januar geplanten Warnstreiks der IG Metall und warnt vor teuren Produktionsausfällen. Die Gewerkschaft fordert fünf Prozent mehr Gehalt, der Konzern unter anderem Nullrunden 2027 und 2028. Am 7. Januar wird weiterverhandelt.",
-      "quellen": [
-        {
-          "name": "SRF",
-          "url": "https://www.srf.ch/news/wirtschaft/tarifstreit-vw-drohen-ab-januar-neue-streiks"
-        },
         {
           "name": "ORF",
-          "url": "https://orf.at/stories/3451692/"
-        }
-      ]
-    },
-    {
-      "headline": "Durchsuchung bei Zeit-Journalistin war rechtswidrig",
-      "text": "Ermittler hätten Interviews für einen Podcast der Zeit zum Fall Block nicht sicherstellen dürfen. Das entschied das Hanseatische Oberlandesgericht. Die Aufnahmen müssen gelöscht werden, der Quellenschutz gelte umfassend. Das Landgericht Hamburg hatte die Durchsuchung angeordnet.",
-      "quellen": [
+          "url": "https://orf.at/stories/3451721/"
+        },
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/panorama/block-prozess-durchsuchungsanordnung-zeit-rechtswidrig-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/oberlandesgericht-durchsuchungen-bei-zeit-journalistin-waren-rechtswidrig-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html"
         }
       ]
     },
     {
-      "headline": "Verdi fordert Deckel für Eigenanteil im Pflegeheim",
-      "text": "Die Gewerkschaft Verdi verlangt eine sofortige Obergrenze für den Eigenanteil von Heimbewohnern. Er liegt laut einer IW-Studie im ersten Jahr bei mittleren 3.361 Euro monatlich und damit knapp 16 Prozent über dem Stand von 2024. Teurer wurde vor allem die Pflege selbst.",
+      "headline": "Commerzbank-Chefin Orlopp bietet ihren Rückzug an",
+      "text": "Orlopp und drei Vorstandskollegen haben laut Commerzbank verbindlich angeboten, ihre Verträge aufzulösen. Großaktionär Unicredit verzichtet dafür auf eine Abstimmung über den Vertrauensentzug. Die Italiener wollen die Bank übernehmen und kontrollieren knapp 50 Prozent.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/verdi-fordert-deckelung-des-eigenanteils-fuer-pflegeheimbewohner-102.html"
+          "url": "https://www.deutschlandfunk.de/commerzbank-chefin-orlopp-und-drei-vorstandsmitglieder-bieten-rueckzug-an-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Gewerkschaften kündigen Sozialproteste für Januar an",
+      "text": "DGB und Verdi rufen für den 23. Januar zu Kundgebungen in München, Dortmund und Berlin auf. Sie wenden sich gegen die Sozial- und Arbeitsrechtsreformen der Bundesregierung. An den Protesten Ende September nahmen nach Gewerkschaftsangaben 175.000 Menschen teil.",
+      "quellen": [
+        {
+          "name": "Volksstimme (dpa)",
+          "url": "https://www.volksstimme.de/panorama/gewerkschaften-rufen-zu-sozialprotesten-im-januar-auf-4378040"
+        },
+        {
+          "name": "DGB",
+          "url": "https://www.dgb.de/mitmachen/kampagnen/aktionstag-sozialstaat/"
+        }
+      ]
+    },
+    {
+      "headline": "27 Festnahmen nahe der Rigaer Straße 94 in Berlin",
+      "text": "Nahe dem linksextremen Szeneobjekt bemerkte die Polizei am Montagabend rund 50 Vermummte, von denen einige Pyrotechnik zündeten. Nach ihren Angaben wurden vier Einsatzkräfte verletzt. In dem Haus hatte eine Gerichtsvollzieherin vorige Woche vier Wohnungen geräumt.",
+      "quellen": [
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/polizei-in-berlin-nimmt-dutzende-vermummte-an-rigaer-94-fest-201797568.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-polizei-nimmt-dutzende-vermummte-an-rigaer-strasse-94-fest-102.html"
         }
       ]
     }
