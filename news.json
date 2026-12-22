@@ -1,24 +1,24 @@
 {
   "datum": "2026-12-22",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "China und EU kritisieren neue US-Regeln für KI-Chips",
-      "text": "Der US-Kongress hat strengere Exportregeln für Chips und Chipmaschinen gebilligt. China kündigt Gegenmaßnahmen an, die EU notwendige Schritte zum eigenen Schutz. Das Repräsentantenhaus stimmte am Montag mit 331 zu 0 zu. Ob Präsident Trump das Gesetz unterschreibt, ist offen.",
+      "headline": "China und EU kritisieren US-Gesetz zu Chipexporten",
+      "text": "Der US-Kongress hat strengere Exportregeln für Chips und Chipmaschinen gebilligt, das Repräsentantenhaus mit 331 zu 0 Stimmen. China kündigt eine Reaktion an. Die EU hält sich alle Optionen offen und ist zu Gesprächen bereit. Ob Präsident Trump unterschreibt, ist unklar.",
       "quellen": [
         {
           "name": "Reuters",
           "url": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckq66r34m9z0o"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
         }
       ]
     },
     {
-      "headline": "Iran droht nach dem Tod dreier Landsleute im Irak",
-      "text": "Bei einem Drohnenangriff starben am Montag im Südirak drei Iraner, laut Beamten aus der Region Kommandeure der Revolutionsgarden. Der Iran beschuldigt die USA, laut Axios bestätigte das ein US-Vertreter. Am Dienstag griff der Iran den US-Stützpunkt Ali Al Salem in Kuwait an.",
+      "headline": "Iran kündigt nach dem Tod dreier Landsleute Rache an",
+      "text": "Ein Drohnenangriff tötete am Montag im Südirak drei Iraner und einen Iraker. Laut Axios bestätigte ein US-Vertreter, dass die USA dahinterstehen. Am Dienstag beschoss der Iran den US-Stützpunkt Ali Al Salem in Kuwait, nach eigenen Angaben aus einem anderen Anlass.",
       "quellen": [
         {
           "name": "Reuters",
@@ -32,11 +32,11 @@
     },
     {
       "headline": "Eisenkot vor dem ersten Treffen mit Trump in Florida",
-      "text": "Israels neuer Ministerpräsident ist am Dienstag in Florida gelandet. Das Gespräch in Mar-a-Lago soll um 17 Uhr Ortszeit beginnen. Im Mittelpunkt steht voraussichtlich der Iran, auch Gaza, Syrien und der Libanon sind Themen. Eisenkot ist seit dem 10. Dezember im Amt.",
+      "text": "Israels Ministerpräsident trifft Trump laut Plan am Dienstag um 23 Uhr deutscher Zeit. Laut seinem Büro will er sagen, dass Irans Regierung nicht aus der Luft zu stürzen ist und vor allem eine iranische Atombombe verhindert werden muss. Auch US-Militärhilfe und Gaza sind Themen.",
       "quellen": [
         {
-          "name": "AP",
-          "url": "https://www.clickondetroit.com/news/world/2026/12/22/trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
         },
         {
           "name": "ynet",
@@ -46,7 +46,7 @@
     },
     {
       "headline": "Angriffe auf Brücken vor der Waffenruhe in der Ukraine",
-      "text": "Vor der Waffenruhe ab dem 24. Dezember greifen Russland und die Ukraine verstärkt Brücken an. Laut dem Bürgermeister wurde eine Brücke in Krementschuk gesperrt, laut Moskaus Statthalter auch eine Verbindung zur Krim. Selenskyj sprach mit Trump und erwartet bald Abfangraketen.",
+      "text": "Am 24. Dezember soll eine von den USA vermittelte Waffenruhe von 48 Stunden beginnen. Zuvor haben Russland und die Ukraine ihre Angriffe auf Brücken verstärkt. Selenskyj meldet einen Treffer auf einen russischen Stützpunkt mit einer ballistischen Rakete aus eigener Produktion.",
       "quellen": [
         {
           "name": "BBC",
@@ -60,7 +60,7 @@
     },
     {
       "headline": "Zahl der Toten nach Explosion in Serbien steigt auf 20",
-      "text": "Nach den Explosionen in einer Sprengstofffabrik bei Belgrad am 12. Dezember meldet der geschäftsführende Innenminister vier weitere Todesopfer. Sabotage ist nicht ausgeschlossen. Einen Bericht über eine Verwicklung des russischen Militärgeheimdienstes GRU weist der Kreml zurück.",
+      "text": "Nach der Explosion in einer Sprengstofffabrik bei Belgrad am 12. Dezember meldet der geschäftsführende Innenminister vier weitere Todesopfer. Über 1700 Menschen wurden verletzt. Sabotage ist nicht ausgeschlossen. Der Kreml bestreitet eine russische Beteiligung.",
       "quellen": [
         {
           "name": "BBC",
@@ -76,21 +76,21 @@
   "national": [
     {
       "headline": "Schwesig kündigt Gespräche über AfD-Verbotsprüfung an",
-      "text": "Kanzler Merz und die Ministerpräsidenten sollen laut Mecklenburg-Vorpommerns Regierungschefin 2027 darüber beraten. Merz lehnt die Arbeitsgruppe ab, die zwölf Länder im Bundesrat gefordert hatten. Kritik an ihm kommt aus der SPD, von den Grünen und von der Linken.",
+      "text": "Kanzler Merz lehnt die Bund-Länder-Arbeitsgruppe ab, die zwölf Länder im Bundesrat gefordert hatten. Laut Mecklenburg-Vorpommerns Regierungschefin sollen Merz und die Länderchefs 2027 darüber reden. Kanzleramtschefin Warken rechnet mit einer Einigung. Kritik kommt aus der SPD.",
       "quellen": [
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/friedrich-merz-spricht-ein-machtwort-zum-umgang-mit-der-afd-201799174.html"
         }
       ]
     },
     {
       "headline": "Zwei Letten nach mutmaßlichen Anschlagsplänen in Haft",
-      "text": "Zwei Männer sollen in Südbaden Material für einen Brandanschlag auf einen Hersteller von Drohnenteilen für die Ukraine deponiert haben. Das Landeskriminalamt schließt Hintermänner in Russland nicht aus. Der zunächst kursierende Name eines US-Rüstungskonzerns war laut LKA falsch.",
+      "text": "Zwei Männer sollen in Südbaden Material für einen Brandanschlag auf einen Hersteller von Drohnenteilen für die Ukraine deponiert haben. Wegen des Verdachts auf Terrorpläne sitzen sie in Untersuchungshaft. Das Landeskriminalamt schließt Hintermänner in Russland nicht aus.",
       "quellen": [
         {
           "name": "Spiegel",
@@ -99,6 +99,20 @@
         {
           "name": "ORF",
           "url": "https://orf.at/stories/3451766/"
+        }
+      ]
+    },
+    {
+      "headline": "Bund lockert die Grenzkontrollen zum Jahreswechsel",
+      "text": "Vom 1. Januar an soll es laut Innenministerium seltener stationäre Kontrollen und dafür mehr mobile Fahndung im Grenzgebiet geben. Rund 12.000 Bundespolizisten bleiben im Einsatz, auch Zurückweisungen sind weiter vorgesehen. Ein Grund ist die gesunkene Zahl der Asylbewerber.",
+      "quellen": [
+        {
+          "name": "Nordkurier",
+          "url": "https://www.nordkurier.de/politik/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen-5106246"
+        },
+        {
+          "name": "Stuttgarter Nachrichten",
+          "url": "https://www.stuttgarter-nachrichten.de/politik/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen-79889138.html"
         }
       ]
     },
@@ -113,20 +127,6 @@
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Vier Vorstände der Commerzbank bieten ihren Rückzug an",
-      "text": "Vorstandschefin Orlopp und drei Kollegen wollen ihre Verträge auflösen, sollen aber bis zum Antritt der Nachfolger bleiben. Großaktionär Unicredit zog dafür den Antrag auf Vertrauensentzug zurück. Unicredit-Chef Orcel soll Aufsichtsratschef werden, gewählt wird am 4. Februar.",
-      "quellen": [
-        {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
-        },
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html"
         }
       ]
     }
