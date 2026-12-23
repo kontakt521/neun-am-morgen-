@@ -1,14 +1,14 @@
 {
   "datum": "2026-12-23",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Mindestens 14 Tote in der Ukraine kurz vor der Waffenruhe",
-      "text": "Russland griff in der Nacht und am Morgen Kiew, Saporischschja und andere Städte an. Laut Reuters starben mindestens 14 Menschen. Die Behörden meldeten neun Tote in Saporischschja und zwei in Kiew. Am Mittwoch um 22 Uhr deutscher Zeit soll eine Waffenruhe von 48 Stunden beginnen.",
+      "headline": "17 Tote in der Ukraine kurz vor der Waffenruhe",
+      "text": "Bei russischen Raketen- und Drohnenangriffen starben laut Behörden 17 Menschen, sieben davon in Saporischschja. In Kiew wurde eine wichtige Brücke gesperrt. Moskau spricht von militärischen Zielen. Am Mittwoch um 22 Uhr deutscher Zeit soll eine Waffenruhe von 48 Stunden beginnen.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://www.yahoo.com/news/world/articles/russia-launches-heavy-missile-attack-090558152.html"
+          "name": "AP",
+          "url": "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296"
         },
         {
           "name": "BBC",
@@ -17,12 +17,12 @@
       ]
     },
     {
-      "headline": "Iran droht den USA nach Angriff im Irak mit harter Antwort",
-      "text": "Die Revolutionsgarden kündigten laut Staatsmedien eine Reaktion auf einen Angriff an, bei dem laut Teheran drei Iraner starben. Ein US-Vertreter bestätigte ABC News, dass die USA ihn ausführten. Trump sagte, es gebe keinen unmittelbaren Plan für ein Vorgehen gegen den Iran.",
+      "headline": "Iran meldet vier brennende Tanker in der Straße von Hormus",
+      "text": "Vier Öltanker sollen laut Teheran seit dem Morgen auf Seeminen gelaufen und in Brand geraten sein. Zwei davon wurden laut der Marine der Revolutionsgarden von US-Kampfflugzeugen begleitet. Trump sagte am Dienstag, es gebe keinen unmittelbaren Plan für ein Vorgehen gegen den Iran.",
       "quellen": [
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
         },
         {
           "name": "Gulf News",
@@ -31,66 +31,76 @@
       ]
     },
     {
-      "headline": "Trump lässt Unterschrift unter das Chipgesetz offen",
-      "text": "Der US-Präsident sagt nicht, ob er die vom Kongress beschlossenen strengeren Exportregeln für KI-Chips unterzeichnet. Dem Wall Street Journal sagte er, das Gesetz könne der US-Chipbranche schaden. Zu schützen seien nur Spitzenchips. Die EU, China und Japan kritisieren das Gesetz.",
+      "headline": "China erwägt Exportverbot für Seltene Erden",
+      "text": "Peking prüft laut Reuters neue Ausfuhrbeschränkungen bis hin zu einem Verbot als Antwort auf ein US-Gesetz zu KI-Chips und Chipmaschinen. Ob ein Beschluss vorliegt, ist unklar. US-Präsident Trump ließ am Dienstag offen, ob er das vom Kongress gebilligte Gesetz unterschreibt.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://www.yahoo.com/news/articles/trump-says-well-see-asked-233337600.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
         }
       ]
     },
     {
-      "headline": "Serbiens Studenten nominieren Šoškić als Regierungschef",
-      "text": "Acht Wochen nach dem Wahlsieg über die Partei von Aleksandar Vučić hat sich die Studentenbewegung laut BBC auf den Ökonomen und früheren Notenbankchef Dejan Šoškić geeinigt. Das Parlament muss sich noch mit ihm befassen. Für die Regierungsbildung hat er bis zum 15. Februar Zeit.",
+      "headline": "Finnland schießt aus Russland kommendes Flugobjekt ab",
+      "text": "Ein Kampfjet schoss am Mittwoch über Mittelfinnland ein unbemanntes Objekt ab, das laut der Luftwaffe über die Ostgrenze ins Land geflogen war. Ob es eine Drohne oder eine Rakete war, ist unklar. Die Behörden sagten nicht, ob es von Russland oder der Ukraine eingesetzt wurde.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm4ggdqgv0e1o"
+          "name": "AFP",
+          "url": "https://www.yahoo.com/news/world/articles/finlands-air-force-says-shot-134347039.html"
         },
         {
-          "name": "Serbian Monitor",
-          "url": "https://www.serbianmonitor.com/en/dejan-soskic-chosen-as-prime-minister-designate-of-serbias-new-government/"
+          "name": "AP",
+          "url": "https://www.wsls.com/news/world/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/"
         }
       ]
     },
     {
-      "headline": "Clint Eastwood mit 96 Jahren gestorben",
-      "text": "Der US-Schauspieler und Regisseur starb eines natürlichen Todes auf seiner Ranch im kalifornischen Carmel, wie die Sprecherin seiner Familie am Dienstag mitteilte. Für Erbarmungslos und Million Dollar Baby gewann er vier Oscars. Arnold Schwarzenegger würdigte ihn.",
+      "headline": "Hollywood trauert um Clint Eastwood",
+      "text": "Der Schauspieler und Regisseur ist am Dienstag mit 96 Jahren auf seiner Ranch im kalifornischen Carmel gestorben, wie die Sprecherin der Familie mitteilte. Steven Spielberg, Morgan Freeman und Arnold Schwarzenegger würdigten ihn. Eastwood führte bei rund 40 Filmen Regie.",
       "quellen": [
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
-        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96"
+          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film"
+        },
+        {
+          "name": "Local 12",
+          "url": "https://local12.com/news/nation-world/clint-eastwood-dies-at-home-in-carmel-california-at-96"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Länder hoffen im Streit um AfD-Prüfung auf Gespräche",
-      "text": "Kanzler Merz lehnt die vom Bundesrat geforderte Arbeitsgruppe ab, die ein Verbot der AfD prüfen soll. Manuela Schwesig (SPD) kündigte Gespräche für 2027 an. Auch die CDU-Regierungschefs Schnieder und Wegner sind zuversichtlich. Schnieder erwartet im Januar einen gemeinsamen Weg.",
+      "headline": "FDP-Mitglieder lehnen die Brandmauer zur AfD ab",
+      "text": "In einer Befragung der Mitglieder stellten sich 76,3 Prozent der Teilnehmer hinter den Kurs von Parteichef Kubicki. Die Partei soll an Anträgen auch dann festhalten, wenn erst Stimmen der politischen Ränder eine Mehrheit bringen. Knapp ein Viertel der Mitglieder nahm teil.",
       "quellen": [
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-cdu-regierungschefs-hoffen-auf-weitere-gespraeche-mit-dem-bund-a-5481e8bb-d612-411e-816f-71024851788c"
+          "name": "Westdeutsche Zeitung (dpa)",
+          "url": "https://www.wz.de/politik/inland/fdp-mitglieder-wollen-mehrheiten-auch-mit-afd-hilfe-zulassen_aid-160546553"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/fdp-basis-stimmt-gegen-die-brandmauer-201803236.html"
         }
       ]
     },
     {
-      "headline": "Letten sollen Anschlag auf Drohnenzulieferer geplant haben",
-      "text": "Zwei Männer im Alter von 26 und 34 Jahren sitzen in Untersuchungshaft. Sie sollen im Kreis Breisgau-Hochschwarzwald einen Brandanschlag vorbereitet haben. Die Firma fertigt laut Innenministerium Drohnenteile für die Ukraine. Hintermänner in Russland schließt das LKA nicht aus.",
+      "headline": "SPD-Länderchefs kritisieren Merz im Streit über die AfD",
+      "text": "Der Kanzler lehnt eine Arbeitsgruppe mit den Ländern ab, die ein Verbot der AfD prüfen soll. Widerspruch kommt von mehreren SPD-Regierungschefs, Grünen und Linken. Daniel Günther (CDU), Regierungschef in Schleswig-Holstein, wirbt für Gespräche und einen Kompromiss im neuen Jahr.",
+      "quellen": [
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/wer-soll-den-bundeskanzler-noch-verstehen-spd-landerchefs-kritisieren-merz-absage-zu-afd-prufgruppe-16444968.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/merz-steht-nach-kategorischem-nein-zur-arbeitsgruppe-weiter-massiv-in-der-kritik-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Verfassungsschutz gab Hinweis auf geplanten Anschlag",
+      "text": "Zwei Letten sollen einen Brandanschlag auf eine Firma im Kreis Breisgau-Hochschwarzwald vorbereitet haben, die laut Innenministerium Drohnenteile für die Ukraine fertigt. Der Tipp kam laut SWR über den Verfassungsschutz des Bundes. Beide Männer sitzen in Untersuchungshaft.",
       "quellen": [
         {
           "name": "ORF",
@@ -98,35 +108,21 @@
         },
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html"
+          "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/badenwuerttemberg-anschlagsplaene-ruestungsfirma-100.html"
         }
       ]
     },
     {
-      "headline": "Sachsen-Anhalt leitet Ausstieg aus Medienverträgen ein",
-      "text": "Ministerpräsident Siegmund (AfD) hat am Dienstag den Auftrag unterschrieben, die Kündigung der Staatsverträge zum öffentlich-rechtlichen Rundfunk einzuleiten. Vorher soll der Landtag einem Gesetz zustimmen, das er voraussichtlich im Januar erhält. Das verzögert die Kündigung.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html"
-        },
-        {
-          "name": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/politik/landtag-soll-im-januar-zustimmen-afd-regierung-in-sachsen-anhalt-bringt-kundigung-von-medienstaatsvertragen-auf-weg-16445299.html"
-        }
-      ]
-    },
-    {
-      "headline": "Immobilienpreise sinken erstmals seit zwei Jahren",
-      "text": "Wohnimmobilien waren im dritten Quartal laut dem Statistischen Bundesamt im Schnitt 0,3 Prozent billiger als im Vorjahreszeitraum. In den sieben Metropolen kosteten Ein- und Zweifamilienhäuser 2,5 Prozent weniger. Neben hohen Materialkosten gelten höhere Bauzinsen als ein Grund.",
+      "headline": "Erstes Minus bei Immobilienpreisen seit zwei Jahren",
+      "text": "Wohnimmobilien waren im dritten Quartal nach vorläufigen Zahlen des Statistischen Bundesamts 0,3 Prozent billiger als ein Jahr zuvor. Eigentumswohnungen verbilligten sich in den sieben Metropolen um 2,1 Prozent. In dünn besiedelten Landkreisen kosteten sie 1,6 Prozent mehr.",
       "quellen": [
         {
           "name": "Statistisches Bundesamt",
           "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_457_61262.html"
         },
         {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren-accg-201801355.html"
+          "name": "Haufe",
+          "url": "https://www.haufe.de/immobilien/entwicklung-vermarktung/marktanalysen/wohnungsmieten-und-kaufpreise-steigen-langsamer_84324_494302.html"
         }
       ]
     }
