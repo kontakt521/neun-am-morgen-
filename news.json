@@ -1,86 +1,86 @@
 {
-  "datum": "2026-12-22",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-23",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "China und EU kritisieren US-Gesetz zu Chipexporten",
-      "text": "Der US-Kongress hat strengere Exportregeln für Chips und Chipmaschinen gebilligt, das Repräsentantenhaus mit 331 zu 0 Stimmen. China kündigt eine Reaktion an. Die EU hält sich alle Optionen offen und ist zu Gesprächen bereit. Ob Präsident Trump unterschreibt, ist unklar.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
-        }
-      ]
-    },
-    {
-      "headline": "Iran kündigt nach dem Tod dreier Landsleute Rache an",
-      "text": "Ein Drohnenangriff tötete am Montag im Südirak drei Iraner und einen Iraker. Laut Axios bestätigte ein US-Vertreter, dass die USA dahinterstehen. Am Dienstag beschoss der Iran den US-Stützpunkt Ali Al Salem in Kuwait, nach eigenen Angaben aus einem anderen Anlass.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://uk.news.yahoo.com/iran-condemns-us-attack-iraq-100725503.html"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
-        }
-      ]
-    },
-    {
-      "headline": "Eisenkot vor dem ersten Treffen mit Trump in Florida",
-      "text": "Israels Ministerpräsident trifft Trump laut Plan am Dienstag um 23 Uhr deutscher Zeit. Laut seinem Büro will er sagen, dass Irans Regierung nicht aus der Luft zu stürzen ist und vor allem eine iranische Atombombe verhindert werden muss. Auch US-Militärhilfe und Gaza sind Themen.",
-      "quellen": [
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
-        },
-        {
-          "name": "ynet",
-          "url": "https://www.ynetnews.com/article/hkwj7zuzme"
-        }
-      ]
-    },
-    {
-      "headline": "Angriffe auf Brücken vor der Waffenruhe in der Ukraine",
-      "text": "Am 24. Dezember soll eine von den USA vermittelte Waffenruhe von 48 Stunden beginnen. Zuvor haben Russland und die Ukraine ihre Angriffe auf Brücken verstärkt. Selenskyj meldet einen Treffer auf einen russischen Stützpunkt mit einer ballistischen Rakete aus eigener Produktion.",
+      "headline": "Trump plant vorerst keine neuen Angriffe auf den Iran",
+      "text": "Nach dem ersten Treffen mit dem israelischen Ministerpräsidenten Eisenkot in Florida sagte der US-Präsident, es gebe keinen unmittelbaren Plan für den Iran. Ein israelisches Vorgehen gegen die Hamas würde er unterstützen. Eisenkot will eine iranische Atombombe verhindern.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cre33wvjq8qno"
+          "url": "https://www.bbc.com/news/articles/cj3vvk1e9wd4o"
         },
         {
-          "name": "AFP",
-          "url": "https://brecorder.com/news/40454828/ukraines-zelensky-says-spoke-with-trump-ahead-of-holiday-truces"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
         }
       ]
     },
     {
-      "headline": "Zahl der Toten nach Explosion in Serbien steigt auf 20",
-      "text": "Nach der Explosion in einer Sprengstofffabrik bei Belgrad am 12. Dezember meldet der geschäftsführende Innenminister vier weitere Todesopfer. Über 1700 Menschen wurden verletzt. Sabotage ist nicht ausgeschlossen. Der Kreml bestreitet eine russische Beteiligung.",
+      "headline": "Mindestens sieben Tote vor der Waffenruhe in der Ukraine",
+      "text": "Nach ukrainischen Angaben starben am Dienstag in Saporischschja mindestens sechs Menschen und in Kiew mindestens einer. Dort trafen russische Raketen Wohnhäuser und eine Schule, Strom, Heizung und Wasser waren gestört. Die erste Waffenruhe soll am späten Mittwochabend beginnen.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm5yy961lk41o"
+          "url": "https://www.bbc.com/news/articles/cqgkk722013zo"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement"
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+        }
+      ]
+    },
+    {
+      "headline": "Bericht sieht russische Drohnen hinter Explosion in Serbien",
+      "text": "Laut der New York Times vermuten westliche Geheimdienstler, dass Russland das Sprengstoffwerk bei Belgrad mit Drohnen angriff. Radio Free Europe konnte das nicht unabhängig prüfen. Der Kreml bestreitet eine Beteiligung. Die Explosion am 12. Dezember tötete mindestens 20 Menschen.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198"
+        },
+        {
+          "name": "Radio Free Europe",
+          "url": "https://www.rferl.org/a/33926004.html"
+        }
+      ]
+    },
+    {
+      "headline": "EU will ihre Interessen gegen US-Chipregeln schützen",
+      "text": "Nach dem Votum des US-Kongresses für strengere Exportkontrollen hält sich die EU alle Optionen offen und sucht Gespräche mit Washington. Das Gesetz soll Verbündete zu schärferen Regeln für Chipmaschinen drängen. China droht mit Gegenmaßnahmen. Ob Trump unterschreibt, ist offen.",
+      "quellen": [
+        {
+          "name": "AFP",
+          "url": "https://www.koreatimes.co.kr/world/20261222/eu-keeps-all-options-ready-to-protect-against-us-chip-restrictions"
+        },
+        {
+          "name": "RTÉ",
+          "url": "https://rte.ie/news/world/2026/1222/1603795-us-export-control-legislation"
+        }
+      ]
+    },
+    {
+      "headline": "Clint Eastwood mit 96 Jahren gestorben",
+      "text": "Der US-Schauspieler und Regisseur starb am Dienstag laut der Sprecherin seiner Familie eines natürlichen Todes auf seiner Ranch in Kalifornien. Bekannt wurde er durch Italowestern und die Dirty-Harry-Filme. Für Erbarmungslos und Million Dollar Baby gewann er vier Oscars.",
+      "quellen": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Schwesig kündigt Gespräche über AfD-Verbotsprüfung an",
-      "text": "Kanzler Merz lehnt die Bund-Länder-Arbeitsgruppe ab, die zwölf Länder im Bundesrat gefordert hatten. Laut Mecklenburg-Vorpommerns Regierungschefin sollen Merz und die Länderchefs 2027 darüber reden. Kanzleramtschefin Warken rechnet mit einer Einigung. Kritik kommt aus der SPD.",
+      "headline": "Merz stößt mit Nein zur AfD-Arbeitsgruppe auf Kritik",
+      "text": "Der Kanzler lehnt die Bund-Länder-Arbeitsgruppe ab, mit der zwölf Länder prüfen lassen wollen, ob ein AfD-Verbot Erfolg hätte. Kritik kommt aus der SPD sowie von Grünen und Linken. Kanzleramtsministerin Warken rechnet dennoch mit einer einvernehmlichen Lösung.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
         },
         {
           "name": "FAZ",
@@ -89,12 +89,12 @@
       ]
     },
     {
-      "headline": "Zwei Letten nach mutmaßlichen Anschlagsplänen in Haft",
-      "text": "Zwei Männer sollen in Südbaden Material für einen Brandanschlag auf einen Hersteller von Drohnenteilen für die Ukraine deponiert haben. Wegen des Verdachts auf Terrorpläne sitzen sie in Untersuchungshaft. Das Landeskriminalamt schließt Hintermänner in Russland nicht aus.",
+      "headline": "Zwei Letten wegen mutmaßlicher Anschlagspläne in U-Haft",
+      "text": "Die Männer sollen im Breisgau einen Brandanschlag auf eine Firma vorbereitet haben, die Teile für ukrainische Drohnen fertigt. In der Nähe fanden Ermittler Material für Molotowcocktails. Das Landeskriminalamt hält Hintermänner in Russland für möglich.",
       "quellen": [
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/suedbaden-breisgau-hochschwarzwald-tatverdaechtige-sollen-molotowcocktails-vorbereitet-haben-a-ee046e36-d494-4dc5-a29c-8f8aaf5f9494"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html"
         },
         {
           "name": "ORF",
@@ -103,30 +103,30 @@
       ]
     },
     {
-      "headline": "Bund lockert die Grenzkontrollen zum Jahreswechsel",
-      "text": "Vom 1. Januar an soll es laut Innenministerium seltener stationäre Kontrollen und dafür mehr mobile Fahndung im Grenzgebiet geben. Rund 12.000 Bundespolizisten bleiben im Einsatz, auch Zurückweisungen sind weiter vorgesehen. Ein Grund ist die gesunkene Zahl der Asylbewerber.",
+      "headline": "Grenze beim Elternunterhalt bleibt bei 100.000 Euro",
+      "text": "Sieben nordrhein-westfälische Kommunen sind vor dem Bundesverfassungsgericht gescheitert. Kinder müssen Sozialhilfekosten für die Pflege ihrer Eltern damit weiter erst ab 100.000 Euro Bruttoeinkommen im Jahr mittragen. Der Städtetag verlangt einen Ausgleich für Kommunen.",
       "quellen": [
         {
-          "name": "Nordkurier",
-          "url": "https://www.nordkurier.de/politik/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen-5106246"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/elternunterhalt-pflege-bundesverfassungsgericht-100.html"
         },
         {
-          "name": "Stuttgarter Nachrichten",
-          "url": "https://www.stuttgarter-nachrichten.de/politik/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen-79889138.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"
         }
       ]
     },
     {
-      "headline": "Sachsen-Anhalt leitet Kündigung der Medienverträge ein",
-      "text": "Ministerpräsident Siegmund (AfD) hat am Dienstag den Auftrag unterschrieben, die Kündigung der Verträge zum öffentlich-rechtlichen Rundfunk einzuleiten. Der Landtag soll voraussichtlich im Januar ein Zustimmungsgesetz erhalten. Die Kündigung selbst verzögert sich dadurch.",
+      "headline": "Sachsen-Anhalt treibt Ausstieg aus Medienverträgen voran",
+      "text": "Ministerpräsident Siegmund (AfD) hat am Dienstag angeordnet, die Kündigung der Staatsverträge zum öffentlich-rechtlichen Rundfunk einzuleiten. Der Landtag soll voraussichtlich im Januar ein Gesetz dazu erhalten. Die eigentliche Kündigung verzögert sich dadurch.",
       "quellen": [
-        {
-          "name": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/politik/landtag-soll-im-januar-zustimmen-afd-regierung-in-sachsen-anhalt-bringt-kundigung-von-medienstaatsvertragen-auf-weg-16445299.html"
-        },
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/landtag-soll-im-januar-zustimmen-afd-regierung-in-sachsen-anhalt-bringt-kundigung-von-medienstaatsvertragen-auf-weg-16445299.html"
         }
       ]
     }
