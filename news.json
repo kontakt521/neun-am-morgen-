@@ -1,124 +1,110 @@
 {
   "datum": "2026-12-23",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Trump plant vorerst keine neuen Angriffe auf den Iran",
-      "text": "Nach dem ersten Treffen mit dem israelischen Ministerpräsidenten Eisenkot in Florida sagte der US-Präsident, es gebe keinen unmittelbaren Plan für den Iran. Ein israelisches Vorgehen gegen die Hamas würde er unterstützen. Eisenkot will eine iranische Atombombe verhindern.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cj3vvk1e9wd4o"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
-        }
-      ]
-    },
-    {
-      "headline": "Mindestens sieben Tote vor der Waffenruhe in der Ukraine",
-      "text": "Nach ukrainischen Angaben starben am Dienstag in Saporischschja mindestens sechs Menschen und in Kiew mindestens einer. Dort trafen russische Raketen Wohnhäuser und eine Schule, Strom, Heizung und Wasser waren gestört. Die erste Waffenruhe soll am späten Mittwochabend beginnen.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqgkk722013zo"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
-        }
-      ]
-    },
-    {
-      "headline": "Bericht sieht russische Drohnen hinter Explosion in Serbien",
-      "text": "Laut der New York Times vermuten westliche Geheimdienstler, dass Russland das Sprengstoffwerk bei Belgrad mit Drohnen angriff. Radio Free Europe konnte das nicht unabhängig prüfen. Der Kreml bestreitet eine Beteiligung. Die Explosion am 12. Dezember tötete mindestens 20 Menschen.",
+      "headline": "Mindestens 14 Tote in der Ukraine kurz vor der Waffenruhe",
+      "text": "Russland griff in der Nacht und am Morgen Kiew, Saporischschja und andere Städte an. Laut Reuters starben mindestens 14 Menschen. Die Behörden meldeten neun Tote in Saporischschja und zwei in Kiew. Am Mittwoch um 22 Uhr deutscher Zeit soll eine Waffenruhe von 48 Stunden beginnen.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198"
+          "url": "https://www.yahoo.com/news/world/articles/russia-launches-heavy-missile-attack-090558152.html"
         },
         {
-          "name": "Radio Free Europe",
-          "url": "https://www.rferl.org/a/33926004.html"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqgkk722013zo"
         }
       ]
     },
     {
-      "headline": "EU will ihre Interessen gegen US-Chipregeln schützen",
-      "text": "Nach dem Votum des US-Kongresses für strengere Exportkontrollen hält sich die EU alle Optionen offen und sucht Gespräche mit Washington. Das Gesetz soll Verbündete zu schärferen Regeln für Chipmaschinen drängen. China droht mit Gegenmaßnahmen. Ob Trump unterschreibt, ist offen.",
+      "headline": "Iran droht den USA nach Angriff im Irak mit harter Antwort",
+      "text": "Die Revolutionsgarden kündigten laut Staatsmedien eine Reaktion auf einen Angriff an, bei dem laut Teheran drei Iraner starben. Ein US-Vertreter bestätigte ABC News, dass die USA ihn ausführten. Trump sagte, es gebe keinen unmittelbaren Plan für ein Vorgehen gegen den Iran.",
       "quellen": [
         {
-          "name": "AFP",
-          "url": "https://www.koreatimes.co.kr/world/20261222/eu-keeps-all-options-ready-to-protect-against-us-chip-restrictions"
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
         },
         {
-          "name": "RTÉ",
-          "url": "https://rte.ie/news/world/2026/1222/1603795-us-export-control-legislation"
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
+        }
+      ]
+    },
+    {
+      "headline": "Trump lässt Unterschrift unter das Chipgesetz offen",
+      "text": "Der US-Präsident sagt nicht, ob er die vom Kongress beschlossenen strengeren Exportregeln für KI-Chips unterzeichnet. Dem Wall Street Journal sagte er, das Gesetz könne der US-Chipbranche schaden. Zu schützen seien nur Spitzenchips. Die EU, China und Japan kritisieren das Gesetz.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://www.yahoo.com/news/articles/trump-says-well-see-asked-233337600.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+        }
+      ]
+    },
+    {
+      "headline": "Serbiens Studenten nominieren Šoškić als Regierungschef",
+      "text": "Acht Wochen nach dem Wahlsieg über die Partei von Aleksandar Vučić hat sich die Studentenbewegung laut BBC auf den Ökonomen und früheren Notenbankchef Dejan Šoškić geeinigt. Das Parlament muss sich noch mit ihm befassen. Für die Regierungsbildung hat er bis zum 15. Februar Zeit.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm4ggdqgv0e1o"
+        },
+        {
+          "name": "Serbian Monitor",
+          "url": "https://www.serbianmonitor.com/en/dejan-soskic-chosen-as-prime-minister-designate-of-serbias-new-government/"
         }
       ]
     },
     {
       "headline": "Clint Eastwood mit 96 Jahren gestorben",
-      "text": "Der US-Schauspieler und Regisseur starb am Dienstag laut der Sprecherin seiner Familie eines natürlichen Todes auf seiner Ranch in Kalifornien. Bekannt wurde er durch Italowestern und die Dirty-Harry-Filme. Für Erbarmungslos und Million Dollar Baby gewann er vier Oscars.",
+      "text": "Der US-Schauspieler und Regisseur starb eines natürlichen Todes auf seiner Ranch im kalifornischen Carmel, wie die Sprecherin seiner Familie am Dienstag mitteilte. Für Erbarmungslos und Million Dollar Baby gewann er vier Oscars. Arnold Schwarzenegger würdigte ihn.",
       "quellen": [
         {
           "name": "CBS News",
           "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
         },
         {
-          "name": "Variety",
-          "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Merz stößt mit Nein zur AfD-Arbeitsgruppe auf Kritik",
-      "text": "Der Kanzler lehnt die Bund-Länder-Arbeitsgruppe ab, mit der zwölf Länder prüfen lassen wollen, ob ein AfD-Verbot Erfolg hätte. Kritik kommt aus der SPD sowie von Grünen und Linken. Kanzleramtsministerin Warken rechnet dennoch mit einer einvernehmlichen Lösung.",
+      "headline": "Länder hoffen im Streit um AfD-Prüfung auf Gespräche",
+      "text": "Kanzler Merz lehnt die vom Bundesrat geforderte Arbeitsgruppe ab, die ein Verbot der AfD prüfen soll. Manuela Schwesig (SPD) kündigte Gespräche für 2027 an. Auch die CDU-Regierungschefs Schnieder und Wegner sind zuversichtlich. Schnieder erwartet im Januar einen gemeinsamen Weg.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-cdu-regierungschefs-hoffen-auf-weitere-gespraeche-mit-dem-bund-a-5481e8bb-d612-411e-816f-71024851788c"
         },
         {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/inland/friedrich-merz-spricht-ein-machtwort-zum-umgang-mit-der-afd-201799174.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"
         }
       ]
     },
     {
-      "headline": "Zwei Letten wegen mutmaßlicher Anschlagspläne in U-Haft",
-      "text": "Die Männer sollen im Breisgau einen Brandanschlag auf eine Firma vorbereitet haben, die Teile für ukrainische Drohnen fertigt. In der Nähe fanden Ermittler Material für Molotowcocktails. Das Landeskriminalamt hält Hintermänner in Russland für möglich.",
+      "headline": "Letten sollen Anschlag auf Drohnenzulieferer geplant haben",
+      "text": "Zwei Männer im Alter von 26 und 34 Jahren sitzen in Untersuchungshaft. Sie sollen im Kreis Breisgau-Hochschwarzwald einen Brandanschlag vorbereitet haben. Die Firma fertigt laut Innenministerium Drohnenteile für die Ukraine. Hintermänner in Russland schließt das LKA nicht aus.",
       "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html"
-        },
         {
           "name": "ORF",
           "url": "https://orf.at/stories/3451766/"
-        }
-      ]
-    },
-    {
-      "headline": "Grenze beim Elternunterhalt bleibt bei 100.000 Euro",
-      "text": "Sieben nordrhein-westfälische Kommunen sind vor dem Bundesverfassungsgericht gescheitert. Kinder müssen Sozialhilfekosten für die Pflege ihrer Eltern damit weiter erst ab 100.000 Euro Bruttoeinkommen im Jahr mittragen. Der Städtetag verlangt einen Ausgleich für Kommunen.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/elternunterhalt-pflege-bundesverfassungsgericht-100.html"
         },
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"
+          "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html"
         }
       ]
     },
     {
-      "headline": "Sachsen-Anhalt treibt Ausstieg aus Medienverträgen voran",
-      "text": "Ministerpräsident Siegmund (AfD) hat am Dienstag angeordnet, die Kündigung der Staatsverträge zum öffentlich-rechtlichen Rundfunk einzuleiten. Der Landtag soll voraussichtlich im Januar ein Gesetz dazu erhalten. Die eigentliche Kündigung verzögert sich dadurch.",
+      "headline": "Sachsen-Anhalt leitet Ausstieg aus Medienverträgen ein",
+      "text": "Ministerpräsident Siegmund (AfD) hat am Dienstag den Auftrag unterschrieben, die Kündigung der Staatsverträge zum öffentlich-rechtlichen Rundfunk einzuleiten. Vorher soll der Landtag einem Gesetz zustimmen, das er voraussichtlich im Januar erhält. Das verzögert die Kündigung.",
       "quellen": [
         {
           "name": "ZDFheute",
@@ -127,6 +113,20 @@
         {
           "name": "Tagesspiegel",
           "url": "https://www.tagesspiegel.de/politik/landtag-soll-im-januar-zustimmen-afd-regierung-in-sachsen-anhalt-bringt-kundigung-von-medienstaatsvertragen-auf-weg-16445299.html"
+        }
+      ]
+    },
+    {
+      "headline": "Immobilienpreise sinken erstmals seit zwei Jahren",
+      "text": "Wohnimmobilien waren im dritten Quartal laut dem Statistischen Bundesamt im Schnitt 0,3 Prozent billiger als im Vorjahreszeitraum. In den sieben Metropolen kosteten Ein- und Zweifamilienhäuser 2,5 Prozent weniger. Neben hohen Materialkosten gelten höhere Bauzinsen als ein Grund.",
+      "quellen": [
+        {
+          "name": "Statistisches Bundesamt",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_457_61262.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren-accg-201801355.html"
         }
       ]
     }
