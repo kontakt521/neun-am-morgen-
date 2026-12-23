@@ -1,38 +1,38 @@
 {
   "datum": "2026-12-23",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "17 Tote in der Ukraine kurz vor der Waffenruhe",
-      "text": "Bei russischen Raketen- und Drohnenangriffen starben laut Behörden 17 Menschen, sieben davon in Saporischschja. In Kiew wurde eine wichtige Brücke gesperrt. Moskau spricht von militärischen Zielen. Am Mittwoch um 22 Uhr deutscher Zeit soll eine Waffenruhe von 48 Stunden beginnen.",
+      "headline": "Mindestens 19 Tote in der Ukraine vor der Waffenruhe",
+      "text": "Russische Angriffe beschädigten am Mittwoch in Kiew auch das Büro des Internationalen Roten Kreuzes. Ab 22 Uhr deutscher Zeit soll die erste von drei Feuerpausen 48 Stunden gelten. Die Ukraine ist laut Präsident Selenskyj zu einer Verlängerung über den 8. Januar hinaus bereit.",
       "quellen": [
         {
-          "name": "AP",
-          "url": "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqgkk722013zo"
+          "name": "Reuters",
+          "url": "https://cyprus-mail.com/2026/12/23/zelenskiy-ukraine-ready-to-extend-ceasefire-past-holidays"
         }
       ]
     },
     {
-      "headline": "Iran meldet vier brennende Tanker in der Straße von Hormus",
-      "text": "Vier Öltanker sollen laut Teheran seit dem Morgen auf Seeminen gelaufen und in Brand geraten sein. Zwei davon wurden laut der Marine der Revolutionsgarden von US-Kampfflugzeugen begleitet. Trump sagte am Dienstag, es gebe keinen unmittelbaren Plan für ein Vorgehen gegen den Iran.",
+      "headline": "Drohnen greifen drei Öltanker vor dem Irak an",
+      "text": "Die Schiffe wurden am Mittwoch nahe dem Hafen Basra attackiert. Laut einem Sicherheitsvertreter konnte der Irak wegen der Angriffe kein Öl ausführen. Das Ölministerium erklärt dagegen, die Exporte liefen weiter. Eine Kommission der Regierung soll im Iran nach den Ursachen fragen.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
         },
         {
-          "name": "Gulf News",
-          "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
+          "name": "Shafaq News",
+          "url": "https://shafaq.com/en/Economy/Iraqi-oil-exports-continue-despite-Basra-tanker-attacks-5"
         }
       ]
     },
     {
-      "headline": "China erwägt Exportverbot für Seltene Erden",
-      "text": "Peking prüft laut Reuters neue Ausfuhrbeschränkungen bis hin zu einem Verbot als Antwort auf ein US-Gesetz zu KI-Chips und Chipmaschinen. Ob ein Beschluss vorliegt, ist unklar. US-Präsident Trump ließ am Dienstag offen, ob er das vom Kongress gebilligte Gesetz unterschreibt.",
+      "headline": "China prüft Ausfuhrverbot für Seltene Erden",
+      "text": "Peking erwägt laut Reuters breite Beschränkungen bis hin zu einem Verbot. Es wäre die Antwort auf ein US-Gesetz, das auf Chinas Zugang zu KI-Chips und Chipmaschinen zielt. Ob etwas beschlossen ist, ist unklar. Präsident Trump ließ am Dienstag offen, ob er es unterschreibt.",
       "quellen": [
         {
           "name": "Reuters",
@@ -41,22 +41,22 @@
       ]
     },
     {
-      "headline": "Finnland schießt aus Russland kommendes Flugobjekt ab",
-      "text": "Ein Kampfjet schoss am Mittwoch über Mittelfinnland ein unbemanntes Objekt ab, das laut der Luftwaffe über die Ostgrenze ins Land geflogen war. Ob es eine Drohne oder eine Rakete war, ist unklar. Die Behörden sagten nicht, ob es von Russland oder der Ukraine eingesetzt wurde.",
+      "headline": "Finnland schießt ein unbemanntes Flugobjekt ab",
+      "text": "Das Objekt überflog laut der Luftwaffe die Ostgrenze zu Russland und wurde um 10.55 Uhr deutscher Zeit über Mittelfinnland zerstört. Es war wohl eine Drohne oder Rakete. Die Herkunft ließen die Behörden offen. Ein Militäranalyst vermutet dahinter eine ukrainische Drohne.",
       "quellen": [
         {
-          "name": "AFP",
-          "url": "https://www.yahoo.com/news/world/articles/finlands-air-force-says-shot-134347039.html"
+          "name": "BBC",
+          "url": "https://www.yahoo.com/news/world/articles/finland-says-shot-down-unmanned-165442513.html"
         },
         {
-          "name": "AP",
-          "url": "https://www.wsls.com/news/world/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
         }
       ]
     },
     {
-      "headline": "Hollywood trauert um Clint Eastwood",
-      "text": "Der Schauspieler und Regisseur ist am Dienstag mit 96 Jahren auf seiner Ranch im kalifornischen Carmel gestorben, wie die Sprecherin der Familie mitteilte. Steven Spielberg, Morgan Freeman und Arnold Schwarzenegger würdigten ihn. Eastwood führte bei rund 40 Filmen Regie.",
+      "headline": "Clint Eastwood stirbt mit 96 Jahren",
+      "text": "Der Schauspieler und Regisseur starb am Dienstag in seinem Haus im kalifornischen Carmel, wie eine Sprecherin der Familie mitteilte. Er führte bei rund 40 Filmen Regie, darunter Mystic River und Million Dollar Baby. Steven Spielberg und Arnold Schwarzenegger würdigten ihn.",
       "quellen": [
         {
           "name": "The Guardian",
@@ -71,58 +71,58 @@
   ],
   "national": [
     {
-      "headline": "FDP-Mitglieder lehnen die Brandmauer zur AfD ab",
-      "text": "In einer Befragung der Mitglieder stellten sich 76,3 Prozent der Teilnehmer hinter den Kurs von Parteichef Kubicki. Die Partei soll an Anträgen auch dann festhalten, wenn erst Stimmen der politischen Ränder eine Mehrheit bringen. Knapp ein Viertel der Mitglieder nahm teil.",
+      "headline": "Gauck zweifelt an der Führungskraft von Merz",
+      "text": "Dem Kanzler fehle bislang das Vermögen zu führen, sagte der Altbundespräsident der FAZ. Zugleich kritisieren Länderchefs der SPD, dass Merz ein AfD-Verbot nicht gemeinsam mit den Ländern in einer Arbeitsgruppe prüfen will. Gauck selbst sieht ein Verbotsverfahren skeptisch.",
       "quellen": [
         {
-          "name": "Westdeutsche Zeitung (dpa)",
-          "url": "https://www.wz.de/politik/inland/fdp-mitglieder-wollen-mehrheiten-auch-mit-afd-hilfe-zulassen_aid-160546553"
+          "name": "Der Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/joachim-gauck-frueherer-bundespraesident-stellt-fuehrungsfaehigkeit-von-friedrich-merz-infrage-a-9d83da7e-5098-48bd-a0c4-791fb809096f"
         },
-        {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/inland/fdp-basis-stimmt-gegen-die-brandmauer-201803236.html"
-        }
-      ]
-    },
-    {
-      "headline": "SPD-Länderchefs kritisieren Merz im Streit über die AfD",
-      "text": "Der Kanzler lehnt eine Arbeitsgruppe mit den Ländern ab, die ein Verbot der AfD prüfen soll. Widerspruch kommt von mehreren SPD-Regierungschefs, Grünen und Linken. Daniel Günther (CDU), Regierungschef in Schleswig-Holstein, wirbt für Gespräche und einen Kompromiss im neuen Jahr.",
-      "quellen": [
         {
           "name": "Tagesspiegel",
           "url": "https://www.tagesspiegel.de/politik/wer-soll-den-bundeskanzler-noch-verstehen-spd-landerchefs-kritisieren-merz-absage-zu-afd-prufgruppe-16444968.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/merz-steht-nach-kategorischem-nein-zur-arbeitsgruppe-weiter-massiv-in-der-kritik-100.html"
         }
       ]
     },
     {
-      "headline": "Verfassungsschutz gab Hinweis auf geplanten Anschlag",
-      "text": "Zwei Letten sollen einen Brandanschlag auf eine Firma im Kreis Breisgau-Hochschwarzwald vorbereitet haben, die laut Innenministerium Drohnenteile für die Ukraine fertigt. Der Tipp kam laut SWR über den Verfassungsschutz des Bundes. Beide Männer sitzen in Untersuchungshaft.",
+      "headline": "FDP-Mitglieder stimmen gegen die Brandmauer zur AfD",
+      "text": "In einer Befragung waren 76,3 Prozent der Teilnehmer dafür, Anträge auch dann nicht zurückzuziehen, wenn Stimmen der politischen Ränder eine Mehrheit bringen. Knapp ein Viertel der Mitglieder machte mit. Laut Generalsekretär Hagen nähert sich die FDP damit der AfD nicht an.",
       "quellen": [
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3451766/"
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/fdp-basis-stimmt-gegen-die-brandmauer-201803236.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/badenwuerttemberg-anschlagsplaene-ruestungsfirma-100.html"
+          "name": "Westdeutsche Zeitung (dpa)",
+          "url": "https://www.wz.de/politik/inland/fdp-mitglieder-wollen-mehrheiten-auch-mit-afd-hilfe-zulassen_aid-160546553"
         }
       ]
     },
     {
-      "headline": "Erstes Minus bei Immobilienpreisen seit zwei Jahren",
-      "text": "Wohnimmobilien waren im dritten Quartal nach vorläufigen Zahlen des Statistischen Bundesamts 0,3 Prozent billiger als ein Jahr zuvor. Eigentumswohnungen verbilligten sich in den sieben Metropolen um 2,1 Prozent. In dünn besiedelten Landkreisen kosteten sie 1,6 Prozent mehr.",
+      "headline": "Ermittler prüfen rechtsextremes Motiv in Mühlhausen",
+      "text": "Ein 17-Jähriger soll am Montag in einer Thüringer Schule zwei Schüler sowie einen Vater mit einem Messer verletzt haben. Laut der Staatsanwaltschaft hegt er rechtsextreme Sympathien. Als Hauptmotiv gilt bisher ein Konflikt um eine 14-Jährige. Gegen ihn besteht ein Haftbefehl.",
       "quellen": [
         {
-          "name": "Statistisches Bundesamt",
-          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_457_61262.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/panorama/kriminalitaet/amoktat-muelhausen-rechtsextreme-gesinnung-100.html"
         },
         {
-          "name": "Haufe",
-          "url": "https://www.haufe.de/immobilien/entwicklung-vermarktung/marktanalysen/wohnungsmieten-und-kaufpreise-steigen-langsamer_84324_494302.html"
+          "name": "nau.ch",
+          "url": "https://www.nau.ch/news/europa/vater-stoppte-den-angreifer-17-an-deutscher-schule-67218227"
+        }
+      ]
+    },
+    {
+      "headline": "Verurteilter leitet das Büro von AfD-Justizminister",
+      "text": "Sachsen-Anhalts Minister Bennet Brämer hat Felix Cassel eingestellt, den früheren Chef der Jungen Alternative in NRW. Dieser erhielt sieben Monate auf Bewährung, unter anderem wegen gefährlicher Körperverletzung. Opposition und Neue Richtervereinigung üben Kritik.",
+      "quellen": [
+        {
+          "name": "MDR",
+          "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/felix-alexander-cassel-braemer-kritik,verurteilter-straftaeter-justizminister-buero-100.html"
+        },
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/sachsen-anhalt-afd-justizminister-soll-verurteilten-gewalttaeter-zum-bueroleiter-gemacht-haben-10729406"
         }
       ]
     }
