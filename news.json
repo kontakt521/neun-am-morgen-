@@ -1,14 +1,14 @@
 {
   "datum": "2026-12-24",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Kiew und Europäer wollen zwei Wochen Waffenruhe",
-      "text": "Deutschland, Frankreich, Großbritannien, Italien, Polen und die EU-Spitzen unterstützen den Vorschlag von Präsident Selenskyj. Der Kreml hat nach eigenen Angaben nicht über eine Verlängerung beraten. Die erste Feuerpause endet am Freitag. Beide Seiten melden Verstöße.",
+      "headline": "Waffenruhe hält laut Kiew und Moskau weitgehend",
+      "text": "Putin spricht von geringfügigen Verstößen, Selenskyj von einer überwiegend ruhigen Front mit Toten und Verletzten. Kiew und europäische Partner wollen die Feuerpause über die gesamten Feiertage verlängern. Der Kreml hat darüber nach eigenen Angaben nicht beraten.",
       "quellen": [
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
         },
         {
           "name": "The Guardian",
@@ -18,7 +18,7 @@
     },
     {
       "headline": "Zwei Inder nach Angriff auf Tanker vor Oman vermisst",
-      "text": "Drei weitere Seeleute wurden laut Indiens Außenministerium verletzt, acht gerettet. Die britische Behörde UKMTO berichtet von zwei Angriffen vor der Küste Omans. Getrennt davon melden Irans Revolutionsgarden Minenexplosionen auf drei Tankern nahe der Straße von Hormus.",
+      "text": "Drei weitere Seeleute wurden laut Indiens Außenministerium verletzt, acht gerettet. Die britische Behörde UKMTO meldet zwei Vorfälle, bei einem traf es einen Schlepper. Laut Irans Revolutionsgarden gerieten zudem drei Tanker nahe der Straße von Hormus durch Seeminen in Brand.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -31,8 +31,22 @@
       ]
     },
     {
+      "headline": "Mindestens 115 Tote nach Überschwemmungen in Kinshasa",
+      "text": "Laut vorläufiger Bilanz starben allein in der Nacht zum Donnerstag 81 Menschen in der kongolesischen Hauptstadt. Je nach Quelle werden 12 oder 15 vermisst. Über 5.600 Haushalte sind betroffen. Die Behörden warnen vor Cholera, weil viele Latrinen beschädigt oder überflutet sind.",
+      "quellen": [
+        {
+          "name": "Netic News",
+          "url": "https://www.netic-news.net/kinshasa-les-inondations-font-au-moins-115-morts-a-kinshasa-12-personnes-portees-disparues/"
+        },
+        {
+          "name": "Radio Okapi",
+          "url": "https://www.radiookapi.net/2026/12/24/actualite/societe/kinshasa-81-morts-et-15-disparus-apres-de-fortes-pluies-selon-un-bilan"
+        }
+      ]
+    },
+    {
       "headline": "Mindestens 27 Tote bei Anschlag auf Trauerfeier in Pakistan",
-      "text": "Ein Selbstmordattentäter zündete seinen Sprengsatz während des Totengebets in einem Dorf der Provinz Khyber Pakhtunkhwa. Dutzende Menschen wurden verletzt. Die Polizei verdächtigt die pakistanischen Taliban. Die Gruppe weist die Verantwortung zurück und verurteilt die Tat.",
+      "text": "Ein Selbstmordattentäter zündete seinen Sprengsatz während des Totengebets in einem Dorf der Provinz Khyber Pakhtunkhwa. Einige Verletzte sind in kritischem Zustand. Die Polizei verdächtigt die pakistanischen Taliban. Die Gruppe bestreitet das und verurteilt die Tat.",
       "quellen": [
         {
           "name": "Al Jazeera",
@@ -45,30 +59,16 @@
       ]
     },
     {
-      "headline": "China bestätigt längeren Handelsfrieden mit den USA",
-      "text": "Das Abkommen von Busan gilt sechs Monate länger bis zum 10. Juli 2027. Die US-Regierung hatte das am Mittwoch verkündet. Streit bleibt um strengere Exportregeln für KI-Chips, die der US-Kongress beschlossen hat. Peking droht mit Vergeltung, Präsident Trump legt sich nicht fest.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cwr55m6j35r9o"
-        },
-        {
-          "name": "CNN",
-          "url": "https://www.yahoo.com/news/politics/articles/us-china-extend-trade-truce-215250722.html"
-        }
-      ]
-    },
-    {
       "headline": "Wintersturm stört den Weihnachtsverkehr in den USA",
-      "text": "Am Donnerstagvormittag waren laut Datendiensten 424 Flüge gestrichen und mehr als 244.000 Stromkunden ohne Versorgung. Fast 40 Bundesstaaten sind betroffen. New Jersey hat den Notstand ausgerufen. Im Nordosten drohen Überschwemmungen. In Texas tötete ein Tornado eine Frau.",
+      "text": "Bis zum Donnerstagnachmittag Ortszeit fielen laut FlightAware mehr als 500 Flüge aus, über 4.000 waren verspätet. Rund 259.000 Kunden waren ohne Strom. An der Ostküste drohen Sturzfluten. In New Jersey gilt der Notstand. In Texas starb mindestens ein Mensch durch einen Tornado.",
       "quellen": [
         {
           "name": "NBC News",
           "url": "https://www.nbcnews.com/weather/winter-weather/live-blog/live-updates-winter-weather-travel-disruptions-christmas-eve-storm-rcna616246"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckgjj77x61neo"
+          "name": "FOX Weather",
+          "url": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding"
         }
       ]
     }
@@ -76,25 +76,25 @@
   "national": [
     {
       "headline": "Steinmeier ruft zum Abschied zur Dankbarkeit auf",
-      "text": "Der Bundespräsident nennt Dankbarkeit in seiner letzten Weihnachtsansprache das beste Mittel gegen Hass und Wut. Er würdigt Menschen, die sich für andere einsetzen, und hält die Demokratie für stärker, als manche meinen. Über seine Nachfolge wird am 30. Januar abgestimmt.",
+      "text": "In seiner letzten Weihnachtsansprache nennt der Bundespräsident Dankbarkeit das beste Mittel gegen Hass und Wut. Engagement für andere bleibe wichtig, unabhängig davon, wer regiere. Die Demokratie hält er für stärker, als manche meinen. Im März scheidet er aus dem Amt.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html"
         }
       ]
     },
     {
       "headline": "Richterbund verlangt Erklärung von AfD-Minister Brämer",
-      "text": "Sachsen-Anhalts Justizminister hat laut Medienberichten den vorbestraften Felix Cassel zu seinem Büroleiter gemacht. Dieser fuhr 2019 einen linken Demonstranten an. Der Verband berichtet von Sorge vor parteipolitischer Stellenvergabe in der Justiz und sieht den Bund gefordert.",
+      "text": "Sachsen-Anhalts Justizminister hat den vorbestraften Felix Cassel zu seinem Büroleiter gemacht. Dieser fuhr 2019 einen linken Demonstranten an. Der Verband berichtet von Sorge in der Justiz vor Stellenvergabe nach Parteiinteresse. Das Ministerium schließt politischen Druck aus.",
       "quellen": [
         {
-          "name": "Tagesspiegel (dpa)",
-          "url": "https://tagesspiegel.de/politik/dpa-richterbund-fordert-erklarung-von-sachsen-anhalts-afd-justizminister-bramer-16451223.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
         },
         {
           "name": "blue News",
@@ -104,7 +104,7 @@
     },
     {
       "headline": "Wirtschaftsweise Schnitzer will Pflegereform verschärfen",
-      "text": "Die Chefin des Sachverständigenrats lehnt gedeckelte Eigenanteile im Heim ab und will den Entlastungsbetrag von 131 Euro im Monat streichen. Auch ein Hausverkauf sei zumutbar. Patientenschützer kritisieren das. Pflegebedürftige seien schon jetzt zum Verkauf gezwungen.",
+      "text": "Die Chefin des Sachverständigenrats lehnt gedeckelte Eigenanteile im Heim ab und will den Entlastungsbetrag von 131 Euro im Monat streichen. Auch ein Hausverkauf sei zumutbar. Die Stiftung Patientenschutz widerspricht. Pflegebedürftige seien schon jetzt zum Verkauf gezwungen.",
       "quellen": [
         {
           "name": "FAZ",
@@ -112,21 +112,21 @@
         },
         {
           "name": "Der Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-haelt-hausverkauf-fuer-pflege-fuer-zumutbar-a-f215dd8b-16b0-4aee-b1c0-c49620361c40"
+          "url": "https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-monika-schnitzer-haelt-hausverkauf-fuer-pflege-fuer-zumutbar-a-f215dd8b-16b0-4aee-b1c0-c49620361c40"
         }
       ]
     },
     {
-      "headline": "Mehr Angriffe auf Bahnpersonal in Deutschland",
-      "text": "Bis Oktober zählte die Bundespolizei über 3.100 Fälle nach 2.650 im Vorjahreszeitraum. Die Deutsche Bahn plant 2027 weitere 200 Sicherheitskräfte und 45 Millionen Euro mehr für Sicherheit. Die Gewerkschaft EVG fordert, dass kein Zugbegleiter mehr allein arbeiten muss.",
+      "headline": "Kölner Ford-Werk für Rüstungskonzerne im Gespräch",
+      "text": "Die NRW-Landesregierung redet mit Lockheed Martin und dem israelischen Konzern Rafael über eine Ansiedlung. Laut Rheinischer Post kommt auch das Werksgelände in Köln infrage. Ford will dort bis Mitte 2028 die Autoproduktion beenden. Die IG Metall äußert sich zurückhaltend.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html"
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html"
         },
         {
-          "name": "inFranken.de (dpa)",
-          "url": "https://www.infranken.de/ueberregional/newsticker-national/panorama/mehr-als-3100-angriffe-auf-bahn-beschaeftigte-art-6420787"
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/autobauer-nrw-spricht-offenbar-mit-ruestungskonzernen-ueber-ford-gelaende/100280135.html"
         }
       ]
     }
