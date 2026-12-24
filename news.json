@@ -1,128 +1,132 @@
 {
-  "datum": "2026-12-23",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-24",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Mindestens 19 Tote in der Ukraine vor der Waffenruhe",
-      "text": "Russische Angriffe beschädigten am Mittwoch in Kiew auch das Büro des Internationalen Roten Kreuzes. Ab 22 Uhr deutscher Zeit soll die erste von drei Feuerpausen 48 Stunden gelten. Die Ukraine ist laut Präsident Selenskyj zu einer Verlängerung über den 8. Januar hinaus bereit.",
-      "quellen": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://cyprus-mail.com/2026/12/23/zelenskiy-ukraine-ready-to-extend-ceasefire-past-holidays"
-        }
-      ]
-    },
-    {
-      "headline": "Drohnen greifen drei Öltanker vor dem Irak an",
-      "text": "Die Schiffe wurden am Mittwoch nahe dem Hafen Basra attackiert. Laut einem Sicherheitsvertreter konnte der Irak wegen der Angriffe kein Öl ausführen. Das Ölministerium erklärt dagegen, die Exporte liefen weiter. Eine Kommission der Regierung soll im Iran nach den Ursachen fragen.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
-        },
-        {
-          "name": "Shafaq News",
-          "url": "https://shafaq.com/en/Economy/Iraqi-oil-exports-continue-despite-Basra-tanker-attacks-5"
-        }
-      ]
-    },
-    {
-      "headline": "China prüft Ausfuhrverbot für Seltene Erden",
-      "text": "Peking erwägt laut Reuters breite Beschränkungen bis hin zu einem Verbot. Es wäre die Antwort auf ein US-Gesetz, das auf Chinas Zugang zu KI-Chips und Chipmaschinen zielt. Ob etwas beschlossen ist, ist unklar. Präsident Trump ließ am Dienstag offen, ob er es unterschreibt.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
-        }
-      ]
-    },
-    {
-      "headline": "Finnland schießt ein unbemanntes Flugobjekt ab",
-      "text": "Das Objekt überflog laut der Luftwaffe die Ostgrenze zu Russland und wurde um 10.55 Uhr deutscher Zeit über Mittelfinnland zerstört. Es war wohl eine Drohne oder Rakete. Die Herkunft ließen die Behörden offen. Ein Militäranalyst vermutet dahinter eine ukrainische Drohne.",
+      "headline": "Waffenruhe in der Ukraine hält offenbar zunächst",
+      "text": "Seit Mittwoch 22 Uhr deutscher Zeit gilt die erste von drei Feuerpausen von je 48 Stunden. Beide Seiten drohen mit Vergeltung, falls die andere sie bricht. Zuvor töteten russische Angriffe laut dem Guardian mindestens 19 Menschen. US-Präsident Trump hofft auf ein Kriegsende.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.yahoo.com/news/world/articles/finland-says-shot-down-unmanned-165442513.html"
+          "url": "https://www.bbc.com/news/articles/c9m228j70d4go"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+          "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect"
         }
       ]
     },
     {
-      "headline": "Clint Eastwood stirbt mit 96 Jahren",
-      "text": "Der Schauspieler und Regisseur starb am Dienstag in seinem Haus im kalifornischen Carmel, wie eine Sprecherin der Familie mitteilte. Er führte bei rund 40 Filmen Regie, darunter Mystic River und Million Dollar Baby. Steven Spielberg und Arnold Schwarzenegger würdigten ihn.",
+      "headline": "USA und China verlängern ihren Handelsfrieden",
+      "text": "Das Abkommen gilt nun bis zum 10. Juli 2027, wie US-Finanzminister Bessent und der Handelsbeauftragte Greer mitteilten. Es wäre am 10. Januar ausgelaufen. Peking bestätigte die Einigung. Trump lässt weiter offen, ob er strengere Exportregeln für KI-Chips unterzeichnet.",
       "quellen": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cwr55m6j35r9o"
         },
         {
-          "name": "Local 12",
-          "url": "https://local12.com/news/nation-world/clint-eastwood-dies-at-home-in-carmel-california-at-96"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html"
+        }
+      ]
+    },
+    {
+      "headline": "Huthi melden Angriffe auf Raffinerien in Saudi-Arabien",
+      "text": "Ziele waren nach Angaben der Gruppe ein Kraftwerk und eine Raffinerie in Riad sowie die Raffinerie in Yanbu. Saudi-Arabien äußerte sich zunächst nicht. Das von ihm geführte Bündnis meldet den Abschuss einer Rakete und von vier Drohnen. Die Kämpfe waren im Juli neu aufgeflammt.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://whbl.com/2026/12/23/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+        }
+      ]
+    },
+    {
+      "headline": "Pollard führt die Vereinten Nationen ab Januar",
+      "text": "Die Generalversammlung ernannte die Diplomatin aus Guyana am Mittwoch zur Übergangschefin. Sie amtiert vom 1. Januar bis zum 28. Februar und wird die erste Frau an der Spitze der UN. Der Sicherheitsrat hatte sich nicht auf einen Nachfolger für Generalsekretär Guterres geeinigt.",
+      "quellen": [
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169065"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+        }
+      ]
+    },
+    {
+      "headline": "Zahl der Toten nach Schlammlawine in Peru steigt auf 56",
+      "text": "Die Lawine riss am Montagabend in der Region Puno Busse und Autos von einer Fernstraße. Die Totenzahl stammt von der Behörde Indeci. Rund 60 Menschen galten laut dem Notfallzentrum der Region als vermisst. Vorausgegangen war starker Regen in Verbindung mit El Niño.",
+      "quellen": [
+        {
+          "name": "El Comercio",
+          "url": "https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c84gg2pgvzgzo"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Gauck zweifelt an der Führungskraft von Merz",
-      "text": "Dem Kanzler fehle bislang das Vermögen zu führen, sagte der Altbundespräsident der FAZ. Zugleich kritisieren Länderchefs der SPD, dass Merz ein AfD-Verbot nicht gemeinsam mit den Ländern in einer Arbeitsgruppe prüfen will. Gauck selbst sieht ein Verbotsverfahren skeptisch.",
-      "quellen": [
-        {
-          "name": "Der Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/joachim-gauck-frueherer-bundespraesident-stellt-fuehrungsfaehigkeit-von-friedrich-merz-infrage-a-9d83da7e-5098-48bd-a0c4-791fb809096f"
-        },
-        {
-          "name": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/politik/wer-soll-den-bundeskanzler-noch-verstehen-spd-landerchefs-kritisieren-merz-absage-zu-afd-prufgruppe-16444968.html"
-        }
-      ]
-    },
-    {
-      "headline": "FDP-Mitglieder stimmen gegen die Brandmauer zur AfD",
-      "text": "In einer Befragung waren 76,3 Prozent der Teilnehmer dafür, Anträge auch dann nicht zurückzuziehen, wenn Stimmen der politischen Ränder eine Mehrheit bringen. Knapp ein Viertel der Mitglieder machte mit. Laut Generalsekretär Hagen nähert sich die FDP damit der AfD nicht an.",
+      "headline": "Steinmeier ruft zum Abschied zur Dankbarkeit auf",
+      "text": "Der Bundespräsident nennt Dankbarkeit in seiner letzten Weihnachtsansprache das beste Mittel gegen Hass und Wut. Engagement bleibe wichtig, egal wer regiere. Die Demokratie sei stärker, als mancher meint. Er scheidet im März aus dem Amt. Wahrscheinlich folgt Ilse Aigner (CSU).",
       "quellen": [
         {
           "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/inland/fdp-basis-stimmt-gegen-die-brandmauer-201803236.html"
+          "url": "https://www.faz.net/aktuell/politik/inland/steinmeiers-weihnachtsansprache-dankbarkeit-ist-mittel-gegen-hass-201803423.html"
         },
         {
-          "name": "Westdeutsche Zeitung (dpa)",
-          "url": "https://www.wz.de/politik/inland/fdp-mitglieder-wollen-mehrheiten-auch-mit-afd-hilfe-zulassen_aid-160546553"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-100.html"
         }
       ]
     },
     {
-      "headline": "Ermittler prüfen rechtsextremes Motiv in Mühlhausen",
-      "text": "Ein 17-Jähriger soll am Montag in einer Thüringer Schule zwei Schüler sowie einen Vater mit einem Messer verletzt haben. Laut der Staatsanwaltschaft hegt er rechtsextreme Sympathien. Als Hauptmotiv gilt bisher ein Konflikt um eine 14-Jährige. Gegen ihn besteht ein Haftbefehl.",
+      "headline": "Richterbund verlangt Erklärung von AfD-Minister Brämer",
+      "text": "Sachsen-Anhalts Justizminister soll sagen, ob er sich bei Justizstellen an die Bestenauslese hält. Anlass ist sein Büroleiter Felix Cassel, der 2024 zu sieben Monaten auf Bewährung verurteilt wurde. Laut dem Ministerium wurden bei der Einstellung die Gesetze eingehalten.",
+      "quellen": [
+        {
+          "name": "Der Spiegel",
+          "url": "https://www.spiegel.de/politik/rechtsextremer-gewalttaeter-als-bueroleiter-richterbund-fordert-erklaerung-von-afd-justizminister-bennet-braemer-a-9484bb03-2c8f-4b25-a5e2-cc18b33c1b67"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101589744/sachsen-anhalt-afd-justizminister-braemer-heuert-wohl-gewalttaeter-an.html"
+        }
+      ]
+    },
+    {
+      "headline": "AfD-Minister setzt Waffenentzug bei AfD-Mitgliedern aus",
+      "text": "In Sachsen-Anhalt ruhen vorerst rund 100 Verfahren, wie Innenminister Matthias Büttner angab. Er will die Einstufung des Landesverbands als gesichert extremistisch selbst neu bewerten. Das Oberverwaltungsgericht hatte den Entzug von Waffenerlaubnissen im August gebilligt.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/panorama/kriminalitaet/amoktat-muelhausen-rechtsextreme-gesinnung-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/afd-waffenerlaubnis-sachsen-anhalt-100.html"
         },
         {
-          "name": "nau.ch",
-          "url": "https://www.nau.ch/news/europa/vater-stoppte-den-angreifer-17-an-deutscher-schule-67218227"
+          "name": "Volksstimme",
+          "url": "https://www.volksstimme.de/sachsen-anhalt/afd-innenminister-von-sachsen-anhalt-stoppt-entwaffnung-4378573"
         }
       ]
     },
     {
-      "headline": "Verurteilter leitet das Büro von AfD-Justizminister",
-      "text": "Sachsen-Anhalts Minister Bennet Brämer hat Felix Cassel eingestellt, den früheren Chef der Jungen Alternative in NRW. Dieser erhielt sieben Monate auf Bewährung, unter anderem wegen gefährlicher Körperverletzung. Opposition und Neue Richtervereinigung üben Kritik.",
+      "headline": "Polen begrüßt lockerere Kontrollen an deutschen Grenzen",
+      "text": "Ab Januar soll die Bundespolizei weniger fest an den Übergängen und mehr mobil im Grenzgebiet kontrollieren. Polens Innenminister Kierwinski erwartet leichteres Reisen für seine Landsleute. Rund 12.000 Bundespolizisten bleiben im Einsatz. Zurückweisungen sind weiter vorgesehen.",
       "quellen": [
         {
-          "name": "MDR",
-          "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/felix-alexander-cassel-braemer-kritik,verurteilter-straftaeter-justizminister-buero-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html"
         },
         {
-          "name": "Berliner Zeitung",
-          "url": "https://www.berliner-zeitung.de/article/sachsen-anhalt-afd-justizminister-soll-verurteilten-gewalttaeter-zum-bueroleiter-gemacht-haben-10729406"
+          "name": "blue News",
+          "url": "https://www.bluewin.ch/de/news/international/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen-li.3725652"
         }
       ]
     }
