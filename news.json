@@ -1,74 +1,74 @@
 {
   "datum": "2026-12-24",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Moskau wirft Kiew den Bruch der Waffenruhe vor",
-      "text": "Russland meldet 346 Verstöße gegen die erste von drei Feuerpausen von je 48 Stunden. Die Pause begann am Mittwochabend. Präsident Selenskyj wirbt für eine durchgehende Waffenruhe von zwei Wochen. Zuvor töteten russische Angriffe laut dem Guardian mindestens 19 Menschen.",
+      "headline": "Kiew und Europäer wollen zwei Wochen Waffenruhe",
+      "text": "Deutschland, Frankreich, Großbritannien, Italien, Polen und die EU-Spitzen unterstützen den Vorschlag von Präsident Selenskyj. Der Kreml hat nach eigenen Angaben nicht über eine Verlängerung beraten. Die erste Feuerpause endet am Freitag. Beide Seiten melden Verstöße.",
       "quellen": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+        },
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c9m228j70d4go"
         }
       ]
     },
     {
-      "headline": "USA und China verlängern ihren Handelsfrieden",
-      "text": "Das Abkommen gilt bis zum 10. Juli 2027 statt bis zum 10. Januar. Das teilten US-Finanzminister Bessent und der Handelsbeauftragte Greer mit, Peking bestätigte es. Offen lässt Trump weiter, ob er das Gesetz für strengere Exportregeln bei KI-Chips unterschreibt.",
+      "headline": "Zwei Inder nach Angriff auf Tanker vor Oman vermisst",
+      "text": "Drei weitere Seeleute wurden laut Indiens Außenministerium verletzt, acht gerettet. Die britische Behörde UKMTO berichtet von zwei Angriffen vor der Küste Omans. Getrennt davon melden Irans Revolutionsgarden Minenexplosionen auf drei Tankern nahe der Straße von Hormus.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
         },
+        {
+          "name": "The Siasat Daily",
+          "url": "https://www.siasat.com/2-tankers-hit-by-projectiles-off-oman-multiple-casualties-reported-3607255/"
+        }
+      ]
+    },
+    {
+      "headline": "Mindestens 27 Tote bei Anschlag auf Trauerfeier in Pakistan",
+      "text": "Ein Selbstmordattentäter zündete seinen Sprengsatz während des Totengebets in einem Dorf der Provinz Khyber Pakhtunkhwa. Dutzende Menschen wurden verletzt. Die Polizei verdächtigt die pakistanischen Taliban. Die Gruppe weist die Verantwortung zurück und verurteilt die Tat.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+        },
+        {
+          "name": "The Korea Times (AP)",
+          "url": "https://www.koreatimes.co.kr/world/20261224/suicide-bomber-kills-27-at-funeral-in-pakistan"
+        }
+      ]
+    },
+    {
+      "headline": "China bestätigt längeren Handelsfrieden mit den USA",
+      "text": "Das Abkommen von Busan gilt sechs Monate länger bis zum 10. Juli 2027. Die US-Regierung hatte das am Mittwoch verkündet. Streit bleibt um strengere Exportregeln für KI-Chips, die der US-Kongress beschlossen hat. Peking droht mit Vergeltung, Präsident Trump legt sich nicht fest.",
+      "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cwr55m6j35r9o"
-        }
-      ]
-    },
-    {
-      "headline": "Iran meldet Explosionen auf drei Tankern bei Hormus",
-      "text": "Die Schiffe liefen laut den Revolutionsgarden nahe der Meerenge auf Seeminen. Unabhängig bestätigt ist das nicht. Zuvor wurden auch Schiffe vor den Emiraten und dem Irak getroffen. Vorige Woche gab es laut Datendiensten 126 Durchfahrten, gut 41 Prozent weniger als zuvor.",
-      "quellen": [
-        {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+          "name": "CNN",
+          "url": "https://www.yahoo.com/news/politics/articles/us-china-extend-trade-truce-215250722.html"
         }
       ]
     },
     {
-      "headline": "Huthi melden Angriff auf saudische Gasanlage",
-      "text": "Ziel war laut der Gruppe das Gaswerk Shedgum im ölreichen Osten Saudi-Arabiens. Das von Riad geführte Bündnis fing nach eigenen Angaben eine ballistische Rakete ab, Trümmer verletzten niemanden. Zuvor hatten die Huthi Angriffe auf Anlagen in Riad und Yanbu gemeldet.",
+      "headline": "Wintersturm stört den Weihnachtsverkehr in den USA",
+      "text": "Am Donnerstagvormittag waren laut Datendiensten 424 Flüge gestrichen und mehr als 244.000 Stromkunden ohne Versorgung. Fast 40 Bundesstaaten sind betroffen. New Jersey hat den Notstand ausgerufen. Im Nordosten drohen Überschwemmungen. In Texas tötete ein Tornado eine Frau.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://whbl.com/2026/12/23/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
-        }
-      ]
-    },
-    {
-      "headline": "Zahl der Toten nach Schlammlawine in Peru steigt auf 61",
-      "text": "Weitere 60 Menschen werden nach Angaben des Zivilschutzes vermisst. Die Lawine verschüttete am Montagabend nach starkem Regen eine Fernstraße in der Region Puno und traf zwei Busse. Präsidentin Fujimori sagte eine für den 29. Dezember geplante Reise in die USA ab.",
-      "quellen": [
-        {
-          "name": "3News",
-          "url": "https://3news.com/news/world/peru-landslide-61-dead-60-missing"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/weather/winter-weather/live-blog/live-updates-winter-weather-travel-disruptions-christmas-eve-storm-rcna616246"
         },
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c84gg2pgvzgzo"
+          "url": "https://www.bbc.com/news/articles/ckgjj77x61neo"
         }
       ]
     }
@@ -76,24 +76,24 @@
   "national": [
     {
       "headline": "Steinmeier ruft zum Abschied zur Dankbarkeit auf",
-      "text": "Der Bundespräsident dankt in seiner letzten Weihnachtsansprache Menschen, die dem Gemeinwohl dienen. Ihr Einsatz bleibe wichtig, egal wer regiere. Die Demokratie hält er für stärker, als manche meinen. Er scheidet im März aus dem Amt, die Nachfolge wird am 30. Januar gewählt.",
+      "text": "Der Bundespräsident nennt Dankbarkeit in seiner letzten Weihnachtsansprache das beste Mittel gegen Hass und Wut. Er würdigt Menschen, die sich für andere einsetzen, und hält die Demokratie für stärker, als manche meinen. Über seine Nachfolge wird am 30. Januar abgestimmt.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
         },
         {
-          "name": "Der Spiegel",
-          "url": "https://www.spiegel.de/politik/frank-walter-steinmeier-bundespraesident-ruft-zu-einsatz-fuer-demokratie-auf-a-f1d51d94-c23b-4dd6-9ff1-c781b3a113cf"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-100.html"
         }
       ]
     },
     {
       "headline": "Richterbund verlangt Erklärung von AfD-Minister Brämer",
-      "text": "Sachsen-Anhalts Justizminister soll sagen, ob er bei Justizstellen die Bestenauslese beachtet. Laut Medienberichten leitet der vorbestrafte frühere AfD-Nachwuchspolitiker Felix Cassel sein Büro. Das Ministerium erklärt, bei der Einstellung sei das Gesetz eingehalten worden.",
+      "text": "Sachsen-Anhalts Justizminister hat laut Medienberichten den vorbestraften Felix Cassel zu seinem Büroleiter gemacht. Dieser fuhr 2019 einen linken Demonstranten an. Der Verband berichtet von Sorge vor parteipolitischer Stellenvergabe in der Justiz und sieht den Bund gefordert.",
       "quellen": [
         {
-          "name": "Tagesspiegel",
+          "name": "Tagesspiegel (dpa)",
           "url": "https://tagesspiegel.de/politik/dpa-richterbund-fordert-erklarung-von-sachsen-anhalts-afd-justizminister-bramer-16451223.html"
         },
         {
@@ -103,30 +103,30 @@
       ]
     },
     {
-      "headline": "AfD-Minister setzt Waffenentzug bei AfD-Mitgliedern aus",
-      "text": "In Sachsen-Anhalt ruhen vorerst rund 100 Verfahren, wie Innenminister Matthias Büttner angibt. Er will die Einstufung des Landesverbands als gesichert extremistisch neu bewerten. Experten haben Bedenken. Das Oberverwaltungsgericht hatte den Entzug im August bestätigt.",
+      "headline": "Wirtschaftsweise Schnitzer will Pflegereform verschärfen",
+      "text": "Die Chefin des Sachverständigenrats lehnt gedeckelte Eigenanteile im Heim ab und will den Entlastungsbetrag von 131 Euro im Monat streichen. Auch ein Hausverkauf sei zumutbar. Patientenschützer kritisieren das. Pflegebedürftige seien schon jetzt zum Verkauf gezwungen.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/afd-waffenerlaubnis-sachsen-anhalt-100.html"
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/chefin-der-wirtschaftsweisen-fuer-schaerfere-pflegereform-haus-verkauf-ist-zumutbar-accg-201804549.html"
         },
         {
-          "name": "Der Standard",
-          "url": "https://derstandard.de/story/3000000355705/afd-innenminister-setzt-waffenverbotsverfahren-gegen-afd-mitglieder-aus"
+          "name": "Der Spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-haelt-hausverkauf-fuer-pflege-fuer-zumutbar-a-f215dd8b-16b0-4aee-b1c0-c49620361c40"
         }
       ]
     },
     {
-      "headline": "Zahl der Angriffe auf Bahnpersonal in Deutschland steigt",
-      "text": "Bis Oktober zählte die Bundespolizei über 3.100 Fälle, darunter gut 1.200 Körperverletzungen. Im Vorjahreszeitraum waren es 2.650. Die Bahn plant 200 weitere Sicherheitskräfte für 2027. Der Gewerkschaft EVG reicht das nicht. Im Februar starb ein Zugbegleiter nach einem Angriff.",
+      "headline": "Mehr Angriffe auf Bahnpersonal in Deutschland",
+      "text": "Bis Oktober zählte die Bundespolizei über 3.100 Fälle nach 2.650 im Vorjahreszeitraum. Die Deutsche Bahn plant 2027 weitere 200 Sicherheitskräfte und 45 Millionen Euro mehr für Sicherheit. Die Gewerkschaft EVG fordert, dass kein Zugbegleiter mehr allein arbeiten muss.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html"
         },
         {
-          "name": "schiene.de",
-          "url": "https://www.schiene.de/news-12809/Mehr-als-3100-Angriffe-auf-Bahn-Beschaeftigte.html"
+          "name": "inFranken.de (dpa)",
+          "url": "https://www.infranken.de/ueberregional/newsticker-national/panorama/mehr-als-3100-angriffe-auf-bahn-beschaeftigte-art-6420787"
         }
       ]
     }
