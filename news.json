@@ -1,38 +1,52 @@
 {
   "datum": "2026-12-24",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Waffenruhe in der Ukraine hält offenbar zunächst",
-      "text": "Seit Mittwoch 22 Uhr deutscher Zeit gilt die erste von drei Feuerpausen von je 48 Stunden. Beide Seiten drohen mit Vergeltung, falls die andere sie bricht. Zuvor töteten russische Angriffe laut dem Guardian mindestens 19 Menschen. US-Präsident Trump hofft auf ein Kriegsende.",
+      "headline": "Moskau wirft Kiew den Bruch der Waffenruhe vor",
+      "text": "Russland meldet 346 Verstöße gegen die erste von drei Feuerpausen von je 48 Stunden. Die Pause begann am Mittwochabend. Präsident Selenskyj wirbt für eine durchgehende Waffenruhe von zwei Wochen. Zuvor töteten russische Angriffe laut dem Guardian mindestens 19 Menschen.",
       "quellen": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+        },
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/c9m228j70d4go"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect"
         }
       ]
     },
     {
       "headline": "USA und China verlängern ihren Handelsfrieden",
-      "text": "Das Abkommen gilt nun bis zum 10. Juli 2027, wie US-Finanzminister Bessent und der Handelsbeauftragte Greer mitteilten. Es wäre am 10. Januar ausgelaufen. Peking bestätigte die Einigung. Trump lässt weiter offen, ob er strengere Exportregeln für KI-Chips unterzeichnet.",
+      "text": "Das Abkommen gilt bis zum 10. Juli 2027 statt bis zum 10. Januar. Das teilten US-Finanzminister Bessent und der Handelsbeauftragte Greer mit, Peking bestätigte es. Offen lässt Trump weiter, ob er das Gesetz für strengere Exportregeln bei KI-Chips unterschreibt.",
       "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+        },
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cwr55m6j35r9o"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html"
         }
       ]
     },
     {
-      "headline": "Huthi melden Angriffe auf Raffinerien in Saudi-Arabien",
-      "text": "Ziele waren nach Angaben der Gruppe ein Kraftwerk und eine Raffinerie in Riad sowie die Raffinerie in Yanbu. Saudi-Arabien äußerte sich zunächst nicht. Das von ihm geführte Bündnis meldet den Abschuss einer Rakete und von vier Drohnen. Die Kämpfe waren im Juli neu aufgeflammt.",
+      "headline": "Iran meldet Explosionen auf drei Tankern bei Hormus",
+      "text": "Die Schiffe liefen laut den Revolutionsgarden nahe der Meerenge auf Seeminen. Unabhängig bestätigt ist das nicht. Zuvor wurden auch Schiffe vor den Emiraten und dem Irak getroffen. Vorige Woche gab es laut Datendiensten 126 Durchfahrten, gut 41 Prozent weniger als zuvor.",
+      "quellen": [
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+        }
+      ]
+    },
+    {
+      "headline": "Huthi melden Angriff auf saudische Gasanlage",
+      "text": "Ziel war laut der Gruppe das Gaswerk Shedgum im ölreichen Osten Saudi-Arabiens. Das von Riad geführte Bündnis fing nach eigenen Angaben eine ballistische Rakete ab, Trümmer verletzten niemanden. Zuvor hatten die Huthi Angriffe auf Anlagen in Riad und Yanbu gemeldet.",
       "quellen": [
         {
           "name": "Reuters",
@@ -45,26 +59,12 @@
       ]
     },
     {
-      "headline": "Pollard führt die Vereinten Nationen ab Januar",
-      "text": "Die Generalversammlung ernannte die Diplomatin aus Guyana am Mittwoch zur Übergangschefin. Sie amtiert vom 1. Januar bis zum 28. Februar und wird die erste Frau an der Spitze der UN. Der Sicherheitsrat hatte sich nicht auf einen Nachfolger für Generalsekretär Guterres geeinigt.",
+      "headline": "Zahl der Toten nach Schlammlawine in Peru steigt auf 61",
+      "text": "Weitere 60 Menschen werden nach Angaben des Zivilschutzes vermisst. Die Lawine verschüttete am Montagabend nach starkem Regen eine Fernstraße in der Region Puno und traf zwei Busse. Präsidentin Fujimori sagte eine für den 29. Dezember geplante Reise in die USA ab.",
       "quellen": [
         {
-          "name": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1169065"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
-        }
-      ]
-    },
-    {
-      "headline": "Zahl der Toten nach Schlammlawine in Peru steigt auf 56",
-      "text": "Die Lawine riss am Montagabend in der Region Puno Busse und Autos von einer Fernstraße. Die Totenzahl stammt von der Behörde Indeci. Rund 60 Menschen galten laut dem Notfallzentrum der Region als vermisst. Vorausgegangen war starker Regen in Verbindung mit El Niño.",
-      "quellen": [
-        {
-          "name": "El Comercio",
-          "url": "https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/"
+          "name": "3News",
+          "url": "https://3news.com/news/world/peru-landslide-61-dead-60-missing"
         },
         {
           "name": "BBC",
@@ -76,57 +76,57 @@
   "national": [
     {
       "headline": "Steinmeier ruft zum Abschied zur Dankbarkeit auf",
-      "text": "Der Bundespräsident nennt Dankbarkeit in seiner letzten Weihnachtsansprache das beste Mittel gegen Hass und Wut. Engagement bleibe wichtig, egal wer regiere. Die Demokratie sei stärker, als mancher meint. Er scheidet im März aus dem Amt. Wahrscheinlich folgt Ilse Aigner (CSU).",
+      "text": "Der Bundespräsident dankt in seiner letzten Weihnachtsansprache Menschen, die dem Gemeinwohl dienen. Ihr Einsatz bleibe wichtig, egal wer regiere. Die Demokratie hält er für stärker, als manche meinen. Er scheidet im März aus dem Amt, die Nachfolge wird am 30. Januar gewählt.",
       "quellen": [
         {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/inland/steinmeiers-weihnachtsansprache-dankbarkeit-ist-mittel-gegen-hass-201803423.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-100.html"
+          "name": "Der Spiegel",
+          "url": "https://www.spiegel.de/politik/frank-walter-steinmeier-bundespraesident-ruft-zu-einsatz-fuer-demokratie-auf-a-f1d51d94-c23b-4dd6-9ff1-c781b3a113cf"
         }
       ]
     },
     {
       "headline": "Richterbund verlangt Erklärung von AfD-Minister Brämer",
-      "text": "Sachsen-Anhalts Justizminister soll sagen, ob er sich bei Justizstellen an die Bestenauslese hält. Anlass ist sein Büroleiter Felix Cassel, der 2024 zu sieben Monaten auf Bewährung verurteilt wurde. Laut dem Ministerium wurden bei der Einstellung die Gesetze eingehalten.",
+      "text": "Sachsen-Anhalts Justizminister soll sagen, ob er bei Justizstellen die Bestenauslese beachtet. Laut Medienberichten leitet der vorbestrafte frühere AfD-Nachwuchspolitiker Felix Cassel sein Büro. Das Ministerium erklärt, bei der Einstellung sei das Gesetz eingehalten worden.",
       "quellen": [
         {
-          "name": "Der Spiegel",
-          "url": "https://www.spiegel.de/politik/rechtsextremer-gewalttaeter-als-bueroleiter-richterbund-fordert-erklaerung-von-afd-justizminister-bennet-braemer-a-9484bb03-2c8f-4b25-a5e2-cc18b33c1b67"
+          "name": "Tagesspiegel",
+          "url": "https://tagesspiegel.de/politik/dpa-richterbund-fordert-erklarung-von-sachsen-anhalts-afd-justizminister-bramer-16451223.html"
         },
         {
-          "name": "t-online",
-          "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101589744/sachsen-anhalt-afd-justizminister-braemer-heuert-wohl-gewalttaeter-an.html"
+          "name": "blue News",
+          "url": "https://www.bluewin.ch/de/news/international/rechtsextremer-gewalttaeter-wird-unter-siegmund-bueroleiter-im-justizministerium-li.3725793"
         }
       ]
     },
     {
       "headline": "AfD-Minister setzt Waffenentzug bei AfD-Mitgliedern aus",
-      "text": "In Sachsen-Anhalt ruhen vorerst rund 100 Verfahren, wie Innenminister Matthias Büttner angab. Er will die Einstufung des Landesverbands als gesichert extremistisch selbst neu bewerten. Das Oberverwaltungsgericht hatte den Entzug von Waffenerlaubnissen im August gebilligt.",
+      "text": "In Sachsen-Anhalt ruhen vorerst rund 100 Verfahren, wie Innenminister Matthias Büttner angibt. Er will die Einstufung des Landesverbands als gesichert extremistisch neu bewerten. Experten haben Bedenken. Das Oberverwaltungsgericht hatte den Entzug im August bestätigt.",
       "quellen": [
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/afd-waffenerlaubnis-sachsen-anhalt-100.html"
         },
         {
-          "name": "Volksstimme",
-          "url": "https://www.volksstimme.de/sachsen-anhalt/afd-innenminister-von-sachsen-anhalt-stoppt-entwaffnung-4378573"
+          "name": "Der Standard",
+          "url": "https://derstandard.de/story/3000000355705/afd-innenminister-setzt-waffenverbotsverfahren-gegen-afd-mitglieder-aus"
         }
       ]
     },
     {
-      "headline": "Polen begrüßt lockerere Kontrollen an deutschen Grenzen",
-      "text": "Ab Januar soll die Bundespolizei weniger fest an den Übergängen und mehr mobil im Grenzgebiet kontrollieren. Polens Innenminister Kierwinski erwartet leichteres Reisen für seine Landsleute. Rund 12.000 Bundespolizisten bleiben im Einsatz. Zurückweisungen sind weiter vorgesehen.",
+      "headline": "Zahl der Angriffe auf Bahnpersonal in Deutschland steigt",
+      "text": "Bis Oktober zählte die Bundespolizei über 3.100 Fälle, darunter gut 1.200 Körperverletzungen. Im Vorjahreszeitraum waren es 2.650. Die Bahn plant 2027 200 weitere Sicherheitskräfte. Der Gewerkschaft EVG reicht das nicht. Im Februar starb ein Zugbegleiter nach einem Angriff.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html"
+          "url": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html"
         },
         {
-          "name": "blue News",
-          "url": "https://www.bluewin.ch/de/news/international/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen-li.3725652"
+          "name": "schiene.de",
+          "url": "https://www.schiene.de/news-12809/Mehr-als-3100-Angriffe-auf-Bahn-Beschaeftigte.html"
         }
       ]
     }
