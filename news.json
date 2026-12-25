@@ -1,28 +1,56 @@
 {
   "datum": "2026-12-25",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Waffenruhe in der Ukraine hält trotz gegenseitiger Vorwürfe",
-      "text": "Die 48-stündige Feuerpause hält weitgehend und endet am Freitagabend. Im Gebiet Saporischschja gab es laut ukrainischen Angaben vier Verletzte durch russische Angriffe. Moskau wirft Kiew 3.210 Verstöße an einem Tag vor. Die Krim-Brücke ist laut Russland teils wieder frei.",
+      "headline": "Finnland schoss wohl einen russischen Marschflugkörper ab",
+      "text": "Präsident Stubb hält das am Mittwoch zerstörte Objekt höchstwahrscheinlich für eine russische Kh-101 samt Sprengstoff. Ein gezielter Angriff sei bisher nicht erkennbar. Helsinki bestellte Russlands Botschafter ein. Niemand wurde verletzt. Der Kreml will die Untersuchung abwarten.",
+      "quellen": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+        }
+      ]
+    },
+    {
+      "headline": "Waffenruhe in der Ukraine endet am Abend trotz Appellen",
+      "text": "Russland zählt 3.210 ukrainische Verstöße, Kiew 101 Gefechte und 4.033 Drohnen an einem Tag. In der Region Donezk starben laut Kiew zwei Menschen. Der Kreml sieht die 48-stündige Feuerpause gewahrt, sträubt sich aber gegen eine Verlängerung. Zwei weitere Pausen sind geplant.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/c6eww2r589vzo"
         },
         {
-          "name": "Asharq Al-Awsat",
-          "url": "https://english.aawsat.com/world/5356719-crimea-bridge-re-opens-after-ukraine-strikes-damage-say-russian-authorities"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
         }
       ]
     },
     {
-      "headline": "Iran knüpft Öffnung von Hormus an ein Ende des Krieges",
-      "text": "Außenminister Araghtschi verlangt laut der Agentur Tasnim ein Ende der US-Aggression. US-Finanzminister Bessent bestreitet Minentreffer auf Öltanker. Die Meerenge sei für alle außer den Revolutionsgarden offen. Diese wollen dort ein unbemanntes US-Boot zerstört haben.",
+      "headline": "China warnt die USA vor den Folgen des neuen Chipgesetzes",
+      "text": "Das Handelsministerium in Peking rechnet mit massiven Störungen der Lieferketten und kündigt Gegenmaßnahmen an. US-Präsident Trump will das Gesetz des Kongresses unterzeichnen. Es verschärft die Exportregeln für Chips. China erwägt laut Reuters Ausfuhrhürden für Seltene Erden.",
       "quellen": [
         {
-          "name": "The Tribune (ANI)",
-          "url": "https://www.tribuneindia.com/news/usa-news/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c9x22ny8pjpno"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a"
+        }
+      ]
+    },
+    {
+      "headline": "Iran droht mit Angriffen auf KI-Zentren der USA",
+      "text": "Bei neuen Attacken wollen die Revolutionsgarden laut ihrem Sprecher Mohebbi auch US-Flugzeugträger angreifen und die Ölförderung der Region lahmlegen. Außenminister Araghtschi macht die Öffnung der Straße von Hormus laut der Agentur Tasnim von einem Ende des Krieges abhängig.",
+      "quellen": [
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244"
         },
         {
           "name": "LaPresse",
@@ -31,102 +59,74 @@
       ]
     },
     {
-      "headline": "Trump will strengere Regeln für Chipexporte unterzeichnen",
-      "text": "Das vom Kongress einstimmig beschlossene Gesetz erschwert China den Zugang zu modernen KI-Chips der USA. Exporteure müssten deren Standort laufend nachweisen. Peking droht mit Gegenmaßnahmen und erwägt laut Reuters Exporthürden für Seltene Erden. Trump hält Probleme für möglich.",
+      "headline": "Papst beklagt das Leid der Kinder in Kriegsgebieten",
+      "text": "Leo XIV. nannte beim Weihnachtssegen die Ukraine, Gaza und den Sudan. Vor rund 25.000 Gläubigen auf dem Petersplatz rief er zu mehr Menschlichkeit auf und beklagte Völkerrechtsverstöße. In der Predigt warnte er davor, wirtschaftliche Interessen über Menschenleben zu stellen.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+          "name": "AP (NPR)",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
-        }
-      ]
-    },
-    {
-      "headline": "Mindestens 115 Tote durch Überschwemmungen in Kinshasa",
-      "text": "Das Hochwasser in der Hauptstadt der Demokratischen Republik Kongo begann am Montag nach heftigem Regen. Zwölf Menschen werden laut den Behörden vermisst, mindestens 5.600 Haushalte sind betroffen. Das Gesundheitsministerium verlangt rasches Handeln gegen einen Cholera-Ausbruch.",
-      "quellen": [
-        {
-          "name": "ABC News (Australien)",
-          "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmx22n1ekdz3o"
-        }
-      ]
-    },
-    {
-      "headline": "Trump will in wenigen Wochen über Kuba-Einsatz entscheiden",
-      "text": "Der US-Präsident lässt offen, ob ein Militäreinsatz nötig ist. Kuba dürfe keine Waffen haben, die die USA bedrohen. China verlangte am Freitag ein sofortiges Ende der Drohungen gegen die Insel. Trinidad und Tobago stufte seine diplomatischen Beziehungen zu Havanna herab.",
-      "quellen": [
-        {
-          "name": "Asharq Al-Awsat",
-          "url": "https://english.aawsat.com/world/5356753-trump-says-weighing-whether-cuba-military-action-necessary"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Steinmeier ermutigt in letzter Weihnachtsrede zu Dankbarkeit",
-      "text": "Der Bundespräsident sieht darin das beste Mittel gegen Hass, Wut und ständige Empörung. Er würdigt den Einsatz vieler Bürger für andere. Die deutsche Demokratie hält er für stärker, als mancher annimmt. Im März endet seine Amtszeit. Ihm folgt wahrscheinlich Ilse Aigner (CSU).",
+      "headline": "Steinmeier wirbt in letzter Weihnachtsrede für Dankbarkeit",
+      "text": "Der Bundespräsident empfiehlt sie als Mittel gegen Hass und Empörung. Die Demokratie hält er für robuster, als mancher denkt, denn viele Bürger trügen sie. Deutschland müsse sich für Frieden einsetzen und nationale Engstirnigkeit ablegen. Seine zweite Amtszeit endet im März.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
+          "url": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html"
         },
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html"
+          "name": "Bundespräsidialamt",
+          "url": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Frank-Walter-Steinmeier/Reden/2026/12/261225-Weihnachtsansprache.html"
         }
       ]
     },
     {
-      "headline": "UN-Ausschuss verlangt Freilassung von Syrerin und Kind",
-      "text": "Mutter und Tochter sitzen seit dem 14. November im Transitbereich des Münchner Flughafens fest. Das Kind ist vier Jahre alt. Der Kinderrechtsausschuss fordert einen vorläufigen Abschiebestopp und die Zusammenführung mit dem Vater. Das Innenministerium äußerte sich zunächst nicht.",
+      "headline": "UN-Ausschuss verlangt Abschiebestopp für Syrerin und Kind",
+      "text": "Deutschland soll die Mutter und ihre vier Jahre alte Tochter nicht länger am Münchner Flughafen festhalten und zum Vater lassen. Das gilt vorläufig, bis eine Beschwerde geprüft ist. Das Verwaltungsgericht hielt die Unterbringung für rechtmäßig. Das Innenministerium schweigt.",
       "quellen": [
+        {
+          "name": "Tagesspiegel (dpa)",
+          "url": "https://tagesspiegel.de/politik/dpa-ruckfuhrung-war-gescheitert-sitzt-syrische-mutter-mit-tochter-weiter-am-flughafen-munchen-fest-16452718.html"
+        },
+        {
+          "name": "watson.ch",
+          "url": "https://www.watson.ch/international/kinder/217925800-mutter-und-4-jaehrige-sitzen-am-flughafen-fest-uno-fordert-freilassung"
+        }
+      ]
+    },
+    {
+      "headline": "Eralp hält Sparen und höhere Abgaben in Berlin für nötig",
+      "text": "Linken, Grünen und SPD fehlt laut der Linken-Politikerin noch eine Einigung über den Haushalt. Sie verweist auf ein Milliardendefizit. Der Koalitionsvertrag soll am 4. Januar vorliegen, dann stimmen die Mitglieder ab. Eralp könnte am 21. Januar Regierende Bürgermeisterin werden.",
+      "quellen": [
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/eralp-die-linke-stimmt-berliner-auf-eventuelle-sparprogramme-und-steuererhoehungen-ein-100.html"
+        },
         {
           "name": "Der Spiegel",
-          "url": "https://www.spiegel.de/panorama/muenchen-mutter-und-vierjaehrige-tochter-sitzen-seit-rund-fuenf-wochen-am-flughafen-fest-a-596ab4d9-6922-442f-b166-25c8cd1a6da2"
-        },
-        {
-          "name": "blue News",
-          "url": "https://www.bluewin.ch/de/news/international/mutter-und-tochter-haengen-an-flughafen-muenchen-fest-li.3722129"
+          "url": "https://www.spiegel.de/politik/deutschland/berlin-spitzenlinke-elif-eralp-will-jeden-hebel-umlegen-um-die-soziale-infrastruktur-zu-erhalten-a-3c4b61b5-a1cf-4425-be94-74fdb4a812d0"
         }
       ]
     },
     {
-      "headline": "AfD-Ministerium bestreitet politischen Druck auf die Justiz",
-      "text": "Das Ressort in Sachsen-Anhalt will Richter nicht nach Parteilinie ernennen. Der Richterbund warnt vor politisch gelenkter Strafverfolgung und verlangt Schutz durch Bundesrecht. Er verweist auf den Büroleiter von Minister Brämer, der wegen einer Autoattacke verurteilt wurde.",
+      "headline": "AfD-Ministerium weist Sorge um unabhängige Justiz zurück",
+      "text": "Das Ressort in Sachsen-Anhalt schließt Druck auf die Justiz aus. Bei Beförderungen zähle die Parteilinie nicht. Der Richterbund verlangt Schutz durch Bundesrecht. Er verweist auf den Büroleiter des Ministers, laut Berichten ein vorbestrafter Ex-Landeschef der Jungen Alternative.",
       "quellen": [
         {
-          "name": "Welt",
-          "url": "https://www.welt.de/politik/deutschland/article6b2d73eea11b8fcd3184839c/sachsen-anhalt-politische-einflussnahme-afd-gefuehrtes-justizministerium-reagiert-auf-warnungen-des-richterbundes.html"
+          "name": "VOL.AT (APA/AFP)",
+          "url": "https://www.vol.at/afd-schliesst-druck-auf-justiz-in-sachsen-anhalt-aus/11699117"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Mann nahe Hannover an Heiligabend auf der Straße erschossen",
-      "text": "Zeugen meldeten der Polizei gegen 21.45 Uhr einen Verletzten in Alt-Laatzen. Das Opfer, mutmaßlich ein 30-Jähriger aus dem Ort, starb im Krankenhaus. Der unbekannte Täter ist auf der Flucht. Die Fahndung mit einem Spürhund blieb bisher erfolglos. Das Motiv ist noch unklar.",
-      "quellen": [
-        {
-          "name": "Der Spiegel",
-          "url": "https://www.spiegel.de/panorama/laatzen-bei-hannover-mann-auf-offener-strasse-erschossen-taeter-fluechtig-a-75c520c9-fa1c-4036-ab33-e97280fa4220"
-        },
-        {
-          "name": "Polizeidirektion Hannover",
-          "url": "https://presseportal.de/blaulicht/pm/66841/6416181"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/besonders-kritisiertes-justizministerium-in-sachsen-anhalt-verspricht-kein-politischer-druck-auf-ric-100.html"
         }
       ]
     }
