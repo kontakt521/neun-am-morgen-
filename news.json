@@ -1,132 +1,132 @@
 {
-  "datum": "2026-12-24",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-25",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Waffenruhe hält laut Kiew und Moskau weitgehend",
-      "text": "Putin spricht von geringfügigen Verstößen, Selenskyj von einer überwiegend ruhigen Front mit Toten und Verletzten. Kiew und europäische Partner wollen die Feuerpause über die gesamten Feiertage verlängern. Der Kreml hat darüber nach eigenen Angaben nicht beraten.",
+      "headline": "Waffenruhe in der Ukraine geht in den letzten Tag",
+      "text": "Die 48-stündige Feuerpause hält laut beiden Seiten weitgehend und endet am Freitagabend. Selenskyj wirft Russland Angriffe mit Drohnen und Artillerie vor. Kiew und die Europäer wollen drei geplante Feuerpausen verbinden. Putin hat laut eigener Aussage keine solche Bitte erhalten.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
+          "url": "https://www.bbc.com/news/articles/c6eww2r589vzo"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+          "url": "https://www.theguardian.com/world/2026/dec/25/ukraine-war-briefing-russia-has-received-no-other-truce-requests-putin-says-as-first-ceasefire-appears-to-hold"
         }
       ]
     },
     {
-      "headline": "Zwei Inder nach Angriff auf Tanker vor Oman vermisst",
-      "text": "Drei weitere Seeleute wurden laut Indiens Außenministerium verletzt, acht gerettet. Die britische Behörde UKMTO meldet zwei Vorfälle, bei einem traf es einen Schlepper. Laut Irans Revolutionsgarden gerieten zudem drei Tanker nahe der Straße von Hormus durch Seeminen in Brand.",
+      "headline": "USA weisen Irans Angaben zu Minentreffern bei Hormus zurück",
+      "text": "Irans Armee meldet Minentreffer und Brände auf zwei weiteren Öltankern östlich der Meerenge. Damit seien es 14 Vorfälle in zwei Tagen. US-Finanzminister Bessent wirft den Revolutionsgarden Lügen vor. Nach einem Angriff vor Oman werden laut Indien zwei Seeleute vermisst.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
         },
         {
-          "name": "The Siasat Daily",
-          "url": "https://www.siasat.com/2-tankers-hit-by-projectiles-off-oman-multiple-casualties-reported-3607255/"
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/usa-news/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines"
         }
       ]
     },
     {
-      "headline": "Mindestens 115 Tote nach Überschwemmungen in Kinshasa",
-      "text": "Laut vorläufiger Bilanz starben allein in der Nacht zum Donnerstag 81 Menschen in der kongolesischen Hauptstadt. Je nach Quelle werden 12 oder 15 vermisst. Über 5.600 Haushalte sind betroffen. Die Behörden warnen vor Cholera, weil viele Latrinen beschädigt oder überflutet sind.",
+      "headline": "Trump will schärfere Regeln für Chipexporte unterzeichnen",
+      "text": "Das vom Kongress einstimmig beschlossene Gesetz erschwert Chinas Zugang zu leistungsfähigen KI-Chips aus den USA. Trump will trotz Bedenken unterschreiben. Chinas Botschaft droht mit Gegenmaßnahmen. Laut Reuters erwägt Peking bei Inkrafttreten Exporthürden bei Seltenen Erden.",
       "quellen": [
         {
-          "name": "Netic News",
-          "url": "https://www.netic-news.net/kinshasa-les-inondations-font-au-moins-115-morts-a-kinshasa-12-personnes-portees-disparues/"
+          "name": "Reuters",
+          "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
         },
         {
-          "name": "Radio Okapi",
-          "url": "https://www.radiookapi.net/2026/12/24/actualite/societe/kinshasa-81-morts-et-15-disparus-apres-de-fortes-pluies-selon-un-bilan"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
         }
       ]
     },
     {
-      "headline": "Mindestens 27 Tote bei Anschlag auf Trauerfeier in Pakistan",
-      "text": "Ein Selbstmordattentäter zündete seinen Sprengsatz während des Totengebets in einem Dorf der Provinz Khyber Pakhtunkhwa. Einige Verletzte sind in kritischem Zustand. Die Polizei verdächtigt die pakistanischen Taliban. Die Gruppe bestreitet das und verurteilt die Tat.",
+      "headline": "Mindestens 115 Tote durch Überschwemmungen in Kinshasa",
+      "text": "In der Hauptstadt der Demokratischen Republik Kongo starben allein von Mittwoch auf Donnerstag 81 Menschen. Zwölf werden laut den Behörden vermisst, mindestens 5.600 Haushalte sind betroffen. Das Gesundheitsministerium verlangt rasches Handeln gegen einen Ausbruch der Cholera.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmx22n1ekdz3o"
+        },
+        {
+          "name": "ABC News (Australien)",
+          "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"
+        }
+      ]
+    },
+    {
+      "headline": "Trump lässt Vorgehen gegen Kuba offen",
+      "text": "Der US-Präsident nannte Kuba an Heiligabend eine gescheiterte Nation und schloss einen Regimewechsel nicht aus. Das US-Militär kündigte Übungen nahe der Insel an. Trinidad und Tobago stuft die Beziehungen zu Havanna herab. Kuba sieht darin eine Unterwerfung unter die US-Politik.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+          "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"
         },
         {
-          "name": "The Korea Times (AP)",
-          "url": "https://www.koreatimes.co.kr/world/20261224/suicide-bomber-kills-27-at-funeral-in-pakistan"
-        }
-      ]
-    },
-    {
-      "headline": "Wintersturm stört den Weihnachtsverkehr in den USA",
-      "text": "Bis zum Donnerstagnachmittag Ortszeit fielen laut FlightAware mehr als 500 Flüge aus, über 4.000 waren verspätet. Rund 259.000 Kunden waren ohne Strom. An der Ostküste drohen Sturzfluten. In New Jersey gilt der Notstand. In Texas starb mindestens ein Mensch durch einen Tornado.",
-      "quellen": [
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/weather/winter-weather/live-blog/live-updates-winter-weather-travel-disruptions-christmas-eve-storm-rcna616246"
-        },
-        {
-          "name": "FOX Weather",
-          "url": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding"
+          "name": "Fox News",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-weighs-iran-cuba-during-235905283.html"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Steinmeier ruft zum Abschied zur Dankbarkeit auf",
-      "text": "In seiner letzten Weihnachtsansprache nennt der Bundespräsident Dankbarkeit das beste Mittel gegen Hass und Wut. Engagement für andere bleibe wichtig, unabhängig davon, wer regiere. Die Demokratie hält er für stärker, als manche meinen. Im März scheidet er aus dem Amt.",
+      "headline": "Steinmeier würdigt Engagement in letzter Weihnachtsrede",
+      "text": "Der Bundespräsident ruft in der Ansprache, die das ZDF am Freitagabend sendet, zur Dankbarkeit auf. Sie sei das beste Mittel gegen Hass, Wut und dauernde Empörung. Die deutsche Demokratie hält er für stärker, als mancher annehme. Im März scheidet er aus dem Amt.",
       "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
-        },
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html"
+        },
+        {
+          "name": "dpa (Abendzeitung)",
+          "url": "https://www.abendzeitung-muenchen.de/politik/steinmeier-wuerdigt-vielfalt-und-ermutigt-zur-dankbarkeit-art-1181486"
         }
       ]
     },
     {
-      "headline": "Richterbund verlangt Erklärung von AfD-Minister Brämer",
-      "text": "Sachsen-Anhalts Justizminister hat den vorbestraften Felix Cassel zu seinem Büroleiter gemacht. Dieser fuhr 2019 einen linken Demonstranten an. Der Verband berichtet von Sorge in der Justiz vor Stellenvergabe nach Parteiinteresse. Das Ministerium schließt politischen Druck aus.",
+      "headline": "UN-Ausschuss fordert Freilassung von Syrerin und Kind",
+      "text": "Beide sitzen seit dem 14. November im Transitbereich des Münchner Flughafens. Das Mädchen ist vier Jahre alt. Der Kinderrechtsausschuss verlangt per Eilentscheidung einen vorläufigen Abschiebestopp. Der Vater lebt in Deutschland. Das Innenministerium äußerte sich zunächst nicht.",
+      "quellen": [
+        {
+          "name": "Der Spiegel",
+          "url": "https://www.spiegel.de/panorama/muenchen-mutter-und-vierjaehrige-tochter-sitzen-seit-rund-fuenf-wochen-am-flughafen-fest-a-596ab4d9-6922-442f-b166-25c8cd1a6da2"
+        },
+        {
+          "name": "blue News",
+          "url": "https://www.bluewin.ch/de/news/international/mutter-und-tochter-haengen-an-flughafen-muenchen-fest-li.3722129"
+        }
+      ]
+    },
+    {
+      "headline": "AfD-Ministerium weist Warnung des Richterbundes zurück",
+      "text": "Das Justizministerium von Sachsen-Anhalt schließt politischen Druck auf die Justiz aus. Der Richterbund warnt vor politisch gelenkter Strafverfolgung und fordert Schutz durch Bundesrecht. Er verweist auf den verurteilten Straftäter, der Büroleiter des AfD-Ministers Brämer ist.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
         },
         {
-          "name": "blue News",
-          "url": "https://www.bluewin.ch/de/news/international/rechtsextremer-gewalttaeter-wird-unter-siegmund-bueroleiter-im-justizministerium-li.3725793"
+          "name": "Welt",
+          "url": "https://www.welt.de/politik/deutschland/article6b2d73eea11b8fcd3184839c/sachsen-anhalt-politische-einflussnahme-afd-gefuehrtes-justizministerium-reagiert-auf-warnungen-des-richterbundes.html"
         }
       ]
     },
     {
-      "headline": "Wirtschaftsweise Schnitzer will Pflegereform verschärfen",
-      "text": "Die Chefin des Sachverständigenrats lehnt gedeckelte Eigenanteile im Heim ab und will den Entlastungsbetrag von 131 Euro im Monat streichen. Auch ein Hausverkauf sei zumutbar. Die Stiftung Patientenschutz widerspricht. Pflegebedürftige seien schon jetzt zum Verkauf gezwungen.",
+      "headline": "Hessens Ministerpräsident Rhein rügt Berliner Koalition",
+      "text": "Der CDU-Politiker verlangt einen anderen Umgang in der Bundesregierung. Probleme gehörten erst intern gelöst. Als Beispiel nennt er den nicht abgestimmten Rentenentwurf von Arbeitsminister Schweitzer. Die Verantwortung für das schlechte Bild trage Kanzler Merz nicht allein.",
       "quellen": [
         {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/chefin-der-wirtschaftsweisen-fuer-schaerfere-pflegereform-haus-verkauf-ist-zumutbar-accg-201804549.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/hessens-ministerpraesident-rhein-fordert-bessere-kommunikation-von-union-und-spd-100.html"
         },
         {
-          "name": "Der Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-monika-schnitzer-haelt-hausverkauf-fuer-pflege-fuer-zumutbar-a-f215dd8b-16b0-4aee-b1c0-c49620361c40"
-        }
-      ]
-    },
-    {
-      "headline": "Kölner Ford-Werk für Rüstungskonzerne im Gespräch",
-      "text": "Die NRW-Landesregierung redet mit Lockheed Martin und dem israelischen Konzern Rafael über eine Ansiedlung. Laut Rheinischer Post kommt auch das Werksgelände in Köln infrage. Ford will dort bis Mitte 2028 die Autoproduktion beenden. Die IG Metall äußert sich zurückhaltend.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html"
-        },
-        {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/autobauer-nrw-spricht-offenbar-mit-ruestungskonzernen-ueber-ford-gelaende/100280135.html"
+          "name": "Welt",
+          "url": "https://www.welt.de/politik/deutschland/article6b2de73ca11b8fcd3184850c/hessischer-ministerpraesident-so-sollte-man-nicht-miteinander-arbeiten-rhein-kritisiert-bundesregierung.html"
         }
       ]
     }
