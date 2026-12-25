@@ -1,96 +1,96 @@
 {
   "datum": "2026-12-25",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Waffenruhe in der Ukraine geht in den letzten Tag",
-      "text": "Die 48-stündige Feuerpause hält laut beiden Seiten weitgehend und endet am Freitagabend. Selenskyj wirft Russland Angriffe mit Drohnen und Artillerie vor. Kiew und die Europäer wollen drei geplante Feuerpausen verbinden. Putin hat laut eigener Aussage keine solche Bitte erhalten.",
+      "headline": "Waffenruhe in der Ukraine hält trotz gegenseitiger Vorwürfe",
+      "text": "Die 48-stündige Feuerpause hält weitgehend und endet am Freitagabend. Im Gebiet Saporischschja gab es laut ukrainischen Angaben vier Verletzte durch russische Angriffe. Moskau wirft Kiew 3.210 Verstöße an einem Tag vor. Die Krim-Brücke ist laut Russland teils wieder frei.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/c6eww2r589vzo"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/25/ukraine-war-briefing-russia-has-received-no-other-truce-requests-putin-says-as-first-ceasefire-appears-to-hold"
+          "name": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/world/5356719-crimea-bridge-re-opens-after-ukraine-strikes-damage-say-russian-authorities"
         }
       ]
     },
     {
-      "headline": "USA weisen Irans Angaben zu Minentreffern bei Hormus zurück",
-      "text": "Irans Armee meldet Minentreffer und Brände auf zwei weiteren Öltankern östlich der Meerenge. Damit seien es 14 Vorfälle in zwei Tagen. US-Finanzminister Bessent wirft den Revolutionsgarden Lügen vor. Nach einem Angriff vor Oman werden laut Indien zwei Seeleute vermisst.",
+      "headline": "Iran knüpft Öffnung von Hormus an ein Ende des Krieges",
+      "text": "Außenminister Araghtschi verlangt laut der Agentur Tasnim ein Ende der US-Aggression. US-Finanzminister Bessent bestreitet Minentreffer auf Öltanker. Die Meerenge sei für alle außer den Revolutionsgarden offen. Diese wollen dort ein unbemanntes US-Boot zerstört haben.",
       "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
-        },
         {
           "name": "The Tribune (ANI)",
           "url": "https://www.tribuneindia.com/news/usa-news/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines"
+        },
+        {
+          "name": "LaPresse",
+          "url": "https://uk.lapresse.it/world-en/2026/12/25/middle-east-araghchi-reopening-of-the-strait-of-hormuz-depends-on-an-end-to-us-aggression/"
         }
       ]
     },
     {
-      "headline": "Trump will schärfere Regeln für Chipexporte unterzeichnen",
-      "text": "Das vom Kongress einstimmig beschlossene Gesetz erschwert Chinas Zugang zu leistungsfähigen KI-Chips aus den USA. Trump will trotz Bedenken unterschreiben. Chinas Botschaft droht mit Gegenmaßnahmen. Laut Reuters erwägt Peking bei Inkrafttreten Exporthürden bei Seltenen Erden.",
+      "headline": "Trump will strengere Regeln für Chipexporte unterzeichnen",
+      "text": "Das vom Kongress einstimmig beschlossene Gesetz erschwert China den Zugang zu modernen KI-Chips der USA. Exporteure müssten deren Standort laufend nachweisen. Peking droht mit Gegenmaßnahmen und erwägt laut Reuters Exporthürden für Seltene Erden. Trump hält Probleme für möglich.",
       "quellen": [
         {
           "name": "Reuters",
           "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
         }
       ]
     },
     {
       "headline": "Mindestens 115 Tote durch Überschwemmungen in Kinshasa",
-      "text": "In der Hauptstadt der Demokratischen Republik Kongo starben allein von Mittwoch auf Donnerstag 81 Menschen. Zwölf werden laut den Behörden vermisst, mindestens 5.600 Haushalte sind betroffen. Das Gesundheitsministerium verlangt rasches Handeln gegen einen Ausbruch der Cholera.",
+      "text": "Das Hochwasser in der Hauptstadt der Demokratischen Republik Kongo begann am Montag nach heftigem Regen. Zwölf Menschen werden laut den Behörden vermisst, mindestens 5.600 Haushalte sind betroffen. Das Gesundheitsministerium verlangt rasches Handeln gegen einen Cholera-Ausbruch.",
       "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmx22n1ekdz3o"
-        },
         {
           "name": "ABC News (Australien)",
           "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmx22n1ekdz3o"
         }
       ]
     },
     {
-      "headline": "Trump lässt Vorgehen gegen Kuba offen",
-      "text": "Der US-Präsident nannte Kuba an Heiligabend eine gescheiterte Nation und schloss einen Regimewechsel nicht aus. Das US-Militär kündigte Übungen nahe der Insel an. Trinidad und Tobago stuft die Beziehungen zu Havanna herab. Kuba sieht darin eine Unterwerfung unter die US-Politik.",
+      "headline": "Trump will in wenigen Wochen über Kuba-Einsatz entscheiden",
+      "text": "Der US-Präsident lässt offen, ob ein Militäreinsatz nötig ist. Kuba dürfe keine Waffen haben, die die USA bedrohen. China verlangte am Freitag ein sofortiges Ende der Drohungen gegen die Insel. Trinidad und Tobago stufte seine diplomatischen Beziehungen zu Havanna herab.",
       "quellen": [
+        {
+          "name": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/world/5356753-trump-says-weighing-whether-cuba-military-action-necessary"
+        },
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"
-        },
-        {
-          "name": "Fox News",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-weighs-iran-cuba-during-235905283.html"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Steinmeier würdigt Engagement in letzter Weihnachtsrede",
-      "text": "Der Bundespräsident ruft in der Ansprache, die das ZDF am Freitagabend sendet, zur Dankbarkeit auf. Sie sei das beste Mittel gegen Hass, Wut und dauernde Empörung. Die deutsche Demokratie hält er für stärker, als mancher annehme. Im März scheidet er aus dem Amt.",
+      "headline": "Steinmeier ermutigt in letzter Weihnachtsrede zu Dankbarkeit",
+      "text": "Der Bundespräsident sieht darin das beste Mittel gegen Hass, Wut und ständige Empörung. Er würdigt den Einsatz vieler Bürger für andere. Die deutsche Demokratie hält er für stärker, als mancher annimmt. Im März endet seine Amtszeit. Ihm folgt wahrscheinlich Ilse Aigner (CSU).",
       "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
+        },
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html"
-        },
-        {
-          "name": "dpa (Abendzeitung)",
-          "url": "https://www.abendzeitung-muenchen.de/politik/steinmeier-wuerdigt-vielfalt-und-ermutigt-zur-dankbarkeit-art-1181486"
         }
       ]
     },
     {
-      "headline": "UN-Ausschuss fordert Freilassung von Syrerin und Kind",
-      "text": "Beide sitzen seit dem 14. November im Transitbereich des Münchner Flughafens. Das Mädchen ist vier Jahre alt. Der Kinderrechtsausschuss verlangt per Eilentscheidung einen vorläufigen Abschiebestopp. Der Vater lebt in Deutschland. Das Innenministerium äußerte sich zunächst nicht.",
+      "headline": "UN-Ausschuss verlangt Freilassung von Syrerin und Kind",
+      "text": "Mutter und Tochter sitzen seit dem 14. November im Transitbereich des Münchner Flughafens fest. Das Kind ist vier Jahre alt. Der Kinderrechtsausschuss fordert einen vorläufigen Abschiebestopp und die Zusammenführung mit dem Vater. Das Innenministerium äußerte sich zunächst nicht.",
       "quellen": [
         {
           "name": "Der Spiegel",
@@ -103,30 +103,30 @@
       ]
     },
     {
-      "headline": "AfD-Ministerium weist Warnung des Richterbundes zurück",
-      "text": "Das Justizministerium von Sachsen-Anhalt schließt politischen Druck auf die Justiz aus. Der Richterbund warnt vor politisch gelenkter Strafverfolgung und fordert Schutz durch Bundesrecht. Er verweist auf den verurteilten Straftäter, der Büroleiter des AfD-Ministers Brämer ist.",
+      "headline": "AfD-Ministerium bestreitet politischen Druck auf die Justiz",
+      "text": "Das Ressort in Sachsen-Anhalt will Richter nicht nach Parteilinie ernennen. Der Richterbund warnt vor politisch gelenkter Strafverfolgung und verlangt Schutz durch Bundesrecht. Er verweist auf den Büroleiter von Minister Brämer, der wegen einer Autoattacke verurteilt wurde.",
       "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
-        },
         {
           "name": "Welt",
           "url": "https://www.welt.de/politik/deutschland/article6b2d73eea11b8fcd3184839c/sachsen-anhalt-politische-einflussnahme-afd-gefuehrtes-justizministerium-reagiert-auf-warnungen-des-richterbundes.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
         }
       ]
     },
     {
-      "headline": "Hessens Ministerpräsident Rhein rügt Berliner Koalition",
-      "text": "Der CDU-Politiker verlangt einen anderen Umgang in der Bundesregierung. Probleme gehörten erst intern gelöst. Als Beispiel nennt er den nicht abgestimmten Rentenentwurf von Arbeitsminister Schweitzer. Die Verantwortung für das schlechte Bild trage Kanzler Merz nicht allein.",
+      "headline": "Mann nahe Hannover an Heiligabend auf der Straße erschossen",
+      "text": "Zeugen meldeten der Polizei gegen 21.45 Uhr einen Verletzten in Alt-Laatzen. Das Opfer, mutmaßlich ein 30-Jähriger aus dem Ort, starb im Krankenhaus. Der unbekannte Täter ist auf der Flucht. Die Fahndung mit einem Spürhund blieb bisher erfolglos. Das Motiv ist noch unklar.",
       "quellen": [
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/hessens-ministerpraesident-rhein-fordert-bessere-kommunikation-von-union-und-spd-100.html"
+          "name": "Der Spiegel",
+          "url": "https://www.spiegel.de/panorama/laatzen-bei-hannover-mann-auf-offener-strasse-erschossen-taeter-fluechtig-a-75c520c9-fa1c-4036-ab33-e97280fa4220"
         },
         {
-          "name": "Welt",
-          "url": "https://www.welt.de/politik/deutschland/article6b2de73ca11b8fcd3184850c/hessischer-ministerpraesident-so-sollte-man-nicht-miteinander-arbeiten-rhein-kritisiert-bundesregierung.html"
+          "name": "Polizeidirektion Hannover",
+          "url": "https://presseportal.de/blaulicht/pm/66841/6416181"
         }
       ]
     }
