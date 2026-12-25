@@ -1,74 +1,74 @@
 {
   "datum": "2026-12-25",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Finnland schoss wohl einen russischen Marschflugkörper ab",
-      "text": "Präsident Stubb hält das am Mittwoch zerstörte Objekt höchstwahrscheinlich für eine russische Kh-101 samt Sprengstoff. Ein gezielter Angriff sei bisher nicht erkennbar. Helsinki bestellte Russlands Botschafter ein. Niemand wurde verletzt. Der Kreml will die Untersuchung abwarten.",
+      "headline": "Wohl russische Rakete flog auf finnisches Waffendepot zu",
+      "text": "Das Objekt wurde am Mittwoch laut Präsident Stubb auch wegen der Nähe zum Lager in Haapajärvi abgeschossen. Es war demnach höchstwahrscheinlich eine russische Kh-101 mit Sprengstoff. Für Absicht sieht er keinen Anhalt. Moskau hat sich laut dem Grenzschutz schriftlich geäußert.",
       "quellen": [
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
+          "name": "Reuters",
+          "url": "https://www.koreatimes.co.kr/world/20261226/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+          "name": "Ukrajinska Prawda",
+          "url": "https://www.yahoo.com/news/world/articles/finnish-air-force-chief-missile-145500014.html"
         }
       ]
     },
     {
-      "headline": "Waffenruhe in der Ukraine endet am Abend trotz Appellen",
-      "text": "Russland zählt 3.210 ukrainische Verstöße, Kiew 101 Gefechte und 4.033 Drohnen an einem Tag. In der Region Donezk starben laut Kiew zwei Menschen. Der Kreml sieht die 48-stündige Feuerpause gewahrt, sträubt sich aber gegen eine Verlängerung. Zwei weitere Pausen sind geplant.",
+      "headline": "Kreml vermisst konkrete Vorschläge für längere Waffenruhe",
+      "text": "Die erste Feuerpause in der Ukraine endet am Freitag um 22.01 Uhr. Kiew und weitere Staaten Europas warben für eine Verlängerung. Laut US-Militär meldete keine Seite große Angriffe auf weite Distanz. In der Region Donezk töteten Russlands Truppen laut Polizei zwei Menschen.",
       "quellen": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        },
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/c6eww2r589vzo"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
         }
       ]
     },
     {
-      "headline": "China warnt die USA vor den Folgen des neuen Chipgesetzes",
-      "text": "Das Handelsministerium in Peking rechnet mit massiven Störungen der Lieferketten und kündigt Gegenmaßnahmen an. US-Präsident Trump will das Gesetz des Kongresses unterzeichnen. Es verschärft die Exportregeln für Chips. China erwägt laut Reuters Ausfuhrhürden für Seltene Erden.",
+      "headline": "China droht wegen des US-Chipgesetzes mit Gegenmaßnahmen",
+      "text": "US-Präsident Trump will das Gesetz trotz eigener Bedenken unterzeichnen und hat bis zum 1. Januar Zeit. Es verlangt, den Standort modernster Chips zu überwachen, und erschwert deren Ausfuhr. Peking rechnet mit Chaos in den Lieferketten. Auch die EU und Japan üben Kritik.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/c9x22ny8pjpno"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
         }
       ]
     },
     {
-      "headline": "Iran droht mit Angriffen auf KI-Zentren der USA",
-      "text": "Bei neuen Attacken wollen die Revolutionsgarden laut ihrem Sprecher Mohebbi auch US-Flugzeugträger angreifen und die Ölförderung der Region lahmlegen. Außenminister Araghtschi macht die Öffnung der Straße von Hormus laut der Agentur Tasnim von einem Ende des Krieges abhängig.",
+      "headline": "Iran meldet weitere brennende Tanker bei Hormus",
+      "text": "Zwei Öltanker liefen laut den Revolutionsgarden östlich der Straße von Hormus auf Minen und fingen Feuer. Irans Marine zählt binnen zwei Tagen zwölf getroffene Schiffe. Das US-Militär hatte ähnliche Angaben Mitte Dezember zurückgewiesen und die Hauptrouten für minenfrei erklärt.",
       "quellen": [
         {
-          "name": "Türkiye Today",
-          "url": "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244"
+          "name": "ANI (The Tribune)",
+          "url": "https://www.tribuneindia.com/news/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc"
         },
         {
-          "name": "LaPresse",
-          "url": "https://uk.lapresse.it/world-en/2026/12/25/middle-east-araghchi-reopening-of-the-strait-of-hormuz-depends-on-an-end-to-us-aggression/"
+          "name": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
         }
       ]
     },
     {
-      "headline": "Papst beklagt das Leid der Kinder in Kriegsgebieten",
-      "text": "Leo XIV. nannte beim Weihnachtssegen die Ukraine, Gaza und den Sudan. Vor rund 25.000 Gläubigen auf dem Petersplatz rief er zu mehr Menschlichkeit auf und beklagte Völkerrechtsverstöße. In der Predigt warnte er davor, wirtschaftliche Interessen über Menschenleben zu stellen.",
+      "headline": "Papst beklagt das Leid der Kinder in Kriegen",
+      "text": "Leo XIV. verwies in der Weihnachtsbotschaft auf Kinder in der Ukraine, in Gaza und im Sudan. Vor rund 25.000 Gläubigen auf dem Petersplatz beklagte er Verstöße gegen das Völkerrecht und rief zu Menschlichkeit auf. In der Predigt warnte er vor Gefahren künstlicher Intelligenz.",
       "quellen": [
         {
           "name": "AP (NPR)",
           "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
         },
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"
         }
       ]
     }
@@ -76,7 +76,7 @@
   "national": [
     {
       "headline": "Steinmeier wirbt in letzter Weihnachtsrede für Dankbarkeit",
-      "text": "Der Bundespräsident empfiehlt sie als Mittel gegen Hass und Empörung. Die Demokratie hält er für robuster, als mancher denkt, denn viele Bürger trügen sie. Deutschland müsse sich für Frieden einsetzen und nationale Engstirnigkeit ablegen. Seine zweite Amtszeit endet im März.",
+      "text": "Der Bundespräsident sieht darin ein Mittel gegen Hass und Empörung. Die Demokratie hält er für robuster, als mancher denkt, weil viele Menschen sie stützen. Deutschland müsse das Vertrauen seiner Nachbarn bewahren und für Frieden eintreten. Seine zweite Amtszeit endet im März.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -89,12 +89,12 @@
       ]
     },
     {
-      "headline": "UN-Ausschuss verlangt Abschiebestopp für Syrerin und Kind",
-      "text": "Deutschland soll die Mutter und ihre vier Jahre alte Tochter nicht länger am Münchner Flughafen festhalten und zum Vater lassen. Das gilt vorläufig, bis eine Beschwerde geprüft ist. Das Verwaltungsgericht hielt die Unterbringung für rechtmäßig. Das Innenministerium schweigt.",
+      "headline": "Bund schweigt zum UN-Beschluss über Syrerin und Tochter",
+      "text": "Ein UN-Ausschuss will, dass Mutter und Kind den Münchner Flughafen verlassen dürfen und vorerst nicht abgeschoben werden. Was seither geschah, ist unklar. Beide kamen Mitte November ohne gültige Papiere an. Das Verwaltungsgericht hält die Unterbringung für rechtmäßig.",
       "quellen": [
         {
-          "name": "Tagesspiegel (dpa)",
-          "url": "https://tagesspiegel.de/politik/dpa-ruckfuhrung-war-gescheitert-sitzt-syrische-mutter-mit-tochter-weiter-am-flughafen-munchen-fest-16452718.html"
+          "name": "t-online",
+          "url": "https://muenchen.t-online.de/region/muenchen/id_101592434/un-will-syrerin-und-tochter-4-aus-haft-am-flughafen-muenchen-holen.html"
         },
         {
           "name": "watson.ch",
@@ -103,30 +103,30 @@
       ]
     },
     {
-      "headline": "Eralp hält Sparen und höhere Abgaben in Berlin für nötig",
-      "text": "Linken, Grünen und SPD fehlt laut der Linken-Politikerin noch eine Einigung über den Haushalt. Sie verweist auf ein Milliardendefizit. Der Koalitionsvertrag soll am 4. Januar vorliegen, dann stimmen die Mitglieder ab. Eralp könnte am 21. Januar Regierende Bürgermeisterin werden.",
+      "headline": "Eralp stellt Berlin auf Sparen und höhere Abgaben ein",
+      "text": "Die Linken-Politikerin verweist auf ein Milliardendefizit. Eine Einigung mit Grünen und SPD über den Haushalt fehlt noch. Der Koalitionsvertrag soll am 4. Januar vorliegen, dann stimmen die Mitglieder der drei Parteien ab. Ob die SPD-Basis zustimmt, ist offen.",
       "quellen": [
+        {
+          "name": "Tagesspiegel (dpa)",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-elif-eralp-kundigt-steuererhohungen-in-berlin-an-16452046.html"
+        },
         {
           "name": "Deutschlandfunk",
           "url": "https://www.deutschlandfunk.de/eralp-die-linke-stimmt-berliner-auf-eventuelle-sparprogramme-und-steuererhoehungen-ein-100.html"
-        },
-        {
-          "name": "Der Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/berlin-spitzenlinke-elif-eralp-will-jeden-hebel-umlegen-um-die-soziale-infrastruktur-zu-erhalten-a-3c4b61b5-a1cf-4425-be94-74fdb4a812d0"
         }
       ]
     },
     {
-      "headline": "AfD-Ministerium weist Sorge um unabhängige Justiz zurück",
-      "text": "Das Ressort in Sachsen-Anhalt schließt Druck auf die Justiz aus. Bei Beförderungen zähle die Parteilinie nicht. Der Richterbund verlangt Schutz durch Bundesrecht. Er verweist auf den Büroleiter des Ministers, laut Berichten ein vorbestrafter Ex-Landeschef der Jungen Alternative.",
+      "headline": "Justizministerium bestätigt umstrittenen Büroleiter",
+      "text": "Felix Cassel leitet das Büro von Sachsen-Anhalts AfD-Justizminister Brämer. Er wurde 2024 unter anderem wegen gefährlicher Körperverletzung zu einer Bewährungsstrafe verurteilt. Der Richterbund fordert Schutz der Justiz per Bundesrecht. Das Ressort schließt politischen Druck aus.",
       "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
+        },
         {
           "name": "VOL.AT (APA/AFP)",
           "url": "https://www.vol.at/afd-schliesst-druck-auf-justiz-in-sachsen-anhalt-aus/11699117"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/besonders-kritisiertes-justizministerium-in-sachsen-anhalt-verspricht-kein-politischer-druck-auf-ric-100.html"
         }
       ]
     }
