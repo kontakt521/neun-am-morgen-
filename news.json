@@ -1,14 +1,14 @@
 {
   "datum": "2026-12-26",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Raketen treffen Kiew kurz nach dem Ende der Waffenruhe",
-      "text": "Der russische Angriff verletzte laut der Militärverwaltung mindestens elf Menschen. Bürgermeister Klitschko zufolge wurde eine Infrastrukturanlage getroffen, das Ostufer des Dnipro und Teile des Westufers sind ohne Wasser. Eine längere Feuerpause hatte Moskau abgelehnt.",
+      "headline": "Russland greift Kiew nach dem Ende der Waffenruhe an",
+      "text": "Raketen und Drohnen töteten laut Behörden einen Menschen in der ukrainischen Hauptstadt, 13 wurden verletzt. In Teilen Kiews und in weiteren Regionen fiel der Strom aus. Bürgermeister Klitschko meldete Störungen beim Wasser. Zum Jahreswechsel ist die nächste Feuerpause geplant.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
+          "name": "Reuters",
+          "url": "https://gmanetwork.com/news/topstories/world/1013783/kyiv-hit-by-missiles-after-istmas-ceasefire-one-person-killed/story"
         },
         {
           "name": "Kyiv Independent",
@@ -17,58 +17,58 @@
       ]
     },
     {
-      "headline": "Finnland meldet erneut mutmaßliche Luftraumverletzung",
-      "text": "Ein wohl russisches Militärflugzeug soll am Freitag vor Porvoo eingedrungen sein. Eine Untersuchung läuft. Das am Mittwoch abgeschossene Objekt war laut Präsident Stubb höchstwahrscheinlich ein russischer Marschflugkörper. Die Nato will ihre Ostflanke weiter stärken.",
+      "headline": "US-Kriegsschiff vor Kuba nährt Sorge vor Militäreinsatz",
+      "text": "Ein von Reuters geprüftes Video zeigt das Schiff am Donnerstag nahe Playa Covarrubias. Präsident Trump will in den nächsten Wochen über einen Einsatz entscheiden. Politiker beider US-Parteien üben Kritik. Kuba verstärkt seine Vorbereitungen, China fordert ein Ende der Drohungen.",
       "quellen": [
         {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation"
+          "name": "The Hill",
+          "url": "https://www.yahoo.com/news/us/articles/us-navy-warship-spotted-off-040933702.html"
         }
       ]
     },
     {
-      "headline": "US-Kriegsschiff vor der Küste Kubas gesichtet",
-      "text": "Ein von Reuters geprüftes Video vom 24. Dezember zeigt das Schiff zwölf Kilometer vor Playa Covarrubias. Präsident Trump will in den nächsten Wochen über einen Militäreinsatz entscheiden. Kuba bereitet sich auf mögliche Angriffe vor. Den Zweck der Fahrt ließ das US-Militär offen.",
+      "headline": "Finnland untersucht erneute mutmaßliche Luftraumverletzung",
+      "text": "Ein wohl russisches Militärflugzeug soll am Freitagabend vor Porvoo eingedrungen sein. Das am Mittwoch abgeschossene Objekt war laut Präsident Stubb höchstwahrscheinlich ein russischer Marschflugkörper mit Sprengstoff. Hinweise auf einen gezielten Akt sieht er nicht.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://www.yahoo.com/news/articles/us-warship-spotted-off-cuba-011416091.html"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
+        },
+        {
+          "name": "UPI",
+          "url": "https://www.yahoo.com/news/world/articles/finland-suspects-russian-military-craft-232404835.html"
+        }
+      ]
+    },
+    {
+      "headline": "Sudan wirft Äthiopien eine Kriegserklärung vor",
+      "text": "Außenminister Salem meint damit Angriffe der RSF-Miliz, die von äthiopischem Gebiet ausgegangen sein sollen. Äthiopien weist das zurück und fordert eine sofortige Waffenruhe. Unabhängig bestätigt sind die Vorwürfe nicht. Der UN-Sicherheitsrat soll am Montag darüber beraten.",
+      "quellen": [
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/world/sudan-accuses-ethiopia-of-declaration-of-war-as-border-tensions-escalate-3235273"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+          "url": "https://www.yahoo.com/news/world/articles/sudan-says-ethiopian-aggression-rsf-075515575.html"
         }
       ]
     },
     {
-      "headline": "Luftangriff trifft Schiff am Hafen Ras Isa im Jemen",
-      "text": "Laut dem Huthi-Sender Al-Masirah starben zwei Menschen, zehn wurden verletzt. Er macht Saudi-Arabien verantwortlich. Die von Riad geführte Koalition bestreitet, auf Zivilisten gezielt zu haben. Das Schiff wollte laut Militärkreisen Treibstoff entladen. Um Tais toben Kämpfe.",
+      "headline": "Boko Haram tötet 56 Soldaten im Tschad",
+      "text": "Die Islamisten griffen laut Armee am Donnerstag am Tschadsee nahe der Grenze zu Niger an. 145 Soldaten wurden verletzt, darunter ein General. Rund 200 Angreifer sollen getötet worden sein. Frankreich und der Kommissionschef der Afrikanischen Union verurteilten die Tat.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://uk.news.yahoo.com/vessel-struck-yemens-ras-isa-122936294.html"
+          "url": "https://kathmandupost.com/world/2026/12/26/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says"
         },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
-        }
-      ]
-    },
-    {
-      "headline": "China droht wegen des US-Chipgesetzes mit Gegenmaßnahmen",
-      "text": "US-Präsident Trump will die schärferen Exportregeln unterzeichnen, obwohl er einen großen Handelskrieg für wahrscheinlich hält. Peking warnt vor Chaos in den Lieferketten. Das Gesetz verlangt, den Verbleib ausgeführter Chips zu verfolgen. Auch die EU und Japan üben Kritik.",
-      "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c9x22ny8pjpno"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+          "url": "https://www.bbc.com/news/articles/cm700e9dg8xwo"
         }
       ]
     }
@@ -76,57 +76,57 @@
   "national": [
     {
       "headline": "Industrieproduktion sinkt laut BDI das fünfte Jahr in Folge",
-      "text": "Der Verband erwartet für 2026 einen Rückgang um 1,5 Prozent. Hauptgeschäftsführerin Gönner fordert vom Bund bessere Standortbedingungen und warnt, dass mit abwandernden Investitionen Arbeitsplätze verloren gehen. Nach früheren Angaben fallen monatlich 15.000 Stellen weg.",
+      "text": "Für 2026 erwartet der Verband einen Rückgang um 1,5 Prozent. Hauptgeschäftsführerin Gönner meldet Schließungen kleiner und mittlerer Betriebe und hält den Standort für zu teuer. Sie verlangt vom Bund Verbesserungen. Früheren Angaben nach fallen monatlich 15.000 Stellen weg.",
       "quellen": [
         {
-          "name": "Handelsblatt (dpa)",
-          "url": "https://www.handelsblatt.com/politik/deutschland/industrie-industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280280.html"
+          "name": "Nordkurier (dpa)",
+          "url": "https://www.nordkurier.de/wirtschaft/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck-5110576"
         },
         {
-          "name": "VOL.AT (APA/dpa)",
-          "url": "https://www.vol.at/krise-der-deutschen-industrie-verschaerft-sich/11699576"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452039/"
         }
       ]
     },
     {
       "headline": "Hubig verteidigt Kandidaturverbot bei Volksverhetzung",
-      "text": "Wer dafür mindestens ein Jahr Haft bekommt, kann laut Entwurf höchstens fünf Jahre von Parlamentskandidaturen ausgeschlossen werden. Darüber soll ein Gericht entscheiden. Die Justizministerin sieht die Demokratie gestärkt, die AfD wertet den Plan als Schritt gegen die Opposition.",
+      "text": "Nach dem Entwurf droht Verurteilten ab einem Jahr Haft für höchstens fünf Jahre der Ausschluss von Parlamentskandidaturen. Darüber soll ein Gericht im Einzelfall befinden. Die Justizministerin spricht von schweren Fällen. Die AfD sieht die Pläne gegen die Opposition gerichtet.",
       "quellen": [
         {
           "name": "Tagesspiegel (dpa)",
           "url": "https://www.tagesspiegel.de/politik/dpa-bundestag-hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung-16452903.html"
         },
         {
-          "name": "n-tv",
-          "url": "https://www.n-tv.de/politik/Hubig-setzt-auf-Kandidaten-Sperre-bei-Volksverhetzung-id31679553.html"
+          "name": "inFranken (dpa)",
+          "url": "https://www.infranken.de/deutschland/hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung-art-6421016"
         }
       ]
     },
     {
-      "headline": "DIHK stellt sich gegen die Vergesellschaftung von Wohnungen",
-      "text": "Die Kammer befürchtet weniger private Investitionen und Risiken für den Finanzmarkt. Sie unterstützt das geplante Bundesgesetz für höhere Hürden. Die Linke hält es für grundgesetzwidrig. In Berlin planen Linke, Grüne und SPD den Schritt bei großen Wohnungsfirmen.",
+      "headline": "Wildberger warnt vor einer Überregulierung der KI",
+      "text": "Der Digitalminister sieht sonst das Risiko, dass Europa von China oder den USA abhängig wird und Arbeitsplätze gefährdet sind. Zugleich verlangt er international verbindliche Regeln, etwa für Systemausfälle. Jungen Menschen rät er zu Handwerk, Pflege und kreativen Berufen.",
       "quellen": [
         {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
+        },
+        {
           "name": "n-tv",
-          "url": "https://www.n-tv.de/wirtschaft/DIHK-haelt-nichts-von-Vergesellschaftungen-id31679395.html"
+          "url": "https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html"
+        }
+      ]
+    },
+    {
+      "headline": "Eralp erwägt höhere Steuern und Gebühren in Berlin",
+      "text": "Die Linke-Politikerin, die Regierende Bürgermeisterin werden könnte, hält auch Einschnitte bei den Ausgaben für nötig. Über den Haushalt verhandelt die Linke mit SPD und Grünen noch. Der Koalitionsvertrag soll am 4. Januar vorliegen, danach werden die Mitglieder befragt.",
+      "quellen": [
+        {
+          "name": "Tagesspiegel (dpa)",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-elif-eralp-kundigt-steuererhohungen-in-berlin-an-16452046.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/dihk-warnt-vor-vergesellschaftung-von-groesseren-wohnungsbestaenden-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Berliner Polizei überprüft Gefährderin nach Fußfesselalarm",
-      "text": "Die Frau hielt sich in einem Kino neben einer für sie verbotenen Zone auf. Laut Polizei bestand nach bisherigem Stand keine Gefahr. Das Landeskriminalamt erwägt einen Gewahrsam. Einem Bericht des Tagesspiegels zufolge ist sie Islamistin und war unweit eines Weihnachtsmarkts.",
-      "quellen": [
-        {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/fussfessel-schlaegt-alarm-berliner-polizei-ueberprueft-islamistische-gefaehrderin-accg-201805708.html"
-        },
-        {
-          "name": "n-tv",
-          "url": "https://www.n-tv.de/politik/Islamistin-soll-sich-Berliner-Weihnachtsmarkt-genaehert-haben-id31679407.html"
+          "url": "https://www.deutschlandfunk.de/eralp-die-linke-stimmt-berliner-auf-eventuelle-sparprogramme-und-steuererhoehungen-ein-100.html"
         }
       ]
     }
