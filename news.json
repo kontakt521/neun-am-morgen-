@@ -1,79 +1,93 @@
 {
   "datum": "2026-12-26",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
       "headline": "Russland greift Kiew nach dem Ende der Waffenruhe an",
-      "text": "Raketen und Drohnen töteten laut Behörden einen Menschen in der ukrainischen Hauptstadt, 13 wurden verletzt. In Teilen Kiews und in weiteren Regionen fiel der Strom aus. Bürgermeister Klitschko meldete Störungen beim Wasser. Zum Jahreswechsel ist die nächste Feuerpause geplant.",
+      "text": "Raketen und Drohnen trafen die Stadt. Laut Bürgermeister starb ein Mensch, 14 wurden verletzt. Mindestens 3.000 Wohnhäuser sind laut Selenskyj nach diesem und dem vorigen Angriff ohne Heizung. Eine längere Feuerpause lehnte Moskau ab. Die nächste ist ab 31. Dezember geplant.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://gmanetwork.com/news/topstories/world/1013783/kyiv-hit-by-missiles-after-istmas-ceasefire-one-person-killed/story"
+          "url": "https://www.thedailystar.net/news/world/news/russia-attacks-kyiv-after-christmas-ceasefire-one-person-killed-4370096"
         },
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
         }
       ]
     },
     {
       "headline": "US-Kriegsschiff vor Kuba nährt Sorge vor Militäreinsatz",
-      "text": "Ein von Reuters geprüftes Video zeigt das Schiff am Donnerstag nahe Playa Covarrubias. Präsident Trump will in den nächsten Wochen über einen Einsatz entscheiden. Politiker beider US-Parteien üben Kritik. Kuba verstärkt seine Vorbereitungen, China fordert ein Ende der Drohungen.",
+      "text": "Das Schiff wurde am Donnerstag etwa zwölf Kilometer vor der Küste gefilmt. Das US-Militär verweist auf Übungen in der Karibik. Präsident Trump will in den nächsten Wochen über einen Einsatz entscheiden. Kuba bereitet sich verstärkt auf einen möglichen Angriff vor.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
         },
         {
-          "name": "The Hill",
-          "url": "https://www.yahoo.com/news/us/articles/us-navy-warship-spotted-off-040933702.html"
+          "name": "ABC News",
+          "url": "https://abc7.com/story/us-warship-uss-hershel-woody-williams-spotted-headed-cuba/20196598/"
+        }
+      ]
+    },
+    {
+      "headline": "Irak erhöht nach Drohung einer Miliz die Alarmstufe",
+      "text": "Die proiranische Kataib Hisbollah rief Anwohner der US-Botschaft in Bagdad auf, ab 18 Uhr Ortszeit mindestens 250 Meter Abstand zu halten. Der Innenminister beorderte Sicherheitskräfte in die ganze Hauptstadt. Regierungschef al-Saidi drängt Milizen zur Abgabe ihrer Waffen.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://whtc.com/2026/12/26/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away/"
+        },
+        {
+          "name": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave"
         }
       ]
     },
     {
       "headline": "Finnland untersucht erneute mutmaßliche Luftraumverletzung",
-      "text": "Ein wohl russisches Militärflugzeug soll am Freitagabend vor Porvoo eingedrungen sein. Das am Mittwoch abgeschossene Objekt war laut Präsident Stubb höchstwahrscheinlich ein russischer Marschflugkörper mit Sprengstoff. Hinweise auf einen gezielten Akt sieht er nicht.",
+      "text": "Ein wohl russisches Militärflugzeug soll am Freitagabend vor Porvoo eingedrungen sein. Das am Mittwoch abgeschossene Objekt war laut Präsident Stubb höchstwahrscheinlich ein russischer Marschflugkörper. Laut Luftwaffe flog es auf das Gebiet eines Munitionsdepots zu.",
       "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmq55l7xl5qpo"
+        },
         {
           "name": "Euronews",
           "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
-        },
-        {
-          "name": "UPI",
-          "url": "https://www.yahoo.com/news/world/articles/finland-suspects-russian-military-craft-232404835.html"
         }
       ]
     },
     {
       "headline": "Sudan wirft Äthiopien eine Kriegserklärung vor",
-      "text": "Außenminister Salem meint damit Angriffe der RSF-Miliz, die von äthiopischem Gebiet ausgegangen sein sollen. Äthiopien weist das zurück und fordert eine sofortige Waffenruhe. Unabhängig bestätigt sind die Vorwürfe nicht. Der UN-Sicherheitsrat soll am Montag darüber beraten.",
+      "text": "Außenminister Salem meint damit Angriffe der RSF-Miliz, die von äthiopischem Gebiet ausgegangen sein sollen. Äthiopien weist das zurück und fordert eine sofortige Waffenruhe. Der Grenzübergang Kallabat ist geschlossen. Am Montag befasst sich der UN-Sicherheitsrat mit der Lage.",
       "quellen": [
-        {
-          "name": "Türkiye Today",
-          "url": "https://www.turkiyetoday.com/world/sudan-accuses-ethiopia-of-declaration-of-war-as-border-tensions-escalate-3235273"
-        },
         {
           "name": "Al Jazeera",
           "url": "https://www.yahoo.com/news/world/articles/sudan-says-ethiopian-aggression-rsf-075515575.html"
-        }
-      ]
-    },
-    {
-      "headline": "Boko Haram tötet 56 Soldaten im Tschad",
-      "text": "Die Islamisten griffen laut Armee am Donnerstag am Tschadsee nahe der Grenze zu Niger an. 145 Soldaten wurden verletzt, darunter ein General. Rund 200 Angreifer sollen getötet worden sein. Frankreich und der Kommissionschef der Afrikanischen Union verurteilten die Tat.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://kathmandupost.com/world/2026/12/26/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm700e9dg8xwo"
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia"
         }
       ]
     }
   ],
   "national": [
+    {
+      "headline": "Bund weist Syrerin und Tochter in München zurück",
+      "text": "Die Frau und das vierjährige Kind saßen wochenlang am Flughafen fest und wurden nach Damaskus geflogen. Der Vater wohnt in Deutschland. Klagen scheiterten, auch in Karlsruhe. Ein UN-Ausschuss hatte gefordert, die Rückführung auszusetzen. Pro Asyl sieht das Völkerrecht verletzt.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/mutter-und-tochter-zurueck-in-syrien-linke-unmenschlicher-vorgang-100.html"
+        }
+      ]
+    },
     {
       "headline": "Industrieproduktion sinkt laut BDI das fünfte Jahr in Folge",
       "text": "Für 2026 erwartet der Verband einen Rückgang um 1,5 Prozent. Hauptgeschäftsführerin Gönner meldet Schließungen kleiner und mittlerer Betriebe und hält den Standort für zu teuer. Sie verlangt vom Bund Verbesserungen. Früheren Angaben nach fallen monatlich 15.000 Stellen weg.",
@@ -113,20 +127,6 @@
         {
           "name": "n-tv",
           "url": "https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html"
-        }
-      ]
-    },
-    {
-      "headline": "Eralp erwägt höhere Steuern und Gebühren in Berlin",
-      "text": "Die Linke-Politikerin, die Regierende Bürgermeisterin werden könnte, hält auch Einschnitte bei den Ausgaben für nötig. Über den Haushalt verhandelt die Linke mit SPD und Grünen noch. Der Koalitionsvertrag soll am 4. Januar vorliegen, danach werden die Mitglieder befragt.",
-      "quellen": [
-        {
-          "name": "Tagesspiegel (dpa)",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-elif-eralp-kundigt-steuererhohungen-in-berlin-an-16452046.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/eralp-die-linke-stimmt-berliner-auf-eventuelle-sparprogramme-und-steuererhoehungen-ein-100.html"
         }
       ]
     }
