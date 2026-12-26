@@ -1,28 +1,28 @@
 {
   "datum": "2026-12-26",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Russland greift Kiew nach dem Ende der Waffenruhe an",
-      "text": "Raketen und Drohnen trafen die Stadt. Laut Bürgermeister starb ein Mensch, 14 wurden verletzt. Mindestens 3.000 Wohnhäuser sind laut Selenskyj nach diesem und dem vorigen Angriff ohne Heizung. Eine längere Feuerpause lehnte Moskau ab. Die nächste ist ab 31. Dezember geplant.",
+      "headline": "Selenskyj warnt vor russischem Großangriff vor Neujahr",
+      "text": "Laut ukrainischem Militärgeheimdienst sammelt Moskau Raketen. Kurz nach Ende der Weihnachtswaffenruhe schlugen Geschosse in Kiew ein. Laut Bürgermeister starb ein Mensch, 14 wurden verletzt. Mindestens 3.000 Wohnhäuser sind laut Selenskyj ohne Heizung.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://www.thedailystar.net/news/world/news/russia-attacks-kyiv-after-christmas-ceasefire-one-person-killed-4370096"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94031"
         }
       ]
     },
     {
-      "headline": "US-Kriegsschiff vor Kuba nährt Sorge vor Militäreinsatz",
-      "text": "Das Schiff wurde am Donnerstag etwa zwölf Kilometer vor der Küste gefilmt. Das US-Militär verweist auf Übungen in der Karibik. Präsident Trump will in den nächsten Wochen über einen Einsatz entscheiden. Kuba bereitet sich verstärkt auf einen möglichen Angriff vor.",
+      "headline": "US-Politiker beider Parteien warnen Trump vor Kuba-Angriff",
+      "text": "Mehrere Demokraten und Republikaner sehen in Kuba keine unmittelbare Gefahr und halten einen Einsatz ohne Zustimmung des Kongresses für rechtswidrig. Ein US-Kriegsschiff wurde am Donnerstag vor der Ostspitze der Insel gefilmt. Das US-Militär spricht von Übungen in der Karibik.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
         },
         {
           "name": "ABC News",
@@ -31,44 +31,44 @@
       ]
     },
     {
-      "headline": "Irak erhöht nach Drohung einer Miliz die Alarmstufe",
-      "text": "Die proiranische Kataib Hisbollah rief Anwohner der US-Botschaft in Bagdad auf, ab 18 Uhr Ortszeit mindestens 250 Meter Abstand zu halten. Der Innenminister beorderte Sicherheitskräfte in die ganze Hauptstadt. Regierungschef al-Saidi drängt Milizen zur Abgabe ihrer Waffen.",
+      "headline": "Irak versetzt Sicherheitskräfte in höchste Alarmbereitschaft",
+      "text": "Die proiranische Kataib Hisbollah forderte Anwohner der US-Botschaft in Bagdad auf, mindestens 250 Meter Abstand zu halten. Sie drohte auch Geschäftspartnern von Regierungschef al-Saidi, der die Milizen entwaffnen will. Irans Außenminister rief zur Ruhe auf.",
       "quellen": [
         {
           "name": "Reuters",
           "url": "https://whtc.com/2026/12/26/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away/"
         },
         {
-          "name": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+        }
+      ]
+    },
+    {
+      "headline": "Rund 40 Tote bei Gedränge um Weihnachtsgaben in Nigeria",
+      "text": "Am Regierungssitz im nördlichen Bundesstaat Bauchi starben laut Polizei mindestens 21 Menschen, als die Menge durch das Tor drängte. Am Vortag waren in Calabar im Süden mindestens 19 Menschen umgekommen. Dort hatten Gerüchte über eine Reisverteilung die Leute angelockt.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.thestandard.com.hk/world/article/352372/Christmas-crowd-crush-kills-at-least-20-in-northern-Nigeria-governor-says"
         }
       ]
     },
     {
       "headline": "Finnland untersucht erneute mutmaßliche Luftraumverletzung",
-      "text": "Ein wohl russisches Militärflugzeug soll am Freitagabend vor Porvoo eingedrungen sein. Das am Mittwoch abgeschossene Objekt war laut Präsident Stubb höchstwahrscheinlich ein russischer Marschflugkörper. Laut Luftwaffe flog es auf das Gebiet eines Munitionsdepots zu.",
+      "text": "Ein russisches Militärflugzeug soll am Freitagabend vor Porvoo eingedrungen sein. Am Mittwoch schossen Kampfjets laut Präsident Stubb wohl einen russischen Marschflugkörper ab. Polens Militär meldet eine russische Drohne im eigenen Luftraum, wohl wegen ukrainischer Störsignale.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cmq55l7xl5qpo"
         },
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile"
-        }
-      ]
-    },
-    {
-      "headline": "Sudan wirft Äthiopien eine Kriegserklärung vor",
-      "text": "Außenminister Salem meint damit Angriffe der RSF-Miliz, die von äthiopischem Gebiet ausgegangen sein sollen. Äthiopien weist das zurück und fordert eine sofortige Waffenruhe. Der Grenzübergang Kallabat ist geschlossen. Am Montag befasst sich der UN-Sicherheitsrat mit der Lage.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.yahoo.com/news/world/articles/sudan-says-ethiopian-aggression-rsf-075515575.html"
-        },
-        {
-          "name": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/"
         }
       ]
     }
@@ -76,11 +76,11 @@
   "national": [
     {
       "headline": "Bund weist Syrerin und Tochter in München zurück",
-      "text": "Die Frau und das vierjährige Kind saßen wochenlang am Flughafen fest und wurden nach Damaskus geflogen. Der Vater wohnt in Deutschland. Klagen scheiterten, auch in Karlsruhe. Ein UN-Ausschuss hatte gefordert, die Rückführung auszusetzen. Pro Asyl sieht das Völkerrecht verletzt.",
+      "text": "Nach Wochen am Flughafen wurden die Mutter und das vierjährige Kind nach Syrien geflogen. Der Vater lebt in Deutschland. Ein UN-Ausschuss hatte Deutschland aufgefordert, davon abzusehen. Das Innenministerium verweist auf Gerichte. Der SPD-Politiker Demir übt moralische Kritik.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html"
         },
         {
           "name": "Deutschlandfunk",
@@ -90,43 +90,43 @@
     },
     {
       "headline": "Industrieproduktion sinkt laut BDI das fünfte Jahr in Folge",
-      "text": "Für 2026 erwartet der Verband einen Rückgang um 1,5 Prozent. Hauptgeschäftsführerin Gönner meldet Schließungen kleiner und mittlerer Betriebe und hält den Standort für zu teuer. Sie verlangt vom Bund Verbesserungen. Früheren Angaben nach fallen monatlich 15.000 Stellen weg.",
+      "text": "Für 2026 erwartet der Verband einen Rückgang um 1,5 Prozent. Hauptgeschäftsführerin Gönner berichtet von Schließungen kleiner und mittlerer Betriebe und hält den Standort für zu teuer. Vom Bund verlangt sie Verbesserungen. Früheren Angaben nach fallen monatlich 15.000 Jobs weg.",
       "quellen": [
-        {
-          "name": "Nordkurier (dpa)",
-          "url": "https://www.nordkurier.de/wirtschaft/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck-5110576"
-        },
         {
           "name": "ORF",
           "url": "https://orf.at/stories/3452039/"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bdi-sieht-industrie-weiterhin-in-schwieriger-lage-102.html"
+        }
+      ]
+    },
+    {
+      "headline": "Verbraucherschützer erwarten auch für 2027 hohe Preise",
+      "text": "Verbandschefin Pop sorgt sich um steigende Preise für Gas und Heizöl. Vermieter sollen nach ihrem Willen Mieter sofort über Erhöhungen informieren. Dauerhaft billigere Lebensmittel erwartet sie nicht. Das Deutschlandticket kostet ab Januar 66,80 Euro statt 63 Euro im Monat.",
+      "quellen": [
+        {
+          "name": "finanzen.net (dpa-AFX)",
+          "url": "https://www.finanzen.net/nachricht/aktien/verbraucherzentralen-auch-2027-ein-teures-jahr-16133749"
+        },
+        {
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Verbraucherzentralen-rechnen-mit-teurem-Jahr-2027-id31680361.html"
         }
       ]
     },
     {
       "headline": "Hubig verteidigt Kandidaturverbot bei Volksverhetzung",
-      "text": "Nach dem Entwurf droht Verurteilten ab einem Jahr Haft für höchstens fünf Jahre der Ausschluss von Parlamentskandidaturen. Darüber soll ein Gericht im Einzelfall befinden. Die Justizministerin spricht von schweren Fällen. Die AfD sieht die Pläne gegen die Opposition gerichtet.",
+      "text": "Wer deswegen mindestens ein Jahr Haft erhält, dem droht laut Entwurf für höchstens fünf Jahre der Ausschluss von Parlamentskandidaturen. Darüber soll ein Gericht befinden. Die Justizministerin spricht von schweren Fällen. Die AfD sieht darin einen Schritt gegen die Opposition.",
       "quellen": [
         {
           "name": "Tagesspiegel (dpa)",
           "url": "https://www.tagesspiegel.de/politik/dpa-bundestag-hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung-16452903.html"
         },
         {
-          "name": "inFranken (dpa)",
-          "url": "https://www.infranken.de/deutschland/hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung-art-6421016"
-        }
-      ]
-    },
-    {
-      "headline": "Wildberger warnt vor einer Überregulierung der KI",
-      "text": "Der Digitalminister sieht sonst das Risiko, dass Europa von China oder den USA abhängig wird und Arbeitsplätze gefährdet sind. Zugleich verlangt er international verbindliche Regeln, etwa für Systemausfälle. Jungen Menschen rät er zu Handwerk, Pflege und kreativen Berufen.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
-        },
-        {
-          "name": "n-tv",
-          "url": "https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html"
+          "name": "Kurierverlag (dpa)",
+          "url": "https://www.kurierverlag.de/politik/hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung-zr-94654380.html"
         }
       ]
     }
