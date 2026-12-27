@@ -1,42 +1,56 @@
 {
   "datum": "2026-12-27",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Israel fliegt Angriffswelle im Osten des Libanon",
-      "text": "Ziele lagen in der Bekaa-Ebene, einer Hochburg der Hisbollah. Israels Premier Eisenkot deutete weitere Einsätze an. Einen Tag zuvor hatte Israel den Militärchef der Miliz, Abu Issa, getötet. Bei seiner Trauerfeier erklärte die Hisbollah, sie halte sich alle Optionen offen.",
+      "headline": "Israel bombardiert Hisbollah-Hochburg im Osten des Libanon",
+      "text": "Getroffen wurde unter anderem ein Gebäude in Nabi Chit. Israel sprach von Anlagen der Hisbollah und hatte tags zuvor deren Militärchef Abu Issa südlich von Beirut getötet. Libanons Präsident Aoun sieht eine gefährliche Eskalation. Die Hisbollah warnt vor Folgen für die Region.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
         }
       ]
     },
     {
-      "headline": "Ukraine meldet Treffer mit eigenen Raketen in Russland",
-      "text": "Laut Präsident Selenskyj griff die Armee erstmals ein Ziel in Russland allein mit Raketen aus eigener Produktion an, ein Elektronikwerk in der Region Brjansk. Das Ausmaß der Schäden ist unklar. Russische Angriffe auf die Ukraine töteten nach Angaben der Behörden zehn Menschen.",
+      "headline": "Zwölf Tote bei russischen Angriffen auf die Ukraine",
+      "text": "Laut Behörden starben Menschen in mehreren Regionen, einer davon in Kiew. Präsident Selenskyj warnt vor einem Großangriff vor der nächsten Waffenruhe. Nach seinen Angaben traf die Ukraine erstmals ein Ziel in Russland ausschließlich mit Raketen aus eigener Produktion.",
       "quellen": [
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
+          "name": "AP",
+          "url": "https://www.local10.com/news/world/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
+        }
+      ]
+    },
+    {
+      "headline": "Saicic steht vor Sieg bei der Präsidentenwahl in Serbien",
+      "text": "Der Chemieprofessor kam laut dem Institut Crta nach vorläufigen Daten auf 83,7 Prozent. Ihn unterstützt die Studentenbewegung, die im Oktober die Parlamentswahl gewann. Die Partei von Ex-Präsident Vucic boykottierte die Wahl. Die Beteiligung gab Crta mit 33,2 Prozent an.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://www.yahoo.com/news/articles/serbias-saicic-set-win-presidential-200555917.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw2447qzr0vro"
         }
       ]
     },
     {
       "headline": "Karibische Staaten wollen zwischen USA und Kuba vermitteln",
-      "text": "Der Staatenbund Caricom bot sich als Vermittler an, um eine militärische Konfrontation zu verhindern. Guyana sowie Trinidad und Tobago trugen das nicht mit. US-Präsident Trump will in den nächsten Wochen über einen Einsatz entscheiden. Kubas Präsident lehnt eine Kapitulation ab.",
+      "text": "Der Staatenbund Caricom will helfen, eine militärische Konfrontation abzuwenden. Guyana sowie Trinidad und Tobago tragen das nicht mit. US-Präsident Trump will in den nächsten Wochen über einen Militäreinsatz entscheiden. Kubas Präsident Díaz-Canel schließt eine Kapitulation aus.",
       "quellen": [
         {
-          "name": "Jamaica Observer (AFP)",
-          "url": "https://www.jamaicaobserver.com/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
         },
         {
           "name": "BBC",
@@ -45,30 +59,12 @@
       ]
     },
     {
-      "headline": "Eisenkot verspricht Härte nach Krawallen in Tel Aviv",
-      "text": "Israels Regierungschef will Gewalt bei Protesten nicht dulden. Er beriet mit Sicherheitsminister Golan. Laut Polizei wurden mindestens 37 Beamte verletzt und mehr als 100 Menschen festgenommen. Ex-Regierungschef Netanjahu hatte zu der Kundgebung aufgerufen. Er lehnt Gewalt ab.",
+      "headline": "Iran will Atomprogramm verstärkt fortsetzen",
+      "text": "Laut Atombehördenchef Eslami wurden Tempo und Umfang der Arbeiten nicht verringert. Über eine Abgabe von Uran ins Ausland werde nicht verhandelt. Was aus dem Bestand an hochangereichertem Uran wurde, ist unklar. Den Vorwurf, Atomwaffen anzustreben, weist der Iran zurück.",
       "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
-        },
-        {
-          "name": "Jerusalem Post",
-          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919488"
-        }
-      ]
-    },
-    {
-      "headline": "Geringere Beteiligung bei der Präsidentenwahl in Serbien",
-      "text": "Bis 14 Uhr stimmten laut Wahlkommission 19,25 Prozent ab. Zur selben Zeit waren es bei der Parlamentswahl im Oktober 46,53 Prozent. Die Partei von Ex-Präsident Vucic boykottiert die Wahl. Als Favorit gilt der Chemieprofessor Saicic. Erste Ergebnisse werden nach 21 Uhr erwartet.",
-      "quellen": [
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/"
-        },
         {
           "name": "Reuters",
-          "url": "https://www.yahoo.com/news/articles/serbia-choose-president-vote-overshadowed-230640982.html"
+          "url": "https://kayhanlife.com/news/world/iran-says-it-will-continue-nuclear-activities-stronger-than-before/"
         }
       ]
     }
@@ -76,7 +72,7 @@
   "national": [
     {
       "headline": "Grüne wollen Bundestag über AfD-Prüfung abstimmen lassen",
-      "text": "Fraktionschefin Dröge will das Verfahren für einen Gruppenantrag zu Jahresbeginn starten. Er soll klären lassen, ob ein Verbot der Partei in Betracht kommt. Nötig sind mindestens 32 Unterzeichner. Eine Mehrheit ist ungewiss. Kanzler Merz hält ein Verbotsverfahren für falsch.",
+      "text": "Zu Jahresbeginn wollen sie einen Gruppenantrag vorbereiten, der ein mögliches Verbot der Partei prüfen lassen soll. Dafür sind mindestens 32 Unterzeichner nötig. Ob es eine Mehrheit gibt, ist offen. Kanzler Merz und Innenminister Dobrindt halten ein Verbotsverfahren für falsch.",
       "quellen": [
         {
           "name": "Spiegel",
@@ -89,22 +85,22 @@
       ]
     },
     {
-      "headline": "SPD plant Kurswechsel in der Außenpolitik",
-      "text": "Generalsekretär Klüssendorf kündigte für den Parteitag Mitte Januar in Bremen einen Leitantrag an. Er soll hohe Verteidigungsausgaben mit mehr Diplomatie verbinden. Die Hilfe für die Ukraine hält die SPD demnach weiter für nötig. Schwesig und Heil kandidieren für den Vorsitz.",
+      "headline": "SPD will in der Außenpolitik mehr über Diplomatie reden",
+      "text": "Generalsekretär Klüssendorf kündigte dazu einen Leitantrag für den Parteitag Mitte Januar an. Laut dem Außenpolitiker Ahmetovic wünschen sich Mitglieder und Wähler auch einen kritischen Blick auf die Verteidigungsausgaben. An der Hilfe für die Ukraine wollen beide festhalten.",
       "quellen": [
         {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/politik/die-spd-will-einen-kurswechsel-in-der-deutschen-aussenpolitik-steht-die-ukraine-unterstuetzung-vor-dem-aus-ld.10102152"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/spd-politiker-kuendigen-kurswechsel-bei-aussenpolitik-an-100.html"
         },
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435"
+          "name": "Der Standard",
+          "url": "https://derstandard.de/story/3000000356009/fokus-1-spd-justiert-au223enpolitik-profil-mehr-diplomatie-klarere-kritik"
         }
       ]
     },
     {
       "headline": "Gut ein Viertel der Industriebetriebe plant Stellenabbau",
-      "text": "Das ergab eine Umfrage des Kammerverbands DIHK zu den nächsten zwölf Monaten. Nur etwa jeder achte Betrieb will mehr Personal einstellen. Seit 2019 fielen laut dem Verband mehr als 600.000 Stellen im verarbeitenden Gewerbe weg. Er beklagt hohe Energiekosten und Bürokratie.",
+      "text": "Das geht aus einer Umfrage der DIHK zu den nächsten zwölf Monaten hervor. Mehr Personal will nur etwa jeder achte Betrieb einstellen. Etwa 60 Prozent der großen Industriefirmen haben laut der Kammer wegen der Energiekosten schon Produktion ins Ausland verlegt oder erwägen das.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -117,16 +113,16 @@
       ]
     },
     {
-      "headline": "Krankenkassen kritisieren Garantie für Facharzttermine",
-      "text": "Gesundheitsminister Linnemann will dringende Fälle binnen sieben Werktagen zum Facharzt bringen. Laut dem GKV-Spitzenverband blieben damit etwa 95 Prozent der Fälle außen vor. Er verlangt Fristen nach medizinischem Bedarf. Im Herbst 2027 soll ein Modellversuch starten.",
+      "headline": "Zündfähiger Stoff nach Hausexplosion in Jülich entdeckt",
+      "text": "Laut Polizei wurde die Substanz selbst hergestellt. Ob sie die Detonation an Heiligabend auslöste, ist offen. Ermittelt wird auch wegen des Verdachts auf eine herbeigeführte Sprengstoffexplosion. Ein 18-Jähriger wird vermisst. Der Landrat rechnet nicht mehr mit seiner Rettung.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html"
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/explosionsfaehige-substanz-nach-detonation-in-juelich-entdeckt-accg-201807844.html"
         },
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/kassen-kritik-arzt-termin-garantie-100.html"
+          "url": "https://www.zdfheute.de/panorama/juelich-explosion-haus-sprengstoff-100.html"
         }
       ]
     }
