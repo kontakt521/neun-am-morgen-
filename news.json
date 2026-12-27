@@ -1,42 +1,42 @@
 {
   "datum": "2026-12-27",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Israel tötet Militärchef der Hisbollah südlich von Beirut",
-      "text": "Die Miliz bestätigte den Tod von Abu Issa, der seit etwa einem Jahr im Amt war. Es war der erste Schlag gegen einen ranghohen Vertreter der Hisbollah unter Israels Regierungschef Eisenkot. So nah an Beirut griff Israel seit der Waffenruhe vom Juni nicht mehr an.",
+      "headline": "Israel kündigt Angriffe auf Hisbollah im Osten Libanons an",
+      "text": "Das Militär rief die Bewohner von Nabi Chit in der Bekaa-Ebene zum Verlassen des Ortes auf. Die Miliz bestätigte, dass ihr Militärchef Abu Issa am Samstag bei einem israelischen Angriff südlich von Beirut starb. Für seine Trauerfeier setzte sie ihre Blockade am Flughafen aus.",
       "quellen": [
         {
           "name": "Reuters",
           "url": "https://uk.news.yahoo.com/israeli-military-says-struck-senior-193702130.html"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
         }
       ]
     },
     {
-      "headline": "Selenskyj warnt vor möglichem Großangriff vor Neujahr",
-      "text": "Der ukrainische Präsident beruft sich auf Erkenntnisse des Geheimdienstes. Kurz nach Ende der Weihnachtswaffenruhe war Kiew beschossen worden. Nach ukrainischen Angaben starb ein Mensch, 13 wurden verletzt. Mindestens 3.000 Wohnblocks waren laut Selenskyj ohne Heizung.",
+      "headline": "Mindestens zehn Tote bei russischen Angriffen auf die Ukraine",
+      "text": "Binnen eines Tages wurden nach Angaben örtlicher Behörden 36 Menschen verletzt. In Kiew und fünf Regionen fiel laut dem Energieministerium der Strom aus. Präsident Selenskyj hält einen massiven Angriff kurz vor Neujahr für möglich. Ab 30. Dezember ist eine Waffenruhe geplant.",
       "quellen": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks"
-        },
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/"
+          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
         }
       ]
     },
     {
-      "headline": "USA verlegen 19 Tankflugzeuge in die Nähe Kubas",
-      "text": "Die Maschinen kamen laut einer Flugdatenauswertung der Agentur AFP binnen 24 Stunden nach Florida. Das US-Militär nennt keinen Grund. US-Politiker beider Parteien warnen vor einem Angriff ohne Zustimmung des Kongresses. Kubas Präsident will keinen militärischen Konflikt.",
+      "headline": "Kuba schließt Kapitulation vor den USA aus",
+      "text": "Präsident Díaz-Canel sieht die Gefahr eines Angriffs, auf den sich sein Land vorbereite. Das US-Militär spricht von Übungen in der Karibik. Präsident Trump will in den nächsten Wochen über einen Einsatz entscheiden. US-Politiker beider Parteien fordern ein Votum des Kongresses.",
       "quellen": [
         {
-          "name": "ABC News (Australien)",
-          "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmn44xd9ndxzo"
         },
         {
           "name": "CBS News",
@@ -45,53 +45,43 @@
       ]
     },
     {
-      "headline": "31 Polizisten bei Protest gegen Israels Regierung verletzt",
-      "text": "In Tel Aviv folgten Tausende einem Aufruf von Ex-Regierungschef Netanjahu. Demonstranten drängten auf die Stadtautobahn, laut Polizei gab es rund 100 Festnahmen. Netanjahu will die Regierung Eisenkot stürzen, der Protest solle aber friedlich sein. Eisenkot warnt vor Hetze.",
+      "headline": "Eisenkot fordert Härte nach Krawallen in Tel Aviv",
+      "text": "Bei einem Protest gegen Israels neue Regierung gab es laut Polizei 100 Festnahmen und 31 verletzte Beamte. Ex-Regierungschef Netanjahu hatte dazu aufgerufen, verurteilte aber die Gewalt. Regierungschef Eisenkot wollte am Sonntag mit Sicherheitsminister Golan beraten.",
       "quellen": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot"
+        },
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c50mmvep8xwzo"
         }
       ]
     },
     {
-      "headline": "Serbien wählt einen Nachfolger für Präsident Vucic",
-      "text": "Als Favorit gilt der Chemieprofessor Saicic, den die Studentenbewegung unterstützt. Gegen ihn treten der geschäftsführende Innenminister Dacic und der Unternehmer Karic an. Vucics Partei boykottiert die Wahl. Vucic selbst war im September zurückgetreten.",
+      "headline": "Serbien wählt einen Nachfolger für Ex-Präsident Vucic",
+      "text": "Die Wahllokale schließen um 20 Uhr, erste Ergebnisse werden nach 21 Uhr erwartet. Als Favorit gilt der Chemieprofessor Saicic, den die Studentenbewegung stützt. Gegen ihn treten der scheidende Innenminister Dacic und der Unternehmer Karic an. Vucics Partei boykottiert die Wahl.",
       "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://www.yahoo.com/news/articles/serbia-choose-president-vote-overshadowed-230640982.html"
+        },
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
-        },
-        {
-          "name": "Balkan Insight",
-          "url": "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Syrerin und Tochter nach Wochen am Flughafen zurückgewiesen",
-      "text": "Die Bundespolizei schickte die Mutter und das vierjährige Kind von München nach Damaskus. Asylantrag und Klagen waren erfolglos geblieben. Ein UN-Ausschuss hatte einen Stopp der Rückführung verlangt. Der Vater lebt in Deutschland. Pro Asyl sieht das Völkerrecht verletzt.",
+      "headline": "Grüne wollen Bundestag über AfD-Prüfung abstimmen lassen",
+      "text": "Im neuen Jahr soll laut Fraktionschefin Dröge die Arbeit an einem Gruppenantrag beginnen. Ziel ist die Prüfung eines Parteiverbots. Nötig sind mindestens 32 Unterzeichner. Eine Mehrheit ist ungewiss. Kanzler Merz und Innenminister Dobrindt halten ein Verbotsverfahren für falsch.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/politik/Gruene-bereiten-Abstimmung-zu-AfD-Verbot-im-Bundestag-vor-id31680784.html"
         },
-        {
-          "name": "watson (Schweiz)",
-          "url": "https://www.watson.ch/international/kinder/217925800-mutter-und-4-jaehrige-sitzen-am-flughafen-fest-uno-fordert-freilassung"
-        }
-      ]
-    },
-    {
-      "headline": "Grüne planen Gruppenantrag zu möglichem AfD-Verbot",
-      "text": "Die Arbeit daran soll laut Fraktionschefin Dröge im neuen Jahr im Bundestag beginnen. Ziel ist die Prüfung eines Verbots. Nötig sind mindestens 32 Unterzeichner. Dröge hofft auch auf CDU-Stimmen. Kanzler Merz und Innenminister Dobrindt halten ein Verbotsverfahren für falsch.",
-      "quellen": [
         {
           "name": "Volksstimme (dpa)",
           "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/grune-bereiten-abstimmung-zu-afd-prufung-im-bundestag-vor-4380042"
@@ -99,30 +89,44 @@
       ]
     },
     {
-      "headline": "Kretschmer warnt vor einem Bruch der Koalition im Bund",
-      "text": "Sachsens Ministerpräsident sieht das Vertrauen in die Regierung schwinden. Je unbeliebter sie sei, desto wahrscheinlicher werde ein Ende von Schwarz-Rot, sagt der CDU-Vize. 2027 müsse das Bündnis Ergebnisse liefern. Die Frage einer Minderheitsregierung stelle sich noch nicht.",
+      "headline": "Klüssendorf kündigt neuen Kurs der SPD in der Außenpolitik an",
+      "text": "Laut dem Generalsekretär soll ein Leitantrag hohe Verteidigungsausgaben mit mehr Diplomatie verbinden. Vorliegen soll er beim Parteitag Mitte Januar in Bremen. An der Hilfe für die Ukraine hält die SPD demnach fest. Auch eine neue Parteispitze soll dort gewählt werden.",
       "quellen": [
         {
-          "name": "news.de (dpa)",
-          "url": "https://www.news.de/politik/860297692/kretschmer-koalitionsbruch-im-bund-waere-harakiri-michael-kretschmer-news-der-dpa-aktuell-zu-regierung/1/"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/kretschmer-koalitionsbruch-im-bund-waere-harakiri-100.html"
+          "name": "n-tv",
+          "url": "https://www.n-tv.de/politik/Kluessendorf-verkuendet-SPD-Kurswechsel-bei-Verteidigung-und-Aussenpolitik-id31680730.html"
         }
       ]
     },
     {
-      "headline": "Netzagentur rügt Baustellenplanung der Deutschen Bahn",
-      "text": "Im Fernverkehr meldete die Bahn laut Behördenchef Müller zuletzt nur 17 Prozent ihrer Baustellen früh genug. Er verweist auf massive IT-Probleme der Netztochter. Die Bahn muss betroffene Unternehmen entschädigen und die Mängel nach einem vorgegebenen Zeitplan beheben.",
+      "headline": "Krankenkassen kritisieren Garantie für Facharzttermine",
+      "text": "Gesundheitsminister Linnemann will dringende Fälle binnen sieben Werktagen zum Facharzt bringen. Laut dem GKV-Spitzenverband blieben damit etwa 95 Prozent der Fälle außen vor. Er fordert Fristen nach medizinischem Bedarf. Ein Modellversuch ist für Herbst 2027 geplant.",
       "quellen": [
         {
-          "name": "Welt",
-          "url": "https://www.welt.de/wirtschaft/article6b306d355a25007e0a36c748/zugverkehr-hier-herrscht-chaos-bundesnetzagentur-kritisiert-deutsche-bahn-fuer-baustellen-management.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html"
         },
         {
-          "name": "n-tv",
-          "url": "https://www.n-tv.de/wirtschaft/Netzagentur-Chef-wirft-Bahn-Baustellen-Chaos-vor-id31680558.html"
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/sieben-tage-garantie-fuer-facharzttermin-reicht-laut-kassen-nicht-accg-201806634.html"
+        }
+      ]
+    },
+    {
+      "headline": "Pro Asyl fordert Rückholung von Mutter und Kind aus Syrien",
+      "text": "Die Bundespolizei hatte die Syrerin und ihre vierjährige Tochter am Samstag von München nach Damaskus geschickt. Asylantrag und Klagen waren gescheitert. Ein UN-Ausschuss hatte einen Stopp verlangt. Das Innenministerium spricht von versuchter unerlaubter Einreise.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
+        },
+        {
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/deutschland/deutschland-die-neuesten-meldungen-ld.10096403"
         }
       ]
     }
