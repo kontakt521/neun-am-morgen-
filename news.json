@@ -1,132 +1,128 @@
 {
-  "datum": "2026-12-26",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-27",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Selenskyj warnt vor russischem Großangriff vor Neujahr",
-      "text": "Laut ukrainischem Militärgeheimdienst sammelt Moskau Raketen. Kurz nach Ende der Weihnachtswaffenruhe schlugen Geschosse in Kiew ein. Laut Bürgermeister starb ein Mensch, 14 wurden verletzt. Mindestens 3.000 Wohnhäuser sind laut Selenskyj ohne Heizung.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
-        },
-        {
-          "name": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/94031"
-        }
-      ]
-    },
-    {
-      "headline": "US-Politiker beider Parteien warnen Trump vor Kuba-Angriff",
-      "text": "Mehrere Demokraten und Republikaner sehen in Kuba keine unmittelbare Gefahr und halten einen Einsatz ohne Zustimmung des Kongresses für rechtswidrig. Ein US-Kriegsschiff wurde am Donnerstag vor der Ostspitze der Insel gefilmt. Das US-Militär spricht von Übungen in der Karibik.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://abc7.com/story/us-warship-uss-hershel-woody-williams-spotted-headed-cuba/20196598/"
-        }
-      ]
-    },
-    {
-      "headline": "Irak versetzt Sicherheitskräfte in höchste Alarmbereitschaft",
-      "text": "Die proiranische Kataib Hisbollah forderte Anwohner der US-Botschaft in Bagdad auf, mindestens 250 Meter Abstand zu halten. Sie drohte auch Geschäftspartnern von Regierungschef al-Saidi, der die Milizen entwaffnen will. Irans Außenminister rief zur Ruhe auf.",
+      "headline": "Israel tötet Militärchef der Hisbollah südlich von Beirut",
+      "text": "Die Miliz bestätigte den Tod von Abu Issa, der seit etwa einem Jahr im Amt war. Es war der erste Schlag gegen einen ranghohen Vertreter der Hisbollah unter Israels Regierungschef Eisenkot. So nah an Beirut griff Israel seit der Waffenruhe vom Juni nicht mehr an.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://whtc.com/2026/12/26/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away/"
+          "url": "https://uk.news.yahoo.com/israeli-military-says-struck-senior-193702130.html"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
         }
       ]
     },
     {
-      "headline": "Rund 40 Tote bei Gedränge um Weihnachtsgaben in Nigeria",
-      "text": "Am Regierungssitz im nördlichen Bundesstaat Bauchi starben laut Polizei mindestens 21 Menschen, als die Menge durch das Tor drängte. Am Vortag waren in Calabar im Süden mindestens 19 Menschen umgekommen. Dort hatten Gerüchte über eine Reisverteilung die Leute angelockt.",
+      "headline": "Selenskyj warnt vor möglichem Großangriff vor Neujahr",
+      "text": "Der ukrainische Präsident beruft sich auf Erkenntnisse des Geheimdienstes. Kurz nach Ende der Weihnachtswaffenruhe war Kiew beschossen worden. Nach ukrainischen Angaben starb ein Mensch, 13 wurden verletzt. Mindestens 3.000 Wohnblocks waren laut Selenskyj ohne Heizung.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.thestandard.com.hk/world/article/352372/Christmas-crowd-crush-kills-at-least-20-in-northern-Nigeria-governor-says"
-        }
-      ]
-    },
-    {
-      "headline": "Finnland untersucht erneute mutmaßliche Luftraumverletzung",
-      "text": "Ein russisches Militärflugzeug soll am Freitagabend vor Porvoo eingedrungen sein. Am Mittwoch schossen Kampfjets laut Präsident Stubb wohl einen russischen Marschflugkörper ab. Polens Militär meldet eine russische Drohne im eigenen Luftraum, wohl wegen ukrainischer Störsignale.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmq55l7xl5qpo"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks"
         },
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/"
+          "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/"
+        }
+      ]
+    },
+    {
+      "headline": "USA verlegen 19 Tankflugzeuge in die Nähe Kubas",
+      "text": "Die Maschinen kamen laut einer Flugdatenauswertung der Agentur AFP binnen 24 Stunden nach Florida. Das US-Militär nennt keinen Grund. US-Politiker beider Parteien warnen vor einem Angriff ohne Zustimmung des Kongresses. Kubas Präsident will keinen militärischen Konflikt.",
+      "quellen": [
+        {
+          "name": "ABC News (Australien)",
+          "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+        }
+      ]
+    },
+    {
+      "headline": "31 Polizisten bei Protest gegen Israels Regierung verletzt",
+      "text": "In Tel Aviv folgten Tausende einem Aufruf von Ex-Regierungschef Netanjahu. Demonstranten drängten auf die Stadtautobahn, laut Polizei gab es rund 100 Festnahmen. Netanjahu will die Regierung Eisenkot stürzen, der Protest solle aber friedlich sein. Eisenkot warnt vor Hetze.",
+      "quellen": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c50mmvep8xwzo"
+        }
+      ]
+    },
+    {
+      "headline": "Serbien wählt einen Nachfolger für Präsident Vucic",
+      "text": "Als Favorit gilt der Chemieprofessor Saicic, den die Studentenbewegung unterstützt. Gegen ihn treten der geschäftsführende Innenminister Dacic und der Unternehmer Karic an. Vucics Partei boykottiert die Wahl. Vucic selbst war im September zurückgetreten.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+        },
+        {
+          "name": "Balkan Insight",
+          "url": "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Bund weist Syrerin und Tochter in München zurück",
-      "text": "Nach Wochen am Flughafen wurden die Mutter und das vierjährige Kind nach Syrien geflogen. Der Vater lebt in Deutschland. Ein UN-Ausschuss hatte Deutschland aufgefordert, davon abzusehen. Das Innenministerium verweist auf Gerichte. Der SPD-Politiker Demir übt moralische Kritik.",
+      "headline": "Syrerin und Tochter nach Wochen am Flughafen zurückgewiesen",
+      "text": "Die Bundespolizei schickte die Mutter und das vierjährige Kind von München nach Damaskus. Asylantrag und Klagen waren erfolglos geblieben. Ein UN-Ausschuss hatte einen Stopp der Rückführung verlangt. Der Vater lebt in Deutschland. Pro Asyl sieht das Völkerrecht verletzt.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/mutter-und-tochter-zurueck-in-syrien-linke-unmenschlicher-vorgang-100.html"
+          "name": "watson (Schweiz)",
+          "url": "https://www.watson.ch/international/kinder/217925800-mutter-und-4-jaehrige-sitzen-am-flughafen-fest-uno-fordert-freilassung"
         }
       ]
     },
     {
-      "headline": "Industrieproduktion sinkt laut BDI das fünfte Jahr in Folge",
-      "text": "Für 2026 erwartet der Verband einen Rückgang um 1,5 Prozent. Hauptgeschäftsführerin Gönner berichtet von Schließungen kleiner und mittlerer Betriebe und hält den Standort für zu teuer. Vom Bund verlangt sie Verbesserungen. Früheren Angaben nach fallen monatlich 15.000 Jobs weg.",
+      "headline": "Grüne planen Gruppenantrag zu möglichem AfD-Verbot",
+      "text": "Die Arbeit daran soll laut Fraktionschefin Dröge im neuen Jahr im Bundestag beginnen. Ziel ist die Prüfung eines Verbots. Nötig sind mindestens 32 Unterzeichner. Dröge hofft auch auf CDU-Stimmen. Kanzler Merz und Innenminister Dobrindt halten ein Verbotsverfahren für falsch.",
       "quellen": [
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3452039/"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/bdi-sieht-industrie-weiterhin-in-schwieriger-lage-102.html"
+          "name": "Volksstimme (dpa)",
+          "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/grune-bereiten-abstimmung-zu-afd-prufung-im-bundestag-vor-4380042"
         }
       ]
     },
     {
-      "headline": "Verbraucherschützer erwarten auch für 2027 hohe Preise",
-      "text": "Verbandschefin Pop sorgt sich um steigende Preise für Gas und Heizöl. Vermieter sollen nach ihrem Willen Mieter sofort über Erhöhungen informieren. Dauerhaft billigere Lebensmittel erwartet sie nicht. Das Deutschlandticket kostet ab Januar 66,80 Euro statt 63 Euro im Monat.",
+      "headline": "Kretschmer warnt vor einem Bruch der Koalition im Bund",
+      "text": "Sachsens Ministerpräsident sieht das Vertrauen in die Regierung schwinden. Je unbeliebter sie sei, desto wahrscheinlicher werde ein Ende von Schwarz-Rot, sagt der CDU-Vize. 2027 müsse das Bündnis Ergebnisse liefern. Die Frage einer Minderheitsregierung stelle sich noch nicht.",
       "quellen": [
         {
-          "name": "finanzen.net (dpa-AFX)",
-          "url": "https://www.finanzen.net/nachricht/aktien/verbraucherzentralen-auch-2027-ein-teures-jahr-16133749"
+          "name": "news.de (dpa)",
+          "url": "https://www.news.de/politik/860297692/kretschmer-koalitionsbruch-im-bund-waere-harakiri-michael-kretschmer-news-der-dpa-aktuell-zu-regierung/1/"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/kretschmer-koalitionsbruch-im-bund-waere-harakiri-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Netzagentur rügt Baustellenplanung der Deutschen Bahn",
+      "text": "Im Fernverkehr meldete die Bahn laut Behördenchef Müller zuletzt nur 17 Prozent ihrer Baustellen früh genug. Er verweist auf massive IT-Probleme der Netztochter. Die Bahn muss betroffene Unternehmen entschädigen und die Mängel nach einem vorgegebenen Zeitplan beheben.",
+      "quellen": [
+        {
+          "name": "Welt",
+          "url": "https://www.welt.de/wirtschaft/article6b306d355a25007e0a36c748/zugverkehr-hier-herrscht-chaos-bundesnetzagentur-kritisiert-deutsche-bahn-fuer-baustellen-management.html"
         },
         {
           "name": "n-tv",
-          "url": "https://www.n-tv.de/wirtschaft/Verbraucherzentralen-rechnen-mit-teurem-Jahr-2027-id31680361.html"
-        }
-      ]
-    },
-    {
-      "headline": "Hubig verteidigt Kandidaturverbot bei Volksverhetzung",
-      "text": "Wer deswegen mindestens ein Jahr Haft erhält, dem droht laut Entwurf für höchstens fünf Jahre der Ausschluss von Parlamentskandidaturen. Darüber soll ein Gericht befinden. Die Justizministerin spricht von schweren Fällen. Die AfD sieht darin einen Schritt gegen die Opposition.",
-      "quellen": [
-        {
-          "name": "Tagesspiegel (dpa)",
-          "url": "https://www.tagesspiegel.de/politik/dpa-bundestag-hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung-16452903.html"
-        },
-        {
-          "name": "Kurierverlag (dpa)",
-          "url": "https://www.kurierverlag.de/politik/hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung-zr-94654380.html"
+          "url": "https://www.n-tv.de/wirtschaft/Netzagentur-Chef-wirft-Bahn-Baustellen-Chaos-vor-id31680558.html"
         }
       ]
     }
