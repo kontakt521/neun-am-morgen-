@@ -1,74 +1,74 @@
 {
   "datum": "2026-12-27",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Israel kündigt Angriffe auf Hisbollah im Osten Libanons an",
-      "text": "Das Militär rief die Bewohner von Nabi Chit in der Bekaa-Ebene zum Verlassen des Ortes auf. Die Miliz bestätigte, dass ihr Militärchef Abu Issa am Samstag bei einem israelischen Angriff südlich von Beirut starb. Für seine Trauerfeier setzte sie ihre Blockade am Flughafen aus.",
+      "headline": "Israel fliegt Angriffswelle im Osten des Libanon",
+      "text": "Ziele lagen in der Bekaa-Ebene, einer Hochburg der Hisbollah. Israels Premier Eisenkot deutete weitere Einsätze an. Einen Tag zuvor hatte Israel den Militärchef der Miliz, Abu Issa, getötet. Bei seiner Trauerfeier erklärte die Hisbollah, sie halte sich alle Optionen offen.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://uk.news.yahoo.com/israeli-military-says-struck-senior-193702130.html"
+          "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
         }
       ]
     },
     {
-      "headline": "Mindestens zehn Tote bei russischen Angriffen auf die Ukraine",
-      "text": "Binnen eines Tages wurden nach Angaben örtlicher Behörden 36 Menschen verletzt. In Kiew und fünf Regionen fiel laut dem Energieministerium der Strom aus. Präsident Selenskyj hält einen massiven Angriff kurz vor Neujahr für möglich. Ab 30. Dezember ist eine Waffenruhe geplant.",
+      "headline": "Ukraine meldet Treffer mit eigenen Raketen in Russland",
+      "text": "Laut Präsident Selenskyj griff die Armee erstmals ein Ziel in Russland allein mit Raketen aus eigener Produktion an, ein Elektronikwerk in der Region Brjansk. Das Ausmaß der Schäden ist unklar. Russische Angriffe auf die Ukraine töteten nach Angaben der Behörden zehn Menschen.",
       "quellen": [
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+          "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/"
         }
       ]
     },
     {
-      "headline": "Kuba schließt Kapitulation vor den USA aus",
-      "text": "Präsident Díaz-Canel sieht die Gefahr eines Angriffs, auf den sich sein Land vorbereite. Das US-Militär spricht von Übungen in der Karibik. Präsident Trump will in den nächsten Wochen über einen Einsatz entscheiden. US-Politiker beider Parteien fordern ein Votum des Kongresses.",
+      "headline": "Karibische Staaten wollen zwischen USA und Kuba vermitteln",
+      "text": "Der Staatenbund Caricom bot sich als Vermittler an, um eine militärische Konfrontation zu verhindern. Guyana sowie Trinidad und Tobago trugen das nicht mit. US-Präsident Trump will in den nächsten Wochen über einen Einsatz entscheiden. Kubas Präsident lehnt eine Kapitulation ab.",
       "quellen": [
+        {
+          "name": "Jamaica Observer (AFP)",
+          "url": "https://www.jamaicaobserver.com/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us/"
+        },
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cmn44xd9ndxzo"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
         }
       ]
     },
     {
-      "headline": "Eisenkot fordert Härte nach Krawallen in Tel Aviv",
-      "text": "Bei einem Protest gegen Israels neue Regierung gab es laut Polizei 100 Festnahmen und 31 verletzte Beamte. Ex-Regierungschef Netanjahu hatte dazu aufgerufen, verurteilte aber die Gewalt. Regierungschef Eisenkot wollte am Sonntag mit Sicherheitsminister Golan beraten.",
+      "headline": "Eisenkot verspricht Härte nach Krawallen in Tel Aviv",
+      "text": "Israels Regierungschef will Gewalt bei Protesten nicht dulden. Er beriet mit Sicherheitsminister Golan. Laut Polizei wurden mindestens 37 Beamte verletzt und mehr als 100 Menschen festgenommen. Ex-Regierungschef Netanjahu hatte zu der Kundgebung aufgerufen. Er lehnt Gewalt ab.",
       "quellen": [
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919488"
         }
       ]
     },
     {
-      "headline": "Serbien wählt einen Nachfolger für Ex-Präsident Vucic",
-      "text": "Die Wahllokale schließen um 20 Uhr, erste Ergebnisse werden nach 21 Uhr erwartet. Als Favorit gilt der Chemieprofessor Saicic, den die Studentenbewegung stützt. Gegen ihn treten der scheidende Innenminister Dacic und der Unternehmer Karic an. Vucics Partei boykottiert die Wahl.",
+      "headline": "Geringere Beteiligung bei der Präsidentenwahl in Serbien",
+      "text": "Bis 14 Uhr stimmten laut Wahlkommission 19,25 Prozent ab. Zur selben Zeit waren es bei der Parlamentswahl im Oktober 46,53 Prozent. Die Partei von Ex-Präsident Vucic boykottiert die Wahl. Als Favorit gilt der Chemieprofessor Saicic. Erste Ergebnisse werden nach 21 Uhr erwartet.",
       "quellen": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/"
+        },
         {
           "name": "Reuters",
           "url": "https://www.yahoo.com/news/articles/serbia-choose-president-vote-overshadowed-230640982.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
         }
       ]
     }
@@ -76,57 +76,57 @@
   "national": [
     {
       "headline": "Grüne wollen Bundestag über AfD-Prüfung abstimmen lassen",
-      "text": "Im neuen Jahr soll laut Fraktionschefin Dröge die Arbeit an einem Gruppenantrag beginnen. Ziel ist die Prüfung eines Parteiverbots. Nötig sind mindestens 32 Unterzeichner. Eine Mehrheit ist ungewiss. Kanzler Merz und Innenminister Dobrindt halten ein Verbotsverfahren für falsch.",
+      "text": "Fraktionschefin Dröge will das Verfahren für einen Gruppenantrag zu Jahresbeginn starten. Er soll klären lassen, ob ein Verbot der Partei in Betracht kommt. Nötig sind mindestens 32 Unterzeichner. Eine Mehrheit ist ungewiss. Kanzler Merz hält ein Verbotsverfahren für falsch.",
       "quellen": [
+        {
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556"
+        },
         {
           "name": "n-tv",
           "url": "https://www.n-tv.de/politik/Gruene-bereiten-Abstimmung-zu-AfD-Verbot-im-Bundestag-vor-id31680784.html"
-        },
-        {
-          "name": "Volksstimme (dpa)",
-          "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/grune-bereiten-abstimmung-zu-afd-prufung-im-bundestag-vor-4380042"
         }
       ]
     },
     {
-      "headline": "Klüssendorf kündigt neuen Kurs der SPD in der Außenpolitik an",
-      "text": "Laut dem Generalsekretär soll ein Leitantrag hohe Verteidigungsausgaben mit mehr Diplomatie verbinden. Vorliegen soll er beim Parteitag Mitte Januar in Bremen. An der Hilfe für die Ukraine hält die SPD demnach fest. Auch eine neue Parteispitze soll dort gewählt werden.",
+      "headline": "SPD plant Kurswechsel in der Außenpolitik",
+      "text": "Generalsekretär Klüssendorf kündigte für den Parteitag Mitte Januar in Bremen einen Leitantrag an. Er soll hohe Verteidigungsausgaben mit mehr Diplomatie verbinden. Die Hilfe für die Ukraine hält die SPD demnach weiter für nötig. Schwesig und Heil kandidieren für den Vorsitz.",
       "quellen": [
+        {
+          "name": "NZZ",
+          "url": "https://www.nzz.ch/deutschland/politik/die-spd-will-einen-kurswechsel-in-der-deutschen-aussenpolitik-steht-die-ukraine-unterstuetzung-vor-dem-aus-ld.10102152"
+        },
         {
           "name": "Spiegel",
           "url": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435"
+        }
+      ]
+    },
+    {
+      "headline": "Gut ein Viertel der Industriebetriebe plant Stellenabbau",
+      "text": "Das ergab eine Umfrage des Kammerverbands DIHK zu den nächsten zwölf Monaten. Nur etwa jeder achte Betrieb will mehr Personal einstellen. Seit 2019 fielen laut dem Verband mehr als 600.000 Stellen im verarbeitenden Gewerbe weg. Er beklagt hohe Energiekosten und Bürokratie.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
         },
         {
-          "name": "n-tv",
-          "url": "https://www.n-tv.de/politik/Kluessendorf-verkuendet-SPD-Kurswechsel-bei-Verteidigung-und-Aussenpolitik-id31680730.html"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027-a-b9237b1a-6740-422e-ada4-9b596c0a27fa"
         }
       ]
     },
     {
       "headline": "Krankenkassen kritisieren Garantie für Facharzttermine",
-      "text": "Gesundheitsminister Linnemann will dringende Fälle binnen sieben Werktagen zum Facharzt bringen. Laut dem GKV-Spitzenverband blieben damit etwa 95 Prozent der Fälle außen vor. Er fordert Fristen nach medizinischem Bedarf. Ein Modellversuch ist für Herbst 2027 geplant.",
+      "text": "Gesundheitsminister Linnemann will dringende Fälle binnen sieben Werktagen zum Facharzt bringen. Laut dem GKV-Spitzenverband blieben damit etwa 95 Prozent der Fälle außen vor. Er verlangt Fristen nach medizinischem Bedarf. Im Herbst 2027 soll ein Modellversuch starten.",
       "quellen": [
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html"
         },
         {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/inland/sieben-tage-garantie-fuer-facharzttermin-reicht-laut-kassen-nicht-accg-201806634.html"
-        }
-      ]
-    },
-    {
-      "headline": "Pro Asyl fordert Rückholung von Mutter und Kind aus Syrien",
-      "text": "Die Bundespolizei hatte die Syrerin und ihre vierjährige Tochter am Samstag von München nach Damaskus geschickt. Asylantrag und Klagen waren gescheitert. Ein UN-Ausschuss hatte einen Stopp verlangt. Das Innenministerium spricht von versuchter unerlaubter Einreise.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
-        },
-        {
-          "name": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/deutschland-die-neuesten-meldungen-ld.10096403"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/kassen-kritik-arzt-termin-garantie-100.html"
         }
       ]
     }
