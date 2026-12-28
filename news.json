@@ -1,66 +1,66 @@
 {
   "datum": "2026-12-28",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "US-Militär will Stützpunkt auf Kuba verstärken",
-      "text": "Zusätzliches Personal soll nach Guantanamo verlegt werden, in der Karibik laufen Übungen. Kubas Präsident Díaz-Canel sieht für einen möglichen US-Angriff keine Rechtfertigung. Der Staatenbund Caricom bietet sich als Vermittler an. US-Präsident Trump lässt sein Vorgehen offen.",
-      "quellen": [
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
-        }
-      ]
-    },
-    {
-      "headline": "Elf Tote bei russischen Angriffen auf die Ukraine",
-      "text": "Die Zahl nannten Behörden für die vergangenen 24 Stunden. Je vier Menschen starben in den Regionen Donezk und Charkiw. Präsident Selenskyj warnt vor einem Großangriff vor der nächsten Waffenruhe ab dem 31. Dezember. Moldau meldete vier Luftraumverletzungen durch Drohnen.",
-      "quellen": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/"
-        }
-      ]
-    },
-    {
-      "headline": "Explosionen erschüttern Hisbollah-Hochburg bei Beirut",
-      "text": "Drei Detonationen beschädigten nachts Wohnhäuser. Laut dem Hisbollah-Abgeordneten Mussawi war ein Unfall in einer Schuhfabrik die Ursache, Tote gab es demnach nicht. Israelische Armeekreise bestritten laut Medien einen Angriff. Am Samstag tötete Israel den Militärchef der Miliz.",
+      "headline": "USA greifen Militäranlagen in Havanna an",
+      "text": "F-35-Kampfjets trafen laut US-Regierung eine Militäranlage und eine Marinewerft, um Kubas Drohnenprogramm zu zerstören. Präsident Trump droht bei Vergeltung mit stärkeren Schlägen. Weitere Angriffe sind laut US-Vertretern nicht geplant. Kuba spricht von einem Völkerrechtsbruch.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
         }
       ]
     },
     {
-      "headline": "Trump will Gesetz zu KI-Chips nicht unterschreiben",
-      "text": "Der US-Präsident lässt die strengeren Exportregeln trotzdem in Kraft treten. Vor wenigen Tagen hatte er seine Unterschrift noch zugesagt. Nun warnt er vor Schäden für das Verhältnis zu China. Der Kongress beschloss das Gesetz ohne Gegenstimmen. Peking droht mit Gegenmaßnahmen.",
+      "headline": "Iran weist US-Vorstoß für direkte Gespräche zurück",
+      "text": "Außenamtssprecher Baghaei bestätigte eine rund drei Wochen alte Nachricht aus den USA. Direkte Gespräche seien sinnlos, solange die Sanktionsfrage offen ist. Irans Armee meldete zudem drei Tanker, die nahe der Straße von Hormus auf Minen gelaufen und in Brand geraten seien.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://arynews.tv/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law"
+          "name": "Trend",
+          "url": "https://www.trend.az/iran/4262224.html"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo"
+          "name": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz"
+        }
+      ]
+    },
+    {
+      "headline": "Russland lehnt dauerhafte Waffenruhe in der Ukraine ab",
+      "text": "Laut Außenminister Lawrow gehen die Kämpfe ohne Einigung auch während Verhandlungen weiter. Bei Drohnenangriffen am Sonntag starb je ein Mensch in Kiew und Krementschuk, dort gab es zudem 29 Verletzte. Die nächste befristete Waffenruhe ist ab dem 31. Dezember geplant.",
+      "quellen": [
+        {
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/moscow-rules-out-permanent-ceasefire-regardless-of-the-talks-lavrov-says/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.koreaherald.com/article/10981664"
+        }
+      ]
+    },
+    {
+      "headline": "Bangladesch verweigert Hasina die Einreise",
+      "text": "Die 2024 gestürzte Regierungschefin wollte aus dem indischen Exil zurückkehren und wurde an der Grenze abgewiesen. In Abwesenheit wurde sie zum Tode verurteilt. Der Medienkoordinator des Innenministeriums nennt den Auftritt inszeniert. Bei Unruhen soll es Tote gegeben haben.",
+      "quellen": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/news/bangladeshs-ousted-pm-hasina-arrives-border-reuters-4371681"
         }
       ]
     },
     {
       "headline": "Saicic gewinnt Präsidentenwahl in Serbien",
-      "text": "Nach Auszählung von fast 98 Prozent der Wahllokale kam der Chemieprofessor laut Wahlkommission auf 84,75 Prozent. Er trat für die Studentenliste an, die im Oktober die Parlamentswahl gewann. Die Beteiligung lag bei rund 33 Prozent. Die Partei von Ex-Präsident Vucic trat nicht an.",
+      "text": "Der Chemieprofessor kam laut Wahlkommission nach Auszählung fast aller Wahllokale auf 84,75 Prozent. Er trat für die Studentenliste an, die im Oktober die Parlamentswahl gewann. Die Beteiligung lag bei rund 33 Prozent. Die Partei von Ex-Präsident Vucic trat nicht an.",
       "quellen": [
         {
           "name": "The Guardian",
@@ -75,16 +75,30 @@
   ],
   "national": [
     {
-      "headline": "Elf Vermisste nach Hauseinsturz in Leverkusen",
-      "text": "Ein vierstöckiges Mehrfamilienhaus stürzte in der Nacht teilweise ein. Eine Person wurde laut der Stadt gerettet. Anwohner berichten von einem Knall, bei der Polizei gingen Hinweise auf Explosionsgeräusche ein. Die Ursache ist unklar. Ein Feuer behinderte zunächst die Suche.",
+      "headline": "Ein Toter nach Hauseinsturz in Leverkusen",
+      "text": "In den Trümmern des Wohnhauses werden laut Feuerwehr noch mindestens zehn Personen vermutet. Drei Gerettete kamen in eine Klinik, eine vierte Person befreite sich selbst. Die Ursache ist unklar. NRW-Innenminister Reul sprach von einer Explosion, die wohl von oben ausging.",
       "quellen": [
         {
-          "name": "SRF",
-          "url": "https://www.srf.ch/news/international/nordrhein-westfalen-mehrfamilienhaus-in-leverkusen-eingestuerzt-elf-vermisste"
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101594212/leverkusen-alkenrath-wohnhaus-eingestuerzt-retter-machen-traurigen-fund.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/vierstoeckiges-haus-in-leverkusen-eingestuerzt-reul-ein-toter-geborgen-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Kommissionschef kritisiert Verzögerung der Rentenreform",
+      "text": "Frank-Jürgen Weise, Co-Chef der Rentenkommission, fordert eine sofortige Entscheidung. Die Regierungspläne seien viel schlechter als die Vorschläge vom Sommer. Die Arbeitgeber verlangen von der SPD, den Widerstand gegen das Ende der abschlagsfreien Frührente aufzugeben.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/rentenreform-union-spd-warnung-weise-100.html"
+        },
+        {
+          "name": "evangelisch.de (epd)",
+          "url": "https://www.evangelisch.de/inhalte/262349/28-12-2026/ko-chef-der-rentenkommission-draengt-regierung-zu-schneller-reform"
         }
       ]
     },
@@ -93,8 +107,8 @@
       "text": "Bis Anfang Dezember erlaubte die Regierung Ausfuhren für 20,71 Milliarden Euro, wie vorläufige Zahlen des Wirtschaftsministeriums zeigen. Der alte Rekord von 2024 lag bei 13,4 Milliarden. Größter Empfänger ist die Ukraine mit 6,23 Milliarden. Israel steht auf Platz sechs.",
       "quellen": [
         {
-          "name": "Volksstimme (dpa)",
-          "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/20-milliarden-deutsche-rustungsexporte-erreichen-rekordwert-4380299"
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/deutsche-ruestungsexporte-2026-bundesregierung-uebertrifft-rekord-um-55-prozent-accg-201808428.html"
         },
         {
           "name": "Nau.ch",
@@ -113,20 +127,6 @@
         {
           "name": "t-online",
           "url": "https://www.t-online.de/nachrichten/deutschland/parteien/id_101593400/gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor.html"
-        }
-      ]
-    },
-    {
-      "headline": "Viele Wirtschaftsverbände rechnen mit Stellenabbau",
-      "text": "Bei einer Umfrage des arbeitgebernahen Instituts IW unter 50 Verbänden gehen 28 für 2027 von weniger Stellen aus, nach 22 im Vorjahr. Fünf erwarten zusätzliche Arbeitsplätze. Bei der Produktion rechnen 24 Verbände mit einem Plus. Höhere Investitionen sehen nur sieben.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html"
-        },
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html"
         }
       ]
     }
