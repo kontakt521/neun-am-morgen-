@@ -1,70 +1,70 @@
 {
   "datum": "2026-12-28",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "USA greifen Militäranlagen in Havanna an",
-      "text": "F-35-Kampfjets trafen laut US-Regierung eine Militäranlage und eine Marinewerft, um Kubas Drohnenprogramm zu zerstören. Präsident Trump droht bei Vergeltung mit stärkeren Schlägen. Weitere Angriffe sind laut US-Vertretern nicht geplant. Kuba spricht von einem Völkerrechtsbruch.",
+      "headline": "Kuba bricht nach US-Angriff Beziehungen zu den USA ab",
+      "text": "Außenminister Rodríguez kündigte den Abbruch der diplomatischen Beziehungen und Fristen für die Ausreise der US-Diplomaten an. F-35-Jets hatten zuvor Ziele im Hafen von Havanna bombardiert. Laut Kubas Präsident wurde ein Mensch verletzt. Trump schließt weitere Angriffe nicht aus.",
       "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
-        },
         {
           "name": "NBC News",
           "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
-        }
-      ]
-    },
-    {
-      "headline": "Iran weist US-Vorstoß für direkte Gespräche zurück",
-      "text": "Außenamtssprecher Baghaei bestätigte eine rund drei Wochen alte Nachricht aus den USA. Direkte Gespräche seien sinnlos, solange die Sanktionsfrage offen ist. Irans Armee meldete zudem drei Tanker, die nahe der Straße von Hormus auf Minen gelaufen und in Brand geraten seien.",
-      "quellen": [
-        {
-          "name": "Trend",
-          "url": "https://www.trend.az/iran/4262224.html"
         },
-        {
-          "name": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz"
-        }
-      ]
-    },
-    {
-      "headline": "Russland lehnt dauerhafte Waffenruhe in der Ukraine ab",
-      "text": "Laut Außenminister Lawrow gehen die Kämpfe ohne Einigung auch während Verhandlungen weiter. Bei Drohnenangriffen am Sonntag starb je ein Mensch in Kiew und Krementschuk, dort gab es zudem 29 Verletzte. Die nächste befristete Waffenruhe ist ab dem 31. Dezember geplant.",
-      "quellen": [
-        {
-          "name": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/moscow-rules-out-permanent-ceasefire-regardless-of-the-talks-lavrov-says/"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.koreaherald.com/article/10981664"
-        }
-      ]
-    },
-    {
-      "headline": "Bangladesch verweigert Hasina die Einreise",
-      "text": "Die 2024 gestürzte Regierungschefin wollte aus dem indischen Exil zurückkehren und wurde an der Grenze abgewiesen. In Abwesenheit wurde sie zum Tode verurteilt. Der Medienkoordinator des Innenministeriums nennt den Auftritt inszeniert. Bei Unruhen soll es Tote gegeben haben.",
-      "quellen": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+        }
+      ]
+    },
+    {
+      "headline": "Mindestens sieben Tote bei Unruhen in Bangladesch",
+      "text": "Die gestürzte Regierungschefin Hasina kam am Montag von Indien aus nicht über die Grenze. Bei Zusammenstößen, an denen ihre Anhänger beteiligt waren, starben laut Polizei und Klinik mindestens sieben Menschen, über 60 wurden verletzt. In der Heimat droht ihr die Todesstrafe.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://theprint.in/world/hasina-says-bangladesh-barred-her-entry-as-clashes-kill-seven/3138299/"
         },
         {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/news/bangladeshs-ousted-pm-hasina-arrives-border-reuters-4371681"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm755z9y31plo"
+        }
+      ]
+    },
+    {
+      "headline": "Putin räumt Raketenflug in finnischen Luftraum ein",
+      "text": "Laut Finnlands Präsidialamt nannte Russlands Präsident im Telefonat mit seinem Amtskollegen Stubb einen technischen Defekt als Grund. Finnlands Luftwaffe hatte den russischen Marschflugkörper am 23. Dezember abgeschossen. Stubb verlangt volle Aufklärung.",
+      "quellen": [
+        {
+          "name": "Präsidialamt Finnland",
+          "url": "https://www.presidentti.fi/presidentti-stubb-kavi-puhelinkeskustelun-presidentti-putinin-kanssa/"
+        },
+        {
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625"
+        }
+      ]
+    },
+    {
+      "headline": "Iran stellt Bedingungen für Gespräche mit den USA",
+      "text": "Vor Verhandlungen müssten die Sanktionen fallen, die US-Seeblockade enden und der Krieg an allen Fronten aufhören, sagte Außenamtssprecher Baghaei. Die USA hatten direkte Gespräche angeboten, Sanktionen und Blockade aber ausgeklammert. Das Weiße Haus äußerte sich zunächst nicht.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://ca.news.yahoo.com/iran-says-no-talks-us-102211908.html"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-919585"
         }
       ]
     },
     {
       "headline": "Saicic gewinnt Präsidentenwahl in Serbien",
-      "text": "Der Chemieprofessor kam laut Wahlkommission nach Auszählung fast aller Wahllokale auf 84,75 Prozent. Er trat für die Studentenliste an, die im Oktober die Parlamentswahl gewann. Die Beteiligung lag bei rund 33 Prozent. Die Partei von Ex-Präsident Vucic trat nicht an.",
+      "text": "Der Kandidat der Studentenbewegung erhielt laut Wahlkommission 84,7 Prozent der Stimmen. Der Chemieprofessor folgt auf Aleksandar Vucic, der im September zurückgetreten war. Dessen Partei SNS trat nicht an. Die Beteiligung lag laut dem Institut CRTA bei 33,2 Prozent.",
       "quellen": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
         },
         {
           "name": "BBC",
@@ -75,26 +75,26 @@
   ],
   "national": [
     {
-      "headline": "Ein Toter nach Hauseinsturz in Leverkusen",
-      "text": "In den Trümmern des Wohnhauses werden laut Feuerwehr noch mindestens zehn Personen vermutet. Drei Gerettete kamen in eine Klinik, eine vierte Person befreite sich selbst. Die Ursache ist unklar. NRW-Innenminister Reul sprach von einer Explosion, die wohl von oben ausging.",
+      "headline": "Zwei Tote nach Hauseinsturz in Leverkusen",
+      "text": "Unter den Trümmern des Mehrfamilienhauses könnten laut Feuerwehr zehn oder mehr Menschen liegen. Drei Personen wurden gerettet, eine befreite sich selbst. Einem WDR-Reporter zufolge brannte es erst im oberen Teil, dann folgte eine Explosion. Was das Unglück auslöste, ist offen.",
       "quellen": [
         {
-          "name": "t-online",
-          "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101594212/leverkusen-alkenrath-wohnhaus-eingestuerzt-retter-machen-traurigen-fund.html"
+          "name": "SRF",
+          "url": "https://www.srf.ch/news/international/nordrhein-westfalen-wohnhaus-stuerzt-in-leverkusen-ein-zwei-personen-tot"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/vierstoeckiges-haus-in-leverkusen-eingestuerzt-reul-ein-toter-geborgen-100.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
         }
       ]
     },
     {
-      "headline": "Kommissionschef kritisiert Verzögerung der Rentenreform",
-      "text": "Frank-Jürgen Weise, Co-Chef der Rentenkommission, fordert eine sofortige Entscheidung. Die Regierungspläne seien viel schlechter als die Vorschläge vom Sommer. Die Arbeitgeber verlangen von der SPD, den Widerstand gegen das Ende der abschlagsfreien Frührente aufzugeben.",
+      "headline": "Co-Chef der Rentenkommission rügt Regierungspläne",
+      "text": "Frank-Jürgen Weise nannte die bisherigen Vorschläge in der Bild-Zeitung deutlich schlechter als das Konzept seines Gremiums vom Sommer. Arbeitnehmer würden stärker belastet, künftige Rentner bekämen weniger. Einen Kompromiss soll es im neuen Jahr geben.",
       "quellen": [
         {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/rentenreform-union-spd-warnung-weise-100.html"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/wirtschaft/rente-kommissions-chef-warnt-vor-versagen-bei-reformen-a-e5e8ea7a-a4fd-4e4b-ad1d-9466968e6086"
         },
         {
           "name": "evangelisch.de (epd)",
@@ -103,30 +103,30 @@
       ]
     },
     {
-      "headline": "Bund genehmigt Rüstungsexporte in Rekordhöhe",
-      "text": "Bis Anfang Dezember erlaubte die Regierung Ausfuhren für 20,71 Milliarden Euro, wie vorläufige Zahlen des Wirtschaftsministeriums zeigen. Der alte Rekord von 2024 lag bei 13,4 Milliarden. Größter Empfänger ist die Ukraine mit 6,23 Milliarden. Israel steht auf Platz sechs.",
+      "headline": "Rekord bei genehmigten Rüstungsexporten",
+      "text": "Bis zum 3. Dezember gab die Bundesregierung nach vorläufigen Zahlen Ausfuhren über 20,71 Milliarden Euro frei. Das sind rund 55 Prozent mehr als der Höchstwert von 2024. Größter Empfänger ist die Ukraine, Israel liegt auf Rang sechs. Die Linke verlangt einen Stopp aller Exporte.",
       "quellen": [
         {
           "name": "FAZ",
           "url": "https://www.faz.net/aktuell/politik/inland/deutsche-ruestungsexporte-2026-bundesregierung-uebertrifft-rekord-um-55-prozent-accg-201808428.html"
         },
         {
-          "name": "Nau.ch",
-          "url": "https://nau.ch/politik/bundeshaus/deutschland-exportiert-rustungsguter-fur-uber-20-milliarden-euro-67219673"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html"
         }
       ]
     },
     {
-      "headline": "Grüne wollen Bundestag über AfD-Prüfung abstimmen lassen",
-      "text": "Laut Fraktionschefin Dröge beginnt im neuen Jahr das Verfahren für einen Gruppenantrag. Nötig sind mindestens 32 Unterzeichner und später die Mehrheit des Parlaments. Die meisten SPD-Abgeordneten sind dafür. Kanzler Merz und Innenminister Dobrindt lehnen ein Verbotsverfahren ab.",
+      "headline": "Flugbegleiter lehnen Lufthansa-Tarifpaket ab",
+      "text": "Bei der Urabstimmung der Gewerkschaft UFO votierten nur knapp 34 Prozent für die Einigung, die für rund 20.000 Mitarbeiter gegolten hätte. Sie sah 2027 eine Nullrunde und ab März 2028 ein Gehaltsplus von 2,5 Prozent vor. Ob Lufthansa neu verhandelt, ist laut UFO offen.",
       "quellen": [
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/gruene-planen-abstimmung-zu-afd-pruefung-im-bundestag-union-und-spd-droht-belastungstest-100.html"
+          "name": "Handelsblatt",
+          "url": "https://handelsblatt.com/unternehmen/industrie/luftfahrt-lufthansa-kabinenpersonal-laesst-tarifpaket-scheitern/100280636.html"
         },
         {
-          "name": "t-online",
-          "url": "https://www.t-online.de/nachrichten/deutschland/parteien/id_101593400/gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor.html"
+          "name": "Der Standard",
+          "url": "https://www.derstandard.at/story/3000000356144/lufthansa-kabinenpersonal-l228sst-tarifpaket-scheitern"
         }
       ]
     }
