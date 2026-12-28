@@ -1,128 +1,132 @@
 {
-  "datum": "2026-12-27",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-28",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Israel bombardiert Hisbollah-Hochburg im Osten des Libanon",
-      "text": "Getroffen wurde unter anderem ein Gebäude in Nabi Chit. Israel sprach von Anlagen der Hisbollah und hatte tags zuvor deren Militärchef Abu Issa südlich von Beirut getötet. Libanons Präsident Aoun sieht eine gefährliche Eskalation. Die Hisbollah warnt vor Folgen für die Region.",
+      "headline": "US-Militär will Stützpunkt auf Kuba verstärken",
+      "text": "Zusätzliches Personal soll nach Guantanamo verlegt werden, in der Karibik laufen Übungen. Kubas Präsident Díaz-Canel sieht für einen möglichen US-Angriff keine Rechtfertigung. Der Staatenbund Caricom bietet sich als Vermittler an. US-Präsident Trump lässt sein Vorgehen offen.",
+      "quellen": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+        }
+      ]
+    },
+    {
+      "headline": "Elf Tote bei russischen Angriffen auf die Ukraine",
+      "text": "Die Zahl nannten Behörden für die vergangenen 24 Stunden. Je vier Menschen starben in den Regionen Donezk und Charkiw. Präsident Selenskyj warnt vor einem Großangriff vor der nächsten Waffenruhe ab dem 31. Dezember. Moldau meldete vier Luftraumverletzungen durch Drohnen.",
       "quellen": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+          "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+          "name": "Reuters",
+          "url": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/"
         }
       ]
     },
     {
-      "headline": "Zwölf Tote bei russischen Angriffen auf die Ukraine",
-      "text": "Laut Behörden starben Menschen in mehreren Regionen, einer davon in Kiew. Präsident Selenskyj warnt vor einem Großangriff vor der nächsten Waffenruhe. Nach seinen Angaben traf die Ukraine erstmals ein Ziel in Russland ausschließlich mit Raketen aus eigener Produktion.",
+      "headline": "Explosionen erschüttern Hisbollah-Hochburg bei Beirut",
+      "text": "Drei Detonationen beschädigten nachts Wohnhäuser. Laut dem Hisbollah-Abgeordneten Mussawi war ein Unfall in einer Schuhfabrik die Ursache, Tote gab es demnach nicht. Israelische Armeekreise bestritten laut Medien einen Angriff. Am Samstag tötete Israel den Militärchef der Miliz.",
       "quellen": [
         {
-          "name": "AP",
-          "url": "https://www.local10.com/news/world/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
         },
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
         }
       ]
     },
     {
-      "headline": "Saicic steht vor Sieg bei der Präsidentenwahl in Serbien",
-      "text": "Der Chemieprofessor kam laut dem Institut Crta nach vorläufigen Daten auf 83,7 Prozent. Ihn unterstützt die Studentenbewegung, die im Oktober die Parlamentswahl gewann. Die Partei von Ex-Präsident Vucic boykottierte die Wahl. Die Beteiligung gab Crta mit 33,2 Prozent an.",
+      "headline": "Trump will Gesetz zu KI-Chips nicht unterschreiben",
+      "text": "Der US-Präsident lässt die strengeren Exportregeln trotzdem in Kraft treten. Vor wenigen Tagen hatte er seine Unterschrift noch zugesagt. Nun warnt er vor Schäden für das Verhältnis zu China. Der Kongress beschloss das Gesetz ohne Gegenstimmen. Peking droht mit Gegenmaßnahmen.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://www.yahoo.com/news/articles/serbias-saicic-set-win-presidential-200555917.html"
+          "url": "https://arynews.tv/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo"
+        }
+      ]
+    },
+    {
+      "headline": "Saicic gewinnt Präsidentenwahl in Serbien",
+      "text": "Nach Auszählung von fast 98 Prozent der Wahllokale kam der Chemieprofessor laut Wahlkommission auf 84,75 Prozent. Er trat für die Studentenliste an, die im Oktober die Parlamentswahl gewann. Die Beteiligung lag bei rund 33 Prozent. Die Partei von Ex-Präsident Vucic trat nicht an.",
+      "quellen": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
         },
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cw2447qzr0vro"
         }
       ]
-    },
-    {
-      "headline": "Karibische Staaten wollen zwischen USA und Kuba vermitteln",
-      "text": "Der Staatenbund Caricom will helfen, eine militärische Konfrontation abzuwenden. Guyana sowie Trinidad und Tobago tragen das nicht mit. US-Präsident Trump will in den nächsten Wochen über einen Militäreinsatz entscheiden. Kubas Präsident Díaz-Canel schließt eine Kapitulation aus.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmn44xd9ndxzo"
-        }
-      ]
-    },
-    {
-      "headline": "Iran will Atomprogramm verstärkt fortsetzen",
-      "text": "Laut Atombehördenchef Eslami wurden Tempo und Umfang der Arbeiten nicht verringert. Über eine Abgabe von Uran ins Ausland werde nicht verhandelt. Was aus dem Bestand an hochangereichertem Uran wurde, ist unklar. Den Vorwurf, Atomwaffen anzustreben, weist der Iran zurück.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://kayhanlife.com/news/world/iran-says-it-will-continue-nuclear-activities-stronger-than-before/"
-        }
-      ]
     }
   ],
   "national": [
     {
-      "headline": "Grüne wollen Bundestag über AfD-Prüfung abstimmen lassen",
-      "text": "Zu Jahresbeginn wollen sie einen Gruppenantrag vorbereiten, der ein mögliches Verbot der Partei prüfen lassen soll. Dafür sind mindestens 32 Unterzeichner nötig. Ob es eine Mehrheit gibt, ist offen. Kanzler Merz und Innenminister Dobrindt halten ein Verbotsverfahren für falsch.",
+      "headline": "Elf Vermisste nach Hauseinsturz in Leverkusen",
+      "text": "Ein vierstöckiges Mehrfamilienhaus stürzte in der Nacht teilweise ein. Eine Person wurde laut der Stadt gerettet. Anwohner berichten von einem Knall, bei der Polizei gingen Hinweise auf Explosionsgeräusche ein. Die Ursache ist unklar. Ein Feuer behinderte zunächst die Suche.",
       "quellen": [
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556"
+          "name": "SRF",
+          "url": "https://www.srf.ch/news/international/nordrhein-westfalen-mehrfamilienhaus-in-leverkusen-eingestuerzt-elf-vermisste"
         },
         {
-          "name": "n-tv",
-          "url": "https://www.n-tv.de/politik/Gruene-bereiten-Abstimmung-zu-AfD-Verbot-im-Bundestag-vor-id31680784.html"
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
         }
       ]
     },
     {
-      "headline": "SPD will in der Außenpolitik mehr über Diplomatie reden",
-      "text": "Generalsekretär Klüssendorf kündigte dazu einen Leitantrag für den Parteitag Mitte Januar an. Laut dem Außenpolitiker Ahmetovic wünschen sich Mitglieder und Wähler auch einen kritischen Blick auf die Verteidigungsausgaben. An der Hilfe für die Ukraine wollen beide festhalten.",
+      "headline": "Bund genehmigt Rüstungsexporte in Rekordhöhe",
+      "text": "Bis Anfang Dezember erlaubte die Regierung Ausfuhren für 20,71 Milliarden Euro, wie vorläufige Zahlen des Wirtschaftsministeriums zeigen. Der alte Rekord von 2024 lag bei 13,4 Milliarden. Größter Empfänger ist die Ukraine mit 6,23 Milliarden. Israel steht auf Platz sechs.",
+      "quellen": [
+        {
+          "name": "Volksstimme (dpa)",
+          "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/20-milliarden-deutsche-rustungsexporte-erreichen-rekordwert-4380299"
+        },
+        {
+          "name": "Nau.ch",
+          "url": "https://nau.ch/politik/bundeshaus/deutschland-exportiert-rustungsguter-fur-uber-20-milliarden-euro-67219673"
+        }
+      ]
+    },
+    {
+      "headline": "Grüne wollen Bundestag über AfD-Prüfung abstimmen lassen",
+      "text": "Laut Fraktionschefin Dröge beginnt im neuen Jahr das Verfahren für einen Gruppenantrag. Nötig sind mindestens 32 Unterzeichner und später die Mehrheit des Parlaments. Die meisten SPD-Abgeordneten sind dafür. Kanzler Merz und Innenminister Dobrindt lehnen ein Verbotsverfahren ab.",
       "quellen": [
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/spd-politiker-kuendigen-kurswechsel-bei-aussenpolitik-an-100.html"
+          "url": "https://www.deutschlandfunk.de/gruene-planen-abstimmung-zu-afd-pruefung-im-bundestag-union-und-spd-droht-belastungstest-100.html"
         },
         {
-          "name": "Der Standard",
-          "url": "https://derstandard.de/story/3000000356009/fokus-1-spd-justiert-au223enpolitik-profil-mehr-diplomatie-klarere-kritik"
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/deutschland/parteien/id_101593400/gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor.html"
         }
       ]
     },
     {
-      "headline": "Gut ein Viertel der Industriebetriebe plant Stellenabbau",
-      "text": "Das geht aus einer Umfrage der DIHK zu den nächsten zwölf Monaten hervor. Mehr Personal will nur etwa jeder achte Betrieb einstellen. Etwa 60 Prozent der großen Industriefirmen haben laut der Kammer wegen der Energiekosten schon Produktion ins Ausland verlegt oder erwägen das.",
+      "headline": "Viele Wirtschaftsverbände rechnen mit Stellenabbau",
+      "text": "Bei einer Umfrage des arbeitgebernahen Instituts IW unter 50 Verbänden gehen 28 für 2027 von weniger Stellen aus, nach 22 im Vorjahr. Fünf erwarten zusätzliche Arbeitsplätze. Bei der Produktion rechnen 24 Verbände mit einem Plus. Höhere Investitionen sehen nur sieben.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
-        },
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027-a-b9237b1a-6740-422e-ada4-9b596c0a27fa"
-        }
-      ]
-    },
-    {
-      "headline": "Zündfähiger Stoff nach Hausexplosion in Jülich entdeckt",
-      "text": "Laut Polizei wurde die Substanz selbst hergestellt. Ob sie die Detonation an Heiligabend auslöste, ist offen. Ermittelt wird auch wegen des Verdachts auf eine herbeigeführte Sprengstoffexplosion. Ein 18-Jähriger wird vermisst. Der Landrat rechnet nicht mehr mit seiner Rettung.",
-      "quellen": [
-        {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/explosionsfaehige-substanz-nach-detonation-in-juelich-entdeckt-accg-201807844.html"
+          "url": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html"
         },
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/panorama/juelich-explosion-haus-sprengstoff-100.html"
+          "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html"
         }
       ]
     }
