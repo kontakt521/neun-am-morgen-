@@ -1,14 +1,14 @@
 {
-  "datum": "2026-12-28",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-29",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Kuba bricht nach US-Angriff Beziehungen zu den USA ab",
-      "text": "F-35-Jets griffen am Montag eine Marinewerft in Havanna an. Kuba brach daraufhin die diplomatischen Beziehungen ab und meldete einen Verletzten. Trump droht mit weiteren Schlägen, legte aber keine Belege für eine Bedrohung vor. UN-Chef Guterres sieht das Völkerrecht verletzt.",
+      "headline": "Kuba lehnt nach US-Angriff Gespräche unter Zwang ab",
+      "text": "Präsident Díaz-Canel erklärte vor der US-Botschaft in Havanna, unter Druck werde nicht verhandelt. Kuba hat die Beziehungen zu den USA abgebrochen. Trump schließt nach den Luftangriffen vom Montag weitere Schritte nicht aus. Der UN-Sicherheitsrat berät am Dienstag.",
       "quellen": [
         {
-          "name": "AP",
-          "url": "https://www.ksl.com/article/51654964/us-launches-airstrikes-on-cuba-a-major-escalation-after-threatening-the-island-for-months"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
         },
         {
           "name": "BBC",
@@ -17,80 +17,80 @@
       ]
     },
     {
-      "headline": "Hasina scheitert mit Rückkehrversuch nach Bangladesch",
-      "text": "Die gestürzte Regierungschefin kam am Montag von Indien aus nicht ins Land. Sie will es im Januar erneut versuchen, ihr Sohn hält das für unwahrscheinlich. Bei Zusammenstößen, an denen ihre Anhänger beteiligt waren, starben laut Polizei und Klinik mindestens sieben Personen.",
+      "headline": "US-Militär zerstört nach eigenen Angaben iranische Seedrohne",
+      "text": "Das unbemannte Boot stand laut US-Zentralkommando im Verdacht, am Montag Minen in der Straße von Hormus legen zu wollen. Iran lehnt Gespräche mit den USA ab, solange Sanktionen und Seeblockade bestehen. Das US-Angebot hatte beide Punkte ausgeklammert.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://www.timeslive.co.za/news/world/2026-12-28-hasina-barred-from-entering-bangladesh-seven-killed-in-clashes/"
+          "url": "https://wtaq.com/2026/12/28/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended/"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/centcom/us-forces-destroy-suspected-iranian-mine-laying-sea-drone-in-strait-of-hormuz-tanker-also-reported-hit"
         }
       ]
     },
     {
-      "headline": "Iran lehnt direkte Gespräche mit den USA vorerst ab",
-      "text": "Erst müssten Sanktionen und US-Seeblockade enden und die Waffen an allen Fronten schweigen, sagte Außenamtssprecher Baghaei. Das US-Angebot hatte Sanktionen und Blockade ausgeklammert. Trump erklärte, Iran breche Zusagen. Die USA kämpften derzeit nicht, sondern warteten ab.",
+      "headline": "Taiwan widerspricht Trumps Äußerung zu China",
+      "text": "Der US-Präsident hatte Taiwan am Sonntag auf Truth Social als Teil Chinas bezeichnet. Taipeh erklärte, Taiwan und China seien einander nicht unterstellt. Trump will das Gesetz für strengere Exportregeln bei KI-Chips nicht unterzeichnen, es aber in Kraft treten lassen.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://english.aaj.tv/news/330486760/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended"
+          "url": "https://goldsea.com/article_details/trump-post-calls-taiwan-part-of-china-prompting-reaction-from-taipei"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo"
         }
       ]
     },
     {
       "headline": "Putin entschuldigt sich laut Stubb bei Finnland",
-      "text": "Russlands Präsident räumte im Telefonat mit Finnlands Staatschef Stubb ein, dass ein russischer Marschflugkörper in den finnischen Luftraum geraten war. Als Grund nannte er einen technischen Defekt. Finnlands Luftwaffe hatte das Geschoss am 23. Dezember abgeschossen.",
+      "text": "Russlands Präsident bestätigte, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen war, und nannte einen technischen Defekt als Grund. Finnland hatte ihn am 23. Dezember abgeschossen und will laut Staatschef Stubb bald über weitere Schritte entscheiden.",
       "quellen": [
         {
           "name": "CBC",
           "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c9m223jg817po"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland"
         }
       ]
     },
     {
-      "headline": "Saicic gewinnt Präsidentenwahl in Serbien",
-      "text": "Der Kandidat der Studentenbewegung kam laut Wahlkommission nach vorläufigem Stand auf 84,7 Prozent der Stimmen. Der Chemieprofessor folgt auf Aleksandar Vucic, dessen Partei SNS die Wahl boykottierte. Die Beteiligung lag laut dem Institut CRTA bei 33,2 Prozent.",
+      "headline": "Hasina scheitert mit Rückkehr nach Bangladesch",
+      "text": "Der Ex-Regierungschefin wurde am Montag die Einreise aus Indien verwehrt. In Bangladesch ist sie zum Tode verurteilt. Sie will es erneut versuchen, ihr Sohn hält das vorerst für unwahrscheinlich. Bei Zusammenstößen starben laut Polizei und Klinik mindestens sieben Menschen.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+          "name": "Reuters",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-28-hasina-barred-from-entering-bangladesh-seven-killed-in-clashes/"
         },
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw2447qzr0vro"
+          "url": "https://www.bbc.com/news/articles/cm755z9y31plo"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Zwei Tote nach Hauseinsturz in Leverkusen",
-      "text": "Ein Unglücksfall gilt laut WDR als unwahrscheinlich, die Ermittler vermuten Vorsatz oder Fahrlässigkeit. Einen hinreichenden Tatverdacht gibt es laut Polizei bislang gegen niemanden. Vier Menschen wurden verletzt, weitere werden vermisst. Die Suche soll die ganze Nacht dauern.",
+      "headline": "Noch sechs Vermisste nach Hauseinsturz in Leverkusen",
+      "text": "Die Retter hoffen weiter auf Überlebende. Mindestens zwei Menschen starben, vier wurden verletzt. Zuvor galten zehn als vermisst, einige waren aber offenbar nicht im Haus. Die Ursache wird ermittelt, gegen eine bestimmte Person besteht laut Polizei kein konkreter Verdacht.",
       "quellen": [
         {
           "name": "tagesschau (WDR)",
           "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
         },
         {
-          "name": "NZZ (dpa)",
-          "url": "https://www.nzz.ch/panorama/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen-ld.10102505"
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452272/"
         }
       ]
     },
     {
       "headline": "Rekord bei genehmigten Rüstungsexporten",
-      "text": "Bis zum 3. Dezember gab die Bundesregierung nach vorläufigen Zahlen Ausfuhren über 20,71 Milliarden Euro frei, etwa 55 Prozent mehr als im Rekordjahr 2024. Größter Empfänger ist die Ukraine. Außenminister Wadephul findet den Anstieg folgerichtig, SPD-Politiker Stegner rügt ihn.",
+      "text": "Bis zum 3. Dezember gab die Bundesregierung nach vorläufigen Zahlen Ausfuhren für 20,71 Milliarden Euro frei, etwa 55 Prozent mehr als im Rekordjahr 2024. Größter Empfänger ist die Ukraine. Außenminister Wadephul findet den Anstieg folgerichtig, SPD-Politiker Stegner rügt ihn.",
       "quellen": [
         {
           "name": "ZDFheute",
@@ -103,16 +103,16 @@
       ]
     },
     {
-      "headline": "Kassen halten Krankenhausreform für praktisch wirkungslos",
-      "text": "Laut GKV-Spitzenverband werden künftig 98 Prozent der Fälle am bisherigen Standort behandelt. Vizechefin Stoff-Ahnis führt das vor allem auf Ausnahmen für die Länder zurück, die drei Jahre lang Qualitätsvorgaben umgehen könnten. Der Verband prüfte die Pläne von sieben Ländern.",
+      "headline": "Feuerwerksverkauf startet, Streit um Verbot hält an",
+      "text": "Ab heute sind Raketen und Böller erhältlich. Ärztepräsident Reinhardt will, dass Länder 2027 selbst Verbote erlassen dürfen. Die Innenminister fanden dafür keine Mehrheit. In einer von der Polizeigewerkschaft mitbeauftragten Umfrage waren 69 Prozent für ein bundesweites Verbot.",
       "quellen": [
         {
-          "name": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/politik/kassen-kritisieren-krankenhausreform-alle-ziele-zur-verbesserung-der-patientenversorgung-werden-verfehlt-16455699.html"
+          "name": "taz",
+          "url": "https://www.taz.de/!6241086"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/kassen-spitzenverband-krankenhausreform-praktisch-wirkungslos-102.html"
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/inland/mehr-foederalismus-im-umgang-mit-boellern-wagen-201810193.html"
         }
       ]
     },
