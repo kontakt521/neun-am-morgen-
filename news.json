@@ -1,56 +1,42 @@
 {
   "datum": "2026-12-29",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Kuba lehnt nach US-Angriff Gespräche unter Zwang ab",
-      "text": "Präsident Díaz-Canel erklärte vor der US-Botschaft in Havanna, unter Druck werde nicht verhandelt. Kuba hat die Beziehungen zu den USA abgebrochen. Trump schließt nach den Luftangriffen vom Montag weitere Schritte nicht aus. Der UN-Sicherheitsrat berät am Dienstag.",
+      "headline": "Kubas Staatschef schließt Kapitulation nach US-Angriff aus",
+      "text": "Präsident Díaz-Canel rief die Kubaner zur Ruhe auf, sie sollten sich auf Kampf bei einer Invasion vorbereiten. Trump lässt weitere Angriffe offen. China nannte den Einsatz willkürlich, die EU mahnte zur Deeskalation. Moskau und Peking beantragten eine UN-Dringlichkeitssitzung.",
       "quellen": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+          "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
         },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties"
+        }
+      ]
+    },
+    {
+      "headline": "Indischer Seemann stirbt nach Drohnenangriff bei Hormus",
+      "text": "Am Montag war das Handelsschiff Ocean Freedom in der Straße von Hormus Ziel einer Drohne. Der Seemann erlag seinen Verletzungen, die 16 anderen Inder an Bord sind laut Neu-Delhi in Sicherheit. Laut IMO wurden in Westasien im Dezember mindestens 33 Handelsschiffe angegriffen.",
+      "quellen": [
+        {
+          "name": "Onmanorama",
+          "url": "https://www.onmanorama.com/news/india/2026/12/29/indian-seafarer-killed-drone-attack-strait-of-hormuz.html"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/en/international/india-confirms-the-death-of-a-sailor-in-a-drone-attack-on-a-vessel-in-ormuz/"
+        }
+      ]
+    },
+    {
+      "headline": "Putin räumt Flug von Marschflugkörper nach Finnland ein",
+      "text": "Der Kremlchef nannte eine technische Störung als Ursache und sagte eine gründliche Untersuchung zu. Laut dem finnischen Präsidenten Stubb entschuldigte er sich. Finnland hatte die Kh-101 am 23. Dezember abgeschossen und will bald über weitere Schritte entscheiden.",
+      "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
-        }
-      ]
-    },
-    {
-      "headline": "US-Militär zerstört nach eigenen Angaben iranische Seedrohne",
-      "text": "Das unbemannte Boot stand laut US-Zentralkommando im Verdacht, am Montag Minen in der Straße von Hormus legen zu wollen. Iran lehnt Gespräche mit den USA ab, solange Sanktionen und Seeblockade bestehen. Das US-Angebot hatte beide Punkte ausgeklammert.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://wtaq.com/2026/12/28/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended/"
-        },
-        {
-          "name": "The Tribune (ANI)",
-          "url": "https://www.tribuneindia.com/news/centcom/us-forces-destroy-suspected-iranian-mine-laying-sea-drone-in-strait-of-hormuz-tanker-also-reported-hit"
-        }
-      ]
-    },
-    {
-      "headline": "Taiwan widerspricht Trumps Äußerung zu China",
-      "text": "Der US-Präsident hatte Taiwan am Sonntag auf Truth Social als Teil Chinas bezeichnet. Taipeh erklärte, Taiwan und China seien einander nicht unterstellt. Trump will das Gesetz für strengere Exportregeln bei KI-Chips nicht unterzeichnen, es aber in Kraft treten lassen.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://goldsea.com/article_details/trump-post-calls-taiwan-part-of-china-prompting-reaction-from-taipei"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo"
-        }
-      ]
-    },
-    {
-      "headline": "Putin entschuldigt sich laut Stubb bei Finnland",
-      "text": "Russlands Präsident bestätigte, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen war, und nannte einen technischen Defekt als Grund. Finnland hatte ihn am 23. Dezember abgeschossen und will laut Staatschef Stubb bald über weitere Schritte entscheiden.",
-      "quellen": [
-        {
-          "name": "CBC",
-          "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+          "url": "https://www.bbc.com/news/articles/c9m223jg817po"
         },
         {
           "name": "The Guardian",
@@ -59,24 +45,38 @@
       ]
     },
     {
-      "headline": "Hasina scheitert mit Rückkehr nach Bangladesch",
-      "text": "Der Ex-Regierungschefin wurde am Montag die Einreise aus Indien verwehrt. In Bangladesch ist sie zum Tode verurteilt. Sie will es erneut versuchen, ihr Sohn hält das vorerst für unwahrscheinlich. Bei Zusammenstößen starben laut Polizei und Klinik mindestens sieben Menschen.",
+      "headline": "Taiwan weist Trumps Äußerung zu China zurück",
+      "text": "Der US-Präsident hatte die Insel am Sonntag als Teil Chinas bezeichnet. Taipeh erklärte, beide seien einander nicht untergeordnet. Peking mahnte die USA zur Vorsicht. Anlass war ein Gesetz, das China moderne KI-Chips vorenthalten soll. Trump will es nicht unterzeichnen.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://www.timeslive.co.za/news/world/2026-12-28-hasina-barred-from-entering-bangladesh-seven-killed-in-clashes/"
+          "url": "https://www.thedailystar.net/news/world/news/trump-calls-taiwan-part-china-social-media-post-4371661"
         },
         {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+        }
+      ]
+    },
+    {
+      "headline": "UN warnen vor Ausweitung des Krieges im Sudan",
+      "text": "In Gedaref nahe Äthiopien fliehen nach UN-Angaben Tausende vor Kämpfen zwischen Armee und RSF-Miliz. Der Sudan wirft dem Nachbarland Hilfe für die RSF vor und rief seinen Botschafter zurück. Äthiopien bestreitet das. UN-Chef Guterres fordert ein sofortiges Ende der Kämpfe.",
+      "quellen": [
+        {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm755z9y31plo"
+          "url": "https://www.bbc.com/news/articles/cqkggny12j9ro"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Noch sechs Vermisste nach Hauseinsturz in Leverkusen",
-      "text": "Die Retter hoffen weiter auf Überlebende. Mindestens zwei Menschen starben, vier wurden verletzt. Zuvor galten zehn als vermisst, einige waren aber offenbar nicht im Haus. Die Ursache wird ermittelt, gegen eine bestimmte Person besteht laut Polizei kein konkreter Verdacht.",
+      "headline": "Retter suchen in Leverkusen weiter nach sechs Vermissten",
+      "text": "Nach dem Einsturz eines Wohnhauses sind die beiden Toten laut Polizei identifiziert, ein 44-jähriger Mann und eine 46-jährige Frau. Die Feuerwehr bohrt durch den Beton und prüft Hohlräume mit Kameras. Die Ermittlungen zur Ursache können laut Polizei Monate dauern.",
       "quellen": [
         {
           "name": "tagesschau (WDR)",
@@ -89,44 +89,40 @@
       ]
     },
     {
-      "headline": "Rekord bei genehmigten Rüstungsexporten",
-      "text": "Bis zum 3. Dezember gab die Bundesregierung nach vorläufigen Zahlen Ausfuhren für 20,71 Milliarden Euro frei, etwa 55 Prozent mehr als im Rekordjahr 2024. Größter Empfänger ist die Ukraine. Außenminister Wadephul findet den Anstieg folgerichtig, SPD-Politiker Stegner rügt ihn.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html"
-        },
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/deutsche-ruestungsexporte-uebersteigen-wert-von-20-milliarden-euro-neuer-rekord-a-0ed4a5b6-2a98-469c-b21b-5645d2fc5e4b"
-        }
-      ]
-    },
-    {
-      "headline": "Feuerwerksverkauf startet, Streit um Verbot hält an",
-      "text": "Ab heute sind Raketen und Böller erhältlich. Ärztepräsident Reinhardt will, dass Länder 2027 selbst Verbote erlassen dürfen. Die Innenminister fanden dafür keine Mehrheit. In einer von der Polizeigewerkschaft mitbeauftragten Umfrage waren 69 Prozent für ein bundesweites Verbot.",
-      "quellen": [
-        {
-          "name": "taz",
-          "url": "https://www.taz.de/!6241086"
-        },
-        {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/inland/mehr-foederalismus-im-umgang-mit-boellern-wagen-201810193.html"
-        }
-      ]
-    },
-    {
-      "headline": "Flugbegleiter lehnen Lufthansa-Tarifpaket ab",
-      "text": "Bei der Urabstimmung der Gewerkschaft UFO votierten nur rund 34 Prozent für die Einigung, die für etwa 20.000 Mitarbeiter gelten sollte. Sie sah 2027 eine Nullrunde und ab März 2028 ein Gehaltsplus von 2,5 Prozent vor. Ob Lufthansa neu verhandelt, ist laut UFO offen.",
+      "headline": "Schweitzer verteidigt die abschlagsfreie Frührente",
+      "text": "Der SPD-Arbeitsminister will die Rente nach 45 Beitragsjahren größtenteils erhalten, zeigt sich der Union gegenüber aber kompromissbereit. Die Reform ist auf 2027 verschoben. Kommissions-Co-Chef Weise rügt, Arbeitnehmer zahlten mehr und Rentner bekämen weniger als empfohlen.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Verkauf von Silvesterfeuerwerk hat begonnen",
+      "text": "Raketen und Böller sind seit heute im Handel, vor Märkten standen Kunden schon nachts an. Zünden dürfen Erwachsene sie an Silvester und Neujahr. Innenminister Dobrindt erwartet derzeit kein generelles Verbot. Ärzteverbände, Polizei und Feuerwehr befürworten ein Böllerverbot.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html"
         },
         {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/ratgeber/silvester-boeller-verkaufsstart-feuerwerk-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "BSW stellt Ex-General Kujat für Bundespräsidentenwahl auf",
+      "text": "Der 84-Jährige war bis 2002 ranghöchster Offizier der Bundeswehr. Seine Chancen sind gering, da das BSW nur 7 von 1260 Stimmen in der Bundesversammlung hat. Favoritin für die Wahl am 30. Januar ist die CSU-Politikerin Aigner, die Union und SPD nominiert haben.",
+      "quellen": [
+        {
           "name": "Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573"
+          "url": "https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor-a-ef0814a9-8bf8-407b-8cf0-9db52ff41685"
+        },
+        {
+          "name": "nd",
+          "url": "https://www.nd-aktuell.de/artikel/1204833.bundesversammlung-bsw-will-ex-general-harald-kujat-als-bundespraesidenten.html"
         }
       ]
     }
