@@ -1,74 +1,74 @@
 {
   "datum": "2026-12-30",
-  "stand_uhrzeit": "18:00 Uhr",
+  "stand_uhrzeit": "22:00 Uhr",
   "international": [
     {
-      "headline": "Kubas Präsident weist den Druck der USA zurück",
-      "text": "Miguel Díaz-Canel schließt zwei Tage nach dem US-Angriff auf eine Werft in Havanna eine Kapitulation aus. Donald Trump spricht von sehr guten Gesprächen mit Kuba. UN-Experten sehen in dem Angriff einen Verstoß gegen die UN-Charta. Papst Leo mahnt beide Seiten zum Dialog.",
+      "headline": "Kubas Präsident lehnt eine Kapitulation vor den USA ab",
+      "text": "Miguel Díaz-Canel sagte im Staatssender Radio Rebelde, die Drohnen seines Landes bedrohten die USA nicht. Donald Trump spricht von sehr guten Gesprächen mit Kuba. Die Bundesregierung sieht den Angriff auf eine Werft in Havanna bisher nicht im Einklang mit dem Völkerrecht.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/c5y448l1mv9ko"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+          "name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626"
         }
       ]
     },
     {
-      "headline": "Trump und Putin telefonieren vor der Waffenruhe",
-      "text": "Laut dem Kreml sind im Januar neue Gespräche in Abu Dhabi möglich. Russland griff die Ukraine laut Präsident Selenskyj mit mehr als 50 Raketen und rund 350 Drohnen an. Beide Länder tauschten je 350 Gefangene aus. Am Abend soll eine Feuerpause von 48 Stunden beginnen.",
+      "headline": "Tödliche Angriffe kurz vor der Waffenruhe in der Ukraine",
+      "text": "In der russischen Stadt Lgow tötete ein ukrainischer Drohnenangriff laut den Behörden mindestens 18 Menschen. In der Ukraine töteten russische Angriffe laut den Behörden binnen eines Tages acht Menschen. Gegen 22 Uhr deutscher Zeit soll eine Feuerpause von 48 Stunden beginnen.",
       "quellen": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+          "name": "dpa International",
+          "url": "https://www.yahoo.com/news/world/articles/russia-ukraine-trade-deadly-strikes-191833067.html"
         },
         {
-          "name": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-in-phone-call-as-pow-exchange-continues-a812644"
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
         }
       ]
     },
     {
-      "headline": "Iran meldet brennende Tanker in der Straße von Hormus",
-      "text": "Laut den Revolutionsgarden gerieten zwei Öltanker auf nicht genehmigten Routen nach Explosionen in Brand. Teheran droht Südkorea wegen eines erweiterten Marineeinsatzes mit Folgen. Gespräche mit den USA macht der Iran von einem Ende der Sanktionen und der Seeblockade abhängig.",
+      "headline": "Iran meldet erneut Explosionen auf Tankern bei Hormus",
+      "text": "Laut den Revolutionsgarden explodierten am Mittwoch Öltanker, die ohne Genehmigung Irans durch die Meerenge fuhren. Das US-Militär hat solche Angaben oft bestritten. Teheran will mit den USA erst verhandeln, wenn die Sanktionen aufgehoben sind und die Seeblockade endet.",
       "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
-        },
         {
           "name": "Reuters",
-          "url": "https://lufkindailynews.com/news_reuters/business/oil-prices-steady-though-hormuz-tanker-attacks-revive-some-supply-concerns/article_db9c6d7c-4319-5f73-ae6f-8c5a9fc6b93c.html"
-        }
-      ]
-    },
-    {
-      "headline": "Huthis fordern die Räumung saudischer Häfen",
-      "text": "Die Miliz im Jemen droht mit Angriffen auf Schiffe, die sieben Häfen am Roten Meer anlaufen. An der Raffinerie Dschasan traf laut der britischen Behörde UKMTO ein unbekanntes Geschoss einen Tanker. Die Koalition unter Führung Riads meldet Luftangriffe auf Werkstätten der Huthis.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+          "url": "https://www.newsbreak.com/reuters-555486/5096116654756-oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns"
         },
         {
-          "name": "Business Recorder",
-          "url": "https://www.brecorder.com/news/40455982/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery"
+          "name": "Oilprice.com",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html"
         }
       ]
     },
     {
-      "headline": "Hacker stiehlt bei Google den Code von zwei KI-Modellen",
-      "text": "Betroffen sind laut Google Gemini 4 Hydrogen und Gemini 4 Carbon. Der Konzern arbeitet nach eigenen Angaben mit dem FBI zusammen, um den Täter zu finden. Für einen Zugriff auf Kundendaten gibt es demnach keine Anzeichen. Offen ist, ob die Gewichte der Modelle gestohlen wurden.",
+      "headline": "Huthis bekennen sich zu Angriff auf Tanker in Dschasan",
+      "text": "Die Miliz aus dem Jemen will zudem ein Kraftwerk und den Flughafen Abha in Saudi-Arabien angegriffen haben. Die Besatzung des Tankers ist laut der britischen Behörde UKMTO in Sicherheit. Zuvor hatten die Huthis die Räumung von sieben saudischen Häfen am Roten Meer verlangt.",
+      "quellen": [
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/region/houthis-say-they-hit-oil-tanker-and-three-more-saudi-targets-after-jazan-drone-strike-3235582"
+        },
+        {
+          "name": "3News",
+          "url": "https://3news.com/news/world/houthis-saudi-red-sea-ports-evacuate-jazan-tanker"
+        }
+      ]
+    },
+    {
+      "headline": "Hacker stiehlt Google den Code von zwei KI-Modellen",
+      "text": "Der Angreifer drang laut Google am 24. und 25. Dezember in eine Testumgebung ein und kopierte Code von Gemini 4 Hydrogen und Gemini 4 Carbon. Anzeichen für einen Zugriff auf Kundendaten gibt es demnach nicht. Der Konzern arbeitet mit dem FBI zusammen, um den Täter zu finden.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cw3dd82971jgo"
         },
         {
-          "name": "The Irish Times",
-          "url": "https://www.irishtimes.com/business/2026/12/30/us-authorities-investigate-theft-of-googles-state-of-the-art-ai-model/"
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
         }
       ]
     }
@@ -76,35 +76,35 @@
   "national": [
     {
       "headline": "Haftbefehl wegen achtfachen Mordes in Leverkusen",
-      "text": "Ein Bewohner von 56 Jahren soll in seiner Wohnung Feuer gelegt und so die Explosion ausgelöst haben, nach der das Haus einstürzte. Er ist laut Polizei und Staatsanwaltschaft nicht vernehmungsfähig. Acht Menschen starben, vier überlebten. Die Ursache wird weiter untersucht.",
+      "text": "Ein Bewohner von 56 Jahren soll in seiner Wohnung Feuer gelegt und damit die Explosion ausgelöst haben, die das Haus einstürzen ließ. Er liegt im Koma. Die Ermittler prüfen auch eine Beziehungstat als Motiv. Die Feuerwehr hat ihren Einsatz nach gut zwei Tagen beendet.",
       "quellen": [
         {
-          "name": "Stuttgarter Zeitung",
-          "url": "https://www.stuttgarter-zeitung.de/panorama/hauseinsturz-in-leverkusen-haftbefehl-gegen-beschuldigten-wegen-achtfachen-mordes-79908582.html"
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-haftbefehl-gegen-hausbewohner-erlassen-accg-201811803.html"
         },
         {
-          "name": "VOL.AT",
-          "url": "https://www.vol.at/achtfacher-mord-haftbefehl-nach-toedlicher-explosion-in-leverkusen/11711312"
+          "name": "SRF",
+          "url": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-mordverdacht-gegen-bewohner"
         }
       ]
     },
     {
-      "headline": "Berlin erwägt Schritte nach Anschlagsplan in Südbaden",
-      "text": "Zwei Letten sollen im Auftrag staatlicher russischer Stellen einen Brandanschlag auf einen Hersteller von Drohnenteilen geplant haben. Die Bundesanwaltschaft hat den Fall übernommen. Das Auswärtige Amt hält sich diplomatische Maßnahmen offen, wartet aber erst die Ermittlungen ab.",
+      "headline": "Bundesanwaltschaft ermittelt zu Anschlagsplan in Südbaden",
+      "text": "Zwei Letten sollen einen Brandanschlag auf einen Hersteller von Drohnenteilen vorbereitet haben, mutmaßlich im Auftrag des russischen Staates. Sie wurden am 20. Dezember gefasst und sitzen in Untersuchungshaft. Die Bundesregierung hält sich diplomatische Schritte offen.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
+          "name": "beck-aktuell",
+          "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/anschlag-ruestungsfirma-drohnen-russland-2026-12-30"
         },
         {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-bundesregierung-behaelt-sich-nach-geplantem-anschlag-diplomatische-schritte-vor-a-b0ef8f14-6e05-41aa-82de-91f0fc18fe99"
+          "name": "Militär Aktuell",
+          "url": "https://militaeraktuell.at/sabotage-verdacht-deutscher-drohnenzulieferer"
         }
       ]
     },
     {
-      "headline": "Pistorius soll Militärplan aus Magdeburg geholt haben",
-      "text": "Der Militärische Abschirmdienst zog den Operationsplan Deutschland laut dem Spiegel im November ab, bevor die AfD in Sachsen-Anhalt an die Regierung kam. Das Verteidigungsministerium sah demnach die Gefahr, dass Details an Russland gehen. Die Landesregierung äußerte sich nicht.",
+      "headline": "Pistorius ließ Militärplan laut Spiegel aus Magdeburg holen",
+      "text": "Der Militärische Abschirmdienst sicherte den geheimen Operationsplan Deutschland demnach im November, bevor die AfD in Sachsen-Anhalt regierte. Das Verteidigungsministerium sah laut dem Bericht die Gefahr, dass Details an Russland gehen. Die Landesregierung äußerte sich nicht.",
       "quellen": [
         {
           "name": "Tagesspiegel",
@@ -117,16 +117,16 @@
       ]
     },
     {
-      "headline": "Zwei Asylbewerberinnen erzielen Teilerfolg in Karlsruhe",
-      "text": "Das Bundesverfassungsgericht sieht ihr Recht auf wirksamen Rechtsschutz verletzt. Das Verwaltungsgericht Frankfurt habe die Bedingungen für ein beschleunigtes Verfahren am Flughafen nicht erkennbar ausreichend geprüft. Beide Frauen durften inzwischen nach Deutschland einreisen.",
+      "headline": "Karlsruhe gibt zwei Asylbewerberinnen recht",
+      "text": "Das Verwaltungsgericht Frankfurt verletzte laut dem Bundesverfassungsgericht ihr Recht auf wirksamen Rechtsschutz, weil es die Fälle unzureichend prüfte. Beide saßen monatelang am Flughafen fest und durften dann einreisen. Nun läuft laut ihrer Anwältin ein reguläres Verfahren.",
       "quellen": [
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/asylverfahren-flughafen-bundesverfassungsgericht-geas-100.html"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/bundesverfassungsgericht-gibt-beschwerden-von-asylsuchenden-frauen-aus-somalia-statt-100.html"
+          "name": "hessenschau",
+          "url": "https://www.hessenschau.de/panorama/bundesverfassungsgericht-genitalverstuemmelte-frauen-zu-unrecht-am-flughafen-festgehalten-v3,solamilierinnen-urteil-bundesverfassungsgericht100.html"
         }
       ]
     }
