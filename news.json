@@ -1,38 +1,62 @@
 {
-  "datum": "2026-12-29",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2026-12-30",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "USA ernten im UN-Sicherheitsrat Kritik für Angriff auf Kuba",
-      "text": "Russland, China, Frankreich und Großbritannien äußerten in der Dringlichkeitssitzung Kritik oder Vorbehalte. UN-Generalsekretär Guterres sieht das Gewaltverbot der Charta verletzt. US-Botschafter Waltz sprach von einer wachsenden Bedrohung. Kuba bestreitet, die USA zu bedrohen.",
+      "headline": "Trump nennt Gespräche mit Kuba äußerst gut",
+      "text": "Außenminister Rubio überbringt Havanna laut dem US-Präsidenten die Bedingungen Washingtons. Trump warnte, die Geduld der USA sei nicht unbegrenzt. Er deutete an, Iran könne Kuba Waffentechnik geliefert haben. Russland und China verurteilten den US-Angriff im UN-Sicherheitsrat.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://kfgo.com/2026/12/29/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes/"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/us/2026/1230/1604291-trump-cuba-world/"
         }
       ]
     },
     {
-      "headline": "Russland und Ukraine wollen 1400 Gefangene austauschen",
-      "text": "Je 700 Kriegsgefangene sollen laut Donald Trump am 30. und 31. Dezember in Belarus freikommen. Am Mittwochabend beginnt eine Waffenruhe von 48 Stunden. Selenskyj warnt, Moskau plane zuvor einen großen Raketenangriff. Bei russischen Angriffen starben laut Behörden sechs Menschen.",
+      "headline": "Russland greift Kiew kurz vor der Waffenruhe an",
+      "text": "Im Raum Kiew starb laut Behörden ein Mensch, vier weitere wurden verletzt. In Krywyj Rih saßen demnach nach einem Stromausfall 223 Bergleute unter Tage fest. Am Mittwochabend soll eine Waffenruhe von 48 Stunden beginnen. Geplant ist auch ein Austausch von je 700 Gefangenen.",
       "quellen": [
         {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/world/2026/1229/1604195-prisoner-swap-ukraine/"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
         },
         {
-          "name": "Interfax-Ukraine",
-          "url": "https://en.interfax.com.ua/news/general/1259411.html"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
+        }
+      ]
+    },
+    {
+      "headline": "Huthis drohen saudischen Häfen am Roten Meer",
+      "text": "Die Miliz im Jemen will zwei Energielager, eine Pumpstation und den Flughafen Abha angegriffen haben. Riad bestätigte das zunächst nicht. Die Huthis fordern die sofortige Räumung der saudischen Häfen. Laut der britischen Behörde UKMTO traf ein Geschoss einen Tanker in Dschasan.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+        }
+      ]
+    },
+    {
+      "headline": "Hacker stiehlt Google den Code von zwei KI-Modellen",
+      "text": "Der Angreifer drang laut Google an Heiligabend und am ersten Weihnachtstag in eine Testumgebung ein. Betroffen sind Gemini 4 Hydrogen und Gemini 4 Carbon. Anzeichen für einen Zugriff auf Nutzerdaten sieht der Konzern nicht. Wie viel gestohlen wurde, ließ er offen.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "url": "https://www.globalbankingandfinance.com/google-attacker-stole-code-two-gemini-ai-models-testing/"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
         }
       ]
     },
     {
       "headline": "Spaniens König schlägt Feijóo als Regierungschef vor",
-      "text": "Das Parlament berät am 12. und 13. Januar über die Wahl des konservativen Parteichefs. Mit den Stimmen der Rechtsaußenpartei Vox hat er eine absolute Mehrheit. Offen ist, ob Vox in die Regierung eintritt. Ministerpräsident Sánchez bleibt vorerst geschäftsführend im Amt.",
+      "text": "Das Parlament berät am 12. und 13. Januar über die Wahl des konservativen Parteichefs. Mit den Stimmen der Rechtsaußenpartei Vox hat er eine absolute Mehrheit. Feijóo strebt eine Koalition mit Vox an, die Gespräche dauern an. Sánchez bleibt vorerst geschäftsführend im Amt.",
       "quellen": [
         {
           "name": "Reuters",
@@ -43,86 +67,62 @@
           "url": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html"
         }
       ]
-    },
-    {
-      "headline": "Taiwans Präsident reagiert auf Trumps China-Äußerung",
-      "text": "Taiwan sei Taiwan, sagte Lai beim Empfang einer US-Abgeordneten. Trump hatte die Insel als Teil Chinas dargestellt und Sorge vor einem Kurswechsel der USA ausgelöst. Die Oppositionspartei Kuomintang verlangt eine Erklärung von Lai. Peking beansprucht Taiwan für sich.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://www.newsbreak.com/reuters-555486/5096244536025-trump-s-remarks-raise-concerns-in-taiwan-over-us-policy-shift"
-        },
-        {
-          "name": "Focus Taiwan",
-          "url": "https://focustaiwan.tw/politics/202612290005"
-        }
-      ]
-    },
-    {
-      "headline": "Tusk will dem Kreml Beweise zu Drohnenabsturz schicken",
-      "text": "Die am Samstag in Polen abgestürzte Drohne war laut dem Regierungschef eindeutig russisch. Putin bestreitet das. Tusk wirft Moskau vor, die Nato spalten zu wollen. Den Einflug eines Marschflugkörpers nach Finnland hatte Putin eingeräumt und mit einem technischen Defekt erklärt.",
-      "quellen": [
-        {
-          "name": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/29/poland-russia-divide-nato/"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
-        }
-      ]
     }
   ],
   "national": [
     {
-      "headline": "Zahl der Toten in Leverkusen steigt auf vier",
-      "text": "Nach dem Hauseinsturz werden noch vier Menschen vermisst. Gegen einen 56-Jährigen aus dem Haus besteht der Anfangsverdacht, eine tödliche Explosion herbeigeführt zu haben. Er ist schwer verletzt. Das Motiv ist laut Staatsanwaltschaft nicht gesichert. Die Unschuldsvermutung gilt.",
+      "headline": "Zahl der Toten in Leverkusen steigt auf sieben",
+      "text": "Nach dem Hauseinsturz gilt noch ein Mensch als vermisst. Gegen einen schwer verletzten Bewohner von 56 Jahren besteht der Anfangsverdacht, eine tödliche Explosion herbeigeführt zu haben. Das Motiv ist laut Staatsanwaltschaft nicht gesichert. Es gilt die Unschuldsvermutung.",
       "quellen": [
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3452332/"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/panorama/zwei-weitere-leichen-aus-eingestuerztem-haus-geborgen-a-925c7b60-d61e-4eed-b446-54e80ec83555"
         },
         {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/viertes-todesopfer-gefunden-und-ermittlungen-gegen-56-jaehrigen-100.html"
+          "name": "SRF",
+          "url": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-sechstes-todesopfer-geborgen"
         }
       ]
     },
     {
-      "headline": "Schweitzer verteidigt die abschlagsfreie Frührente",
-      "text": "Der Arbeitsminister will die Rente nach 45 Beitragsjahren weitgehend erhalten, den Kreis der Berechtigten aber verkleinern. Die Rentenkommission hatte die Abschaffung empfohlen. Deren Co-Chef Weise rügt höhere Lasten für Arbeitnehmer. Schweitzer räumt steigende Beiträge ein.",
+      "headline": "Tanken dürfte zum Jahreswechsel teurer werden",
+      "text": "Der Tankrabatt läuft an Silvester aus. Der Tankstellenverband erwartet für Super E10 etwa 20 Cent mehr je Liter und rät zum Volltanken. Ab dem 6. Januar gelten gesetzliche Höchstpreise. Wirtschaftsministerin Reiche dämpft die Erwartungen, weil der Deckel die Preise nicht senke.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html"
+          "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/wirtschaft/neue-obergrenzen-ab-januar-benzinpreisdeckel-konnte-bei-bis-zu-238-euro-liegen-16456677.html"
+        }
+      ]
+    },
+    {
+      "headline": "Karlsruhe entscheidet über Asylverfahren am Flughafen",
+      "text": "Das Bundesverfassungsgericht will am Mittwoch um 9.30 Uhr bekannt geben, ob zwei Frauen aus Somalia mit ihren Klagen Erfolg haben. Ihre Asylanträge waren in Frankfurt im neuen Grenzverfahren der EU gescheitert. Im Oktober hatte das Gericht ihre Abschiebung vorläufig untersagt.",
+      "quellen": [
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/deutschland/id_101596978/asylverfahren-am-flughafen-worueber-karlsruhe-entscheidet.html"
+        },
+        {
+          "name": "hessenschau",
+          "url": "https://www.hessenschau.de/gesellschaft/transitbereich-am-flughafen-genitalverstuemmelte-somalierinnen-warten-seit-monaten-auf-asyl-v1,somalierinnen-100.html"
         }
       ]
     },
     {
       "headline": "Union lehnt offene Kanzlerwahl im Bundestag ab",
-      "text": "Fraktionsvize Krings sieht in der geheimen Abstimmung einen Ausdruck des freien Mandats. Die SPD-Fraktionsführung will, dass Abgeordnete namentlich über den Kanzler entscheiden. Auch die Linke ist dagegen. Laut SPD-Politiker Wiese würde eine geänderte Geschäftsordnung genügen.",
+      "text": "Der SPD-Politiker Wiese will, dass Abgeordnete künftig offen oder namentlich über den Kanzler abstimmen. Eine geänderte Geschäftsordnung genüge. Unionsfraktionsvize Krings hält die geheime Wahl für bewährt. Auch Linken-Bundesgeschäftsführer Ehling lehnt den Vorstoß ab.",
       "quellen": [
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/politik/deutschland/abschaffung-der-geheimen-kanzlerwahl-die-cdu-ist-dagegen-a-0052e404-c755-446d-8540-574555665a77"
-        },
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Galeria soll am 1. Januar ins Insolvenzverfahren gehen",
-      "text": "Die Warenhauskette zahlt die Löhne ihrer rund 12.000 Mitarbeiter dann wieder selbst. Laut Galeria liegen mehrere Kaufangebote vor. Die Entscheidung über die einzelnen Häuser soll im Januar fallen. Bei drei Filialen läuft der Mietvertrag im Frühjahr 2027 aus.",
-      "quellen": [
-        {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/warenhauskette-galeria-insolvenzverfahren-soll-zum-1-januar-starten/100280837.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html"
+          "name": "dts",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70479569-spd-will-geheime-kanzlerwahl-abschaffen-003.htm"
         }
       ]
     }
