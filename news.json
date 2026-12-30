@@ -1,128 +1,132 @@
 {
   "datum": "2026-12-30",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Trump nennt Gespräche mit Kuba äußerst gut",
-      "text": "Außenminister Rubio überbringt Havanna laut dem US-Präsidenten die Bedingungen Washingtons. Trump warnte, die Geduld der USA sei nicht unbegrenzt. Er deutete an, Iran könne Kuba Waffentechnik geliefert haben. Russland und China verurteilten den US-Angriff im UN-Sicherheitsrat.",
+      "headline": "Trump spricht von täglichen Gesprächen mit Kuba",
+      "text": "Außenminister Rubio überbringt Havanna laut Trump die Bedingungen der USA, deren Geduld begrenzt sei. UN-Generalsekretär Guterres wertet den Angriff vom Montag als Völkerrechtsbruch. Papst Leo ruft beide Staaten zum Dialog auf. Brasilien und Mexiko sind mit Kuba solidarisch.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo"
         },
         {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/us/2026/1230/1604291-trump-cuba-world/"
-        }
-      ]
-    },
-    {
-      "headline": "Russland greift Kiew kurz vor der Waffenruhe an",
-      "text": "Im Raum Kiew starb laut Behörden ein Mensch, vier weitere wurden verletzt. In Krywyj Rih saßen demnach nach einem Stromausfall 223 Bergleute unter Tage fest. Am Mittwochabend soll eine Waffenruhe von 48 Stunden beginnen. Geplant ist auch ein Austausch von je 700 Gefangenen.",
-      "quellen": [
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
-        },
-        {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
         }
       ]
     },
     {
-      "headline": "Huthis drohen saudischen Häfen am Roten Meer",
-      "text": "Die Miliz im Jemen will zwei Energielager, eine Pumpstation und den Flughafen Abha angegriffen haben. Riad bestätigte das zunächst nicht. Die Huthis fordern die sofortige Räumung der saudischen Häfen. Laut der britischen Behörde UKMTO traf ein Geschoss einen Tanker in Dschasan.",
+      "headline": "Russland greift die Ukraine vor der Waffenruhe an",
+      "text": "Laut Behörden starb in Boryspil bei Kiew ein Mensch. In Kiew und neun weiteren Regionen gab es Stromausfälle. In Krywyj Rih saßen 223 Bergleute unter Tage fest, sie sind nach Behördenangaben befreit. Am Mittwochabend soll eine Waffenruhe von 48 Stunden beginnen.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+        }
+      ]
+    },
+    {
+      "headline": "Huthis drohen sieben saudischen Häfen am Roten Meer",
+      "text": "Die Miliz im Jemen verlangt die sofortige Räumung. Sie will Energieanlagen und den Flughafen Abha angegriffen haben, Riad bestätigte das nicht. Laut der britischen Behörde UKMTO traf am Mittwoch ein Geschoss einen Tanker an der Raffinerie Dschasan. Die Crew ist in Sicherheit.",
+      "quellen": [
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/region/houthis-claim-attacks-on-saudi-energy-sites-airport-as-tanker-hit-off-jazan-3235531"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/"
+        }
+      ]
+    },
+    {
+      "headline": "Russische S-400 haben die Türkei verlassen",
+      "text": "Laut dem Verteidigungsministerium in Ankara sind die Flugabwehrsysteme außer Landes. Ihr Kauf hatte 2019 zum Ausschluss der Türkei aus dem F-35-Programm geführt. Damit sie die US-Kampfjets kaufen darf, muss Außenminister Rubio dem Kongress noch die Abgabe bescheinigen.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s"
         }
       ]
     },
     {
       "headline": "Hacker stiehlt Google den Code von zwei KI-Modellen",
-      "text": "Der Angreifer drang laut Google an Heiligabend und am ersten Weihnachtstag in eine Testumgebung ein. Betroffen sind Gemini 4 Hydrogen und Gemini 4 Carbon. Anzeichen für einen Zugriff auf Nutzerdaten sieht der Konzern nicht. Wie viel gestohlen wurde, ließ er offen.",
+      "text": "Der Angreifer nutzte laut Google eine Schwachstelle bei den Zugangsdaten eines Mitarbeiters. Betroffen sind Gemini 4 Hydrogen und Gemini 4 Carbon. Anzeichen für einen Zugriff auf Kundendaten gibt es demnach nicht. Fachleute fordern genauere Angaben dazu, was gestohlen wurde.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://www.globalbankingandfinance.com/google-attacker-stole-code-two-gemini-ai-models-testing/"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw3dd82971jgo"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
-        }
-      ]
-    },
-    {
-      "headline": "Spaniens König schlägt Feijóo als Regierungschef vor",
-      "text": "Das Parlament berät am 12. und 13. Januar über die Wahl des konservativen Parteichefs. Mit den Stimmen der Rechtsaußenpartei Vox hat er eine absolute Mehrheit. Feijóo strebt eine Koalition mit Vox an, die Gespräche dauern an. Sánchez bleibt vorerst geschäftsführend im Amt.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "url": "https://whtc.com/2026/12/29/spanish-king-nominates-conservative-feijoo-for-premiership-bid-2/"
-        },
-        {
-          "name": "El País",
-          "url": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Zahl der Toten in Leverkusen steigt auf sieben",
-      "text": "Nach dem Hauseinsturz gilt noch ein Mensch als vermisst. Gegen einen schwer verletzten Bewohner von 56 Jahren besteht der Anfangsverdacht, eine tödliche Explosion herbeigeführt zu haben. Das Motiv ist laut Staatsanwaltschaft nicht gesichert. Es gilt die Unschuldsvermutung.",
-      "quellen": [
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/panorama/zwei-weitere-leichen-aus-eingestuerztem-haus-geborgen-a-925c7b60-d61e-4eed-b446-54e80ec83555"
-        },
-        {
-          "name": "SRF",
-          "url": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-sechstes-todesopfer-geborgen"
-        }
-      ]
-    },
-    {
-      "headline": "Tanken dürfte zum Jahreswechsel teurer werden",
-      "text": "Der Tankrabatt läuft an Silvester aus. Der Tankstellenverband erwartet für Super E10 etwa 20 Cent mehr je Liter und rät zum Volltanken. Ab dem 6. Januar gelten gesetzliche Höchstpreise. Wirtschaftsministerin Reiche dämpft die Erwartungen, weil der Deckel die Preise nicht senke.",
+      "headline": "Acht Tote nach dem Hauseinsturz in Leverkusen",
+      "text": "Vier weitere Leichen wurden am Mittwochmorgen geborgen. Vermisst wird laut Feuerwehr nach jetzigem Stand niemand mehr. Gegen einen schwer verletzten Bewohner von 56 Jahren besteht der Anfangsverdacht, eine tödliche Explosion herbeigeführt zu haben. Es gilt die Unschuldsvermutung.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html"
+          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/hauseinsturz-leverkusen-ursache-100.html"
         },
         {
-          "name": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/wirtschaft/neue-obergrenzen-ab-januar-benzinpreisdeckel-konnte-bei-bis-zu-238-euro-liegen-16456677.html"
+          "name": "SRF",
+          "url": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-achtes-todesopfer-geborgen"
         }
       ]
     },
     {
-      "headline": "Karlsruhe entscheidet über Asylverfahren am Flughafen",
-      "text": "Das Bundesverfassungsgericht will am Mittwoch um 9.30 Uhr bekannt geben, ob zwei Frauen aus Somalia mit ihren Klagen Erfolg haben. Ihre Asylanträge waren in Frankfurt im neuen Grenzverfahren der EU gescheitert. Im Oktober hatte das Gericht ihre Abschiebung vorläufig untersagt.",
-      "quellen": [
-        {
-          "name": "t-online",
-          "url": "https://www.t-online.de/nachrichten/deutschland/id_101596978/asylverfahren-am-flughafen-worueber-karlsruhe-entscheidet.html"
-        },
-        {
-          "name": "hessenschau",
-          "url": "https://www.hessenschau.de/gesellschaft/transitbereich-am-flughafen-genitalverstuemmelte-somalierinnen-warten-seit-monaten-auf-asyl-v1,somalierinnen-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Union lehnt offene Kanzlerwahl im Bundestag ab",
-      "text": "Der SPD-Politiker Wiese will, dass Abgeordnete künftig offen oder namentlich über den Kanzler abstimmen. Eine geänderte Geschäftsordnung genüge. Unionsfraktionsvize Krings hält die geheime Wahl für bewährt. Auch Linken-Bundesgeschäftsführer Ehling lehnt den Vorstoß ab.",
+      "headline": "Bundesanwaltschaft ermittelt zu Anschlagsplan in Südbaden",
+      "text": "Zwei Letten im Alter von 26 und 34 Jahren sollen geplant haben, eine Firma für Drohnenteile in Brand zu setzen. Die Ermittler vermuten staatliche Stellen Russlands als Auftraggeber. Die Männer wurden am 20. Dezember unweit der Firma gefasst und kamen in Untersuchungshaft.",
       "quellen": [
         {
           "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html"
+          "url": "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/dpa-bundesanwaltschaft-ermittelt-gegen-zwei-manner-16466051.html"
+        }
+      ]
+    },
+    {
+      "headline": "Karlsruhe gibt zwei Somalierinnen im Asylstreit recht",
+      "text": "Das Bundesverfassungsgericht sieht ihren Anspruch auf wirksamen Rechtsschutz verletzt. Das Verwaltungsgericht habe nicht eigenständig genug geprüft, ob ein beschleunigtes Verfahren am Frankfurter Flughafen zulässig war. Grenzverfahren bleiben grundsätzlich möglich.",
+      "quellen": [
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/bundesverfassungsgericht-gibt-beschwerden-von-asylsuchenden-frauen-aus-somalia-statt-100.html"
         },
         {
           "name": "dts",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70479569-spd-will-geheime-kanzlerwahl-abschaffen-003.htm"
+          "url": "https://www.ad-hoc-news.de/politik/bundesverfassungsgericht-gibt-zwei-somalierinnen-im-asylverfahren-recht/70711236"
+        }
+      ]
+    },
+    {
+      "headline": "Tanken wird zum Jahreswechsel voraussichtlich teurer",
+      "text": "Der Tankrabatt von knapp 17 Cent je Liter endet an Silvester. Der ADAC rechnet mit einem Anstieg um etwa 20 Cent, der Tankstellenverband je nach Sorte mit bis zu 30 Cent. Vom 6. Januar an greifen Höchstpreise. Wirtschaftsministerin Reiche erwartet davon keine Preissenkung.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html"
+        },
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/spritpreise-was-sich-aendert-und-wann-man-nochmal-tanken-sollte-100.html"
         }
       ]
     }
