@@ -1,14 +1,14 @@
 {
   "datum": "2026-12-30",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Trump spricht von täglichen Gesprächen mit Kuba",
-      "text": "Außenminister Rubio überbringt Havanna laut Trump die Bedingungen der USA, deren Geduld begrenzt sei. UN-Generalsekretär Guterres wertet den Angriff vom Montag als Völkerrechtsbruch. Papst Leo ruft beide Staaten zum Dialog auf. Brasilien und Mexiko sind mit Kuba solidarisch.",
+      "headline": "Kubas Präsident weist den Druck der USA zurück",
+      "text": "Miguel Díaz-Canel schließt zwei Tage nach dem US-Angriff auf eine Werft in Havanna eine Kapitulation aus. Donald Trump spricht von sehr guten Gesprächen mit Kuba. UN-Experten sehen in dem Angriff einen Verstoß gegen die UN-Charta. Papst Leo mahnt beide Seiten zum Dialog.",
       "quellen": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo"
+          "url": "https://www.bbc.com/news/articles/c5y448l1mv9ko"
         },
         {
           "name": "The Guardian",
@@ -17,116 +17,116 @@
       ]
     },
     {
-      "headline": "Russland greift die Ukraine vor der Waffenruhe an",
-      "text": "Laut Behörden starb in Boryspil bei Kiew ein Mensch. In Kiew und neun weiteren Regionen gab es Stromausfälle. In Krywyj Rih saßen 223 Bergleute unter Tage fest, sie sind nach Behördenangaben befreit. Am Mittwochabend soll eine Waffenruhe von 48 Stunden beginnen.",
+      "headline": "Trump und Putin telefonieren vor der Waffenruhe",
+      "text": "Laut dem Kreml sind im Januar neue Gespräche in Abu Dhabi möglich. Russland griff die Ukraine laut Präsident Selenskyj mit mehr als 50 Raketen und rund 350 Drohnen an. Beide Länder tauschten je 350 Gefangene aus. Am Abend soll eine Feuerpause von 48 Stunden beginnen.",
       "quellen": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
         },
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-in-phone-call-as-pow-exchange-continues-a812644"
         }
       ]
     },
     {
-      "headline": "Huthis drohen sieben saudischen Häfen am Roten Meer",
-      "text": "Die Miliz im Jemen verlangt die sofortige Räumung. Sie will Energieanlagen und den Flughafen Abha angegriffen haben, Riad bestätigte das nicht. Laut der britischen Behörde UKMTO traf am Mittwoch ein Geschoss einen Tanker an der Raffinerie Dschasan. Die Crew ist in Sicherheit.",
-      "quellen": [
-        {
-          "name": "Türkiye Today",
-          "url": "https://www.turkiyetoday.com/region/houthis-claim-attacks-on-saudi-energy-sites-airport-as-tanker-hit-off-jazan-3235531"
-        },
-        {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/"
-        }
-      ]
-    },
-    {
-      "headline": "Russische S-400 haben die Türkei verlassen",
-      "text": "Laut dem Verteidigungsministerium in Ankara sind die Flugabwehrsysteme außer Landes. Ihr Kauf hatte 2019 zum Ausschluss der Türkei aus dem F-35-Programm geführt. Damit sie die US-Kampfjets kaufen darf, muss Außenminister Rubio dem Kongress noch die Abgabe bescheinigen.",
+      "headline": "Iran meldet brennende Tanker in der Straße von Hormus",
+      "text": "Laut den Revolutionsgarden gerieten zwei Öltanker auf nicht genehmigten Routen nach Explosionen in Brand. Teheran droht Südkorea wegen eines erweiterten Marineeinsatzes mit Folgen. Gespräche mit den USA macht der Iran von einem Ende der Sanktionen und der Seeblockade abhängig.",
       "quellen": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country"
+          "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
         },
         {
           "name": "Reuters",
-          "url": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s"
+          "url": "https://lufkindailynews.com/news_reuters/business/oil-prices-steady-though-hormuz-tanker-attacks-revive-some-supply-concerns/article_db9c6d7c-4319-5f73-ae6f-8c5a9fc6b93c.html"
         }
       ]
     },
     {
-      "headline": "Hacker stiehlt Google den Code von zwei KI-Modellen",
-      "text": "Der Angreifer nutzte laut Google eine Schwachstelle bei den Zugangsdaten eines Mitarbeiters. Betroffen sind Gemini 4 Hydrogen und Gemini 4 Carbon. Anzeichen für einen Zugriff auf Kundendaten gibt es demnach nicht. Fachleute fordern genauere Angaben dazu, was gestohlen wurde.",
+      "headline": "Huthis fordern die Räumung saudischer Häfen",
+      "text": "Die Miliz im Jemen droht mit Angriffen auf Schiffe, die sieben Häfen am Roten Meer anlaufen. An der Raffinerie Dschasan traf laut der britischen Behörde UKMTO ein unbekanntes Geschoss einen Tanker. Die Koalition unter Führung Riads meldet Luftangriffe auf Werkstätten der Huthis.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455982/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery"
+        }
+      ]
+    },
+    {
+      "headline": "Hacker stiehlt bei Google den Code von zwei KI-Modellen",
+      "text": "Betroffen sind laut Google Gemini 4 Hydrogen und Gemini 4 Carbon. Der Konzern arbeitet nach eigenen Angaben mit dem FBI zusammen, um den Täter zu finden. Für einen Zugriff auf Kundendaten gibt es demnach keine Anzeichen. Offen ist, ob die Gewichte der Modelle gestohlen wurden.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cw3dd82971jgo"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+          "name": "The Irish Times",
+          "url": "https://www.irishtimes.com/business/2026/12/30/us-authorities-investigate-theft-of-googles-state-of-the-art-ai-model/"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Acht Tote nach dem Hauseinsturz in Leverkusen",
-      "text": "Vier weitere Leichen wurden am Mittwochmorgen geborgen. Vermisst wird laut Feuerwehr nach jetzigem Stand niemand mehr. Gegen einen schwer verletzten Bewohner von 56 Jahren besteht der Anfangsverdacht, eine tödliche Explosion herbeigeführt zu haben. Es gilt die Unschuldsvermutung.",
+      "headline": "Haftbefehl wegen achtfachen Mordes in Leverkusen",
+      "text": "Ein Bewohner von 56 Jahren soll in seiner Wohnung Feuer gelegt und so die Explosion ausgelöst haben, nach der das Haus einstürzte. Er ist laut Polizei und Staatsanwaltschaft nicht vernehmungsfähig. Acht Menschen starben, vier überlebten. Die Ursache wird weiter untersucht.",
+      "quellen": [
+        {
+          "name": "Stuttgarter Zeitung",
+          "url": "https://www.stuttgarter-zeitung.de/panorama/hauseinsturz-in-leverkusen-haftbefehl-gegen-beschuldigten-wegen-achtfachen-mordes-79908582.html"
+        },
+        {
+          "name": "VOL.AT",
+          "url": "https://www.vol.at/achtfacher-mord-haftbefehl-nach-toedlicher-explosion-in-leverkusen/11711312"
+        }
+      ]
+    },
+    {
+      "headline": "Berlin erwägt Schritte nach Anschlagsplan in Südbaden",
+      "text": "Zwei Letten sollen im Auftrag staatlicher russischer Stellen einen Brandanschlag auf einen Hersteller von Drohnenteilen geplant haben. Die Bundesanwaltschaft hat den Fall übernommen. Das Auswärtige Amt hält sich diplomatische Maßnahmen offen, wartet aber erst die Ermittlungen ab.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/hauseinsturz-leverkusen-ursache-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
         },
         {
-          "name": "SRF",
-          "url": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-achtes-todesopfer-geborgen"
+          "name": "Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-bundesregierung-behaelt-sich-nach-geplantem-anschlag-diplomatische-schritte-vor-a-b0ef8f14-6e05-41aa-82de-91f0fc18fe99"
         }
       ]
     },
     {
-      "headline": "Bundesanwaltschaft ermittelt zu Anschlagsplan in Südbaden",
-      "text": "Zwei Letten im Alter von 26 und 34 Jahren sollen geplant haben, eine Firma für Drohnenteile in Brand zu setzen. Die Ermittler vermuten staatliche Stellen Russlands als Auftraggeber. Die Männer wurden am 20. Dezember unweit der Firma gefasst und kamen in Untersuchungshaft.",
+      "headline": "Pistorius soll Militärplan aus Magdeburg geholt haben",
+      "text": "Der Militärische Abschirmdienst zog den Operationsplan Deutschland laut dem Spiegel im November ab, bevor die AfD in Sachsen-Anhalt an die Regierung kam. Das Verteidigungsministerium sah demnach die Gefahr, dass Details an Russland gehen. Die Landesregierung äußerte sich nicht.",
       "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html"
-        },
         {
           "name": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/politik/dpa-bundesanwaltschaft-ermittelt-gegen-zwei-manner-16466051.html"
+          "url": "https://www.tagesspiegel.de/politik/vor-machtubernahme-der-afd-pistorius-liess-offenbar-geheimen-militarplan-in-sachsen-anhalt-sichern-16468128.html"
+        },
+        {
+          "name": "Der Standard",
+          "url": "https://www.derstandard.de/story/3000000356389/pistorius-liess-geheimen-bundeswehrplan-vor-afd-regierungsuebernahme-aus-sachsen-anhalt-abholen"
         }
       ]
     },
     {
-      "headline": "Karlsruhe gibt zwei Somalierinnen im Asylstreit recht",
-      "text": "Das Bundesverfassungsgericht sieht ihren Anspruch auf wirksamen Rechtsschutz verletzt. Das Verwaltungsgericht habe nicht eigenständig genug geprüft, ob ein beschleunigtes Verfahren am Frankfurter Flughafen zulässig war. Grenzverfahren bleiben grundsätzlich möglich.",
+      "headline": "Zwei Asylbewerberinnen erzielen Teilerfolg in Karlsruhe",
+      "text": "Das Bundesverfassungsgericht sieht ihr Recht auf wirksamen Rechtsschutz verletzt. Das Verwaltungsgericht Frankfurt habe die Bedingungen für ein beschleunigtes Verfahren am Flughafen nicht erkennbar ausreichend geprüft. Beide Frauen durften inzwischen nach Deutschland einreisen.",
       "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html"
+        },
         {
           "name": "Deutschlandfunk",
           "url": "https://www.deutschlandfunk.de/bundesverfassungsgericht-gibt-beschwerden-von-asylsuchenden-frauen-aus-somalia-statt-100.html"
-        },
-        {
-          "name": "dts",
-          "url": "https://www.ad-hoc-news.de/politik/bundesverfassungsgericht-gibt-zwei-somalierinnen-im-asylverfahren-recht/70711236"
-        }
-      ]
-    },
-    {
-      "headline": "Tanken wird zum Jahreswechsel voraussichtlich teurer",
-      "text": "Der Tankrabatt von knapp 17 Cent je Liter endet an Silvester. Der ADAC rechnet mit einem Anstieg um etwa 20 Cent, der Tankstellenverband je nach Sorte mit bis zu 30 Cent. Vom 6. Januar an greifen Höchstpreise. Wirtschaftsministerin Reiche erwartet davon keine Preissenkung.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html"
-        },
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/spritpreise-was-sich-aendert-und-wann-man-nochmal-tanken-sollte-100.html"
         }
       ]
     }
