@@ -1,70 +1,70 @@
 {
   "datum": "2026-12-31",
-  "stand_uhrzeit": "12:00 Uhr",
+  "stand_uhrzeit": "18:00 Uhr",
   "international": [
     {
-      "headline": "Trump erwägt laut Berichten neue Angriffe auf den Iran",
-      "text": "Trumps Sicherheitsberater berieten am Mittwoch laut Reuters über das weitere Vorgehen. Trump hat laut der New York Times nicht endgültig entschieden. Ein Fass Brent-Öl kostete am Donnerstag zeitweise über 88 Dollar. Laut Irans Militär liefen nahe Hormus sieben Tanker auf Minen.",
+      "headline": "Iran zeigt sich bereit für die Rückkehr zum offenen Krieg",
+      "text": "Trumps Sicherheitsberater haben am Mittwoch über neue Angriffe auf den Iran beraten. Entschieden ist laut US-Medien nichts. Irans Außenminister Abbas Araghchi sieht sein Land besser vorbereitet denn je. Der Ölpreis stieg am Donnerstag zeitweise um mehr als fünf Prozent.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-aides-meet-iran-next-221759429.html"
+          "url": "https://www.yahoo.com/news/articles/iran-says-us-attack-threaten-085154309.html"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6zjjnpp0nmko"
         }
       ]
     },
     {
-      "headline": "Kuba lehnt eine Kapitulation vor den USA ab",
-      "text": "Präsident Miguel Díaz-Canel gibt sich nach dem US-Angriff vom Montag unnachgiebig. Trump behält sich neue Schläge vor. Der Oppositionelle Manuel Cuesta Morúa ist laut seiner Organisation seit Montag in Haft. Ein UN-Ausschuss verlangt laut der Gruppe Cubalex, ihn zu schützen.",
-      "quellen": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
-        }
-      ]
-    },
-    {
-      "headline": "Waffenruhe in der Ukraine hält offenbar",
-      "text": "Nach dem Beginn der Feuerpause am Mittwochabend blieb die Nacht laut der BBC ruhig. Sie soll bis zum Abend des 1. Januar dauern. Am Donnerstag sollen weitere 700 Kriegsgefangene freikommen. Neue Gespräche in Abu Dhabi sind laut dem Kreml im Januar möglich.",
+      "headline": "Waffenruhe in der Ukraine hält offenbar weitgehend",
+      "text": "Russland und die Ukraine werfen sich zahlreiche Verstöße gegen die Feuerpause zum Jahreswechsel vor. In Charkiw tötete eine Drohne laut der Ukraine einen 16-Jährigen. Der bislang größte Gefangenenaustausch ist abgeschlossen. Am Donnerstag kamen weitere 700 Kriegsgefangene frei.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/ckz66dxqwvqyo"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647"
         }
       ]
     },
     {
-      "headline": "Lawine verschüttet Dorf in Kaschmir",
-      "text": "Im indisch verwalteten Teil Kaschmirs hat eine Lawine am Donnerstag das Dorf GG Sheikh getroffen. Der Regierungschef der Region, Omar Abdullah, geht vorläufig von rund 60 Toten aus. Blockierte Straßen erschweren die Rettung, Hubschrauber können bei dem Schneefall nicht landen.",
+      "headline": "CIA-Bericht weckt Zweifel an Trumps Kuba-Angriff",
+      "text": "Kubas selbst gebaute Drohnen konnten das US-Festland laut einem CIA-Bericht nicht erreichen, meldet CNN mit Verweis auf drei Quellen. Trump hatte den Angriff mit einer direkten Bedrohung begründet. Der Oppositionelle Manuel Cuesta Morúa ist laut seiner Organisation im Hausarrest.",
       "quellen": [
+        {
+          "name": "CNN",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/12/30/exclusive-recent-cia-assessment-about-cuban-drone-capability-calls-into-question-trumps-justification-for-strikes/"
+        },
+        {
+          "name": "Latin Times",
+          "url": "https://www.latintimes.com/cuban-dissident-house-arrest-uruguay-asylum-residency-603752"
+        }
+      ]
+    },
+    {
+      "headline": "Dutzende Tote nach Lawine in Kaschmir",
+      "text": "Im indisch verwalteten Teil Kaschmirs hat eine Lawine das Dorf GG Sheikh verschüttet. Der indische Minister Jitendra Singh spricht von mindestens 65 Toten. Die BBC nennt unter Berufung auf Behörden mindestens 31 Tote und 25 Vermisste. Schlechtes Wetter erschwert die Bergung.",
+      "quellen": [
+        {
+          "name": "AP",
+          "url": "https://www.aol.com/articles/least-60-trapped-avalanche-sweeps-090241000.html"
+        },
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cwlyy8dexke3o"
-        },
-        {
-          "name": "Kashmir Life",
-          "url": "https://kashmirlife.net/gurez-avalanche-around-60-feared-dead-in-gg-sheikh-village-says-omar-abdullah-468091/"
         }
       ]
     },
     {
-      "headline": "Trump verbietet Verkauf chinesischer Autos in den USA",
-      "text": "Das am Mittwoch unterzeichnete Gesetz gilt bis mindestens 2042 und umfasst auch Einfuhr und Herstellung. China wies es am Donnerstag als protektionistisch zurück. Zudem erhebt Trump vom 1. Januar an 15 Prozent Zoll auf raffiniertes Kupfer, ein Jahr später 30 Prozent.",
+      "headline": "Trump verbietet chinesische Autos bis mindestens 2042",
+      "text": "Das am Mittwoch unterzeichnete Gesetz untersagt in den USA Einfuhr, Herstellung und Verkauf. Das Handelsministerium kann das Verbot unbegrenzt verlängern. Peking spricht von Protektionismus und will seine Firmen schützen. Befürworter führen die nationale Sicherheit an.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cr622xg3x9z9o"
+          "name": "Reuters",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-signs-legislation-ban-chinese-031355373.html"
         },
         {
           "name": "The Guardian",
@@ -76,57 +76,57 @@
   "national": [
     {
       "headline": "Merz wirbt in der Neujahrsansprache um Geduld",
-      "text": "Der Bundeskanzler ruft dazu auf, keine Spaltung zuzulassen und radikalen Kräften keinen Raum zu geben. Die Reformen bei Pflege, Rente und Gesundheit will er fortsetzen. Die Sorgen vieler Menschen um die Demokratie nimmt er laut Redetext ernst. Die Rede läuft am Silvesterabend.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
-        },
-        {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/inland/merz-ruft-in-neujahrsrede-zu-vertrauen-in-deutschlands-staerke-auf-201815185.html"
-        }
-      ]
-    },
-    {
-      "headline": "Haftbefehl wegen achtfachen Mordes in Leverkusen",
-      "text": "Ein 56-Jähriger soll laut der Staatsanwaltschaft in der eigenen Wohnung einen Brand gelegt und so die Explosion verursacht haben, die das Haus einstürzen ließ. Acht Menschen starben. Der Mann schwebt in Lebensgefahr und wurde noch nicht vernommen. Es gilt die Unschuldsvermutung.",
-      "quellen": [
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
-        },
-        {
-          "name": "20 Minuten",
-          "url": "https://20min.ch/story/brandstiftung-8-tote-in-leverkusen-haftbefehl-gegen-bewohner-103694358"
-        }
-      ]
-    },
-    {
-      "headline": "Tankrabatt läuft an Silvester aus",
-      "text": "Der ADAC rechnet schon am Mittag mit höheren Kraftstoffpreisen. Branchenverbände erwarten je nach Sorte Aufschläge von 20 bis 30 Cent. Die Steuersenkung brachte knapp 17 Cent je Liter. Vom 6. Januar an soll ein Preisdeckel die Margen begrenzen, zunächst bis Ende April.",
-      "quellen": [
-        {
-          "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html"
-        },
-        {
-          "name": "Stuttgarter Zeitung",
-          "url": "https://www.stuttgarter-zeitung.de/wirtschaft/tankrabatt-endet-lieber-noch-mal-vollmachen-und-dann-79898229.html"
-        }
-      ]
-    },
-    {
-      "headline": "Polizei bereitet sich auf die Silvesternacht vor",
-      "text": "Die Gewerkschaft der Polizei fürchtet, dass Gruppen gezielt Einsatzkräfte attackieren könnten. Berlin plant mit 4.000 Polizisten, Nordrhein-Westfalen mit rund 8.000 Kräften. Ein 18-Jähriger in Dortmund lagerte laut der Polizei über 81.000 zum Teil illegale Feuerwerkskörper.",
+      "text": "Der Bundeskanzler wirbt für Zusammenhalt und stellt sich gegen eine Spaltung des Landes. Die Koalition soll ihre Reformen bei Rente, Pflege und Gesundheit 2027 entschlossen weiterführen. Die Ziele seien nur schrittweise erreichbar. Der Ukraine sagt er weitere Hilfe zu.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html"
+          "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
         },
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-warnung-vor-chaoten-100.html"
+          "url": "https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Autofahrer nutzen den letzten Tag des Tankrabatts",
+      "text": "Um Mitternacht läuft die Steuersenkung von knapp 17 Cent je Liter aus. Der Verband Fuels und Energie hält einen Anstieg von maximal 30 Cent für möglich. Tankstellen dürfen ihre Preise zudem wieder jederzeit anheben, nicht nur mittags. Vom 6. Januar an greift ein Preisdeckel.",
+      "quellen": [
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tankrabatt-endet-chaos-an-tankstellen-preissprung-erwartet-accg-201817885.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
+        }
+      ]
+    },
+    {
+      "headline": "Haftbefehl nach dem Einsturz eines Hauses in Leverkusen",
+      "text": "Ein 56-jähriger Bewohner soll laut der Staatsanwaltschaft daheim Feuer gelegt und so die Explosion verursacht haben. Ermittelt wird wegen achtfachen Mordes. Der Haftbefehl konnte ihm noch nicht eröffnet werden, weil er im Koma liegt. Die genaue Explosionsursache ist weiter offen.",
+      "quellen": [
+        {
+          "name": "SRF",
+          "url": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-mordverdacht-gegen-bewohner"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452427/"
+        }
+      ]
+    },
+    {
+      "headline": "Polizei findet vor der Silvesternacht viele illegale Böller",
+      "text": "In Dortmund stellten Ermittler nach erster Zählung über 81.000 Feuerwerkskörper sicher, darunter Tausende verbotene. Die Gewerkschaft der Polizei fürchtet gezielte Angriffe auf Einsatzkräfte. In Berlin sind 4.000 Polizisten eingeplant, in Nordrhein-Westfalen rund 8.000 Kräfte.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/panorama/boeller-feuerwerk-illegal-silvester-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html"
         }
       ]
     }
