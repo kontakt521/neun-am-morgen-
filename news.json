@@ -1,28 +1,28 @@
 {
   "datum": "2026-12-31",
-  "stand_uhrzeit": "07:00 Uhr",
+  "stand_uhrzeit": "12:00 Uhr",
   "international": [
     {
-      "headline": "Trump erwägt neue Angriffe auf den Iran",
-      "text": "Trumps Sicherheitsberater berieten am Mittwoch laut Reuters in Mar-a-Lago über das weitere Vorgehen. Neue Schläge sollen laut Axios Teheran an den Verhandlungstisch zurückbringen. Vor dem Treffen hatte Trump demnach noch nicht entschieden. Größere Kämpfe ruhen seit Monaten.",
+      "headline": "Trump erwägt laut Berichten neue Angriffe auf den Iran",
+      "text": "Trumps Sicherheitsberater berieten am Mittwoch laut Reuters über das weitere Vorgehen. Trump hat laut der New York Times nicht endgültig entschieden. Ein Fass Brent-Öl kostete am Donnerstag zeitweise über 88 Dollar. Laut Irans Militär liefen nahe Hormus sieben Tanker auf Minen.",
       "quellen": [
         {
           "name": "Reuters",
           "url": "https://www.yahoo.com/news/politics/articles/trump-aides-meet-iran-next-221759429.html"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
         }
       ]
     },
     {
-      "headline": "Kuba bestreitet Verhandlungen mit den USA",
-      "text": "Nach dem US-Angriff auf Havanna laufen laut Vizeaußenminister Carlos Fernández de Cossío derzeit keine Verhandlungen. Laut Donald Trump spricht sein Außenminister Marco Rubio dagegen täglich mit kubanischen Vertretern. Die US-Botschaft rät Amerikanern, eine Ausreise zu erwägen.",
+      "headline": "Kuba lehnt eine Kapitulation vor den USA ab",
+      "text": "Präsident Miguel Díaz-Canel gibt sich nach dem US-Angriff vom Montag unnachgiebig. Trump behält sich neue Schläge vor. Der Oppositionelle Manuel Cuesta Morúa ist laut seiner Organisation seit Montag in Haft. Ein UN-Ausschuss verlangt laut der Gruppe Cubalex, ihn zu schützen.",
       "quellen": [
         {
-          "name": "CNN",
-          "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention"
         },
         {
           "name": "The Guardian",
@@ -31,8 +31,8 @@
       ]
     },
     {
-      "headline": "Waffenruhe zum Jahreswechsel in der Ukraine begonnen",
-      "text": "Die Feuerpause gilt seit Mittwochabend für 48 Stunden. Zuvor ließen Russland und die Ukraine je 350 Kriegsgefangene frei. In der russischen Stadt Lgow töteten ukrainische Drohnen laut dem Gouverneur mindestens 18 Menschen. Neue Gespräche sind laut dem Kreml im Januar möglich.",
+      "headline": "Waffenruhe in der Ukraine hält offenbar",
+      "text": "Nach dem Beginn der Feuerpause am Mittwochabend blieb die Nacht laut der BBC ruhig. Sie soll bis zum Abend des 1. Januar dauern. Am Donnerstag sollen weitere 700 Kriegsgefangene freikommen. Neue Gespräche in Abu Dhabi sind laut dem Kreml im Januar möglich.",
       "quellen": [
         {
           "name": "BBC",
@@ -40,89 +40,93 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
         }
       ]
     },
     {
-      "headline": "Trump unterzeichnet Verbot chinesischer Autos",
-      "text": "Das Gesetz untersagt Einfuhr, Herstellung und Verkauf chinesischer Fahrzeuge in den USA bis mindestens 2042. Es gilt auch für Autos aus Russland, Nordkorea und dem Iran. Abgeordnete hatten Bedenken zur nationalen Sicherheit geäußert. China lehnt das Verbot als Protektionismus ab.",
+      "headline": "Lawine verschüttet Dorf in Kaschmir",
+      "text": "Im indisch verwalteten Teil Kaschmirs hat eine Lawine am Donnerstag das Dorf GG Sheikh getroffen. Der Regierungschef der Region, Omar Abdullah, geht vorläufig von rund 60 Toten aus. Blockierte Straßen erschweren die Rettung, Hubschrauber können bei dem Schneefall nicht landen.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cwlyy8dexke3o"
+        },
+        {
+          "name": "Kashmir Life",
+          "url": "https://kashmirlife.net/gurez-avalanche-around-60-feared-dead-in-gg-sheikh-village-says-omar-abdullah-468091/"
+        }
+      ]
+    },
+    {
+      "headline": "Trump verbietet Verkauf chinesischer Autos in den USA",
+      "text": "Das am Mittwoch unterzeichnete Gesetz gilt bis mindestens 2042 und umfasst auch Einfuhr und Herstellung. China wies es am Donnerstag als protektionistisch zurück. Zudem erhebt Trump vom 1. Januar an 15 Prozent Zoll auf raffiniertes Kupfer, ein Jahr später 30 Prozent.",
       "quellen": [
         {
           "name": "BBC",
           "url": "https://www.bbc.com/news/articles/cr622xg3x9z9o"
-        }
-      ]
-    },
-    {
-      "headline": "Huthis drohen mit Angriff auf Hochhaus in Riad",
-      "text": "In der saudischen Hauptstadt war danach laut einem AFP-Reporter eine Explosion zu hören, größere Schäden am Turm waren nicht zu sehen. Zuvor hatte die Miliz aus dem Jemen vier Angriffe auf Saudi-Arabien gemeldet, darunter auf zwei Häfen. Riad bestätigte sie zunächst nicht.",
-      "quellen": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
         },
         {
-          "name": "Hürriyet Daily News",
-          "url": "https://www.hurriyetdailynews.com/houthis-claim-attacks-on-saudi-ports-power-plant-and-airport-231218"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Merz bittet die Bürger um Geduld",
-      "text": "Der Bundeskanzler ruft in der Neujahrsansprache dazu auf, keine Spaltung zuzulassen und radikalen Kräften keinen Raum zu geben. Reformen bei Pflege und Rente will er fortsetzen. Mit seiner Arbeit ist laut Umfragen nur gut jeder Zehnte zufrieden. Die Rede läuft am Silvesterabend.",
+      "headline": "Merz wirbt in der Neujahrsansprache um Geduld",
+      "text": "Der Bundeskanzler ruft dazu auf, keine Spaltung zuzulassen und radikalen Kräften keinen Raum zu geben. Die Reformen bei Pflege, Rente und Gesundheit will er fortsetzen. Die Sorgen vieler Menschen um die Demokratie nimmt er laut Redetext ernst. Die Rede läuft am Silvesterabend.",
       "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
+        },
         {
           "name": "FAZ",
           "url": "https://www.faz.net/aktuell/politik/inland/merz-ruft-in-neujahrsrede-zu-vertrauen-in-deutschlands-staerke-auf-201815185.html"
-        },
-        {
-          "name": "Vorarlberg Online",
-          "url": "https://www.vol.at/deutscher-kanzler-bittet-buerger-um-geduld-mit-regierung/11711582"
         }
       ]
     },
     {
       "headline": "Haftbefehl wegen achtfachen Mordes in Leverkusen",
-      "text": "Ein Bewohner soll laut der Staatsanwaltschaft in seiner Wohnung ein Feuer entfacht und so die Explosion ausgelöst haben, die das Haus zerstörte. Der 56-Jährige ist in Lebensgefahr, der Haftbefehl noch nicht verkündet. Am 4. Januar ist ein Gottesdienst für die acht Opfer geplant.",
+      "text": "Ein 56-Jähriger soll laut der Staatsanwaltschaft in der eigenen Wohnung einen Brand gelegt und so die Explosion verursacht haben, die das Haus einstürzen ließ. Acht Menschen starben. Der Mann schwebt in Lebensgefahr und wurde noch nicht vernommen. Es gilt die Unschuldsvermutung.",
       "quellen": [
         {
           "name": "ZDFheute",
           "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
         },
         {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html"
+          "name": "20 Minuten",
+          "url": "https://20min.ch/story/brandstiftung-8-tote-in-leverkusen-haftbefehl-gegen-bewohner-103694358"
         }
       ]
     },
     {
-      "headline": "Tankrabatt endet am Silvestertag",
-      "text": "Laut dem Interessenverband der Tankstellen dürften die Kraftstoffpreise je nach Sorte um 20 bis 30 Cent steigen. Die befristete Steuersenkung brachte etwa 16,7 Cent je Liter. Vom 6. Januar an begrenzt ein Spritpreisdeckel die Preise, zunächst bis Ende April.",
+      "headline": "Tankrabatt läuft an Silvester aus",
+      "text": "Der ADAC rechnet schon am Mittag mit höheren Kraftstoffpreisen. Branchenverbände erwarten je nach Sorte Aufschläge von 20 bis 30 Cent. Die Steuersenkung brachte knapp 17 Cent je Liter. Vom 6. Januar an soll ein Preisdeckel die Margen begrenzen, zunächst bis Ende April.",
       "quellen": [
         {
           "name": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-104.html"
+          "url": "https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html"
         },
         {
           "name": "Stuttgarter Zeitung",
-          "url": "https://www.stuttgarter-zeitung.de/politik/spritpreise-steigen-zum-01-januar-2027-tanken-koennte-30-cent-teurer-werden-79872061.html"
+          "url": "https://www.stuttgarter-zeitung.de/wirtschaft/tankrabatt-endet-lieber-noch-mal-vollmachen-und-dann-79898229.html"
         }
       ]
     },
     {
-      "headline": "Ermittler vermuten Russland hinter Anschlagsplan",
-      "text": "Zwei Letten sollen einen Brandanschlag auf einen Hersteller von Drohnenteilen in Baden-Württemberg vorbereitet haben. Die Bundesanwaltschaft hat den Fall übernommen und vermutet russische Stellen als Auftraggeber. Das Auswärtige Amt behält sich diplomatische Schritte vor.",
+      "headline": "Polizei bereitet sich auf die Silvesternacht vor",
+      "text": "Die Gewerkschaft der Polizei fürchtet, dass Gruppen gezielt Einsatzkräfte attackieren könnten. Berlin plant mit 4.000 Polizisten, Nordrhein-Westfalen mit rund 8.000 Kräften. Ein 18-Jähriger in Dortmund lagerte laut der Polizei über 81.000 zum Teil illegale Feuerwerkskörper.",
       "quellen": [
         {
           "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
+          "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html"
         },
         {
-          "name": "evangelisch.de (epd)",
-          "url": "https://www.evangelisch.de/inhalte/262406/30-12-2026/anschlag-auf-drohnen-zulieferer-geplant-zwei-letten-unter-verdacht"
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-warnung-vor-chaoten-100.html"
         }
       ]
     }
