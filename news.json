@@ -1,82 +1,110 @@
 {
-  "datum": "2026-12-31",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2027-01-01",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "Trump lässt neue Angriffe auf den Iran offen",
-      "text": "Trump hat laut Axios noch nicht über neue Angriffe entschieden. Führende Sicherheitsvertreter berieten am Mittwoch. Irans Außenminister Abbas Araghchi sieht sein Land bereit für einen Krieg. Der Ölpreis stieg am Donnerstag um über fünf Prozent. Katar und Oman vermitteln.",
+      "headline": "Laut Trump steht kein Angriff auf den Iran unmittelbar bevor",
+      "text": "Der US-Präsident warf Teheran am Donnerstag dennoch Fehlverhalten vor. Irans Außenminister Abbas Araghchi sieht sein Land bereit für einen Krieg. Zugleich plant Teheran ein Treffen mit Ländern der Region, laut Axios am Sonntag. Der Ölpreis stieg um mehr als fünf Prozent.",
       "quellen": [
         {
           "name": "Reuters",
-          "url": "https://www.yahoo.com/news/articles/iran-says-us-attack-threaten-085154309.html"
+          "url": "https://www.al-monitor.com/originals/2026/12/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/h1teo5eg7l"
         }
       ]
     },
     {
-      "headline": "Ukraine meldet drei Tote während der Waffenruhe",
-      "text": "Der ukrainische Generalstab wirft Russland 3.940 Verstöße vor. Moskau legt der Ukraine 420 Verstöße zur Last. Laut der BBC hält die Feuerpause offenbar dennoch weitgehend. Sie gilt bis zum Neujahrsabend. Beide Seiten tauschten am Donnerstag je 350 Kriegsgefangene aus.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckz66dxqwvqyo"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
-        }
-      ]
-    },
-    {
-      "headline": "Kuba entlässt Oppositionellen in den Hausarrest",
-      "text": "Manuel Cuesta Morúa steht laut seiner Organisation unter Hausarrest. Er war am Montag nach dem US-Luftangriff auf Havanna festgenommen worden. Trump behält sich weitere Angriffe vor. Laut CNN stellte die CIA fest, dass Kubas Drohnen das US-Festland nicht erreichen konnten.",
+      "headline": "Trump erhöht Autozölle gegen Kanada auf 35 Prozent",
+      "text": "Bisher galten 25 Prozent. Der Satz trifft auch wichtige Autoteile und gilt spätestens eine Woche nach der amtlichen Bekanntmachung. Bei begünstigten Autos nach dem Abkommen USMCA zählt nur der Anteil von außerhalb der USA. Kanadas Premier Mark Carney sieht das Abkommen verletzt.",
       "quellen": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says"
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
         }
       ]
     },
     {
-      "headline": "Mindestens 31 Tote nach Lawine in Kaschmir",
-      "text": "Im indisch verwalteten Teil Kaschmirs hat eine Lawine Häuser im Dorf GG Sheikh verschüttet. Laut der Polizei werden 25 Menschen vermisst, ein Kind wurde lebend gerettet. Der regionale Regierungschef Omar Abdullah hält rund 60 Tote für möglich. Schneefall erschwert die Suche.",
+      "headline": "Waffenruhe in der Ukraine hält offenbar weitgehend",
+      "text": "Sie soll am Freitag um 23.01 Uhr Kiewer Zeit enden. Laut der ukrainischen Armee starben seit Beginn drei Zivilisten. Moskau wirft Kiew 420 Verstöße vor. Präsident Selenskyj rief zur Fortsetzung des Kampfes auf. Am 7. Januar ist vorläufig ein weiterer Gefangenenaustausch geplant.",
       "quellen": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis"
+        }
+      ]
+    },
+    {
+      "headline": "USA wollen gestrandete Amerikaner aus Kuba holen",
+      "text": "Laut Präsident Trump arbeitet seine Regierung daran. Rund 160 Amerikaner baten laut NBC News seit dem US-Angriff das Außenministerium um Hilfe bei der Ausreise. Kubas Präsident Miguel Díaz-Canel wirbt für einen Dialog ohne Vorbedingungen. Trump hält sich alle Optionen offen.",
+      "quellen": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265"
+        },
         {
           "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cwlyy8dexke3o"
-        },
-        {
-          "name": "Kashmir Life",
-          "url": "https://kashmirlife.net/gurez-avalanche-death-toll-mounts-to-31-25-still-missing-child-rescued-alive-468127/"
+          "url": "https://www.bbc.com/news/articles/c6d99l5721g3o"
         }
       ]
     },
     {
-      "headline": "Trump verbietet chinesische Autos bis mindestens 2042",
-      "text": "Das am Mittwoch unterzeichnete Gesetz untersagt Einfuhr, Herstellung und Verkauf in den USA. Das Handelsministerium kann das Verbot unbegrenzt verlängern. Befürworter verweisen auf die nationale Sicherheit und Arbeitsplätze. China kritisiert das Gesetz als Protektionismus.",
+      "headline": "Armee meldet 107 Gerettete nach Lawine in Kaschmir",
+      "text": "Im Dorf GG Sheikh im indisch verwalteten Teil Kaschmirs wurden laut der Armee 30 Tote geborgen, 26 Menschen werden vermisst. Die Retter drangen nachts zu Fuß vor. Bundesminister Jitendra Singh hatte zuvor 65 Tote genannt. In den nächsten Tagen wird weiterer Schneefall erwartet.",
       "quellen": [
         {
-          "name": "Reuters",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-signs-legislation-ban-chinese-031355373.html"
+          "name": "Greater Kashmir",
+          "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-107-rescued-30-bodies-retrieved-26-still-missing-in-gg-sheikh-village-army-12974455"
         },
         {
-          "name": "PBS",
-          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw0778394981o"
         }
       ]
     }
   ],
   "national": [
     {
+      "headline": "Mann stirbt an Silvester bei Unfall mit Feuerwerk",
+      "text": "Der 39-Jährige erlitt im Saterland in Niedersachsen schwere Kopfverletzungen. Laut der Polizei blieb die Nacht vielerorts weitgehend ruhig. In Berlin wurden mindestens 200 Menschen festgenommen. In einer Kirche in Gelsenkirchen explodierte eine Rakete, verletzt wurde niemand.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html"
+        },
+        {
+          "name": "FAZ",
+          "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html"
+        }
+      ]
+    },
+    {
+      "headline": "Spritpreise dürften nach Ende des Tankrabatts steigen",
+      "text": "Seit Mitternacht fehlt die Steuersenkung von fast 17 Cent pro Liter. Ein Verband hält bis zu 30 Cent mehr für möglich. Tankstellen dürfen Preise wieder jederzeit erhöhen. Der ADAC sah an Silvester Hinweise auf vorgezogene Aufschläge. Am 6. Januar soll ein Preisdeckel folgen.",
+      "quellen": [
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://zdfheute.de/wirtschaft/tankrabatt-tanken-preis-adac-silvester-100.html"
+        }
+      ]
+    },
+    {
       "headline": "Merz ruft in der Neujahrsansprache zum Zusammenhalt auf",
-      "text": "Der Bundeskanzler wirbt um Geduld und stellt sich gegen Fremdenfeindlichkeit und Antisemitismus. Er erwartet, dass die Koalition ihre Reformen bei Rente, Pflege und Gesundheit 2027 entschlossen fortsetzt. Sonst könne sich die nächste Generation den Sozialstaat nicht mehr leisten.",
+      "text": "Der Bundeskanzler will die Reformen bei Rente, Pflege und Gesundheit 2027 entschlossen fortsetzen. Sonst könne sich die nächste Generation den Sozialstaat nicht leisten. Er bittet um Geduld und sagt der Ukraine weitere Hilfe zu. Mitte Januar bestimmt die SPD ihre neue Führung.",
       "quellen": [
         {
           "name": "tagesschau",
@@ -89,44 +117,16 @@
       ]
     },
     {
-      "headline": "Lange Schlangen an Tankstellen zum Ende des Tankrabatts",
-      "text": "Mit dem Jahreswechsel entfällt die Steuersenkung von knapp 17 Cent je Liter. Der Verband Fuels und Energie hält ein Plus von bis zu 30 Cent für möglich. In Berlin ging laut der Feuerwehr einigen Tankstellen wohl der Sprit aus. Ein Preisdeckel greift erstmals am 6. Januar.",
-      "quellen": [
-        {
-          "name": "FAZ",
-          "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tankrabatt-endet-chaos-an-tankstellen-preissprung-erwartet-accg-201817885.html"
-        },
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996"
-        }
-      ]
-    },
-    {
-      "headline": "Erste Feuerwerksunfälle und Großaufgebot in Berlin",
-      "text": "In Vellahn und Uetersen verletzten sich zwei junge Männer schwer an der Hand. Berlin plant mit rund 4.000 Polizisten und mehr als 1.500 Feuerwehrleuten. Laut der Innensenatorin wurden dort zuletzt 51.400 Feuerwerkskörper beschlagnahmt und über 6.000 Kugelbomben festgestellt.",
-      "quellen": [
-        {
-          "name": "Tagesspiegel",
-          "url": "https://tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-mehr-als-eine-tonne-pyrotechnik-in-lichtenberg-beschlagnahmt--jugendlicher-schwer-von-boller-verletzt-16459350.html"
-        },
-        {
-          "name": "Spiegel",
-          "url": "https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996"
-        }
-      ]
-    },
-    {
-      "headline": "Haftbefehl wegen achtfachen Mordes nach Hauseinsturz",
-      "text": "Acht Menschen starben, als in Leverkusen ein Wohnhaus nach einer Explosion einstürzte. Ein 56-jähriger Bewohner soll sie laut der Staatsanwaltschaft durch einen Brand in seiner Wohnung herbeigeführt haben. Weil der Mann im Koma liegt, steht die Eröffnung des Haftbefehls noch aus.",
+      "headline": "Leverkusen gedenkt am Montag der Opfer des Hauseinsturzes",
+      "text": "Die Stadt lädt für 19 Uhr zu einer ökumenischen Feier in die Kirche St. Johannes der Täufer ein. Bei dem Einsturz starben acht Menschen. Gegen einen 56-jährigen Bewohner wird wegen achtfachen Mordes ermittelt. Er liegt im Koma, deshalb ist der Haftbefehl noch nicht verkündet.",
       "quellen": [
         {
           "name": "SRF",
           "url": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-mordverdacht-gegen-bewohner"
         },
         {
-          "name": "ORF",
-          "url": "https://orf.at/stories/3452427/"
+          "name": "Stadt Leverkusen",
+          "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"
         }
       ]
     }
