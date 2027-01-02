@@ -1,42 +1,56 @@
 {
-  "datum": "2027-01-01",
-  "stand_uhrzeit": "22:00 Uhr",
+  "datum": "2027-01-02",
+  "stand_uhrzeit": "07:00 Uhr",
   "international": [
     {
-      "headline": "London zieht Botschaftspersonal aus dem Iran ab",
-      "text": "Das Außenministerium spricht von einer vorübergehenden Vorsichtsmaßnahme. Medien zufolge erwägt US-Präsident Trump neue Angriffe. Er selbst sagte am Donnerstag, nichts stehe unmittelbar bevor. Teheran will Anfang kommender Woche fünf Außenminister aus der Region empfangen.",
+      "headline": "USA und Israel greifen Iran erneut an",
+      "text": "Die Angriffe in der Nacht zum Samstag galten Atom- und Militäranlagen sowie der Führung. Das Schicksal des Oberhaupts Chamenei ist unklar. Laut US-Präsident Trump könnte er tot sein. Teheran feuerte Raketen auf Israel und die Golfregion. Trump kündigte einen langen Einsatz an.",
       "quellen": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/cv4gg681zw37o"
+          "name": "Reuters",
+          "url": "https://kathmandupost.com/world/2027/01/02/us-israel-renew-strikes-on-iran-as-tehran-threatens-retaliation-across-middle-east"
         },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters"
-        }
-      ]
-    },
-    {
-      "headline": "US-Dienste sehen Chinas Hilfe bei Kubas Drohnen",
-      "text": "Laut einem Schreiben an den Kongress ist Havanna bei Drohnentechnik stark auf China angewiesen. Eine Bedrohung des US-Festlands, wie Präsident Trump sie anführt, beschreibt es laut CNN nicht. Kuba nennt die Drohnen in der am Montag von den USA angegriffenen Anlage rein defensiv.",
-      "quellen": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.com/news/articles/c94ggked2rzjo"
-        },
-        {
-          "name": "CNN",
-          "url": "https://www.cnn.com/2027/01/01/politics/us-intel-letter-cuba-drone-program-not-a-direct-threat"
-        }
-      ]
-    },
-    {
-      "headline": "Mindestens 20 Tote bei israelischen Angriffen in Gaza",
-      "text": "Die Zahl nennen Behörden in dem Gebiet. Es ist der blutigste Tag, seit Gadi Eisenkot am 10. Dezember Israels Regierungschef wurde. Mindestens sieben Opfer gehörten zu einer Familie. Die Armee gibt an, Bewaffnete angegriffen zu haben, und prüft Berichte über getroffene Zivilisten.",
-      "quellen": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        }
+      ]
+    },
+    {
+      "headline": "Kiew meldet neue Angriffe nach Ende der Waffenruhe",
+      "text": "Kurz vor Ablauf der 48-stündigen Feuerpause am Freitag meldete die Luftwaffe eine russische Rakete über der Region Tschernihiw, später Lenkbomben und Drohnen. Beide Seiten beklagen Verstöße, laut Kiew starben dabei sechs Zivilisten. Die nächste Pause soll am 5. Januar beginnen.",
+      "quellen": [
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2027/01/01/ukraine-reports-ballistic-missile-drones-as-new-year-truce-with-russia-expires/"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends"
+        }
+      ]
+    },
+    {
+      "headline": "USA bereiten möglichen zweiten Angriff auf Kuba vor",
+      "text": "Laut dem Wall Street Journal verlegt das Militär Gerät für Offensivschläge. Präsident Trump habe noch nicht entschieden, Washington wolle Raum für Diplomatie lassen. Am Montag hatten die USA eine Marinewerft in Havanna bombardiert. Raúl Castro äußerte sich zuversichtlich.",
+      "quellen": [
+        {
+          "name": "Fox News",
+          "url": "https://foxnews.com/live-news/trump-cuba-war-us-january-1"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+        }
+      ]
+    },
+    {
+      "headline": "20 Tote bei israelischen Angriffen im Gazastreifen",
+      "text": "Die Zahl für den Neujahrstag stammt von medizinischen Stellen und dem Gesundheitsministerium der Hamas. Sieben Opfer gehörten zu einer Familie. Die Armee gibt an, Kämpfer angegriffen zu haben, und prüft Berichte über getroffene Zivilisten. Seit Oktober 2025 gilt eine Waffenruhe.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
         },
         {
           "name": "AP",
@@ -45,42 +59,28 @@
       ]
     },
     {
-      "headline": "Zweitägige Waffenruhe in der Ukraine läuft aus",
-      "text": "Die Pause sollte am späten Freitag enden. Beide Seiten werfen einander Tausende Verstöße vor, größere Luftangriffe wurden nicht gemeldet. Laut Kiews Generalstab töteten russische Angriffe mindestens sechs Zivilisten. Die nächste ist vor dem orthodoxen Weihnachtsfest geplant.",
-      "quellen": [
-        {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
-        }
-      ]
-    },
-    {
       "headline": "USA erhöhen Zölle auf kanadische Autos auf 35 Prozent",
-      "text": "Bisher lag der Satz für Autos und Autoteile bei 25 Prozent. Die Erhöhung greift binnen einer Woche nach der amtlichen Veröffentlichung. Für Waren nach dem USMCA-Abkommen zählt nur der Anteil, der nicht aus den USA stammt. Kanadas Premier Carney droht mit Gegenmaßnahmen.",
+      "text": "Bisher galten 25 Prozent. Der neue Satz für Autos und Autoteile greift binnen einer Woche nach amtlicher Veröffentlichung. Bei Waren nach dem USMCA-Abkommen zählt nur der Anteil von außerhalb der USA. Kanada droht mit Gegenschritten. Trump hält eine Einigung für wahrscheinlich.",
       "quellen": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cxr556j571y1o"
+        },
         {
           "name": "CBS News",
           "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
         }
       ]
     }
   ],
   "national": [
     {
-      "headline": "Sprit wird nach Auslaufen des Tankrabatts teurer",
-      "text": "Laut ADAC haben die Konzerne den Wegfall der Steuersenkung um knapp 17 Cent je Liter komplett weitergegeben. Um 14.30 Uhr kosteten Super E10 im Schnitt 2,034 und Diesel 2,245 Euro. Mittags gab es überraschend einen weiteren Preissprung. Ab dem 6. Januar gilt ein Preisdeckel.",
+      "headline": "Streit über Spritpreise nach Ende des Tankrabatts",
+      "text": "Laut ADAC stiegen die Preise am Neujahrstag um etwa 17 Cent pro Liter. Am späten Nachmittag kosteten Super E10 im Schnitt 1,99 und Diesel 2,21 Euro. Der Verband TIV wirft den Konzernen Abzocke vor, die Branche verweist auf die Politik. Ab dem 6. Januar gilt ein Preisdeckel.",
       "quellen": [
         {
-          "name": "dpa",
-          "url": "https://web.de/magazine/wirtschaft/tanken-teurer-2027-beginnt-preisspruengen-43105364"
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html"
         },
         {
           "name": "Deutschlandfunk",
@@ -89,8 +89,36 @@
       ]
     },
     {
-      "headline": "Umwelthilfe fordert nach Silvester erneut Böllerverbot",
-      "text": "Zwei Männer starben durch Feuerwerk, vielerorts wurden Einsatzkräfte angegriffen. Meist melden die Behörden aber einen friedlichen Verlauf. NRW-Innenminister Reul will die friedliche Mehrheit nicht bestrafen. Bund und Länder hatten sich im Dezember nicht auf ein Verbot geeinigt.",
+      "headline": "Staatliche Ausweis-App d-you startet mit Einschränkungen",
+      "text": "Die digitale Brieftasche soll am heutigen Samstag erscheinen und zunächst den Personalausweis aufnehmen. Die Kontoeröffnung per App ist vorerst verschoben. Das Bundesamt BSI verlangt Nachbesserungen. Ein Experte zeigte, wie Kriminelle digitale Identitäten erschleichen könnten.",
+      "quellen": [
+        {
+          "name": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/d-you-app-eudi-wallet-sicherheitsluecken-nutzen-100.html"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/digital/aktuelles/id_101597398/digitale-brieftasche-d-you-app-startet-funktionen-sicherheit-und-kritik.html"
+        }
+      ]
+    },
+    {
+      "headline": "Sturmtief Lotta trifft Süddeutschland",
+      "text": "Der Deutsche Wetterdienst warnte für die Nacht zum Samstag vor Orkanböen im Hochschwarzwald und in hohen Alpenlagen. In Teilen von Taufkirchen an der Vils fiel zeitweise der Strom aus, Feuerwehren räumten umgestürzte Bäume weg. Am Samstag soll der Wind nachlassen.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+        },
+        {
+          "name": "Meine Anzeigenzeitung",
+          "url": "https://www.meine-anzeigenzeitung.de/lokales/erding/orkanartige-boeen-treffen-taufkirchen-stromausfall-und-feuerwehreinsaetze-94661586.html"
+        }
+      ]
+    },
+    {
+      "headline": "Umwelthilfe dringt nach Silvester auf Böllerverbot",
+      "text": "Zwei Männer starben in Niedersachsen und Brandenburg durch Feuerwerk. Berlins Innensenatorin nennt 409 Festnahmen. Die Nacht verlief meist friedlich. Bund und Länder fanden im Dezember keine Einigung auf ein Verbot. Am 6. Januar erhält das Innenministerium einen offenen Brief.",
       "quellen": [
         {
           "name": "NZZ",
@@ -99,34 +127,6 @@
         {
           "name": "tagesschau",
           "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html"
-        }
-      ]
-    },
-    {
-      "headline": "Schwerer Sturm trifft den Süden Deutschlands",
-      "text": "Der Deutsche Wetterdienst warnt vor Orkanböen im Hochschwarzwald sowie in hohen Lagen der Alpen. Mehrere Bergbahnen standen still. In Garmisch-Partenkirchen fiel der zweite Durchgang des Neujahrsspringens aus. In Frankreich waren am Abend 550.000 Kunden ohne Strom.",
-      "quellen": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
-        },
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html"
-        }
-      ]
-    },
-    {
-      "headline": "CDU vermutet Angriff auf ihr Mitgliederportal",
-      "text": "Auf CDUplus erschienen an Silvester unautorisierte Beiträge gegen Kanzler Merz, die Partei schaltete das Portal ab. Auch ein Dienstleister mehrerer Landtage wurde womöglich angegriffen, Brandenburg nahm Angebote vom Netz. Ob es einen Zusammenhang gibt, ist nicht bekannt.",
-      "quellen": [
-        {
-          "name": "Berliner Zeitung",
-          "url": "https://www.berliner-zeitung.de/article/brandenburg-landtag-glomas-cyberangriff-10750569"
-        },
-        {
-          "name": "heise online",
-          "url": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html"
         }
       ]
     }
